@@ -535,8 +535,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-29T17:16:32Z"
   },
   {
    "id": "c-20261129-0515-jl-miami-menace-retourner-villa",
@@ -819,6 +820,96 @@
    "titles": [
     "Gotaga et son moment GTA 6 en 30 secondes",
     "Le moment GTA 6 de Gotaga à revoir jusqu'au bout"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261129-1716-jltomy-decollage-fusee-jlmiami",
+   "added_at_utc": "2026-11-29T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JLTomy réagit au décollage d'une fusée",
+   "topic_key": "jltomy-decollage-fusee-jlmiami",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127070884724908190",
+   "primary_source": "https://x.com/JLTomyTV/status/2127070884724908190",
+   "source_time_utc": "2026-11-29T16:03:12Z",
+   "expires_at_utc": "2026-11-30T04:03:12Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127070563935854592/vid/avc1/1920x1080/MemMa31HqAhW11Vy.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Un streamer FR réagit à un décollage de fusée : moment spectaculaire, clip de 138 s à couper.",
+   "titles": [
+    "JLTomy s'extasie devant le décollage d'une fusée",
+    "Le décollage de fusée qui fait réagir JLTomy"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261129-1716-jltomy-wow-jefe-jlmiami",
+   "added_at_utc": "2026-11-29T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "JLTomy préfère WoW au « jefe »",
+   "topic_key": "jltomy-wow-jefe-jlmiami",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127075054395490502",
+   "primary_source": "https://x.com/JLTomyTV/status/2127075054395490502",
+   "source_time_utc": "2026-11-29T16:19:46Z",
+   "expires_at_utc": "2026-12-01T16:19:46Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127074887726481408/vid/avc1/1280x720/FP7X91Rb6LTwg4q_.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Le streamer joue à WoW au lieu de répondre à son « jefe » : petit décalage du quotidien, drôle si le visuel suit.",
+   "titles": [
+    "JLTomy joue à WoW plutôt que de répondre à son boss",
+    "Quand WoW passe avant le jefe, selon JLTomy"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261129-1716-chowh1-ejection-gta6",
+   "added_at_utc": "2026-11-29T17:16:32Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Éjection de dernière minute sur GTA VI (chowh1)",
+   "topic_key": "chowh1-ejection-gta6",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
+   "source_time_utc": "2026-11-28T16:49:36Z",
+   "expires_at_utc": "2026-11-30T16:49:36Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
+   "media_repo_path": "",
+   "angle": "Une éjection en plein GTA VI, moment visuel court (17 s), streamer peu connu : note plafonnée à 5.",
+   "titles": [
+    "Une éjection de dernière minute sur GTA VI",
+    "Chowh1 éjecté au dernier moment sur GTA VI"
    ],
    "checks": [],
    "photo_needed": "",
