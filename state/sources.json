@@ -2,108 +2,6 @@
  "_doc": "Sujets repérés hors X par scripts/sources.py (GitHub Actions, toutes les 30 min). Lu par la veille via `python3 scripts/lobby.py sources`. Ne pas éditer à la main. hint = pré-note mécanique /10.",
  "items": [
   {
-   "id": "twitch-clip-AnnoyingFriendlySparrowANELE-m6AUUbezFOTGbgeV",
-   "kind": "twitch_clip",
-   "created_utc": "2026-11-26T17:40:36Z",
-   "title": "PSYCHOPATHE en 120 FPS🌴 !secretlab !promo",
-   "url": "https://www.twitch.tv/chowh1/clip/AnnoyingFriendlySparrowANELE-m6AUUbezFOTGbgeV",
-   "media_url": "https://www.twitch.tv/chowh1/clip/AnnoyingFriendlySparrowANELE-m6AUUbezFOTGbgeV",
-   "channel": "chowh1",
-   "lang": "fr",
-   "metrics": {
-    "views": 453,
-    "views_per_h": 9,
-    "duration_s": 30,
-    "game": "Grand Theft Auto VI",
-    "streamer": "chowh1",
-    "suivi": true
-   },
-   "hint": 5,
-   "first_seen_utc": "2026-11-27T13:57:56Z",
-   "updated_utc": "2026-11-28T17:48:26Z"
-  },
-  {
-   "id": "twitch-clip-PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "kind": "twitch_clip",
-   "created_utc": "2026-11-26T14:38:00Z",
-   "title": "crash",
-   "url": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "media_url": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "channel": "domingo",
-   "lang": "fr",
-   "metrics": {
-    "views": 442,
-    "views_per_h": 9,
-    "duration_s": 60,
-    "game": "Grand Theft Auto VI",
-    "streamer": "Domingo",
-    "suivi": true
-   },
-   "hint": 5,
-   "first_seen_utc": "2026-11-27T13:57:56Z",
-   "updated_utc": "2026-11-28T13:42:24Z"
-  },
-  {
-   "id": "twitch-clip-InterestingPleasantPotOneHand-D5Ga41YP3owCa9Dg",
-   "kind": "twitch_clip",
-   "created_utc": "2026-11-25T16:12:39Z",
-   "title": "run",
-   "url": "https://www.twitch.tv/kamet0/clip/InterestingPleasantPotOneHand-D5Ga41YP3owCa9Dg",
-   "media_url": "https://www.twitch.tv/kamet0/clip/InterestingPleasantPotOneHand-D5Ga41YP3owCa9Dg",
-   "channel": "kamet0",
-   "lang": "fr",
-   "metrics": {
-    "views": 304,
-    "views_per_h": 6,
-    "duration_s": 21.6,
-    "game": "Grand Theft Auto VI",
-    "streamer": "Kamet0",
-    "suivi": true
-   },
-   "hint": 5,
-   "first_seen_utc": "2026-11-27T13:57:56Z",
-   "updated_utc": "2026-11-27T16:05:33Z"
-  },
-  {
-   "id": "twitch-clip-PeacefulHelplessJayItsBoshyTime-KLq5NY1ZhATZwu0D",
-   "kind": "twitch_clip",
-   "created_utc": "2026-11-26T19:27:53Z",
-   "title": "2e booster",
-   "url": "https://www.twitch.tv/michou/clip/PeacefulHelplessJayItsBoshyTime-KLq5NY1ZhATZwu0D",
-   "media_url": "https://www.twitch.tv/michou/clip/PeacefulHelplessJayItsBoshyTime-KLq5NY1ZhATZwu0D",
-   "channel": "michou",
-   "lang": "fr",
-   "metrics": {
-    "views": 854,
-    "views_per_h": 18,
-    "duration_s": 60,
-    "game": "",
-    "streamer": "Michou",
-    "suivi": true
-   },
-   "hint": 6,
-   "first_seen_utc": "2026-11-27T13:57:56Z",
-   "updated_utc": "2026-11-28T18:53:07Z"
-  },
-  {
-   "id": "reddit-1y6ny9x",
-   "kind": "reddit",
-   "created_utc": "2026-11-27T08:13:35Z",
-   "title": "Willneff's 97 years old dad makes an appearance on stream to wish everyone a happy thanksgiving",
-   "url": "https://www.reddit.com/r/LivestreamFail/comments/1y6ny9x/willneffs_97_years_old_dad_makes_an_appearance_on/",
-   "channel": "r/LivestreamFail",
-   "media_url": "https://v.redd.it/9ljrnqes544i1/HLSPlaylist.m3u8",
-   "metrics": {
-    "score": 3228,
-    "comments": 138,
-    "flair": "Willneff :twitch:",
-    "link": "https://v.redd.it/9ljrnqes544i1",
-    "domain": "v.redd.it"
-   },
-   "hint": 6,
-   "first_seen_utc": "2026-11-27T13:57:56Z"
-  },
-  {
    "id": "twitch-clip-AdventurousStormyCoffeePogChamp-KVhenrsfHmkCawAY",
    "kind": "twitch_clip",
    "created_utc": "2026-11-25T17:23:18Z",
@@ -340,8 +238,8 @@
    "channel": "donatchottv",
    "lang": "fr",
    "metrics": {
-    "views": 3050,
-    "views_per_h": 70,
+    "views": 3064,
+    "views_per_h": 68,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
     "streamer": "donatchottv",
@@ -349,7 +247,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T00:27:11Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "reddit-1y728q0",
@@ -397,7 +295,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 402,
+    "views": 408,
     "views_per_h": 10,
     "duration_s": 30,
     "game": "",
@@ -406,7 +304,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-28T08:31:47Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-YummySpineyCasetteGingerPower-HBz41UuNzg7ugOd9",
@@ -418,7 +316,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 808,
+    "views": 839,
     "views_per_h": 18,
     "duration_s": 34.7,
     "game": "Grand Theft Auto VI",
@@ -427,7 +325,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T09:28:00Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-RacyDrabPigeonUWot-itJAVjH2Pz3tjB7m",
@@ -478,16 +376,16 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 1740,
-    "views_per_h": 40,
+    "views": 1798,
+    "views_per_h": 41,
     "duration_s": 30,
     "game": "Just Chatting",
     "streamer": "Kamet0",
     "suivi": true
    },
-   "hint": 6,
+   "hint": 7,
    "first_seen_utc": "2026-11-28T10:28:49Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-NiceWrongWolverineDoggo-Wjqws2IUzSxpREsY",
@@ -499,7 +397,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 975,
+    "views": 993,
     "views_per_h": 22,
     "duration_s": 30.4,
     "game": "Grand Theft Auto VI",
@@ -508,7 +406,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T11:25:50Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-SincereFunTigerPJSalt-crZzAVRerMKrS9Ti",
@@ -625,7 +523,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 636,
+    "views": 654,
     "views_per_h": 14,
     "duration_s": 46.2,
     "game": "",
@@ -634,7 +532,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T14:53:35Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-LittleSmilingChamoisSwiftRage-y4Epq-bLkDlgXf9L",
@@ -646,7 +544,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 865,
+    "views": 898,
     "views_per_h": 21,
     "duration_s": 60,
     "game": "",
@@ -655,7 +553,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T14:53:35Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-SmilingGenerousWrenchDBstyle-_A6rpYuQWyX7PrlK",
@@ -709,7 +607,7 @@
    "channel": "sardoche",
    "lang": "fr",
    "metrics": {
-    "views": 825,
+    "views": 857,
     "views_per_h": 19,
     "duration_s": 59.3,
     "game": "Just Chatting",
@@ -718,7 +616,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T15:50:27Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "reddit-1y7gv7k",
@@ -748,7 +646,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 392,
+    "views": 402,
     "views_per_h": 9,
     "duration_s": 13.1,
     "game": "Grand Theft Auto VI",
@@ -757,7 +655,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-28T16:52:53Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-LivelySarcasticEchidnaDatBoi-2MWptbRFtSoxmbD6",
@@ -769,7 +667,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 577,
+    "views": 599,
     "views_per_h": 14,
     "duration_s": 19.7,
     "game": "",
@@ -778,7 +676,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-28T18:53:07Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-TangibleCoyToadFloof-psCrA_Fn35kSDoA4",
@@ -831,7 +729,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 511,
+    "views": 531,
     "views_per_h": 12,
     "duration_s": 45.7,
     "game": "",
@@ -840,7 +738,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-28T20:52:00Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-ConfidentUgliestFalconDBstyle-6LCI1RwrVfEoQb-A",
@@ -852,7 +750,7 @@
    "channel": "locklear",
    "lang": "fr",
    "metrics": {
-    "views": 371,
+    "views": 374,
     "views_per_h": 9,
     "duration_s": 9.8,
     "game": "",
@@ -861,7 +759,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-28T20:52:00Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-BovineHelplessDugongFreakinStinkin-2kwa7umGZNcvpiTg",
@@ -873,8 +771,8 @@
    "channel": "sardoche",
    "lang": "fr",
    "metrics": {
-    "views": 546,
-    "views_per_h": 16,
+    "views": 562,
+    "views_per_h": 15,
     "duration_s": 60,
     "game": "Just Chatting",
     "streamer": "Sardoche",
@@ -882,7 +780,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-28T20:52:00Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "reddit-1y7s1ot",
@@ -949,8 +847,8 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 1403,
-    "views_per_h": 59,
+    "views": 1507,
+    "views_per_h": 60,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
     "streamer": "Gotaga",
@@ -958,7 +856,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-29T01:11:24Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-RoughTameSalmonCopyThis-HlpaiueUAernWnGK",
@@ -1012,8 +910,8 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 921,
-    "views_per_h": 61,
+    "views": 973,
+    "views_per_h": 59,
     "duration_s": 60,
     "game": "Just Chatting",
     "streamer": "Anyme023",
@@ -1021,7 +919,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-29T03:33:13Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-AstuteFurryTrollTTours-h9d7A7gAy-RvVK5o",
@@ -1033,7 +931,7 @@
    "channel": "djilsi",
    "lang": "fr",
    "metrics": {
-    "views": 317,
+    "views": 320,
     "views_per_h": 7,
     "duration_s": 30,
     "game": "Just Chatting",
@@ -1042,7 +940,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T03:33:13Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-ArbitraryCulturedClintOneHand-HVMz9xZZ7ZOXj2og",
@@ -1054,7 +952,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 673,
+    "views": 717,
     "views_per_h": 28,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -1063,7 +961,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-29T03:33:13Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "reddit-1y7yaba",
@@ -1111,7 +1009,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 497,
+    "views": 531,
     "views_per_h": 24,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -1120,7 +1018,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T07:14:17Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-PlumpRelatedAlmondCclamChamp--QEUSYl1U-quxWd_",
@@ -1132,7 +1030,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 457,
+    "views": 472,
     "views_per_h": 24,
     "duration_s": 8.5,
     "game": "VALORANT",
@@ -1141,7 +1039,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T07:14:17Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-DignifiedCredulousSpaghettiThisIsSparta-LC7Oo_rU_Y0gYftq",
@@ -1153,8 +1051,8 @@
    "channel": "brucegrannec",
    "lang": "fr",
    "metrics": {
-    "views": 2838,
-    "views_per_h": 67,
+    "views": 3198,
+    "views_per_h": 74,
     "duration_s": 8.5,
     "game": "Grand Theft Auto VI",
     "streamer": "BruceGrannec",
@@ -1162,7 +1060,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-11-29T08:30:46Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-CourageousBoredBisonYouDontSay-B-vEqbdqljpiFnEJ",
@@ -1174,8 +1072,8 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 385,
-    "views_per_h": 18,
+    "views": 409,
+    "views_per_h": 19,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
     "streamer": "Gotaga",
@@ -1183,7 +1081,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T10:30:29Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-SpeedyObliviousSpiderWoofer-HJonEHyZEi6xF48u",
@@ -1195,7 +1093,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 462,
+    "views": 494,
     "views_per_h": 18,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -1204,7 +1102,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T10:30:29Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-AnnoyingMoralCheesecakeChocolateRain-w8ZAWiiGiBLbRtED",
@@ -1216,7 +1114,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 364,
+    "views": 391,
     "views_per_h": 20,
     "duration_s": 16.7,
     "game": "Grand Theft Auto VI",
@@ -1225,7 +1123,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T11:28:24Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d",
@@ -1237,8 +1135,8 @@
    "channel": "locklear",
    "lang": "fr",
    "metrics": {
-    "views": 453,
-    "views_per_h": 30,
+    "views": 511,
+    "views_per_h": 32,
     "duration_s": 30,
     "game": "",
     "streamer": "Locklear",
@@ -1246,7 +1144,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T11:28:24Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "reddit-1y820zf",
@@ -1276,8 +1174,8 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 341,
-    "views_per_h": 18,
+    "views": 367,
+    "views_per_h": 19,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
     "streamer": "Gotaga",
@@ -1285,7 +1183,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T12:28:21Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-InterestingEmpathicRabbitKreygasm-k_wTXkUcLmtskGd6",
@@ -1297,7 +1195,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 340,
+    "views": 360,
     "views_per_h": 16,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
@@ -1306,7 +1204,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T12:28:21Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-ProudSparklingMarrowPunchTrees-toyrU-4ED1ZaDQjQ",
@@ -1318,8 +1216,8 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 340,
-    "views_per_h": 150,
+    "views": 355,
+    "views_per_h": 103,
     "duration_s": 60,
     "game": "Just Chatting",
     "streamer": "JLTomy",
@@ -1327,7 +1225,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-11-29T12:28:21Z",
-   "updated_utc": "2026-11-29T13:43:30Z"
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
@@ -1339,7 +1237,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 311,
+    "views": 328,
     "views_per_h": 19,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -1347,7 +1245,8 @@
     "suivi": true
    },
    "hint": 5,
-   "first_seen_utc": "2026-11-29T13:43:30Z"
+   "first_seen_utc": "2026-11-29T13:43:30Z",
+   "updated_utc": "2026-11-29T14:53:42Z"
   },
   {
    "id": "twitch-clip-ScrumptiousDeafHareDatSheffy-eFgQmJPm8hXeSD97",
@@ -1359,7 +1258,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 315,
+    "views": 334,
     "views_per_h": 15,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
@@ -1367,12 +1266,53 @@
     "suivi": true
    },
    "hint": 5,
-   "first_seen_utc": "2026-11-29T13:43:30Z"
+   "first_seen_utc": "2026-11-29T13:43:30Z",
+   "updated_utc": "2026-11-29T14:53:42Z"
+  },
+  {
+   "id": "twitch-clip-TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
+   "kind": "twitch_clip",
+   "created_utc": "2026-11-28T22:46:20Z",
+   "title": "en mode horrible",
+   "url": "https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
+   "media_url": "https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
+   "channel": "chowh1",
+   "lang": "fr",
+   "metrics": {
+    "views": 314,
+    "views_per_h": 19,
+    "duration_s": 60,
+    "game": "Grand Theft Auto VI",
+    "streamer": "chowh1",
+    "suivi": true
+   },
+   "hint": 5,
+   "first_seen_utc": "2026-11-29T14:53:42Z"
+  },
+  {
+   "id": "twitch-clip-TriangularScrumptiousElkAliens-EJDXeRqMSzN99kHH",
+   "kind": "twitch_clip",
+   "created_utc": "2026-11-28T17:27:28Z",
+   "title": "x",
+   "url": "https://www.twitch.tv/gotaga/clip/TriangularScrumptiousElkAliens-EJDXeRqMSzN99kHH",
+   "media_url": "https://www.twitch.tv/gotaga/clip/TriangularScrumptiousElkAliens-EJDXeRqMSzN99kHH",
+   "channel": "gotaga",
+   "lang": "fr",
+   "metrics": {
+    "views": 316,
+    "views_per_h": 14,
+    "duration_s": 30,
+    "game": "Grand Theft Auto VI",
+    "streamer": "Gotaga",
+    "suivi": true
+   },
+   "hint": 5,
+   "first_seen_utc": "2026-11-29T14:53:42Z"
   }
  ],
- "updated_utc": "2026-11-29T13:43:30Z",
+ "updated_utc": "2026-11-29T14:53:42Z",
  "report": {
-  "twitch": "43 chaînes suivies, 98 lives FR lus, 33 clips retenus",
+  "twitch": "43 chaînes suivies, 99 lives FR lus, 31 clips retenus",
   "reddit": "pas encore (dernier passage 2026-11-29T11:28:24Z)"
  }
 }
