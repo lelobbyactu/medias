@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #24 · clip-jv · 8.5/10 · 29/11/2026
+Titre-question en français sur bandeau, puis enchaînement rapide de moments wtf de GTA VI avec un même personnage (alligator, toit, scooter, nuit) qui servent de réponse ; 60 s max, sans streamer accepté.
+Source : https://www.instagram.com/reel/DgN5dDOPoHF/?gwpx=bm5hMGtocGpxeTU1 · en file : `c-20261129-0301-inspi-24`
+
 ## #23 · clip-jv · 6.0/10 · 28/11/2026
 Enchaînement de réactions choc et drôles dans GTA VI (taser sur des passants), 30-60 s, la meilleure en premier ; fonctionne même sans streamer.
 Source : https://www.instagram.com/reel/DgNfIHahWHu/?evlk=MWtuZnZuaDlhODZudA== · en file : `c-20261128-0458-inspi-23`
