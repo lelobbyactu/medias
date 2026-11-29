@@ -666,8 +666,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-29T11:17:26Z"
   },
   {
    "id": "c-20261129-0916-jltomy-aenot-subathon-jlmiami",
@@ -693,6 +694,36 @@
    "titles": [
     "JLTomy accueille Aenot dans son subathon : le moment qui fait réagir",
     "Aenot débarque dans le subathon de JLTomy, la réaction qui buzze"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261129-1117-jltomy-subathon-pari-aenot-crane",
+   "added_at_utc": "2026-11-29T11:17:26Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Un streamer parie que son pote se rasera le crâne si le record de subs tombe",
+   "topic_key": "jltomy-subathon-pari-aenot-crane",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2126983657311125891",
+   "primary_source": "https://x.com/JLTomyTV/status/2126983657311125891",
+   "source_time_utc": "2026-11-29T10:16:36Z",
+   "expires_at_utc": "2026-11-29T22:16:36Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2126983253663928320/vid/avc1/1920x1080/WVb-buT9w-31LUwE.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Un pari concret et lisible en 2 secondes (se raser le crâne) dans un subathon, avec deux streamers FR connus.",
+   "titles": [
+    "Le pari du subathon : Aenot doit se raser le crâne si le record tombe",
+    "Subathon Miami : le pari qui pourrait coûter sa tête à Aenot"
    ],
    "checks": [],
    "photo_needed": "",
