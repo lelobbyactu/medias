@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #26 · clip-jv · 7.5/10 · 29/11/2026
+Compilation « un personnage, une lubie » (Jason et sa bière) dans GTA VI : scène la plus forte en ouverture, progression jour puis nuit, titre en français, musique rythmée.
+Source : https://www.instagram.com/reel/DgJq_AcAKV-/?cnvx=YzFxenJtaGZ5djQ2 · en file : `c-20261129-0300-inspi-26`
+
 ## #24 · clip-jv · 8.5/10 · 29/11/2026
 Titre-question en français sur bandeau, puis enchaînement rapide de moments wtf de GTA VI avec un même personnage (alligator, toit, scooter, nuit) qui servent de réponse ; 60 s max, sans streamer accepté.
 Source : https://www.instagram.com/reel/DgN5dDOPoHF/?gwpx=bm5hMGtocGpxeTU1 · en file : `c-20261129-0301-inspi-24`
