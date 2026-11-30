@@ -18,10 +18,10 @@
   "21h"
  ],
  "ttl_hours": {
-  "_doc": "Durée de vie d'un clip dans la file selon sa nature (champ `nature` donné par la veille). Décision d'Alix du 25 nov. 2026 : drama / clip qui fait l'actu / événement 12 h, clip de gameplay 48 h.",
+  "_doc": "Durée de vie d'un clip dans la file selon sa nature (champ `nature` donné par la veille). Décision d'Alix du 25 nov. 2026 : drama / clip qui fait l'actu / événement 12 h, clip de gameplay 48 h ; passé à 7 jours (168 h) le 30 nov. 2026.",
   "drama": 12,
   "evenement": 12,
-  "gameplay": 48,
+  "gameplay": 168,
   "alix": 168,
   "defaut": 12
  },
