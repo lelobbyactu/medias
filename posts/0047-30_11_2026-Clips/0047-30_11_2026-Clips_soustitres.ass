@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.26,0:00:05.74,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BAH{\c&HFFFFFF&} NON, BAH NON.
+Dialogue: 0,0:00:05.74,0:00:05.98,Sub,,0,0,0,,{\pos(540,940)}BAH {\c&H3DFFF2&}NON,{\c&HFFFFFF&} BAH NON.
+Dialogue: 0,0:00:05.98,0:00:06.06,Sub,,0,0,0,,{\pos(540,940)}BAH NON, {\c&H3DFFF2&}BAH{\c&HFFFFFF&} NON.
+Dialogue: 0,0:00:06.06,0:00:06.80,Sub,,0,0,0,,{\pos(540,940)}BAH NON, BAH {\c&H3DFFF2&}NON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.17,0:00:14.39,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}APRÈS{\c&HFFFFFF&} C'EST THANOS
+Dialogue: 0,0:00:14.39,0:00:14.81,Sub,,0,0,0,,{\pos(540,940)}APRÈS {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} THANOS
+Dialogue: 0,0:00:14.81,0:00:14.97,Sub,,0,0,0,,{\pos(540,940)}APRÈS C'EST {\c&H3DFFF2&}THANOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.97,0:00:15.17,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS.
+Dialogue: 0,0:00:15.17,0:00:15.87,Sub,,0,0,0,,{\pos(540,940)}LES {\c&H3DFFF2&}GARS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.56,0:00:24.80,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON{\c&HFFFFFF&} C'EST THANOS,
+Dialogue: 0,0:00:24.80,0:00:25.00,Sub,,0,0,0,,{\pos(540,940)}NON {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} THANOS,
+Dialogue: 0,0:00:25.00,0:00:25.30,Sub,,0,0,0,,{\pos(540,940)}NON C'EST {\c&H3DFFF2&}THANOS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.30,0:00:25.40,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CE{\c&HFFFFFF&} COUP LÀ IL EST
+Dialogue: 0,0:00:25.40,0:00:25.50,Sub,,0,0,0,,{\pos(540,940)}CE {\c&H3DFFF2&}COUP{\c&HFFFFFF&} LÀ IL EST
+Dialogue: 0,0:00:25.50,0:00:25.60,Sub,,0,0,0,,{\pos(540,940)}CE COUP {\c&H3DFFF2&}LÀ{\c&HFFFFFF&} IL EST
+Dialogue: 0,0:00:25.60,0:00:25.72,Sub,,0,0,0,,{\pos(540,940)}CE COUP LÀ {\c&H3DFFF2&}IL{\c&HFFFFFF&} EST
+Dialogue: 0,0:00:25.72,0:00:25.78,Sub,,0,0,0,,{\pos(540,940)}CE COUP LÀ IL {\c&H3DFFF2&}EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.78,0:00:25.86,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} POSSIBLE À FAIRE
+Dialogue: 0,0:00:25.86,0:00:26.12,Sub,,0,0,0,,{\pos(540,940)}PAS {\c&H3DFFF2&}POSSIBLE{\c&HFFFFFF&} À FAIRE
+Dialogue: 0,0:00:26.12,0:00:26.22,Sub,,0,0,0,,{\pos(540,940)}PAS POSSIBLE {\c&H3DFFF2&}À{\c&HFFFFFF&} FAIRE
+Dialogue: 0,0:00:26.22,0:00:26.32,Sub,,0,0,0,,{\pos(540,940)}PAS POSSIBLE À {\c&H3DFFF2&}FAIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.32,0:00:26.42,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DANS{\c&HFFFFFF&} LE JEU VIDÉO.
+Dialogue: 0,0:00:26.42,0:00:26.48,Sub,,0,0,0,,{\pos(540,940)}DANS {\c&H3DFFF2&}LE{\c&HFFFFFF&} JEU VIDÉO.
+Dialogue: 0,0:00:26.48,0:00:26.56,Sub,,0,0,0,,{\pos(540,940)}DANS LE {\c&H3DFFF2&}JEU{\c&HFFFFFF&} VIDÉO.
+Dialogue: 0,0:00:26.56,0:00:27.36,Sub,,0,0,0,,{\pos(540,940)}DANS LE JEU {\c&H3DFFF2&}VIDÉO.{\c&HFFFFFF&}
