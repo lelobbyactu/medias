@@ -2,111 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261127-1515-jltomy-diversite-pnj-gta6",
-   "added_at_utc": "2026-11-27T15:15:28Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "JL Tomy réagit à la diversité des PNJ de GTA 6",
-   "topic_key": "jltomy-diversite-pnj-gta6",
-   "origin": "JLTomyTV",
-   "source_tweet": "https://x.com/JLTomyTV/status/2126311572868059566",
-   "primary_source": "https://x.com/JLTomyTV/status/2126311572868059566",
-   "source_time_utc": "2026-11-27T13:45:58Z",
-   "expires_at_utc": "2026-11-29T13:45:58Z",
-   "fiabilite": "moyenne : vidéo native du compte d'origine ; stream ou montage à vérifier au montage",
-   "score": 5,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126311451061071872/vid/avc1/1280x720/SP_HYXT-9JrreKUD.mp4",
-   "media_repo_path": "",
-   "angle": "Réaction courte sur les PNJ de GTA 6 pendant la vague de contenus sur le jeu ; le sujet est clair, la chute reste à voir.",
-   "titles": [
-    "La diversité des PNJ de GTA 6 vue par JL Tomy",
-    "JL Tomy trouve la diversité des PNJ de GTA 6 dingue"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "ecarte",
-   "note": "overlay concours PS5 + GTA VI a gagner (vente flash) et passant prive moque comme PNJ",
-   "taken_at_utc": "2026-11-28T03:23:04Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2126311451061071872/vid/avc1/1280x720/SP_HYXT-9JrreKUD.mp4",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-11-28T03:26:43Z"
-  },
-  {
-   "id": "c-20261127-1515-domingo-crash-gta6-twitch",
-   "added_at_utc": "2026-11-27T15:15:28Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Crash de GTA 6 en plein direct chez Domingo",
-   "topic_key": "domingo-crash-gta6-twitch",
-   "origin": "domingo",
-   "source_tweet": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "primary_source": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "source_time_utc": "2026-11-26T14:38:00Z",
-   "expires_at_utc": "2026-11-28T14:38:00Z",
-   "fiabilite": "faible à moyenne : titre du clip vague, contenu à vérifier au montage",
-   "score": 5,
-   "mentions": [
-    "twitch:domingo"
-   ],
-   "media_url": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-   "media_repo_path": "",
-   "angle": "Un crash de GTA 6 en live parle à tous les joueurs ; le moment exact dépend de la vidéo.",
-   "titles": [
-    "Le jeu plante en plein direct pour Domingo sur GTA 6",
-    "Crash de GTA 6 en plein stream pour Domingo"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "ecarte",
-   "note": "juge 6.5/10 : encore un accident de Domingo sur GTA 6, sujet deja refuse par Alix",
-   "taken_at_utc": "2026-11-28T03:23:45Z",
-   "clip": {
-    "url": "https://www.twitch.tv/domingo/clip/PoisedAstuteShallotGingerPower-j2C6M9ZMf53CE7Tk",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-11-28T03:27:11Z"
-  },
-  {
-   "id": "c-20261127-1715-jltomy-jlmiami-esquive-2026-11-27",
-   "added_at_utc": "2026-11-27T17:15:45Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JL Tomy esquive une attaque en pleine session #JLMiami",
-   "topic_key": "jltomy-jlmiami-esquive-2026-11-27",
-   "origin": "JLTomyTV",
-   "source_tweet": "https://x.com/JLTomyTV/status/2126363581252059297",
-   "primary_source": "https://x.com/JLTomyTV/status/2126363581252059297",
-   "source_time_utc": "2026-11-27T17:12:38Z",
-   "expires_at_utc": "2026-11-28T05:12:38Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126363436275625984/vid/avc1/1280x720/qvc3-MUWKlnrJbUZ.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Esquive jugée folle sur un événement Miami très suivi par la communauté",
-   "titles": [
-    "JL Tomy esquive une *attaque* de fou|pendant le #JLMiami",
-    "Une *esquive* de fou pour JL Tomy|à Miami"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-28T05:14:03Z"
-  },
-  {
    "id": "c-20261127-1715-domingo-accident-gta6-twitch",
    "added_at_utc": "2026-11-27T17:15:45Z",
    "found_by": "sources:twitch_clip",
@@ -216,112 +111,6 @@
     "dur": null
    },
    "closed_at_utc": "2026-11-28T10:22:17Z"
-  },
-  {
-   "id": "c-20261127-2115-kameto-jeu-de-pet-2026-11-27",
-   "added_at_utc": "2026-11-27T21:15:38Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Kameto mort de rire devant un jeu de pet",
-   "topic_key": "kameto-jeu-de-pet-2026-11-27",
-   "origin": "KametoTV",
-   "source_tweet": "https://x.com/KametoTV/status/2126395112405995704",
-   "primary_source": "https://x.com/KametoTV/status/2126395112405995704",
-   "source_time_utc": "2026-11-27T19:17:55Z",
-   "expires_at_utc": "2026-11-28T07:17:55Z",
-   "fiabilite": "haute",
-   "score": 7,
-   "mentions": [
-    "KametoTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126394973847220224/vid/avc1/720x1280/fEtwPqZ-HpF28a85.mp4?tag=14",
-   "media_repo_path": "",
-   "angle": "Un gros streamer FR qui s0effondre de rire, réaction franche et relatable (749 likes, 45k vues).",
-   "titles": [
-    "31 ans et Kameto rit encore|comme un *gamin* devant un jeu de pet",
-    "Kameto *mort de rire* devant|un jeu de pet, 31 ans au compteur"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "ecarte",
-   "note": "juge 6/10 : rire devant une bande-annonce, sans chute, image surtout promo Steam",
-   "taken_at_utc": "2026-11-28T03:09:53Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2126394973847220224/vid/avc1/720x1280/fEtwPqZ-HpF28a85.mp4?tag=14",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-11-28T03:22:59Z"
-  },
-  {
-   "id": "c-20261127-2115-gta6-avion-ecrase-joueur",
-   "added_at_utc": "2026-11-27T21:15:38Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Un avion écrase un joueur en pleine route dans GTA 6",
-   "topic_key": "gta6-avion-ecrase-joueur",
-   "origin": "xzniko",
-   "source_tweet": "https://x.com/LaTwitchance/status/2126407455533875667",
-   "primary_source": "https://x.com/LaTwitchance/status/2126407455533875667",
-   "source_time_utc": "2026-11-26T05:02:36Z",
-   "expires_at_utc": "2026-11-28T05:02:36Z",
-   "fiabilite": "moyenne",
-   "score": 5,
-   "mentions": [
-    "LaTwitchance",
-    "xzniko"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2125817441616048128/vid/avc1/720x406/cMAcihsS-W2myEzL.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Moment visuel sans parole sur GTA 6, drôle et absurde ; créateur inconnu en France : dernier recours.",
-   "titles": [
-    "Il roule tranquille dans *GTA 6*|quand un avion lui tombe dessus",
-    "Un *avion* écrase Jason|en pleine route dans GTA 6"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-28T05:14:03Z"
-  },
-  {
-   "id": "c-20261128-0115-jltomy-miami-napoleon-20261127",
-   "added_at_utc": "2026-11-28T01:15:35Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "JLTomy annexe Miami",
-   "topic_key": "jltomy-miami-napoleon-20261127",
-   "origin": "JLTomyTV",
-   "source_tweet": "https://x.com/JLTomyTV/status/2126456250481393719",
-   "primary_source": "https://x.com/JLTomyTV/status/2126456250481393719",
-   "source_time_utc": "2026-11-27T23:20:52Z",
-   "expires_at_utc": "2026-11-29T23:20:52Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126455991386468352/vid/avc1/1280x720/Ed7ihc6FnsJ6bE85.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Il marque toute la ville comme son territoire, punchline « ça va le rename Napoléon » ; série #JLMiami (subathon 240 h) en cours.",
-   "titles": [
-    "JLTomy annexe *Miami* en plein stream",
-    "JLTomy se prend pour *Napoléon* à Miami"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "ecarte",
-   "note": "juge 6/10 : chien qui renifle des poteaux, action banale sans chute, JLTomy non visible",
-   "taken_at_utc": "2026-11-28T03:11:24Z",
-   "clip": {
-    "url": "https://www.twitch.tv/jltomy/clip/MagnificentElatedDinosaurTebowing-i4V8bZv01QFhR87q",
-    "offset": 0.0,
-    "dur": 60.01
-   },
-   "closed_at_utc": "2026-11-28T03:23:02Z"
   },
   {
    "id": "c-20261128-0115-domingo-twitch-gta6-20261127",
@@ -839,8 +628,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-30T05:16:18Z"
   },
   {
    "id": "c-20261129-1716-jltomy-wow-jefe-jlmiami",
@@ -915,6 +705,126 @@
     "dur": null
    },
    "closed_at_utc": "2026-11-30T03:19:26Z"
+  },
+  {
+   "id": "c-20261130-0516-jltomy-5-etoiles-police-subathon-miami",
+   "added_at_utc": "2026-11-30T05:16:18Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JLTomy fait monter 5 étoiles de police en 10 secondes sur GTA 6 (subathon Miami)",
+   "topic_key": "jltomy-5-etoiles-police-subathon-miami",
+   "origin": "jltomy",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127222100305858955",
+   "primary_source": "https://x.com/JLTomyTV/status/2127222100305858955",
+   "source_time_utc": "2026-11-30T02:04:05Z",
+   "expires_at_utc": "2026-11-30T14:04:05Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127221992759631874/vid/avc1/1280x720/hezYdQVL54RR5P2T.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "L'escalade de police en quelques secondes se lit d'un coup d'œil, sans parole, et le contexte GTA 6 fait le reste.",
+   "titles": [
+    "JL Tomy fait monter *5 étoiles*|de police en 10 secondes",
+    "Le subathon GTA 6 de JLTomy|vire au *chaos* à Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-0516-jltomy-voiture-folle-subathon-miami",
+   "added_at_utc": "2026-11-30T05:16:18Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JLTomy : une voiture qui part en vrille pendant le subathon GTA 6 de Miami",
+   "topic_key": "jltomy-voiture-folle-subathon-miami",
+   "origin": "jltomy",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127223032808669556",
+   "primary_source": "https://x.com/JLTomyTV/status/2127223032808669556",
+   "source_time_utc": "2026-11-30T02:07:47Z",
+   "expires_at_utc": "2026-11-30T14:07:47Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127222889132797952/vid/avc1/1280x720/zngsCVrnwk9HqVIX.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Une voiture qui devient folle, lisible d'un coup d'œil, dans un subathon GTA 6 suivi par la communauté.",
+   "titles": [
+    "JLTomy, sa *voiture* devient folle|en plein subathon GTA 6",
+    "Le subathon GTA 6 de JLTomy|tourne au *chaos* automobile"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-0516-anyme-imitation-don-allemand-coupe-live",
+   "added_at_utc": "2026-11-30T05:16:18Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Anyme dérape en imitant un donateur allemand avant de couper son live",
+   "topic_key": "anyme-imitation-don-allemand-coupe-live",
+   "origin": "anyme023",
+   "source_tweet": "https://x.com/LaTwitchance/status/2127251958805180455",
+   "primary_source": "https://x.com/LaTwitchance/status/2127251958805180455",
+   "source_time_utc": "2026-11-30T04:02:44Z",
+   "expires_at_utc": "2026-11-30T16:02:44Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "LaTwitchance"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127251937095499776/vid/avc1/576x1024/cMHNQKTugHAf1o7J.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Une imitation qui dérape pendant un don, puis une coupure de live : la réaction se comprend sans les mots.",
+   "titles": [
+    "Anyme *dérape* en imitant|un donateur allemand",
+    "Un don en allemand et Anyme|perd le contrôle de son *imitation*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-0516-antoinedaniel-instant-karma-gta6",
+   "added_at_utc": "2026-11-30T05:16:18Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Antoine Daniel se prend un Instant Karma sur GTA VI",
+   "topic_key": "antoinedaniel-instant-karma-gta6",
+   "origin": "antoinedaniel",
+   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/UninterestedSparklingSandwichCurseLit-jv7sNUIGj3CgMvNO",
+   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/UninterestedSparklingSandwichCurseLit-jv7sNUIGj3CgMvNO",
+   "source_time_utc": "2026-11-28T23:17:38Z",
+   "expires_at_utc": "2026-11-30T23:17:38Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/antoinedaniel/clip/UninterestedSparklingSandwichCurseLit-jv7sNUIGj3CgMvNO",
+   "media_repo_path": "",
+   "angle": "Un karma instantané en GTA VI : la chute est visuelle et se comprend sans contexte.",
+   "titles": [
+    "Antoine Daniel prend|un *Instant Karma* sur GTA 6",
+    "Le *karma* frappe Antoine Daniel|en plein GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "status": "en_attente",
+   "note": ""
   }
  ]
 }
