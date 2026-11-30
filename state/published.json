@@ -1023,13 +1023,30 @@
   },
   {
    "id": "0048-30_11_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Clash entre Xabab et Fake sur TikTok, filmé dans le subathon de JLTomy",
    "origin": "JLTomyTV",
    "source_tweet": "https://x.com/JLTomyTV/status/2127137750310961165",
    "queue_id": "c-20261129-2115-xabab-fake-tiktok-jlmiami",
-   "reserved_at_utc": "2026-11-30T03:38:52Z"
+   "reserved_at_utc": "2026-11-30T03:38:52Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2127137511910604801/vid/avc1/1920x1080/zH3f9Jx4HDMpdaGG.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "xabab-fake-tiktok-jlmiami",
+   "expires_at_utc": "2026-11-30T08:28:54Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-11-30T03:45:35Z",
+   "titre": "Pas sur PC ?|Xabab serait un|*faux gamer*",
+   "legende": "Sans PC, tu serais pas un vrai gamer… et la réponse de Xabab pique. Alors, team PC ou team console ?\n\nClip : x.com/JLTomyTV\n\n#xabab #jltomy #gaming #twitchfr #jeuxvideo",
+   "titres_alt": [
+    "Xabab démonte|le « pas de PC,|pas *gamer* »"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
