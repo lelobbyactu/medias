@@ -19,7 +19,7 @@ Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé av
 
 ## Clips « RATÉ » (30 nov. 2026)
 Si la note d'Alix contient `RATÉ`, c'est un clip qu'elle a vu ailleurs et que le Lobby aurait dû lui proposer. Il est traité comme ses autres choix (mis en production), PLUS un diagnostic :
-1. Le chercher dans `state/queue.json`, `state/published.json`, `state/sources.json` et `juge/refus.md` (même clip, même streamer ou même sujet).
+1. Le chercher dans `state/vus.json` (clips vus et écartés par la veille, 7 jours, avec la raison), `state/queue.json`, `state/published.json`, `state/sources.json` (clips Twitch/Reddit vus, 7 jours) et `juge/refus.md` (même clip, même streamer ou même sujet).
 2. Classer la cause : `jamais_vu` (aucune trace), `vu_ecarte` (vu puis noté trop bas ou refusé : donner la note et la raison), `vu_trop_tard` (vu après le post d'Alix ou périmé), `pas_monte` (en file mais jamais monté).
 3. Pour `jamais_vu` : noter le compte qui l'a posté et la chaîne Twitch d'origine, et dire s'il faudrait l'ajouter (`query_groups` ou `sources.twitch`).
 4. Ajouter une ligne à `juge/rates.md` : `- AAAA-MM-JJ | <lien> | <cause> | <compte / chaîne> | <détail en 1 ligne>` et la pousser avec les autres fichiers.
