@@ -26,7 +26,7 @@ Un clip vidéo qu'Alix envoie par « Lobby inspi », téléchargeable et d'assez
 |---|---|---|
 | **Veille** (Haiku, toutes les 2 h) | `lobby.py queries` → Apify (X) ; `lobby.py sources` (Twitch, Reddit) → tri des clips ; `lobby.py add` ; drama brûlant → déclenche « Publication immédiate » | ce fichier + `docs/clips.md` §4 + `docs/sources.md` |
 | **Collecte hors X** (GitHub Actions `sources.yml`, toutes les 30 min, sans IA) | `scripts/sources.py run` (Twitch, Reddit) → `state/sources.json` | — |
-| **Production** (11 h et 20 h Taipei) | `lobby.py lot` → 4 clips max → un juge pour le lot → montage → garde-fou → `proposer` | ce fichier + `docs/production.md` + `docs/clips.md` + `docs/juge.md` + `docs/montage.md` |
+| **Production** (11 h, 15 h et 20 h Taipei) | `lobby.py lot` → 3 clips max → un juge pour le lot → montage → garde-fou → `proposer` | ce fichier + `docs/production.md` + `docs/clips.md` + `docs/juge.md` + `docs/montage.md` |
 | **Publication immédiate** (déclenchée par la veille) | monte le drama brûlant `hot` et l'envoie avec `proposer --urgent` (part à +20 min sauf « Annuler ») | + `docs/brulante.md` |
 | **Validation et publication** (GitHub Actions + Worker, sans IA) | boutons Telegram ; à chaque créneau, publie la vidéo validée la mieux notée encore fraîche | — |
 | **Inspirations** (1×/jour) | posts envoyés par Alix (« Lobby inspi ») → tous les clips vidéo mis en production en priorité (`inspi.py alix` : clip Twitch brut si retrouvé, sinon la vidéo du post) ; juge pour information, fiches (`juge/inspirations.md`) et calibrage | ce fichier + `docs/inspi.md` |

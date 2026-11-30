@@ -1,6 +1,6 @@
-# Session de production (2 par jour : 11 h et 20 h, heure de Taipei)
+# Session de production (3 par jour : 11 h, 15 h et 20 h, heure de Taipei)
 
-But : monter **4 vidéos au maximum**, et seulement ce qui manque pour avoir **5 vidéos en stock** (à valider, validées ou en retouche ; `config.json` → `stock_cible`, décision d'Alix du 26 nov.) et les envoyer à Alix sur Telegram. **Claude ne publie rien** : après validation, GitHub Actions publie à chaque créneau (8 h, 12 h, 18 h, 21 h Paris) la vidéo validée la mieux notée encore fraîche.
+But : monter **3 vidéos au maximum** (`lot_max`), et seulement ce qui manque pour avoir **12 vidéos en stock** (`stock_cible`) (à valider, validées ou en retouche ; `config.json` → `stock_cible`, décision d'Alix du 26 nov.) et les envoyer à Alix sur Telegram. **Claude ne publie rien** : après validation, GitHub Actions publie à chaque créneau (8 h, 12 h, 18 h, 21 h Paris) la vidéo validée la mieux notée encore fraîche.
 
 0. **Retouches demandées par Alix** (clé `retouches` de `lot`) : à faire en premier. Reprendre la source (`clip.url`) avec `lobby.fetch_media`, remonter dans `posts/<nom>/` selon sa demande (texte d'Alix : une consigne de montage seulement), `push`, puis `python3 scripts/lobby.py renvoyer <nom>`. Demande impossible : le dire dans le rapport et `fail <nom> "<raison>"`.
 1. `python3 scripts/lobby.py lot` : réseau, ménage, nombre à produire (`a_produire` = 5 − stock, 4 max ; 0 si le stock est plein), candidats encore frais au prochain créneau (2 de réserve). Clé `stop` ou aucun candidat → « RAS production : <raison> ».
