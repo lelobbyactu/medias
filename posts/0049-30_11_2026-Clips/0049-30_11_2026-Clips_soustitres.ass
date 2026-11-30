@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.04,0:00:03.60,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} EST FOU LUI
+Dialogue: 0,0:00:03.60,0:00:03.74,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}EST{\c&HFFFFFF&} FOU LUI
+Dialogue: 0,0:00:03.74,0:00:03.92,Sub,,0,0,0,,{\pos(540,940)}IL EST {\c&H3DFFF2&}FOU{\c&HFFFFFF&} LUI
+Dialogue: 0,0:00:03.92,0:00:04.80,Sub,,0,0,0,,{\pos(540,940)}IL EST FOU {\c&H3DFFF2&}LUI{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.22,0:00:08.78,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MONSIEUR{\c&HFFFFFF&} VOUS ÊTES
+Dialogue: 0,0:00:08.78,0:00:09.16,Sub,,0,0,0,,{\pos(540,940)}MONSIEUR {\c&H3DFFF2&}VOUS{\c&HFFFFFF&} ÊTES
+Dialogue: 0,0:00:09.16,0:00:09.42,Sub,,0,0,0,,{\pos(540,940)}MONSIEUR VOUS {\c&H3DFFF2&}ÊTES{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.42,0:00:09.60,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AU{\c&HFFFFFF&} MILIEU DE LA ROUTE
+Dialogue: 0,0:00:09.60,0:00:09.94,Sub,,0,0,0,,{\pos(540,940)}AU {\c&H3DFFF2&}MILIEU{\c&HFFFFFF&} DE LA ROUTE
+Dialogue: 0,0:00:09.94,0:00:10.06,Sub,,0,0,0,,{\pos(540,940)}AU MILIEU {\c&H3DFFF2&}DE{\c&HFFFFFF&} LA ROUTE
+Dialogue: 0,0:00:10.06,0:00:10.22,Sub,,0,0,0,,{\pos(540,940)}AU MILIEU DE {\c&H3DFFF2&}LA{\c&HFFFFFF&} ROUTE
+Dialogue: 0,0:00:10.22,0:00:11.26,Sub,,0,0,0,,{\pos(540,940)}AU MILIEU DE LA {\c&H3DFFF2&}ROUTE{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.81,0:00:37.37,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A EU
+Dialogue: 0,0:00:37.37,0:00:37.93,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A EU
+Dialogue: 0,0:00:37.93,0:00:37.97,Sub,,0,0,0,,{\pos(540,940)}IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&} EU
+Dialogue: 0,0:00:37.97,0:00:38.09,Sub,,0,0,0,,{\pos(540,940)}IL Y A {\c&H3DFFF2&}EU{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.09,0:00:38.57,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} PETIT COUAC
+Dialogue: 0,0:00:38.57,0:00:38.71,Sub,,0,0,0,,{\pos(540,940)}UN {\c&H3DFFF2&}PETIT{\c&HFFFFFF&} COUAC
+Dialogue: 0,0:00:38.71,0:00:39.59,Sub,,0,0,0,,{\pos(540,940)}UN PETIT {\c&H3DFFF2&}COUAC{\c&HFFFFFF&}
