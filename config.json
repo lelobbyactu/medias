@@ -1,7 +1,7 @@
 {
  "_doc": "Réglages du Lobby : seule source pour les comptes veillés, seuils, horaires, plafonds. Lue par scripts/lobby.py. Pour ajouter un compte : l'ajouter dans un groupe de query_groups (512 caractères max par requête, ~14 comptes).",
  "cap_per_day": 7,
- "lot_max": 6,
+ "lot_max": 3,
  "stock_cible": 12,
  "tiktok_pause_until": "2026-11-25",
  "urgent_delay_min": 20,
