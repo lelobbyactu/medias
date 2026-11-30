@@ -1084,13 +1084,30 @@
   },
   {
    "id": "0050-30_11_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Coup de gueule d'Aenot de bon matin, clip publié par JLTomy",
    "origin": "AenotFR",
    "source_tweet": "https://x.com/JLTomyTV/status/2127346438757654889",
    "queue_id": "c-20261130-1116-aenot-coup-de-gueule-2026-11-30",
-   "reserved_at_utc": "2026-11-30T12:20:19Z"
+   "reserved_at_utc": "2026-11-30T12:20:19Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2127345705664573440/vid/avc1/1280x720/siGcH2mT4UR9RmUP.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "aenot-coup-de-gueule-2026-11-30",
+   "expires_at_utc": "2026-11-30T22:18:09Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-11-30T12:28:35Z",
+   "titre": "Aenot accuse|*Squeezie* et Kameto|de vous avoir gâtés",
+   "legende": "Aenot pousse son coup de gueule en plein subathon de JLTomy à Miami 😅 T'es devenu trop exigeant avec les streams ?\nClip : twitch.tv/jltomy\n#aenot #jltomy #squeezie #twitchfr #streaming",
+   "titres_alt": [
+    "Aenot : « vous êtes|devenus trop|*exigeants* »"
+   ],
+   "judge_score": "7.5/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
