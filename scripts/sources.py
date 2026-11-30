@@ -129,15 +129,30 @@ class Collector:
                     if (cl.get("language") or "").startswith("fr") and cl["view_count"] >= c["clip_min_views_discovery"]:
                         clips.setdefault(cl["id"], (cl, cl["broadcaster_id"] in by_id))
             except urllib.error.HTTPError: pass
+        # Signaux d'intérêt réel (30 nov. 2026) : les vues d'un clip récent disent peu de chose.
+        # 1) moment multi-clippé : plusieurs spectateurs différents clippent le même moment (créés à < 3 min d'écart)
+        # 2) clip au-dessus de la norme de SA chaîne (vues / médiane des clips de la chaîne sur la fenêtre)
+        by_ch = {}
+        for cl, _ in clips.values(): by_ch.setdefault(cl["broadcaster_id"], []).append(cl)
+        sig = {}
+        for lst in by_ch.values():
+            med = sorted(x["view_count"] for x in lst)[len(lst) // 2] or 1
+            for x in lst:
+                t0 = parse(x["created_at"])
+                near = {y.get("creator_id") or y["id"] for y in lst if abs((parse(y["created_at"]) - t0).total_seconds()) <= 180}
+                sig[x["id"]] = (len(near), round(x["view_count"] / med, 1), len(lst))
         for cl, tracked in clips.values():
             if not (dmin <= cl.get("duration", 0) <= dmax): continue
+            multi, rel, nclips = sig.get(cl["id"], (1, 1.0, 1))
             views = cl["view_count"]; vel = views / max(age_h(cl["created_at"]), 0.25)
             s.add({"id": f"twitch-clip-{cl['id']}", "kind": "twitch_clip", "created_utc": cl["created_at"],
                    "title": cl["title"], "url": cl["url"], "media_url": cl["url"],
                    "channel": by_id.get(cl["broadcaster_id"], cl["broadcaster_name"].lower()), "lang": cl.get("language"),
                    "metrics": {"views": views, "views_per_h": int(vel), "duration_s": cl.get("duration"),
-                               "game": games.get(cl.get("game_id"), ""), "streamer": cl["broadcaster_name"], "suivi": tracked},
-                   "hint": 2 * math.log10(max(views, 1)) - 1 + (1 if tracked else 0)})
+                               "game": games.get(cl.get("game_id"), ""), "streamer": cl["broadcaster_name"], "suivi": tracked,
+                               "clippeurs_meme_moment": multi, "vs_norme_chaine": rel, "clips_chaine": nclips},
+                   "hint": 2 * math.log10(max(views, 1)) - 1 + (1 if tracked else 0)
+                           + min(multi - 1, 3) + (1 if rel >= 3 and nclips >= 3 else 0)})
         return f"{len(ids)} chaînes suivies, {len(fr)} lives FR lus, {len(clips)} clips retenus"
 
     # ---------------- YouTube (RSS) ----------------
