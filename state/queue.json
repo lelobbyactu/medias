@@ -610,8 +610,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-30T17:16:32Z"
   },
   {
    "id": "c-20261130-0915-gta6-casting-fete-sortie-2026-11-30",
@@ -981,6 +982,140 @@
    "titles": [
     "Anyme rate encore son saut à moto dans GTA 6",
     "Le saut à moto impossible d'Anyme sur GTA 6, et il recommence"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1716-gta6-premiere-personne-glitch",
+   "added_at_utc": "2026-11-30T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Le glitch de la 1re personne corrigé dans GTA 6, les joueurs réclament un vrai mode caméra",
+   "topic_key": "gta6-premiere-personne-glitch",
+   "origin": "Dexerto",
+   "source_tweet": "https://x.com/Dexerto/status/2127424964403794292",
+   "primary_source": "https://x.com/Dexerto/status/2127424964403794292",
+   "source_time_utc": "2026-11-30T15:30:11Z",
+   "expires_at_utc": "2026-12-07T15:30:11Z",
+   "fiabilite": "haute",
+   "score": 8,
+   "mentions": [
+    "Dexerto",
+    "DexertoFR",
+    "Gamekult",
+    "JVCom"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Rockstar a corrigé le glitch qui passait en 1re personne via le téléphone (Dexerto : 1,7 k likes, 37 k vues) et les joueurs réclament maintenant un vrai mode caméra : un moment de jeu à montrer.",
+   "titles": [
+    "Rockstar corrige le glitch de la *1re personne* dans GTA 6",
+    "Les joueurs réclament maintenant un vrai *mode caméra*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamers FR sur GTA 6 qui montrent la vue 1re personne (glitch du téléphone, corrigé avec la MAJ du 30 nov.). Clips Twitch : 'GTA 6', 'première personne', 'téléphone', 'glitch'. Liste blanche GTA. Contexte : MAJ du 30 nov. (JVCom, Gamekult, 120 correctifs).",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1716-fortnite-infinite-teaser",
+   "added_at_utc": "2026-11-30T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fortnite tease Infinite, la communauté s'emballe",
+   "topic_key": "fortnite-infinite-teaser",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/Fortnite/status/2127432415358636367",
+   "primary_source": "https://x.com/Fortnite/status/2127432415358636367",
+   "source_time_utc": "2026-11-30T15:12:27Z",
+   "expires_at_utc": "2026-12-01T03:12:27Z",
+   "fiabilite": "haute",
+   "score": 7,
+   "mentions": [
+    "Fortnite",
+    "FortniteFR",
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Le teaser officiel de Fortnite (28 k likes) et les keyarts et teasers de HYPEX et ShiinaBR (2 à 5 k likes chacun) : une annonce que tout le public Fortnite suit en direct.",
+   "titles": [
+    "Fortnite tease *Infinite* et la communauté s'emballe",
+    "Le teaser *Infinite* de Fortnite fait exploser les réactions"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Réactions de streamers FR Fortnite au teaser 'Infinite' (keyart, teaser de map). Clips Twitch 15-60 s : 'Infinite', 'teaser', 'keyart', 'nouvelle map'. Sinon, moment de jeu sur la nouvelle map annoncée.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1716-gta6-jason-vol-glitch",
+   "added_at_utc": "2026-11-30T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Un glitch fait voler Jason dans GTA 6",
+   "topic_key": "gta6-jason-vol-glitch",
+   "origin": "DramaAlert",
+   "source_tweet": "https://x.com/DramaAlert/status/2127428942743105552",
+   "primary_source": "https://x.com/DramaAlert/status/2127428942743105552",
+   "source_time_utc": "2026-11-30T15:46:00Z",
+   "expires_at_utc": "2026-12-07T15:46:00Z",
+   "fiabilite": "moyenne",
+   "score": 5,
+   "mentions": [
+    "DramaAlert"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Des glitchers font voler Jason dans GTA 6 (108 likes, 13,8 k vues) : un moment de jeu visuel et drôle, relayé pour l'instant par un seul compte.",
+   "titles": [
+    "Un glitch fait *voler* Jason dans GTA 6",
+    "Jason s'envole : le glitch qui casse GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip de streamer ou glitcher qui fait voler Jason (GTA 6). Clips Twitch : 'Jason', 'vol', 'glitch', 'GTA 6'. Vérifier que le glitch se voit clairement dans le clip.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1716-jltomy-course-batata-jlmiami",
+   "added_at_utc": "2026-11-30T17:16:32Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Course de batata sur le stream #JLMiami de JL Tomy",
+   "topic_key": "jltomy-course-batata-jlmiami",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127433548856717674",
+   "primary_source": "https://x.com/JLTomyTV/status/2127433548856717674",
+   "source_time_utc": "2026-11-30T16:04:18Z",
+   "expires_at_utc": "2026-12-07T16:04:18Z",
+   "fiabilite": "haute",
+   "score": 5,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127433458930561024/vid/avc1/1280x720/5zcjp1SyJ0w79TiT.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "La course de batata du stream #JLMiami (125 likes, 6,5 k vues) : une scène de jeu drôle et lisible sans contexte, mais peu de réactions pour l'instant.",
+   "titles": [
+    "JL Tomy et sa *course de batata* sur #JLMiami",
+    "Une *course de batata* qui part en vrille à Miami"
    ],
    "checks": [],
    "photo_needed": "",
