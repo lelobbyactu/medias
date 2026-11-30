@@ -548,8 +548,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-30T15:17:08Z"
   },
   {
    "id": "c-20261130-0516-jltomy-voiture-folle-subathon-miami",
@@ -578,8 +579,9 @@
    ],
    "checks": [],
    "photo_needed": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-11-30T15:17:08Z"
   },
   {
    "id": "c-20261130-0516-anyme-imitation-don-allemand-coupe-live",
@@ -816,6 +818,174 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers ou créateurs FR qui réagissent à la BO de GTA 6 (Lana Del Rey, Dua Lipa, SZA, Travis Scott) ou au Billboard. Mots-clés : GTA 6 soundtrack, Billboard, BO GTA 6. Si rien de convaincant, abandonner.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1517-fortnite-infinite-s1-reveal-2026-11-30",
+   "added_at_utc": "2026-11-30T15:17:08Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fortnite Infinite : saison 1 dévoilée avec sa nouvelle carte (sortie le 5 déc.)",
+   "topic_key": "fortnite-infinite-s1-reveal-2026-11-30",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/HYPEX/status/2127394739125399956",
+   "primary_source": "https://x.com/HYPEX/status/2127394739125399956",
+   "source_time_utc": "2026-11-30T13:30:00Z",
+   "expires_at_utc": "2026-12-01T01:30:00Z",
+   "fiabilite": "🟢",
+   "score": 9,
+   "mentions": [
+    "@Fortnite",
+    "@FortniteFR",
+    "@HYPEX",
+    "@Kulturlesite_",
+    "@ShiinaBR",
+    "@riyadinhoo_",
+    "@thegameawards"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Annonce énorme pour les 14-30 ans : le teaser officiel de Fortnite Infinite (saison 1, carte révélée) cumule plus de 20 000 likes en quelques heures ; il faut la réaction d'un gros streamer FR qui découvre la carte ou le teaser en live.",
+   "titles": [
+    "Fortnite Infinite : la réaction de ce streamer à la nouvelle carte",
+    "La carte de Fortnite Infinite dévoilée, et le moment où le chat s'enflamme"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamers FR Fortnite (Inoxtag, Michou, ZeratoR, Kameto, Domingo, Squeezie…) qui réagissent en live à la carte, au teaser London ou au logo de la saison 1 (30 nov. 2026, dès 13 h UTC). Mots-clés : « Fortnite Infinite », « saison 1 », « carte », « Become an Infinite », « Marvel ». Vérifier sur Twitch les clips du jour ; sinon Reddit r/LivestreamFail.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1517-gta6-maj-930-2026-11-30",
+   "added_at_utc": "2026-11-30T15:17:08Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "GTA 6 : grosse mise à jour 930.087.001 sur PS5 et Xbox",
+   "topic_key": "gta6-maj-930-2026-11-30",
+   "origin": "gta6hubfr",
+   "source_tweet": "https://x.com/gta6hubfr/status/2127401692840730769",
+   "primary_source": "https://x.com/gta6hubfr/status/2127401692840730769",
+   "source_time_utc": "2026-11-30T13:57:00Z",
+   "expires_at_utc": "2026-12-01T01:57:00Z",
+   "fiabilite": "🟢",
+   "score": 5,
+   "mentions": [
+    "@JVCom",
+    "@gta6hubfr"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Mise à jour de GTA 6 qui corrige blocages de progression et plantages : le sujet concerne la communauté FR, mais peu de réactions mesurées (14 à 20 likes) ; à ne garder que si un streamer FR montre un bug corrigé ou un plantage en live.",
+   "titles": [
+    "GTA 6 : la mise à jour qui corrige les bugs qui bloquaient tout le monde",
+    "Le bug de GTA 6 que la mise à jour 930 doit corriger"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clips Twitch de streamers FR sur GTA 6 (PS5/Xbox) autour du 30 nov. : plantage, blocage de progression, bug météo. Mots-clés : « mise à jour », « patch », « bug », « plantage », « 930 ». Sinon, pas de clip : abandon.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1517-ravuss-gta6-moment-2026-11-30",
+   "added_at_utc": "2026-11-30T15:17:08Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Ravuss rate un moment de GTA 6 regardé en direct par Anyme",
+   "topic_key": "ravuss-gta6-moment-2026-11-30",
+   "origin": "Ravuss",
+   "source_tweet": "https://x.com/LaTwitchance/status/2127397072215396465",
+   "primary_source": "https://x.com/LaTwitchance/status/2127397072215396465",
+   "source_time_utc": "2026-11-30T13:39:00Z",
+   "expires_at_utc": "2026-12-07T13:39:00Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "@LaTwitchance"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127397040413884416/vid/avc1/576x1024/HWzHTolAem0v8nW4.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Clip vertical 64 s de Ravuss sur GTA 6, relayé par LaTwitchance (80 likes, 11 000 vues) et regardé par Anyme : le crédit va au streamer, à confirmer (login Twitch) ; traction modeste, à départager avec les autres clips GTA 6.",
+   "titles": [
+    "Ravuss sur GTA 6 : le moment qui fait rire tout le live",
+    "GTA 6 : Ravuss fait exploser le chat avec ce moment"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "Login Twitch de Ravuss à confirmer (le tweet vient de @LaTwitchance, relais : ne pas créditer). Vidéo 9:16 déjà présente.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1517-jlmiami-clash-2026-11-30",
+   "added_at_utc": "2026-11-30T15:17:08Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "#JLMiami : clash entre JLTomy, Aenot et Mosko en Just Chatting",
+   "topic_key": "jlmiami-clash-2026-11-30",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127391840827744531",
+   "primary_source": "https://x.com/JLTomyTV/status/2127391840827744531",
+   "source_time_utc": "2026-11-30T13:18:00Z",
+   "expires_at_utc": "2026-12-01T01:18:00Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "@JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127391694534377472/vid/avc1/1280x720/OSoXiBUlXEjkNy1Q.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Clash en direct sur #JLMiami (« la guerre est déclarée », « chanteur vs Aenot », « Mosko est trop fort ») : compte de 112 000 abonnés, 4 posts vidéo entre 13 h et 14 h 40 UTC, mais réactions faibles (118 likes, 3 000 à 9 000 vues) ; à valider pour la notoriété des protagonistes.",
+   "titles": [
+    "JLTomy et Aenot se clashent en direct, et ça finit très mal",
+    "Le clash #JLMiami qui met le feu au chat de JLTomy"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "Vidéo 16:9 1280x720 (le post de 43 s). Les 3 autres vidéos #JLMiami (27 s, 84 s) sont dans le même sujet.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261130-1517-anyme-saut-moto-gta6-2026-11-29",
+   "added_at_utc": "2026-11-30T15:17:08Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Anyme rate encore son saut à moto dans GTA 6",
+   "topic_key": "anyme-saut-moto-gta6-2026-11-29",
+   "origin": "anyme023",
+   "source_tweet": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+   "primary_source": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+   "source_time_utc": "2026-11-29T22:01:42Z",
+   "expires_at_utc": "2026-12-06T22:01:42Z",
+   "fiabilite": "🟢",
+   "score": 5,
+   "mentions": [
+    "anyme023",
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+   "media_repo_path": "",
+   "angle": "Retry raté d'un saut à moto sur GTA 6 par Anyme, streamer suivi et actuellement au centre de l'actu (Canal+) ; 359 vues seulement (21 vues/h) : traction faible, score 5 à la limite.",
+   "titles": [
+    "Anyme rate encore son saut à moto dans GTA 6",
+    "Le saut à moto impossible d'Anyme sur GTA 6, et il recommence"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
    "status": "en_attente",
    "note": ""
   }
