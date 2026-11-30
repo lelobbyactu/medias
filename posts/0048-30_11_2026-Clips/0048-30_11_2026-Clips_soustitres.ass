@@ -1,0 +1,190 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.22,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} ACCORDE
+Dialogue: 0,0:00:00.22,0:00:00.54,Sub,,0,0,0,,{\pos(540,1428)}VOUS {\c&H3DFFF2&}ACCORDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.54,0:00:00.78,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} GAMER, SI T'ES
+Dialogue: 0,0:00:00.78,0:00:01.46,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}GAMER,{\c&HFFFFFF&} SI T'ES
+Dialogue: 0,0:00:01.46,0:00:01.50,Sub,,0,0,0,,{\pos(540,1428)}UN GAMER, {\c&H3DFFF2&}SI{\c&HFFFFFF&} T'ES
+Dialogue: 0,0:00:01.50,0:00:01.60,Sub,,0,0,0,,{\pos(540,1428)}UN GAMER, SI {\c&H3DFFF2&}T'ES{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.60,0:00:01.70,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} SUR PC, T'ES
+Dialogue: 0,0:00:01.70,0:00:01.82,Sub,,0,0,0,,{\pos(540,1428)}PAS {\c&H3DFFF2&}SUR{\c&HFFFFFF&} PC, T'ES
+Dialogue: 0,0:00:01.82,0:00:02.08,Sub,,0,0,0,,{\pos(540,1428)}PAS SUR {\c&H3DFFF2&}PC,{\c&HFFFFFF&} T'ES
+Dialogue: 0,0:00:02.08,0:00:02.14,Sub,,0,0,0,,{\pos(540,1428)}PAS SUR PC, {\c&H3DFFF2&}T'ES{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.14,0:00:02.24,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} GAMER.
+Dialogue: 0,0:00:02.24,0:00:02.56,Sub,,0,0,0,,{\pos(540,1428)}PAS {\c&H3DFFF2&}GAMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.56,0:00:02.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ALORS{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.64,0:00:03.36,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PERSONNELLEMENT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.36,0:00:03.38,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} JOUE, JE SUIS
+Dialogue: 0,0:00:03.38,0:00:03.86,Sub,,0,0,0,,{\pos(540,1428)}JE {\c&H3DFFF2&}JOUE,{\c&HFFFFFF&} JE SUIS
+Dialogue: 0,0:00:03.86,0:00:04.10,Sub,,0,0,0,,{\pos(540,1428)}JE JOUE, {\c&H3DFFF2&}JE{\c&HFFFFFF&} SUIS
+Dialogue: 0,0:00:04.10,0:00:04.20,Sub,,0,0,0,,{\pos(540,1428)}JE JOUE, JE {\c&H3DFFF2&}SUIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.20,0:00:04.34,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TRÈS{\c&HFFFFFF&} CURIEUX.
+Dialogue: 0,0:00:04.34,0:00:05.24,Sub,,0,0,0,,{\pos(540,1428)}TRÈS {\c&H3DFFF2&}CURIEUX.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.24,0:00:05.60,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}J'AI{\c&HFFFFFF&} FAIT ENTRE 90
+Dialogue: 0,0:00:05.60,0:00:05.82,Sub,,0,0,0,,{\pos(540,1428)}J'AI {\c&H3DFFF2&}FAIT{\c&HFFFFFF&} ENTRE 90
+Dialogue: 0,0:00:05.82,0:00:06.04,Sub,,0,0,0,,{\pos(540,1428)}J'AI FAIT {\c&H3DFFF2&}ENTRE{\c&HFFFFFF&} 90
+Dialogue: 0,0:00:06.04,0:00:06.56,Sub,,0,0,0,,{\pos(540,1428)}J'AI FAIT ENTRE {\c&H3DFFF2&}90{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.56,0:00:06.82,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} 100 JEUX
+Dialogue: 0,0:00:06.82,0:00:07.04,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}100{\c&HFFFFFF&} JEUX
+Dialogue: 0,0:00:07.04,0:00:07.22,Sub,,0,0,0,,{\pos(540,1428)}ET 100 {\c&H3DFFF2&}JEUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.22,0:00:07.48,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CETTE{\c&HFFFFFF&} ANNÉE.
+Dialogue: 0,0:00:07.48,0:00:08.32,Sub,,0,0,0,,{\pos(540,1428)}CETTE {\c&H3DFFF2&}ANNÉE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.14,0:00:10.28,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÇA{\c&HFFFFFF&} VEUT DIRE
+Dialogue: 0,0:00:10.28,0:00:10.40,Sub,,0,0,0,,{\pos(540,1428)}ÇA {\c&H3DFFF2&}VEUT{\c&HFFFFFF&} DIRE
+Dialogue: 0,0:00:10.40,0:00:10.48,Sub,,0,0,0,,{\pos(540,1428)}ÇA VEUT {\c&H3DFFF2&}DIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.48,0:00:10.60,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUE{\c&HFFFFFF&} TECHNIQUEMENT,
+Dialogue: 0,0:00:10.60,0:00:11.30,Sub,,0,0,0,,{\pos(540,1428)}QUE {\c&H3DFFF2&}TECHNIQUEMENT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.30,0:00:11.44,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}D'APRÈS{\c&HFFFFFF&} LUI, JE NE SUIS
+Dialogue: 0,0:00:11.44,0:00:11.64,Sub,,0,0,0,,{\pos(540,1428)}D'APRÈS {\c&H3DFFF2&}LUI,{\c&HFFFFFF&} JE NE SUIS
+Dialogue: 0,0:00:11.64,0:00:11.70,Sub,,0,0,0,,{\pos(540,1428)}D'APRÈS LUI, {\c&H3DFFF2&}JE{\c&HFFFFFF&} NE SUIS
+Dialogue: 0,0:00:11.70,0:00:11.78,Sub,,0,0,0,,{\pos(540,1428)}D'APRÈS LUI, JE {\c&H3DFFF2&}NE{\c&HFFFFFF&} SUIS
+Dialogue: 0,0:00:11.78,0:00:11.88,Sub,,0,0,0,,{\pos(540,1428)}D'APRÈS LUI, JE NE {\c&H3DFFF2&}SUIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.88,0:00:12.02,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} UN GAMER.
+Dialogue: 0,0:00:12.02,0:00:12.18,Sub,,0,0,0,,{\pos(540,1428)}PAS {\c&H3DFFF2&}UN{\c&HFFFFFF&} GAMER.
+Dialogue: 0,0:00:12.18,0:00:12.60,Sub,,0,0,0,,{\pos(540,1428)}PAS UN {\c&H3DFFF2&}GAMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.60,0:00:12.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}T'ES{\c&HFFFFFF&} PAS UN GAMER, SI
+Dialogue: 0,0:00:12.64,0:00:12.72,Sub,,0,0,0,,{\pos(540,1428)}T'ES {\c&H3DFFF2&}PAS{\c&HFFFFFF&} UN GAMER, SI
+Dialogue: 0,0:00:12.72,0:00:12.82,Sub,,0,0,0,,{\pos(540,1428)}T'ES PAS {\c&H3DFFF2&}UN{\c&HFFFFFF&} GAMER, SI
+Dialogue: 0,0:00:12.82,0:00:13.16,Sub,,0,0,0,,{\pos(540,1428)}T'ES PAS UN {\c&H3DFFF2&}GAMER,{\c&HFFFFFF&} SI
+Dialogue: 0,0:00:13.16,0:00:13.28,Sub,,0,0,0,,{\pos(540,1428)}T'ES PAS UN GAMER, {\c&H3DFFF2&}SI{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.28,0:00:13.34,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}T'ES{\c&HFFFFFF&} PAS SUR PC.
+Dialogue: 0,0:00:13.34,0:00:13.44,Sub,,0,0,0,,{\pos(540,1428)}T'ES {\c&H3DFFF2&}PAS{\c&HFFFFFF&} SUR PC.
+Dialogue: 0,0:00:13.44,0:00:13.58,Sub,,0,0,0,,{\pos(540,1428)}T'ES PAS {\c&H3DFFF2&}SUR{\c&HFFFFFF&} PC.
+Dialogue: 0,0:00:13.58,0:00:13.74,Sub,,0,0,0,,{\pos(540,1428)}T'ES PAS SUR {\c&H3DFFF2&}PC.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.74,0:00:13.90,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A DES GENS
+Dialogue: 0,0:00:13.90,0:00:13.92,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A DES GENS
+Dialogue: 0,0:00:13.92,0:00:13.94,Sub,,0,0,0,,{\pos(540,1428)}IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&} DES GENS
+Dialogue: 0,0:00:13.94,0:00:14.02,Sub,,0,0,0,,{\pos(540,1428)}IL Y A {\c&H3DFFF2&}DES{\c&HFFFFFF&} GENS
+Dialogue: 0,0:00:14.02,0:00:14.08,Sub,,0,0,0,,{\pos(540,1428)}IL Y A DES {\c&H3DFFF2&}GENS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.08,0:00:14.26,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} PC, ENFIN, SI
+Dialogue: 0,0:00:14.26,0:00:14.58,Sub,,0,0,0,,{\pos(540,1428)}SUR {\c&H3DFFF2&}PC,{\c&HFFFFFF&} ENFIN, SI
+Dialogue: 0,0:00:14.58,0:00:14.92,Sub,,0,0,0,,{\pos(540,1428)}SUR PC, {\c&H3DFFF2&}ENFIN,{\c&HFFFFFF&} SI
+Dialogue: 0,0:00:14.92,0:00:15.36,Sub,,0,0,0,,{\pos(540,1428)}SUR PC, ENFIN, {\c&H3DFFF2&}SI{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.36,0:00:15.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} PREND VOTRE
+Dialogue: 0,0:00:15.50,0:00:15.68,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}PREND{\c&HFFFFFF&} VOTRE
+Dialogue: 0,0:00:15.68,0:00:16.02,Sub,,0,0,0,,{\pos(540,1428)}ON PREND {\c&H3DFFF2&}VOTRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.02,0:00:16.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RAISONNEMENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.66,0:00:16.78,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AUX{\c&HFFFFFF&} JOUEURS PC, C'EST
+Dialogue: 0,0:00:16.78,0:00:16.96,Sub,,0,0,0,,{\pos(540,1428)}AUX {\c&H3DFFF2&}JOUEURS{\c&HFFFFFF&} PC, C'EST
+Dialogue: 0,0:00:16.96,0:00:17.40,Sub,,0,0,0,,{\pos(540,1428)}AUX JOUEURS {\c&H3DFFF2&}PC,{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:17.40,0:00:17.50,Sub,,0,0,0,,{\pos(540,1428)}AUX JOUEURS PC, {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.50,0:00:17.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOUJOURS{\c&HFFFFFF&} PAREIL, C'EST
+Dialogue: 0,0:00:17.66,0:00:17.96,Sub,,0,0,0,,{\pos(540,1428)}TOUJOURS {\c&H3DFFF2&}PAREIL,{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:17.96,0:00:18.02,Sub,,0,0,0,,{\pos(540,1428)}TOUJOURS PAREIL, {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.02,0:00:18.14,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOUJOURS{\c&HFFFFFF&} LES JOUEURS
+Dialogue: 0,0:00:18.14,0:00:18.22,Sub,,0,0,0,,{\pos(540,1428)}TOUJOURS {\c&H3DFFF2&}LES{\c&HFFFFFF&} JOUEURS
+Dialogue: 0,0:00:18.22,0:00:18.38,Sub,,0,0,0,,{\pos(540,1428)}TOUJOURS LES {\c&H3DFFF2&}JOUEURS{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.38,0:00:18.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PC{\c&HFFFFFF&} UN PETIT PEU,
+Dialogue: 0,0:00:18.54,0:00:18.66,Sub,,0,0,0,,{\pos(540,1428)}PC {\c&H3DFFF2&}UN{\c&HFFFFFF&} PETIT PEU,
+Dialogue: 0,0:00:18.66,0:00:18.74,Sub,,0,0,0,,{\pos(540,1428)}PC UN {\c&H3DFFF2&}PETIT{\c&HFFFFFF&} PEU,
+Dialogue: 0,0:00:18.74,0:00:19.00,Sub,,0,0,0,,{\pos(540,1428)}PC UN PETIT {\c&H3DFFF2&}PEU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.00,0:00:19.30,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} SI ON PREND VOTRE
+Dialogue: 0,0:00:19.30,0:00:19.42,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}SI{\c&HFFFFFF&} ON PREND VOTRE
+Dialogue: 0,0:00:19.42,0:00:19.50,Sub,,0,0,0,,{\pos(540,1428)}MAIS SI {\c&H3DFFF2&}ON{\c&HFFFFFF&} PREND VOTRE
+Dialogue: 0,0:00:19.50,0:00:19.64,Sub,,0,0,0,,{\pos(540,1428)}MAIS SI ON {\c&H3DFFF2&}PREND{\c&HFFFFFF&} VOTRE
+Dialogue: 0,0:00:19.64,0:00:19.80,Sub,,0,0,0,,{\pos(540,1428)}MAIS SI ON PREND {\c&H3DFFF2&}VOTRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.80,0:00:20.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RAISONNEMENT,{\c&HFFFFFF&} ÇA VEUT
+Dialogue: 0,0:00:20.42,0:00:20.46,Sub,,0,0,0,,{\pos(540,1428)}RAISONNEMENT, {\c&H3DFFF2&}ÇA{\c&HFFFFFF&} VEUT
+Dialogue: 0,0:00:20.46,0:00:20.56,Sub,,0,0,0,,{\pos(540,1428)}RAISONNEMENT, ÇA {\c&H3DFFF2&}VEUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.56,0:00:20.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DIRE{\c&HFFFFFF&} QUE QUELQU'UN
+Dialogue: 0,0:00:20.66,0:00:21.30,Sub,,0,0,0,,{\pos(540,1428)}DIRE {\c&H3DFFF2&}QUE{\c&HFFFFFF&} QUELQU'UN
+Dialogue: 0,0:00:21.30,0:00:21.76,Sub,,0,0,0,,{\pos(540,1428)}DIRE QUE {\c&H3DFFF2&}QUELQU'UN{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:21.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUI{\c&HFFFFFF&} SE BUTE À LEAGUE
+Dialogue: 0,0:00:21.92,0:00:22.16,Sub,,0,0,0,,{\pos(540,1428)}QUI {\c&H3DFFF2&}SE{\c&HFFFFFF&} BUTE À LEAGUE
+Dialogue: 0,0:00:22.16,0:00:22.50,Sub,,0,0,0,,{\pos(540,1428)}QUI SE {\c&H3DFFF2&}BUTE{\c&HFFFFFF&} À LEAGUE
+Dialogue: 0,0:00:22.50,0:00:22.62,Sub,,0,0,0,,{\pos(540,1428)}QUI SE BUTE {\c&H3DFFF2&}À{\c&HFFFFFF&} LEAGUE
+Dialogue: 0,0:00:22.62,0:00:22.74,Sub,,0,0,0,,{\pos(540,1428)}QUI SE BUTE À {\c&H3DFFF2&}LEAGUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.74,0:00:22.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OF{\c&HFFFFFF&} LEGENDS
+Dialogue: 0,0:00:22.92,0:00:23.26,Sub,,0,0,0,,{\pos(540,1428)}OF {\c&H3DFFF2&}LEGENDS{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.26,0:00:23.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} QUI NE JOUE QU'À
+Dialogue: 0,0:00:23.40,0:00:23.50,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}QUI{\c&HFFFFFF&} NE JOUE QU'À
+Dialogue: 0,0:00:23.50,0:00:23.60,Sub,,0,0,0,,{\pos(540,1428)}ET QUI {\c&H3DFFF2&}NE{\c&HFFFFFF&} JOUE QU'À
+Dialogue: 0,0:00:23.60,0:00:23.68,Sub,,0,0,0,,{\pos(540,1428)}ET QUI NE {\c&H3DFFF2&}JOUE{\c&HFFFFFF&} QU'À
+Dialogue: 0,0:00:23.68,0:00:23.96,Sub,,0,0,0,,{\pos(540,1428)}ET QUI NE JOUE {\c&H3DFFF2&}QU'À{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.96,0:00:24.08,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LEAGUE{\c&HFFFFFF&} OF LEGENDS QU'À
+Dialogue: 0,0:00:24.08,0:00:24.24,Sub,,0,0,0,,{\pos(540,1428)}LEAGUE {\c&H3DFFF2&}OF{\c&HFFFFFF&} LEGENDS QU'À
+Dialogue: 0,0:00:24.24,0:00:24.82,Sub,,0,0,0,,{\pos(540,1428)}LEAGUE OF {\c&H3DFFF2&}LEGENDS{\c&HFFFFFF&} QU'À
+Dialogue: 0,0:00:24.82,0:00:25.64,Sub,,0,0,0,,{\pos(540,1428)}LEAGUE OF LEGENDS {\c&H3DFFF2&}QU'À{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.64,0:00:25.84,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} SEUL JEU SUR PC,
+Dialogue: 0,0:00:25.84,0:00:26.02,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}SEUL{\c&HFFFFFF&} JEU SUR PC,
+Dialogue: 0,0:00:26.02,0:00:26.16,Sub,,0,0,0,,{\pos(540,1428)}UN SEUL {\c&H3DFFF2&}JEU{\c&HFFFFFF&} SUR PC,
+Dialogue: 0,0:00:26.16,0:00:26.52,Sub,,0,0,0,,{\pos(540,1428)}UN SEUL JEU {\c&H3DFFF2&}SUR{\c&HFFFFFF&} PC,
+Dialogue: 0,0:00:26.52,0:00:26.80,Sub,,0,0,0,,{\pos(540,1428)}UN SEUL JEU SUR {\c&H3DFFF2&}PC,{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.80,0:00:27.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EST{\c&HFFFFFF&} PLUS GAMER QU'UN
+Dialogue: 0,0:00:27.42,0:00:27.62,Sub,,0,0,0,,{\pos(540,1428)}EST {\c&H3DFFF2&}PLUS{\c&HFFFFFF&} GAMER QU'UN
+Dialogue: 0,0:00:27.62,0:00:27.90,Sub,,0,0,0,,{\pos(540,1428)}EST PLUS {\c&H3DFFF2&}GAMER{\c&HFFFFFF&} QU'UN
+Dialogue: 0,0:00:27.90,0:00:28.18,Sub,,0,0,0,,{\pos(540,1428)}EST PLUS GAMER {\c&H3DFFF2&}QU'UN{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.18,0:00:28.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JOUEUR{\c&HFFFFFF&} CONSOLE PAR
+Dialogue: 0,0:00:28.40,0:00:28.68,Sub,,0,0,0,,{\pos(540,1428)}JOUEUR {\c&H3DFFF2&}CONSOLE{\c&HFFFFFF&} PAR
+Dialogue: 0,0:00:28.68,0:00:28.82,Sub,,0,0,0,,{\pos(540,1428)}JOUEUR CONSOLE {\c&H3DFFF2&}PAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.82,0:00:29.02,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EXEMPLE{\c&HFFFFFF&} QUI VA JOUER
+Dialogue: 0,0:00:29.02,0:00:29.16,Sub,,0,0,0,,{\pos(540,1428)}EXEMPLE {\c&H3DFFF2&}QUI{\c&HFFFFFF&} VA JOUER
+Dialogue: 0,0:00:29.16,0:00:29.26,Sub,,0,0,0,,{\pos(540,1428)}EXEMPLE QUI {\c&H3DFFF2&}VA{\c&HFFFFFF&} JOUER
+Dialogue: 0,0:00:29.26,0:00:29.40,Sub,,0,0,0,,{\pos(540,1428)}EXEMPLE QUI VA {\c&H3DFFF2&}JOUER{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.40,0:00:29.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}À{\c&HFFFFFF&} 90 JEUX
+Dialogue: 0,0:00:29.50,0:00:29.76,Sub,,0,0,0,,{\pos(540,1428)}À {\c&H3DFFF2&}90{\c&HFFFFFF&} JEUX
+Dialogue: 0,0:00:29.76,0:00:30.06,Sub,,0,0,0,,{\pos(540,1428)}À 90 {\c&H3DFFF2&}JEUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.06,0:00:30.28,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OU{\c&HFFFFFF&} UN JOUEUR MOBILE
+Dialogue: 0,0:00:30.28,0:00:30.32,Sub,,0,0,0,,{\pos(540,1428)}OU {\c&H3DFFF2&}UN{\c&HFFFFFF&} JOUEUR MOBILE
+Dialogue: 0,0:00:30.32,0:00:30.54,Sub,,0,0,0,,{\pos(540,1428)}OU UN {\c&H3DFFF2&}JOUEUR{\c&HFFFFFF&} MOBILE
+Dialogue: 0,0:00:30.54,0:00:30.76,Sub,,0,0,0,,{\pos(540,1428)}OU UN JOUEUR {\c&H3DFFF2&}MOBILE{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.76,0:00:30.88,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUI{\c&HFFFFFF&} VA JOUER À PLEIN
+Dialogue: 0,0:00:30.88,0:00:31.00,Sub,,0,0,0,,{\pos(540,1428)}QUI {\c&H3DFFF2&}VA{\c&HFFFFFF&} JOUER À PLEIN
+Dialogue: 0,0:00:31.00,0:00:31.08,Sub,,0,0,0,,{\pos(540,1428)}QUI VA {\c&H3DFFF2&}JOUER{\c&HFFFFFF&} À PLEIN
+Dialogue: 0,0:00:31.08,0:00:31.20,Sub,,0,0,0,,{\pos(540,1428)}QUI VA JOUER {\c&H3DFFF2&}À{\c&HFFFFFF&} PLEIN
+Dialogue: 0,0:00:31.20,0:00:31.36,Sub,,0,0,0,,{\pos(540,1428)}QUI VA JOUER À {\c&H3DFFF2&}PLEIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.36,0:00:31.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} JEUX DIFFÉRENTS
+Dialogue: 0,0:00:31.50,0:00:31.56,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}JEUX{\c&HFFFFFF&} DIFFÉRENTS
+Dialogue: 0,0:00:31.56,0:00:32.06,Sub,,0,0,0,,{\pos(540,1428)}DE JEUX {\c&H3DFFF2&}DIFFÉRENTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.06,0:00:32.22,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} TOUT.
+Dialogue: 0,0:00:32.22,0:00:32.96,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}TOUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.08,0:00:33.48,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MÊME{\c&HFFFFFF&} PAS D'ACCORD
+Dialogue: 0,0:00:33.48,0:00:33.60,Sub,,0,0,0,,{\pos(540,1428)}MÊME {\c&H3DFFF2&}PAS{\c&HFFFFFF&} D'ACCORD
+Dialogue: 0,0:00:33.60,0:00:33.82,Sub,,0,0,0,,{\pos(540,1428)}MÊME PAS {\c&H3DFFF2&}D'ACCORD{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.82,0:00:33.94,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AVEC{\c&HFFFFFF&} ÇA.
+Dialogue: 0,0:00:33.94,0:00:34.68,Sub,,0,0,0,,{\pos(540,1428)}AVEC {\c&H3DFFF2&}ÇA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.24,0:00:37.32,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} VRAIS GAMERS SONT
+Dialogue: 0,0:00:37.32,0:00:37.56,Sub,,0,0,0,,{\pos(540,1428)}LES {\c&H3DFFF2&}VRAIS{\c&HFFFFFF&} GAMERS SONT
+Dialogue: 0,0:00:37.56,0:00:37.82,Sub,,0,0,0,,{\pos(540,1428)}LES VRAIS {\c&H3DFFF2&}GAMERS{\c&HFFFFFF&} SONT
+Dialogue: 0,0:00:37.82,0:00:38.04,Sub,,0,0,0,,{\pos(540,1428)}LES VRAIS GAMERS {\c&H3DFFF2&}SONT{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.04,0:00:38.20,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} PC.
+Dialogue: 0,0:00:38.20,0:00:38.66,Sub,,0,0,0,,{\pos(540,1428)}SUR {\c&H3DFFF2&}PC.{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.66,0:00:38.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} SUIS UN FAUX GAMER
+Dialogue: 0,0:00:38.92,0:00:39.04,Sub,,0,0,0,,{\pos(540,1428)}JE {\c&H3DFFF2&}SUIS{\c&HFFFFFF&} UN FAUX GAMER
+Dialogue: 0,0:00:39.04,0:00:39.10,Sub,,0,0,0,,{\pos(540,1428)}JE SUIS {\c&H3DFFF2&}UN{\c&HFFFFFF&} FAUX GAMER
+Dialogue: 0,0:00:39.10,0:00:39.22,Sub,,0,0,0,,{\pos(540,1428)}JE SUIS UN {\c&H3DFFF2&}FAUX{\c&HFFFFFF&} GAMER
+Dialogue: 0,0:00:39.22,0:00:39.44,Sub,,0,0,0,,{\pos(540,1428)}JE SUIS UN FAUX {\c&H3DFFF2&}GAMER{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.44,0:00:40.86,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OFFICIELLEMENT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.86,0:00:41.26,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OFFICIELLEMENT{\c&HFFFFFF&} UN FAUX
+Dialogue: 0,0:00:41.26,0:00:41.38,Sub,,0,0,0,,{\pos(540,1428)}OFFICIELLEMENT {\c&H3DFFF2&}UN{\c&HFFFFFF&} FAUX
+Dialogue: 0,0:00:41.38,0:00:41.46,Sub,,0,0,0,,{\pos(540,1428)}OFFICIELLEMENT UN {\c&H3DFFF2&}FAUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.46,0:00:42.36,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}GAMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.80,0:00:43.08,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}T'AS{\c&HFFFFFF&} TRAITÉ XABAB
+Dialogue: 0,0:00:43.08,0:00:43.26,Sub,,0,0,0,,{\pos(540,1428)}T'AS {\c&H3DFFF2&}TRAITÉ{\c&HFFFFFF&} XABAB
+Dialogue: 0,0:00:43.26,0:00:43.62,Sub,,0,0,0,,{\pos(540,1428)}T'AS TRAITÉ {\c&H3DFFF2&}XABAB{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.62,0:00:43.72,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} FAUX GAMER.
+Dialogue: 0,0:00:43.72,0:00:43.84,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}FAUX{\c&HFFFFFF&} GAMER.
+Dialogue: 0,0:00:43.84,0:00:44.66,Sub,,0,0,0,,{\pos(540,1428)}DE FAUX {\c&H3DFFF2&}GAMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.18,0:00:46.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUI{\c&HFFFFFF&} C'EST UN FAUX
+Dialogue: 0,0:00:46.50,0:00:46.66,Sub,,0,0,0,,{\pos(540,1428)}OUI {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} UN FAUX
+Dialogue: 0,0:00:46.66,0:00:46.72,Sub,,0,0,0,,{\pos(540,1428)}OUI C'EST {\c&H3DFFF2&}UN{\c&HFFFFFF&} FAUX
+Dialogue: 0,0:00:46.72,0:00:46.82,Sub,,0,0,0,,{\pos(540,1428)}OUI C'EST UN {\c&H3DFFF2&}FAUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.82,0:00:47.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}GAMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.42,0:00:47.84,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} UN FARMEUR
+Dialogue: 0,0:00:47.84,0:00:47.92,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}UN{\c&HFFFFFF&} FARMEUR
+Dialogue: 0,0:00:47.92,0:00:48.08,Sub,,0,0,0,,{\pos(540,1428)}C'EST UN {\c&H3DFFF2&}FARMEUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.08,0:00:48.30,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} TROPHÉE SUR PS5.
+Dialogue: 0,0:00:48.30,0:00:48.64,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}TROPHÉE{\c&HFFFFFF&} SUR PS5.
+Dialogue: 0,0:00:48.64,0:00:48.98,Sub,,0,0,0,,{\pos(540,1428)}DE TROPHÉE {\c&H3DFFF2&}SUR{\c&HFFFFFF&} PS5.
+Dialogue: 0,0:00:48.98,0:00:50.60,Sub,,0,0,0,,{\pos(540,1428)}DE TROPHÉE SUR {\c&H3DFFF2&}PS5.{\c&HFFFFFF&}
