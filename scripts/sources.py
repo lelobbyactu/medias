@@ -22,7 +22,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT, CACHE, CFG = (f"{ROOT}/state/sources.json", f"{ROOT}/state/sources_cache.json", f"{ROOT}/config.json")
 UA = "Mozilla/5.0 (LeLobbyActu veille; +https://github.com/lelobbyactu/medias)"
-KEEP_H = 48
+KEEP_H = 168  # 7 jours : trace des éléments vus (diagnostic des RATÉ)
 
 
 def now(): return dt.datetime.now(dt.timezone.utc)

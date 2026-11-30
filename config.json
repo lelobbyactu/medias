@@ -254,7 +254,7 @@
     "VALORANT"
    ],
    "clip_min_views_tracked": 300,
-   "clip_min_views_discovery": 1500,
+   "clip_min_views_discovery": 1000,
    "clip_max_age_h": 168,
    "clip_duration_s": [
     6,
@@ -278,8 +278,8 @@
    "trending_fr": {
     "_doc": "Tendances Twitch FR (30 nov. 2026) : clips des N plus gros lives FR non suivis. Gratuit (API Helix).",
     "on": true,
-    "top_lives": 40,
-    "min_views": 800
+    "top_lives": 100,
+    "min_views": 500
    }
   },
   "reddit": {
@@ -299,7 +299,7 @@
  "x_trends": {
   "_doc": "Recherche X par tendance (30 nov. 2026), en plus des comptes suivis, pour attraper les comptes inconnus qui postent un clip qui buzze. Coût Apify : chaque tweet lu est payé ; min_faves filtre côté X. Ajuster min_faves si la conso Apify dépasse le budget.",
   "on": true,
-  "min_faves": 500,
+  "min_faves": 1000,
   "queries": [
    "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lang:fr filter:videos"
   ]

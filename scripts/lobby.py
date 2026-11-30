@@ -215,7 +215,7 @@ def cmd_add(a):
                      "score": it["score"], "mentions": sorted(set(it.get("mentions", [it["origin"]]))),
                      "media_url": it.get("media_url", ""), "media_repo_path": "", "angle": it.get("angle", ""),
                      "titles": it.get("titles", []), "checks": it.get("checks", []),
-                     "photo_needed": it.get("photo_needed", ""), "status": "en_attente", "note": it.get("note", "")}
+                     "photo_needed": it.get("photo_needed", ""), "a_sourcer": bool(it.get("a_sourcer")), "pistes": it.get("pistes", ""), "status": "en_attente", "note": it.get("note", "")}
                 if alix:
                     e.update({"choix_alix": True, "note_alix": it.get("note_alix")})
                     for k in ("avertissement", "reprise", "credit"):
@@ -484,6 +484,22 @@ def cmd_drop(a):
 def cmd_push(a):
     push_paths(a.message, " ".join(a.paths)); out({"ok": True})
 
+VUS = f"{ROOT}/state/vus.json"
+
+def cmd_vus(a):
+    """Journal de veille (30 nov. 2026) : chaque clip / sujet vidéo vu et écarté, gardé 7 jours, pour diagnostiquer les RATÉ d'Alix."""
+    new = load(a.file, []) if a.file else []
+    def fn():
+        d = load(VUS, {"_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.", "items": []})
+        t = now(); keep = [x for x in d["items"] if (t - parse(x["vu_utc"])).total_seconds() < 7 * 86400]
+        seen = {x.get("url") for x in keep}
+        for x in new:
+            if x.get("url") and x["url"] not in seen:
+                keep.append({"vu_utc": iso(t), **{k: x.get(k, "") for k in ("url", "compte", "sujet", "raison", "score")}}); seen.add(x["url"])
+        d["items"] = keep; save(VUS, d); return len(keep)
+    n = transact(fn, f"vus: +{len(new)}", "state/vus.json") if new else 0
+    out({"ok": True, "ajoutes": len(new), "total": n})
+
 def cmd_status(a):
     q, p = qload(), pload(); n, last = today_stats(p["posts"])
     out({"file": {s: sum(1 for e in q["candidates"] if e["status"] == s) for s in ("en_attente", "pris", "publie", "expire", "ecarte")},
@@ -498,6 +514,7 @@ if __name__ == "__main__":
     sp.add_parser("lot")
     s = sp.add_parser("proposer"); s.add_argument("post"); s.add_argument("fiche"); s.add_argument("--urgent", action="store_true")
     s = sp.add_parser("add"); s.add_argument("file", nargs="?")
+    s = sp.add_parser("vus"); s.add_argument("file", nargs="?")
     s = sp.add_parser("take"); s.add_argument("id"); s.add_argument("--no-twitch", action="store_true")
     s = sp.add_parser("reserve"); s.add_argument("id"); s.add_argument("type", choices=["reel"]); s.add_argument("categorie")
     s = sp.add_parser("done"); s.add_argument("post")

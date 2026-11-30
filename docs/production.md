@@ -15,3 +15,6 @@ But : monter **4 vidéos au maximum**, et seulement ce qui manque pour avoir **5
    (16:9 : pas de `garde_fou`) et lancer `python3 scripts/lobby.py proposer <nom> /tmp/lot/<nom>.json`. Le sujet sort de la file et la vidéo part sur Telegram.
    Montage impossible : `python3 scripts/lobby.py fail <nom> "<raison>"`.
 8. Recherche de secours Apify (`docs/clips.md` §4) seulement si la file ne donne **aucun** candidat.
+
+## Candidats `a_sourcer` (30 nov. 2026)
+Sujet jugé pertinent par la veille mais sans bonne vidéo. Avant tout `drop`, recherche ciblée : (1) lien Twitch, tweet cité ou `expandedUrl` dans `pistes` ; (2) clips Twitch de la chaîne autour de l'heure du moment (`scripts/twitch_source.py`, API Helix) ; (3) recherche X Apify (`xquik/x-tweet-scraper`, `queryType` Top, mots-clés des `pistes` + `filter:videos`, maxItems 20) pour trouver la version brute ou la meilleure qualité. Trouvé : mettre `media_url` et monter normalement. Rien : `drop <id> "source introuvable : <tentatives>"`. Un candidat `a_sourcer` compte comme un autre dans le lot.
