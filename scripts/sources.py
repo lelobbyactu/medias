@@ -111,6 +111,15 @@ class Collector:
                 for cl in helix("clips", broadcaster_id=v["id"], started_at=since, first=20)["data"]:
                     if cl["view_count"] >= c["clip_min_views_tracked"]: clips[cl["id"]] = (cl, True)
             except urllib.error.HTTPError: pass
+        # 3bis) tendances Twitch FR : clips des plus gros lives FR du moment, suivis ou non (30 nov. 2026)
+        tr = c.get("trending_fr", {})
+        if tr.get("on", True):
+            top = [st for st in fr if st["user_id"] not in by_id][: tr.get("top_lives", 40)]
+            for st in top:
+                try:
+                    for cl in helix("clips", broadcaster_id=st["user_id"], started_at=since, first=10)["data"]:
+                        if cl["view_count"] >= tr.get("min_views", 800): clips.setdefault(cl["id"], (cl, False))
+                except urllib.error.HTTPError: pass
         games = {g["id"]: g["name"] for g in helix("games", name=c["fixed_games"])["data"]}
         for st in fr:
             if st["viewer_count"] >= 2000 and st.get("game_id"): games.setdefault(st["game_id"], st.get("game_name"))

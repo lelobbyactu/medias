@@ -156,6 +156,8 @@ def cmd_queries(a):
     start = max(t - dt.timedelta(hours=6), (last - dt.timedelta(minutes=5)) if last else t - dt.timedelta(hours=2, minutes=15))
     since = start.strftime("%Y-%m-%d_%H:%M:%S_UTC")
     qs = [f"({' OR '.join('from:' + x for x in g)}) since:{since} -filter:retweets" for g in c["query_groups"]]
+    xt = c.get("x_trends", {})
+    if xt.get("on"): qs += [f"{q} min_faves:{xt.get('min_faves', 500)} since:{since} -filter:retweets" for q in xt.get("queries", [])]
     out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs})
 
 def cmd_sources(a):

@@ -17,6 +17,14 @@ Buts :
 
 Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé avec certitude (meilleure qualité, montage complet dans notre DA) ; sinon **la vidéo du post** (« reprise ») : crédit au compte qui l'a publiée, **filigranes et signatures jamais rognés ni masqués**, notre titre (jamais le leur mot pour mot), `docs/montage.md` §7ter.
 
+## Clips « RATÉ » (30 nov. 2026)
+Si la note d'Alix contient `RATÉ`, c'est un clip qu'elle a vu ailleurs et que le Lobby aurait dû lui proposer. Il est traité comme ses autres choix (mis en production), PLUS un diagnostic :
+1. Le chercher dans `state/queue.json`, `state/published.json`, `state/sources.json` et `juge/refus.md` (même clip, même streamer ou même sujet).
+2. Classer la cause : `jamais_vu` (aucune trace), `vu_ecarte` (vu puis noté trop bas ou refusé : donner la note et la raison), `vu_trop_tard` (vu après le post d'Alix ou périmé), `pas_monte` (en file mais jamais monté).
+3. Pour `jamais_vu` : noter le compte qui l'a posté et la chaîne Twitch d'origine, et dire s'il faudrait l'ajouter (`query_groups` ou `sources.twitch`).
+4. Ajouter une ligne à `juge/rates.md` : `- AAAA-MM-JJ | <lien> | <cause> | <compte / chaîne> | <détail en 1 ligne>` et la pousser avec les autres fichiers.
+Ce fichier sert à la revue hebdo : sources à ajouter, juge à recalibrer.
+
 ## Déroulé
 1. `python3 scripts/inspi.py list` → liens à traiter (10 max, les plus anciens d'abord ; `note_alix` et `note_alix_sur_10`). Rien → « RAS inspirations » et fin.
 2. Pour chaque lien : `python3 scripts/inspi.py fetch <n>` → planche (6 images), légende, stats, `compte`, chemin `video` (meilleure définition jusqu'à 1080p).
@@ -25,7 +33,8 @@ Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé av
    - Toujours rien : verdict `ecarte`, format `illisible`, à signaler.
 3. Lire UNE planche par lien (Read) + la légende. Pas de transcription.
 4. **Juge** : un seul sous-agent au contexte vierge (Agent, general-purpose) pour tout le lot : planches, légendes, stats, notes d'Alix, cette grille et la règle « choix d'Alix ». Pour chaque post : score /10, **pourquoi** (1-2 lignes), **recette** (2-3 lignes), format, `streamer` (login Twitch ou « aucun », d'après légende, pseudo à l'écran ou visage), `zone` du jeu ou de la webcam dans le reel (fractions `x,y,w,h` ; défaut `0,0.5,1,0.5`), zone à garder pour une reprise (sans bandes noires ni texte de titre, filigranes conservés) et tout point sensible.
-   - Grille /10 : sujet + accroche 0-4 · nom connu / sujet hype pour notre public (créateurs FR, Twitch, JV mainstream ; GTA VI compte même sans streamer) 0-3 · clarté en 2 s 0-1 · format reproductible dans notre DA 0-1 · originalité 0-1.
+   - Grille /10 : sujet + accroche 0-4 · nom connu / sujet hype pour notre public (créateurs FR, Twitch, JV mainstream ; GTA VI compte même sans streamer) 0-3 · clarté en 2 s 0-1 · actu / ce qui fait parler en ce moment 0-1 · originalité 0-1.
+   - **On juge le CONTENU, jamais le format d'origine** (décision d'Alix du 30 nov.) : un post en 16:9, en capture, en carrousel vidéo ou mal monté ne perd aucun point, c'est nous qui le remontons dans notre DA.
    - Si `note_alix_sur_10` existe : le juge note d'abord à l'aveugle, puis voit l'écart (utile pour `calib`).
    - Format = `clip-jv` (jeu vidéo, avec ou sans streamer) · `clip-just-chatting` · `clip-evenement` · `hors-ligne` (autre).
    - **Verdict = celui d'Alix** : tout clip vidéo qu'elle envoie = `garde` (sauf si sa note dit le contraire ou blocage ci-dessus). Image ou carrousel sans vidéo = `ecarte`, le lui dire.
@@ -38,4 +47,4 @@ Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé av
 8. `python3 scripts/inspi.py calib` le lundi : écart moyen juge − Alix ; si ≥ 1 point ou plusieurs `trop_indulgent` / `trop_severe`, le dire à Alix et ajuster la grille.
 
 ## Rapport (court, en français)
-« Inspirations : N analysées, G mises en production » ; par post : note du juge (et celle d'Alix), format, source (clip brut ou reprise), avertissement, pourquoi, recette en 1 ligne, lien ; non mis en file et pourquoi ; liens illisibles ; calibrage le lundi.
+« Inspirations : N analysées, G mises en production, R ratés (causes) » ; par post : note du juge (et celle d'Alix), format, source (clip brut ou reprise), avertissement, pourquoi, recette en 1 ligne, lien ; non mis en file et pourquoi ; liens illisibles ; calibrage le lundi.
