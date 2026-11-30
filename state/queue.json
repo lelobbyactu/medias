@@ -713,6 +713,39 @@
    "status": "ecarte",
    "note": "source introuvable : recherche X Apify (casting soirée de lancement FR + EN) et clips Twitch des grandes chaînes : aucun clip de stream ; même sujet que casting-fete-sortie",
    "closed_at_utc": "2026-11-30T12:28:46Z"
+  },
+  {
+   "id": "c-20261130-1319-jltomy-subathon-miami-2026-11-30",
+   "added_at_utc": "2026-11-30T13:19:24Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JLTomy, subathon Miami : la villa qui se réveille et 36 000 subs annoncés",
+   "topic_key": "jltomy-subathon-miami-2026-11-30",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127373370513866795",
+   "primary_source": "https://x.com/JLTomyTV/status/2127373370513866795",
+   "source_time_utc": "2026-11-30T12:05:10Z",
+   "expires_at_utc": "2026-12-01T00:05:10Z",
+   "fiabilite": "élevée : clip publié par le streamer lui-même, extrait de son live",
+   "score": 5,
+   "mentions": [
+    "JLTomyTV",
+    "twitch:jltomy"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127373291505537024/vid/avc1/1280x720/sDEYjI-uqHMa3-zv.mp4",
+   "media_repo_path": "",
+   "angle": "Subathon en cours : 36 000 subs annoncés et une villa qui se réveille. Le meilleur extrait fait 204 likes, mais il n'y a presque pas de reprise par d'autres comptes : c'est un live, pas un drama.",
+   "titles": [
+    "Le subathon Miami de JLTomy vire à la villa réveillée",
+    "36 000 subs pour JLTomy : le live Miami tourne au délire"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": ""
   }
  ]
 }
