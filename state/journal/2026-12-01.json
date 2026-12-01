@@ -117,6 +117,23 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-01T12:43:12Z",
+   "tache": "production",
+   "rapport": "Anomalie : aucune panne bloquante, mais les 5 premiers candidats de la file étaient inutilisables : j'en ai repris 3 autres (au-delà de la réserve prévue). À vérifier : la collecte Twitch n'a aucun clip créé depuis le 30/11 19:14 UTC alors qu'elle a tourné le 01/12 à 11:48 UTC.\n\n3 vidéos envoyées sur Telegram (origine : file) :\n1. « Mort au 1er essai, Anyme retente le saut impossible » — 16:9 (pas de place pour le 4:3 hors webcam), Instagram seul, juge 7/10. Sous-titres : passages « glory hall » retirés (blague sexuelle, mot mal transcrit) ; le clip a déjà des sous-titres incrustés par le stream ; le panneau « Dive into our holes » du jeu reste visible.\n2. « La course de batata chez JL Tomy finit en débat » — 9:16, juge 6,5/10, garde-fou SPONSOR (logo HOLY), recadré une fois ; mots incertains retirés des sous-titres.\n3. « Il y a eu des clips cette nuit ? La réponse » — 9:16, juge 6/10, garde-fou OK, coupé à 26 s (quasi silence ensuite), gros mot masqué. Expire à 23:04 (Paris) ce soir : à valider avant le créneau de 21 h.\n\nRetouches : aucune. Choix d'Alix : aucun.\n\nÉcartés (6) :\n- Teaser Doctor Doom (Fortnite) : aucune réaction de streamer trouvée (à sourcer).\n- Fuite skins Doom / Thor / Cyclops : idem (à sourcer).\n- Extensions GTA 6 : aucun clip de streamer (à sourcer).\n- Chien GTA 6 : seulement du gameplay reposté, sans streamer (à sourcer).\n- Faker en solo queue : moment vieux de quelques mois, montage d'un autre média.\n- Anyme regarde Ravuss : seule version = montage d'un relais avec filigrane TikTok, aucun original Twitch.\n\nFile : 3 en attente. Stock : 5.",
+   "anomalie": "Les 5 premiers candidats étaient inutilisables, 3 autres repris dans la file ; collecte Twitch sans clip créé depuis le 30/11 19:14 UTC malgré un passage le 01/12 11:48 UTC.",
+   "questions": [
+    "Anyme qui regarde Ravuss sur GTA 6 (403 likes, 73 k vues) https://x.com/LaTwitchance/status/2127397072215396465 : seule version = montage d'un relais avec filigrane TikTok. Écarté par défaut ; le veux-tu en reprise (envoie-le via Lobby inspi) ?",
+    "Chien GTA 6 qui veille son maître https://x.com/memes_from_mars/status/2127270794841796696 : gameplay sans streamer, écarté par défaut. Faut-il accepter ce type de clip hors de tes envois ?",
+    "Faker en solo queue https://x.com/Sheep_Esports/status/2127713961063616621 : moment vieux de quelques mois et montage Sheep Esports, écarté par défaut. Tu l'aurais voulu quand même ?"
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 6,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 4
+   }
   }
  ]
 }
