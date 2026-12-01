@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #28 · hors-ligne · 7.0/10 · 01/12/2026
+Compte @viewerofficiel (inspiration, pas un clip) : nom du créateur + conflit, réponse aux critiques ou objet insolite, titre court avec le nom en gras, source Twitch affichée sur la vidéo, question en légende.
+Source : https://www.instagram.com/viewerofficiel?cnvx=MTJ0dHhxenp6NW9wOA==
+
 ## #27 · clip-jv · 8.0/10 · 01/12/2026
 Gros créateur FR + jeu du moment + « il a terminé, voici son verdict » : titre en une ligne, citation tranchée, webcam en haut et jeu en bas, question ouverte au public.
 Source : https://www.instagram.com/reel/DgVQ4dxBs3V/?gwpx=MWVyOHQ4bWxoYXhmdg== · en file : `c-20261201-0302-inspi-27`
