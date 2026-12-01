@@ -134,6 +134,56 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 4
    }
+  },
+  {
+   "utc": "2026-12-01T13:17:50Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 69 (comptes distincts : 22, dont tendance : 0)\nSources hors X : 6 lus (+0 en file)\nFile : +4 (dont 4 à sourcer ; meilleur : Fortnite x Avengers Doomsday, score 7)\nÉcartés journalisés : 7 tweets + 6 clips Twitch\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "JLMiami (Fake craque, Aenot sur la sellette) : clash non confirmé, tweets flous ; ajouté à sourcer en « drama » sans urgence. Défaut : garder à sourcer, ne pas monter sans vérification. https://x.com/JLTomyTV/status/2127742418011238566",
+    "Noah Lunsi : live 12h-00h tous les jours en décembre (82 likes), écarté à 4/10. Défaut : ne pas sourcer. Dis-moi si tu veux le voir en file. https://x.com/riyadinhoo_/status/2127738190530298120"
+   ],
+   "stats": {
+    "tweets_lus": 69,
+    "comptes": 22,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/VenomousGentleFalconMcaT-kMn3COcTRPHGS_mV",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/FunRealHawkSoonerLater-ZOisD2futEpqc8By",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/BashfulAliveButterflyUncleNox-s2vadZsZp2NCEiod",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zacknani/clip/TangibleSpotlessTomatoHeyGuys-1JD4dIV_OBvda9d6",
+      "streamer": "zacknani",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaee/clip/FunnyGrotesquePenguinMrDestructoid-E5qac4sJ735EgCfi",
+      "streamer": "Anaee",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaee/clip/ColorfulPlainBeefSmoocherZ-Jc5T2E1VFXHxnK-n",
+      "streamer": "Anaee",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
