@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} OÙ ?
+Dialogue: 0,0:00:00.40,0:00:01.90,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}OÙ ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.90,0:00:02.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OK{\c&HFFFFFF&} J'Y VAIS D'ACCORD
+Dialogue: 0,0:00:02.18,0:00:02.34,Sub,,0,0,0,,{\pos(540,1428)}OK {\c&H3DFFF2&}J'Y{\c&HFFFFFF&} VAIS D'ACCORD
+Dialogue: 0,0:00:02.34,0:00:02.54,Sub,,0,0,0,,{\pos(540,1428)}OK J'Y {\c&H3DFFF2&}VAIS{\c&HFFFFFF&} D'ACCORD
+Dialogue: 0,0:00:02.54,0:00:02.94,Sub,,0,0,0,,{\pos(540,1428)}OK J'Y VAIS {\c&H3DFFF2&}D'ACCORD{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.94,0:00:03.44,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A UN TROU
+Dialogue: 0,0:00:03.44,0:00:03.48,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A UN TROU
+Dialogue: 0,0:00:03.48,0:00:03.50,Sub,,0,0,0,,{\pos(540,1428)}IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&} UN TROU
+Dialogue: 0,0:00:03.50,0:00:03.60,Sub,,0,0,0,,{\pos(540,1428)}IL Y A {\c&H3DFFF2&}UN{\c&HFFFFFF&} TROU
+Dialogue: 0,0:00:03.60,0:00:04.32,Sub,,0,0,0,,{\pos(540,1428)}IL Y A UN {\c&H3DFFF2&}TROU{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.08,0:00:07.36,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OH{\c&HFFFFFF&} IL PASSE
+Dialogue: 0,0:00:07.36,0:00:07.42,Sub,,0,0,0,,{\pos(540,1428)}OH {\c&H3DFFF2&}IL{\c&HFFFFFF&} PASSE
+Dialogue: 0,0:00:07.42,0:00:08.28,Sub,,0,0,0,,{\pos(540,1428)}OH IL {\c&H3DFFF2&}PASSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.20,0:00:21.28,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON{\c&HFFFFFF&} MAIS C'EST MAL
+Dialogue: 0,0:00:21.28,0:00:21.38,Sub,,0,0,0,,{\pos(540,1428)}NON {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} C'EST MAL
+Dialogue: 0,0:00:21.38,0:00:21.48,Sub,,0,0,0,,{\pos(540,1428)}NON MAIS {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MAL
+Dialogue: 0,0:00:21.48,0:00:21.60,Sub,,0,0,0,,{\pos(540,1428)}NON MAIS C'EST {\c&H3DFFF2&}MAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.60,0:00:22.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PENSÉ{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.44,0:00:25.56,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OK{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.90,0:00:26.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ESSAI{\c&HFFFFFF&} NUMÉRO 2
+Dialogue: 0,0:00:26.18,0:00:26.40,Sub,,0,0,0,,{\pos(540,1428)}ESSAI {\c&H3DFFF2&}NUMÉRO{\c&HFFFFFF&} 2
+Dialogue: 0,0:00:26.40,0:00:27.18,Sub,,0,0,0,,{\pos(540,1428)}ESSAI NUMÉRO {\c&H3DFFF2&}2{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.18,0:00:27.52,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} PARTI
+Dialogue: 0,0:00:27.52,0:00:28.36,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}PARTI{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.16,0:00:29.44,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ALLEZ{\c&HFFFFFF&} LES GARS S'IL TE
+Dialogue: 0,0:00:29.44,0:00:29.56,Sub,,0,0,0,,{\pos(540,1428)}ALLEZ {\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS S'IL TE
+Dialogue: 0,0:00:29.56,0:00:29.66,Sub,,0,0,0,,{\pos(540,1428)}ALLEZ LES {\c&H3DFFF2&}GARS{\c&HFFFFFF&} S'IL TE
+Dialogue: 0,0:00:29.66,0:00:29.84,Sub,,0,0,0,,{\pos(540,1428)}ALLEZ LES GARS {\c&H3DFFF2&}S'IL{\c&HFFFFFF&} TE
+Dialogue: 0,0:00:29.84,0:00:29.88,Sub,,0,0,0,,{\pos(540,1428)}ALLEZ LES GARS S'IL {\c&H3DFFF2&}TE{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.88,0:00:30.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PLAÎT{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.24,0:00:31.52,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OK{\c&HFFFFFF&} ELLE Y EST
+Dialogue: 0,0:00:31.52,0:00:31.68,Sub,,0,0,0,,{\pos(540,1428)}OK {\c&H3DFFF2&}ELLE{\c&HFFFFFF&} Y EST
+Dialogue: 0,0:00:31.68,0:00:31.74,Sub,,0,0,0,,{\pos(540,1428)}OK ELLE {\c&H3DFFF2&}Y{\c&HFFFFFF&} EST
+Dialogue: 0,0:00:31.74,0:00:31.82,Sub,,0,0,0,,{\pos(540,1428)}OK ELLE Y {\c&H3DFFF2&}EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.82,0:00:32.12,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ELLE{\c&HFFFFFF&} Y EST ELLE Y
+Dialogue: 0,0:00:32.12,0:00:32.22,Sub,,0,0,0,,{\pos(540,1428)}ELLE {\c&H3DFFF2&}Y{\c&HFFFFFF&} EST ELLE Y
+Dialogue: 0,0:00:32.22,0:00:32.26,Sub,,0,0,0,,{\pos(540,1428)}ELLE Y {\c&H3DFFF2&}EST{\c&HFFFFFF&} ELLE Y
+Dialogue: 0,0:00:32.26,0:00:32.36,Sub,,0,0,0,,{\pos(540,1428)}ELLE Y EST {\c&H3DFFF2&}ELLE{\c&HFFFFFF&} Y
+Dialogue: 0,0:00:32.36,0:00:32.46,Sub,,0,0,0,,{\pos(540,1428)}ELLE Y EST ELLE {\c&H3DFFF2&}Y{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.46,0:00:32.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EST{\c&HFFFFFF&} OUH HEUREUSEMENT
+Dialogue: 0,0:00:32.54,0:00:33.10,Sub,,0,0,0,,{\pos(540,1428)}EST {\c&H3DFFF2&}OUH{\c&HFFFFFF&} HEUREUSEMENT
+Dialogue: 0,0:00:33.10,0:00:33.54,Sub,,0,0,0,,{\pos(540,1428)}EST OUH {\c&H3DFFF2&}HEUREUSEMENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.54,0:00:33.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUE{\c&HFFFFFF&} JE FAIS LE SALTO
+Dialogue: 0,0:00:33.64,0:00:33.66,Sub,,0,0,0,,{\pos(540,1428)}QUE {\c&H3DFFF2&}JE{\c&HFFFFFF&} FAIS LE SALTO
+Dialogue: 0,0:00:33.66,0:00:33.74,Sub,,0,0,0,,{\pos(540,1428)}QUE JE {\c&H3DFFF2&}FAIS{\c&HFFFFFF&} LE SALTO
+Dialogue: 0,0:00:33.74,0:00:33.82,Sub,,0,0,0,,{\pos(540,1428)}QUE JE FAIS {\c&H3DFFF2&}LE{\c&HFFFFFF&} SALTO
+Dialogue: 0,0:00:33.82,0:00:34.74,Sub,,0,0,0,,{\pos(540,1428)}QUE JE FAIS LE {\c&H3DFFF2&}SALTO{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.80,0:00:35.68,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CHARISME{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.74,0:00:37.62,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FORMIDABLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.16,0:00:38.55,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TAC{\c&HFFFFFF&}
