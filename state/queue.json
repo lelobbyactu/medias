@@ -1243,8 +1243,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T11:15:11Z"
   },
   {
    "id": "c-20261130-2315-la-fleche-debat-merguez-live",
@@ -1276,8 +1277,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T11:15:11Z"
   },
   {
    "id": "c-20261130-2315-la-fleche-sauce-samourai-live",
@@ -1310,8 +1312,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T11:15:11Z"
   },
   {
    "id": "c-20261130-2315-gta6-pnj-chien-reste-a-cote",
@@ -1376,8 +1379,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T11:15:11Z"
   },
   {
    "id": "c-20261201-0114-fortnite-infinite-saison-1-teaser",
@@ -1599,6 +1603,86 @@
     "likes": 4509,
     "commentaires": 289,
     "releve_utc": "2026-12-01T09:12:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1115-jltomy-clips-nuit-miami",
+   "added_at_utc": "2026-12-01T11:15:11Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JL Tomy à Miami : les clips de la nuit",
+   "topic_key": "jltomy-clips-nuit-miami",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127705313205952929",
+   "primary_source": "https://x.com/JLTomyTV/status/2127705313205952929",
+   "source_time_utc": "2026-12-01T10:04:12Z",
+   "expires_at_utc": "2026-12-01T22:04:12Z",
+   "fiabilite": "élevée",
+   "score": 5,
+   "mentions": [
+    "@JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127705200592822272/vid/avc1/1280x720/cX5mFtOCFGq_slrF.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Vie perso du streamer en vidéo (#JLMiami) : 136 likes et 6 095 vues en une heure, peu de réponses, accroche modeste.",
+   "titles": [
+    "JL Tomy à Miami : la réponse à « il y a eu des clips cette nuit ? »",
+    "JL Tomy et les clips de la nuit à Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 6095,
+    "likes": 136,
+    "commentaires": 0,
+    "reprises": 2,
+    "abonnes": 112325,
+    "releve_utc": "2026-12-01T11:12:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1115-sharvel-faker-solo-queue",
+   "added_at_utc": "2026-12-01T11:15:11Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Un joueur tombe sur Faker en solo queue sans le savoir",
+   "topic_key": "sharvel-faker-solo-queue",
+   "origin": "Sharvel (SOOP)",
+   "source_tweet": "https://x.com/Sheep_Esports/status/2127713961063616621",
+   "primary_source": "https://x.com/Sheep_Esports/status/2127713961063616621",
+   "source_time_utc": "2026-12-01T10:38:33Z",
+   "expires_at_utc": "2026-12-08T10:38:33Z",
+   "fiabilite": "élevée",
+   "score": 6,
+   "mentions": [
+    "@Sheep_Esports"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127713221482000384/vid/avc1/720x960/AY1A_ss2JsA4FU-l.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Le moment où il réalise qu'il est en solo queue contre Faker (LoL) : 316 likes, 15 reprises et 17 427 vues en moins d'une heure, le nom de Faker se comprend sans parole.",
+   "titles": [
+    "Il tombe sur Faker en solo queue sans le savoir",
+    "Le moment où il réalise qui est son adversaire : Faker"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 17427,
+    "likes": 316,
+    "commentaires": 2,
+    "reprises": 15,
+    "abonnes": 209931,
+    "releve_utc": "2026-12-01T11:12:00Z"
    }
   }
  ]
