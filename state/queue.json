@@ -1142,8 +1142,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T09:14:21Z"
   },
   {
    "id": "c-20261130-2116-latwitchance-max-lafleche-snap",
@@ -1174,8 +1175,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Identifier le login Twitch de Max (le streamer qui écrit la story) et de LaFleche. Chercher sur Twitch un clip ou un passage de stream où l'un évoque l'autre, le blocage Snap ou le clash. Mots-clés : LaFleche Max clash, bloqué Snap. Source : story X https://x.com/LaTwitchance/status/2127491751485092204 (ne pas créditer LaTwitchance).",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T09:14:21Z"
   },
   {
    "id": "c-20261130-2116-gta6-asmongold-freeway-flasher",
@@ -1206,8 +1208,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Asmongold (streamer US, connu en France à vérifier) + GTA VI. Chercher sur Twitch ou X un clip où un streamer voit le panneau « Freeway Flasher » ou parle de la ressemblance avec Asmongold. Mots-clés : Asmongold GTA 6, Freeway Flasher, billboard, easter egg. Source : Dexerto https://x.com/Dexerto/status/2127500441143423425 (photos, pas de vidéo).",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T09:14:21Z"
   },
   {
    "id": "c-20261130-2315-la-fleche-walid-bigyouss-duo-live",
@@ -1558,6 +1561,44 @@
     "reprises": 310,
     "abonnes": 1923299,
     "releve_utc": "2026-12-01T07:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-0914-gta6-nick-eh-30-fin-498k-civils",
+   "added_at_utc": "2026-12-01T09:14:21Z",
+   "found_by": "sources:reddit",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Nick Eh 30 termine GTA 6 avec 498 276 civils tués",
+   "topic_key": "gta6-nick-eh-30-fin-498k-civils",
+   "origin": "Nick Eh 30",
+   "source_tweet": "https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/",
+   "primary_source": "https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/",
+   "source_time_utc": "2026-12-01T01:53:49Z",
+   "expires_at_utc": "2026-12-08T01:53:49Z",
+   "fiabilite": "moyenne",
+   "score": 5,
+   "mentions": [
+    "reddit r/LivestreamFail",
+    "theloadout.com (article)"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Le final d'un playthrough GTA 6 de 12 jours avec 498 276 civils tués : un chiffre qui se comprend sans parole, très partagé sur r/LivestreamFail (4 509 votes, 289 commentaires). Streamer anglophone peu connu en France, d'où un clip à chercher.",
+   "titles": [
+    "Nick Eh 30 finit GTA 6 avec 498 000 civils tués",
+    "12 jours de GTA 6 et un final à 498 276 civils tués"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamer : Nick Eh 30 (login Twitch à vérifier, probablement nick_eh_30). Jeu : GTA 6. Moment : fin de l'histoire après 12 jours de jeu, bilan de 498 276 civils tués. Mots-clés : Nick Eh 30 GTA 6 ending, civilian kill count. Liens : https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/ ; https://theloadout.com/nickeh30-gets-gta-6-worst-ending-after-12-days-played",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "likes": 4509,
+    "commentaires": 289,
+    "releve_utc": "2026-12-01T09:12:00Z"
    }
   }
  ]
