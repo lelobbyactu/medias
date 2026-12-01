@@ -1124,13 +1124,33 @@
   },
   {
    "id": "0051-01_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Gotaga a terminé GTA VI et donne son avis : il trouve le jeu plus mature",
    "origin": "viewerofficiel",
    "source_tweet": "https://www.instagram.com/reel/DgVQ4dxBs3V/",
    "queue_id": "c-20261201-0302-inspi-27",
-   "reserved_at_utc": "2026-12-01T03:21:10Z"
+   "reserved_at_utc": "2026-12-01T03:21:10Z",
+   "choix_alix": true,
+   "note_alix": 8.0,
+   "avertissement": "Reprise de @viewerofficiel (clip Twitch brut non retrouvé) : leur bandeau-titre est retiré, webcam et jeu recollés, logo VIEWER conservé. À vérifier au son : la citation, la fin du jeu et l'absence de spoiler.",
+   "clip": {
+    "url": "https://raw.githubusercontent.com/lelobbyactu/medias/main/posts/_alix/inspi-27.mp4",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "inspi-27",
+   "expires_at_utc": "2026-12-08T03:02:09Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-01T03:27:29Z",
+   "titre": "Gotaga juge GTA VI|un jeu pour|les *darons* ?",
+   "legende": "Pour Gotaga, ce GTA plus mature risque de parler aux darons et d'en frustrer d'autres 👀 Toi, tu le trouves trop sage ?\n\nVidéo : instagram.com/viewerofficiel · twitch.tv/gotaga\n\n#gta6 #gtavi #gotaga #twitchfr #jeuxvideo",
+   "titres_alt": [
+    "Gotaga : GTA VI|va en laisser|beaucoup *frustrés*"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   },
   {
    "id": "0052-01_12_2026-Clips",
