@@ -321,6 +321,72 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-01T23:16:06Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Reddit inaccessible depuis la veille (post « His and Hers » r/LivestreamFail non vérifié, non ajouté)\nTweets lus : 46 (comptes distincts : 22, dont tendance : 0)\nSources hors X : 9 lus (+1 en file)\nFile : +2 (dont 1 à sourcer ; meilleur : Booba / GIMS / DemDem au tribunal, score 6)\nÉcartés journalisés : 13 (dont 9 vidéos de stream)\nDrama brûlant : aucun",
+   "anomalie": "Reddit inaccessible depuis la veille (post « His and Hers » r/LivestreamFail non vérifié, non ajouté)",
+   "questions": [
+    "Reddit « His and Hers » (r/LivestreamFail, 3 046 upvotes, 77 commentaires) : contenu invérifiable d'ici (Reddit bloqué) et streamer inconnu, donc non ajouté. Lien : https://www.reddit.com/r/LivestreamFail/comments/1ya8pc9/his_and_hers/ . Choix par défaut : ignoré tant qu'on ne l'a pas vu. Si tu le regardes et qu'il est bon, envoie-le via « Lobby inspi ».",
+    "Booba / GIMS / DemDem au tribunal (FrenchRapUS, 1 627 likes) : entré en file à sourcer (score 6), validation obligatoire car procédure judiciaire en cours. Lien : https://x.com/FrenchRapUS/status/2127886073879474388 . Choix par défaut : on le garde en file ; dis-moi si tu veux écarter ce type de sujet.",
+    "wissksrr (clip « newloc », 23 vues/h, streamer hors liste blanche) : à ajouter à la liste blanche ou non ? Choix par défaut : non."
+   ],
+   "stats": {
+    "tweets_lus": 46,
+    "comptes": 22,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/GotagaTV/status/2127882108886458635",
+      "streamer": "GotagaTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/FrigidBovineGoatDendiFace-BizbIkeuOCOkjWqm",
+      "streamer": "AntoineDaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/EasyCreativeArtichokeArsonNoSexy-PiDiyN9PbzPGHOIx",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/SpoopyEnergeticJamLitFam-96Y1UfDwzBy5Yi_S",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/CrowdedBlatantDragonfruitPicoMause-qjjRyee5eZgokJDl",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/MoldySaltyBisonCoolStoryBob-iOIsKJWO3DtMw74i",
+      "streamer": "wissksrr",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/CrispyNastyHerbsNerfRedBlaster-ZmxioXcvF-BL8w3l",
+      "streamer": "wissksrr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/InnocentDistinctCourgetteNinjaGrumpy-jaRIDXGdXIxI2Qyg",
+      "streamer": "wissksrr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/FineCooperativeDolphinJKanStyle-4DAhXkmal5eTO-Y2",
+      "streamer": "Qassimiento",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
