@@ -747,8 +747,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T01:14:22Z"
   },
   {
    "id": "c-20261130-1319-gta6-maj-1-2026-11-30",
@@ -787,8 +788,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers et créateurs FR qui testent la MAJ de GTA 6 du 30 nov. : PNJ qui roulent ou bloquent la route, police, bugs de météo. Glitch d'argent (stash bag) encore fonctionnel selon Pirat_Nation : chercher un clip de streamer qui le montre. Mots-clés : GTA 6 mise à jour, PNJ, glitch argent, stash bag, MAJ 2 Go, météo GTA 6. Crédit = le streamer dont on retrouve le clip, jamais le relais.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T01:14:22Z"
   },
   {
    "id": "c-20261130-1319-gta6-bo-billboard-n1-2026-11-30",
@@ -819,8 +821,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers ou créateurs FR qui réagissent à la BO de GTA 6 (Lana Del Rey, Dua Lipa, SZA, Travis Scott) ou au Billboard. Mots-clés : GTA 6 soundtrack, Billboard, BO GTA 6. Si rien de convaincant, abandonner.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T01:14:22Z"
   },
   {
    "id": "c-20261130-1517-fortnite-infinite-s1-reveal-2026-11-30",
@@ -1474,6 +1477,106 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Mécanique : tuer un PNJ avec un chien en GTA 6, le chien reste près du corps en attendant qu'il se relève. Chercher un streamer FR qui l'a montré (Twitch clips récents, X mots-clés « GTA 6 », « chien », « PNJ », « relever »). Commencer par les gros streamers GTA 6 (Gotaga, Squeezie, Domingo, Michou). Lien d'origine : tweet Dexerto ci-dessus.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261201-0114-la-fleche-92-doggy-bag",
+   "added_at_utc": "2026-12-01T01:14:22Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "La Flèche 92 pète un câble contre ceux qui ont honte du doggy bag",
+   "topic_key": "la-fleche-92-doggy-bag",
+   "origin": "La Flèche 92",
+   "source_tweet": "https://x.com/FrenchRapUS/status/2127540966760574977",
+   "primary_source": "https://x.com/FrenchRapUS/status/2127540966760574977",
+   "source_time_utc": "2026-11-30T23:11:08Z",
+   "expires_at_utc": "2026-12-01T11:11:08Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "FrenchRapUS",
+    "riyadinhoo_",
+    "youtube_replay1"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127540699889274880/vid/avc1/1280x720/mRZnO1rtOe8gXeAo.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Rant viral de La Flèche 92 sur le doggy bag : 1 131 likes, 75 RT, 8 citations et 49,5 k vues en 2 h, vidéo native de 33 s. Compte d'origine (live ou chaîne) à confirmer, le relais est @Media_FrenchRap ; autre moment du même live en secours (bouteille de lait, @youtube_replay1, 8,9 k vues).",
+   "titles": [
+    "La Flèche pète un câble|contre ceux qui ont *honte* du doggy bag",
+    "La Flèche s'emporte|pour le *doggy bag* au resto"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261201-0114-fortnite-infinite-saison-1-teaser",
+   "added_at_utc": "2026-12-01T01:14:22Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Teaser de la saison 1 de Fortnite Infinite, attendu dans la journée",
+   "topic_key": "fortnite-infinite-saison-1-teaser",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/HYPEX/status/2127553498355020212",
+   "primary_source": "https://x.com/HYPEX/status/2127553498355020212",
+   "source_time_utc": "2026-12-01T00:00:56Z",
+   "expires_at_utc": "2026-12-01T12:00:56Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Actu Fortnite très suivie : le teaser de la saison 1 Infinite fait 150 k vues et 3,3 k likes en une heure, le teaser complet est annoncé pour la journée (vidéo environ 6 h après le message de 13 h UTC). Il faut un clip de streamer qui réagit ou montre le moment, pas le teaser lui-même (trailer, exclu).",
+   "titles": [
+    "Fortnite Infinite|le *teaser* de la saison 1",
+    "Fortnite Infinite : premier *teaser*|et réactions en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Réactions de streamers FR à Fortnite (ex. Inoxtag, Michoucroute, présents dans la veille) au teaser ou à la nouvelle map ; moment à viser : annonce du teaser (13 h UTC) et vidéo (environ 19 h UTC). Mots-clés : « Fortnite Infinite », « teaser », « saison 1 ». Abandon si rien dans les 12 h.",
+   "status": "en_attente",
+   "note": ""
+  },
+  {
+   "id": "c-20261201-0114-fortnite-boutique-fuite-ninja-ali-a",
+   "added_at_utc": "2026-12-01T01:14:22Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fuite de la boutique Fortnite avec Ninja et Ali-A",
+   "topic_key": "fortnite-boutique-fuite-ninja-ali-a",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/HYPEX/status/2127545951141372019",
+   "primary_source": "https://x.com/HYPEX/status/2127545951141372019",
+   "source_time_utc": "2026-11-30T23:30:57Z",
+   "expires_at_utc": "2026-12-01T11:30:57Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Fuite de boutique Fortnite : 313 k vues, 3 k likes, 144 réponses et 92 citations en moins d'une heure, mais sujet de skins et de fuite, pas de moment de stream repéré. Clip seulement si un streamer réagit à l'arrivée de ces skins.",
+   "titles": [
+    "Selon la fuite, Ninja|et Ali-A dans la boutique",
+    "Ninja et Ali-A dans|la boutique Fortnite *fuitée*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip de réaction de Ninja ou Ali-A (ou de streamers FR) à l'annonce de leurs skins dans la boutique Fortnite, ou leur réaction à la fuite. Fenêtre courte : la boutique est sortie le soir, abandon si rien dans les 12 h.",
    "status": "en_attente",
    "note": ""
   }
