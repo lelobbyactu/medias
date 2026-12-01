@@ -48,6 +48,40 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-01T09:14:30Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 12 (14 récupérés, 2 réponses ignorées ; comptes distincts : 8, dont tendance : 0)\nSources hors X : 1 lu (+1 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Nick Eh 30 termine GTA 6 avec 498 276 civils tués, score 5)\nÉcartés journalisés : 2\nDrama brûlant : aucun, pas de déclenchement",
+   "anomalie": "",
+   "questions": [
+    "Nick Eh 30 (streamer anglophone peu connu en France, sujet GTA 6 en file à sourcer) : l'ajouter à twitch_channels pour aller chercher son clip directement ? Par défaut : non, la production le cherche par son nom. https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/"
+   ],
+   "stats": {
+    "tweets_lus": 12,
+    "comptes": 8,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/",
+      "streamer": "Nick Eh 30",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127687968793977085",
+      "streamer": "streamer japonais non identifié (relayé par LaTwitchance)",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2127686966649008440",
+      "streamer": "JLTomy",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
