@@ -33,37 +33,6 @@
    "closed_at_utc": "2026-11-29T17:16:32Z"
   },
   {
-   "id": "c-20261129-0515-jl-miami-menace-retourner-villa",
-   "added_at_utc": "2026-11-29T05:15:40Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "JL Miami : la menace de retourner la villa avant le conflit",
-   "topic_key": "jl-miami-menace-retourner-villa",
-   "origin": "JLTomy",
-   "source_tweet": "https://x.com/JLTomyTV/status/2126876907413414039",
-   "primary_source": "https://x.com/JLTomyTV/status/2126876907413414039",
-   "source_time_utc": "2026-11-29T03:12:24Z",
-   "expires_at_utc": "2026-11-29T15:12:24Z",
-   "fiabilite": "🟢",
-   "score": 5,
-   "mentions": [
-    "@JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126876555582279680/vid/avc1/1280x720/ljyqnXbUyL2SLL-9.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Provocation annoncée dans une émission Just Chatting ; accroche plus narrative que visuelle, traction faible à ce stade.",
-   "titles": [
-    "JL Miami : il promet de retourner la villa et de devenir l'ennemi de tout le monde",
-    "Dans JL Miami, une menace qui fait monter la tension dans la villa"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-29T15:16:37Z"
-  },
-  {
    "id": "c-20261129-1316-anyme-smic-streamer-2026-11-29",
    "added_at_utc": "2026-11-29T13:16:02Z",
    "found_by": "veille",
@@ -1351,8 +1320,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamer GTA 6 dont la PS5 ou la Xbox s'éteint, surchauffe ou plante en plein live (moment choc à clipper) ; mots-clés : GTA 6 PS5 éteinte, console surchauffe, plantage GTA 6 live, Xbox GTA 6 bug. Article d'origine non confirmé : ne pas affirmer le chiffre de l'atelier dans le titre.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T17:15:46Z"
   },
   {
    "id": "c-20261201-0714-fortnite-skins-doom-thor-cyclops-fuite-2",
@@ -1818,6 +1788,144 @@
     "reprises": 6,
     "abonnes": 256960,
     "releve_utc": "2026-12-01T15:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1715-fortnite-infinite-teaser-fpp-2026-12-01",
+   "added_at_utc": "2026-12-01T17:15:46Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Premier gameplay à la première personne de Fortnite Infinite",
+   "topic_key": "fortnite-infinite-teaser-fpp-2026-12-01",
+   "origin": "IlanAlt_",
+   "source_tweet": "https://x.com/HYPEX/status/2127797639391637578",
+   "primary_source": "https://x.com/HYPEX/status/2127797639391637578",
+   "source_time_utc": "2026-12-01T16:11:04Z",
+   "expires_at_utc": "2026-12-02T04:11:04Z",
+   "fiabilite": "elevee",
+   "score": 7,
+   "mentions": [
+    "HYPEX",
+    "IlanAlt_",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Teaser de gameplay à la première personne de Fortnite Infinite, relayé par IlanAlt_ : 6,7 k likes et 233 k vues en environ une heure, repris par HYPEX et ShiinaBR. Le clip à chercher : la réaction d'un streamer FR qui le découvre ou joue au mode.",
+   "titles": [
+    "Le premier gameplay de Fortnite Infinite en première personne",
+    "Fortnite Infinite : le teaser qui fait tout exploser"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": [
+    "jeu : Fortnite (mode Infinite)",
+    "moment : teaser gameplay première personne publié vers 16h10 UTC",
+    "mots-clés : Fortnite Infinite, teaser, première personne, réaction",
+    "streamers FR Fortnite à tester : Domingo, Inoxtag, Michoucroute, Kameto",
+    "le teaser officiel n'est pas un clip de stream : chercher un live ou un clip où le streamer réagit"
+   ],
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 233505,
+    "likes": 6770,
+    "commentaires": 101,
+    "reprises": 360,
+    "abonnes": 4430812,
+    "releve_utc": "2026-12-01T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1715-legrandjd-ban-twitch-gta6-musique-2026-1",
+   "added_at_utc": "2026-12-01T17:15:46Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "LEGRANDJD banni une semaine de Twitch pour une musique protégée jouée pendant GTA 6",
+   "topic_key": "legrandjd-ban-twitch-gta6-musique-2026-12-01",
+   "origin": "legrandjd",
+   "source_tweet": "https://x.com/youtube_replay1/status/2127785543681331553",
+   "primary_source": "https://x.com/youtube_replay1/status/2127785543681331553",
+   "source_time_utc": "2026-12-01T15:23:00Z",
+   "expires_at_utc": "2026-12-02T03:23:00Z",
+   "fiabilite": "moyenne",
+   "score": 5,
+   "mentions": [
+    "youtube_replay1"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Sanction Twitch d'une semaine : le streamer a joué à GTA 6 avec une option qui laissait passer des musiques protégées, sans le savoir. L'histoire se comprend en deux secondes, mais la réaction reste modeste (46 likes, 1 réponse) : candidat faible, à départager.",
+   "titles": [
+    "Banni une semaine de Twitch à cause de GTA 6",
+    "Il ne savait pas que cette option laissait passer la musique protégée"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": [
+    "streamer : LEGRANDJD (login Twitch legrandjd, à vérifier)",
+    "jeu : GTA 6",
+    "moment : sanction Twitch d'une semaine liée à des musiques protégées",
+    "mots-clés : LEGRANDJD, Twitch, ban, GTA 6, musique protégée",
+    "le post source est une image (photos), pas une vidéo"
+   ],
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 3467,
+    "likes": 46,
+    "commentaires": 1,
+    "reprises": 2,
+    "releve_utc": "2026-12-01T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1715-naak-nako-g2-vitality-mercato-2026-12-01",
+   "added_at_utc": "2026-12-01T17:15:46Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Transfert de Naak Nako raconté par le GM de G2 sur un podcast esport",
+   "topic_key": "naak-nako-g2-vitality-mercato-2026-12-01",
+   "origin": "HopEUm Podcast",
+   "source_tweet": "https://x.com/Sheep_Esports/status/2127798238015021397",
+   "primary_source": "https://x.com/Sheep_Esports/status/2127798238015021397",
+   "source_time_utc": "2026-12-01T16:13:27Z",
+   "expires_at_utc": "2026-12-02T04:13:27Z",
+   "fiabilite": "moyenne",
+   "score": 5,
+   "mentions": [
+    "Sheep_Esports"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Le GM de G2 raconte les coulisses d'une tentative de signature de Naak Nako, joueur de Vitality : 416 likes et 48 k vues en environ deux heures. Sujet de mercato esport, sans clip de stream connu : candidat faible.",
+   "titles": [
+    "Le mercato qui a failli envoyer Naak Nako chez G2",
+    "Vitality n'a jamais voulu le vendre, le GM de G2 raconte"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": [
+    "sujet : mercato esport G2 / Vitality, Naak Nako",
+    "source : podcast HopEUm (pas de clip de stream connu)",
+    "mots-clés : Naak Nako, G2, Vitality, mercato",
+    "chercher un streamer, un caster ou un live où le sujet est réagi"
+   ],
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 48460,
+    "likes": 416,
+    "commentaires": 13,
+    "reprises": 9,
+    "abonnes": 209974,
+    "releve_utc": "2026-12-01T17:14:00Z"
    }
   }
  ]
