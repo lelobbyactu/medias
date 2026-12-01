@@ -184,6 +184,57 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-01T15:16:47Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 74 (comptes distincts : 33, dont tendance : 0)\nSources hors X : 5 lus (+0 en file)\nFile : +3 (dont 2 à sourcer ; meilleur : GTA 6 bug garage, score 8)\nÉcartés journalisés : 13\nDrama brûlant : aucun, rien déclenché",
+   "anomalie": "",
+   "questions": [
+    "Brevet Sony anti-ragequit (57 k vues, 214 réponses) écarté : actu sans moment de stream. Par défaut : écarté ; dites-le si vous voulez un clip de ragequit à chercher. https://x.com/Pirat_Nation/status/2127760962211995873",
+    "Kirby and the World Beyond (date du 4 mars 2027, Joy-Con 2 Kirby, 11 k likes) écarté : pas de moment de stream probable. Par défaut : écarté. https://x.com/Wario64/status/2127762984353288564",
+    "Vidéo de 54 s de Domingo (« le GOAT », 20 k vues) entrée en file sans contexte lisible dans le texte : à vérifier au visionnage. Par défaut : gardée, écartée si ce n'est pas un moment de stream. https://x.com/DomingoTV/status/2127761875521683527"
+   ],
+   "stats": {
+    "tweets_lus": 74,
+    "comptes": 33,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/DomingoTV/status/2127761875521683527",
+      "streamer": "DomingoTV (non identifié)",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PrettyCrypticDragonfruitLeeroyJenkins-eAYMJcwwwFBhu-m5",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/SolidHeadstrongCurlewAMPEnergy-9u5zrxbHylSFz1f9",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/GrotesqueAlluringGuanacoBigBrother-Vv64EmcJMCqYodEZ",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/BusyInquisitiveDragonfruitKappa-7GanHq6orXYOirKu",
+      "streamer": "jeanmassiet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fildrong/clip/LuckyHappyFlamingoYouDontSay-khw0NWBHOxpSovOj",
+      "streamer": "fildrong",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
