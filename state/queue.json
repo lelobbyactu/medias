@@ -2,37 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261129-0515-jl-miami-bagarre-frites-nikos-idater",
-   "added_at_utc": "2026-11-29T05:15:40Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "JL Miami : bagarre de frites qui dégénère entre Nikos et idater",
-   "topic_key": "jl-miami-bagarre-frites-nikos-idater",
-   "origin": "JLTomy",
-   "source_tweet": "https://x.com/JLTomyTV/status/2126890490393944104",
-   "primary_source": "https://x.com/JLTomyTV/status/2126890490393944104",
-   "source_time_utc": "2026-11-29T04:06:23Z",
-   "expires_at_utc": "2026-11-29T16:06:23Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "@JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126890384739508224/vid/avc1/1280x720/BtYkRxVgny3hHMxM.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Bagarre entre deux créateurs FR dans une émission Just Chatting, visuel et compréhensible sans contexte ; créateur de la liste blanche (palier 2).",
-   "titles": [
-    "JL Miami : la bagarre de frites entre Nikos et idater dégénère",
-    "Dans JL Miami, une bagarre de frites finit très mal entre Nikos et idater"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-29T17:16:32Z"
-  },
-  {
    "id": "c-20261129-1316-anyme-smic-streamer-2026-11-29",
    "added_at_utc": "2026-11-29T13:16:02Z",
    "found_by": "veille",
@@ -1926,6 +1895,126 @@
     "reprises": 9,
     "abonnes": 209974,
     "releve_utc": "2026-12-01T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1915-fortnite-infinite-premiere-personne-2026",
+   "added_at_utc": "2026-12-01T19:15:36Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fortnite Infinite : teasers du mode à la première personne",
+   "topic_key": "fortnite-infinite-premiere-personne-2026-12",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/Fortnite/status/2127840383040376980",
+   "primary_source": "https://x.com/Fortnite/status/2127840383040376980",
+   "source_time_utc": "2026-12-01T19:00:55Z",
+   "expires_at_utc": "2026-12-02T07:00:55Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "Fortnite",
+    "FortniteFR",
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Epic dévoile en teasers un mode Fortnite à la première personne : 3,7k likes et 122,9k vues sur le compte officiel, 4,9k likes sur le teaser de HYPEX, gros pic d'attention chez les 14-30 ans.",
+   "titles": [
+    "Fortnite passe à la première personne ?",
+    "Le nouveau mode Fortnite Infinite dévoilé en teasers"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamers FR sur Fortnite (Inoxtag, Kameto, WaZz, Domingo…) qui testent le mode à la première personne. Mots-clés : Fortnite Infinite, première personne, teaser. Liens : https://x.com/Fortnite/status/2127840383040376980 ; https://x.com/HYPEX/status/2127840700179869940",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 122917,
+    "likes": 3743,
+    "commentaires": 147,
+    "reprises": 434,
+    "releve_utc": "2026-12-01T19:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1915-gta6-rockstar-prochains-jeux-13-ans",
+   "added_at_utc": "2026-12-01T19:15:36Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "GTA 6 : Rockstar annonce que ses prochains jeux ne prendront plus 13 ans",
+   "topic_key": "gta6-rockstar-prochains-jeux-13-ans",
+   "origin": "RockstarGames",
+   "source_tweet": "https://x.com/FrenchRapUS/status/2127835285757272076",
+   "primary_source": "https://x.com/FrenchRapUS/status/2127835285757272076",
+   "source_time_utc": "2026-12-01T18:40:40Z",
+   "expires_at_utc": "2026-12-02T06:40:40Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "FrenchRapUS"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Annonce qui touche au cœur de la communauté GTA 6 : 1 030 likes et 21,5k vues sur le relais FR, réactions attendues de streamers sur le calendrier des prochains jeux Rockstar.",
+   "titles": [
+    "GTA 6 : fini les 13 ans d'attente entre deux jeux Rockstar ?",
+    "Rockstar confirme : ses prochains jeux sortiront plus vite grâce à GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamers FR GTA 6 qui réagissent à l'annonce (moment : réaction en live à la nouvelle sur les prochains jeux Rockstar). Mots-clés : GTA 6, Rockstar, 13 ans. Lien : https://x.com/FrenchRapUS/status/2127835285757272076",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 21555,
+    "likes": 1030,
+    "commentaires": 25,
+    "reprises": 55,
+    "releve_utc": "2026-12-01T19:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261201-1915-gta6-patch-graphismes-digital-foundry",
+   "added_at_utc": "2026-12-01T19:15:36Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "GTA 6 : le premier patch a-t-il vraiment dégradé les graphismes ?",
+   "topic_key": "gta6-patch-graphismes-digital-foundry",
+   "origin": "Digital Foundry (presse, relayé par Pirat_Nation)",
+   "source_tweet": "https://x.com/Pirat_Nation/status/2127825807850770606",
+   "primary_source": "https://x.com/Pirat_Nation/status/2127825807850770606",
+   "source_time_utc": "2026-12-01T18:03:00Z",
+   "expires_at_utc": "2026-12-02T06:03:00Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "Pirat_Nation"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Test technique du premier patch GTA 6 : 375 likes et 31,8k vues sur le relais, sujet de débat chez les fans ; un streamer qui compare en direct donnerait un vrai moment.",
+   "titles": [
+    "GTA 6 : le patch a-t-il vraiment abîmé les graphismes ?",
+    "Patch GTA 6 : la baisse graphique est-elle réelle ?"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Streamers FR GTA 6 qui comparent les graphismes du patch en live. Mots-clés : GTA 6 patch, graphismes, downgrade. Lien : https://x.com/Pirat_Nation/status/2127825807850770606",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 31823,
+    "likes": 375,
+    "commentaires": 29,
+    "reprises": 5,
+    "releve_utc": "2026-12-01T19:13:00Z"
    }
   }
  ]
