@@ -860,8 +860,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers FR Fortnite (Inoxtag, Michou, ZeratoR, Kameto, Domingo, Squeezie…) qui réagissent en live à la carte, au teaser London ou au logo de la saison 1 (30 nov. 2026, dès 13 h UTC). Mots-clés : « Fortnite Infinite », « saison 1 », « carte », « Become an Infinite », « Marvel ». Vérifier sur Twitch les clips du jour ; sinon Reddit r/LivestreamFail.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T03:02:09Z"
   },
   {
    "id": "c-20261130-1517-gta6-maj-930-2026-11-30",
@@ -893,8 +894,9 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Clips Twitch de streamers FR sur GTA 6 (PS5/Xbox) autour du 30 nov. : plantage, blocage de progression, bug météo. Mots-clés : « mise à jour », « patch », « bug », « plantage », « 930 ». Sinon, pas de clip : abandon.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T03:02:09Z"
   },
   {
    "id": "c-20261130-1517-ravuss-gta6-moment-2026-11-30",
@@ -957,8 +959,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "Vidéo 16:9 1280x720 (le post de 43 s). Les 3 autres vidéos #JLMiami (27 s, 84 s) sont dans le même sujet.",
-   "status": "en_attente",
-   "note": ""
+   "status": "expire",
+   "note": "",
+   "closed_at_utc": "2026-12-01T03:02:09Z"
   },
   {
    "id": "c-20261130-1517-anyme-saut-moto-gta6-2026-11-29",
@@ -1579,6 +1582,40 @@
    "pistes": "Clip de réaction de Ninja ou Ali-A (ou de streamers FR) à l'annonce de leurs skins dans la boutique Fortnite, ou leur réaction à la fuite. Fenêtre courte : la boutique est sortie le soir, abandon si rien dans les 12 h.",
    "status": "en_attente",
    "note": ""
+  },
+  {
+   "id": "c-20261201-0302-inspi-27",
+   "added_at_utc": "2026-12-01T03:02:09Z",
+   "found_by": "inspi-alix",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Gotaga a terminé GTA VI et donne son avis : il trouve le jeu plus mature",
+   "topic_key": "inspi-27",
+   "origin": "viewerofficiel",
+   "source_tweet": "https://www.instagram.com/reel/DgVQ4dxBs3V/",
+   "primary_source": "https://www.instagram.com/reel/DgVQ4dxBs3V/",
+   "source_time_utc": "2026-12-01T03:02:09Z",
+   "expires_at_utc": "2026-12-08T03:02:09Z",
+   "fiabilite": "🟢",
+   "score": 8.0,
+   "mentions": [
+    "viewerofficiel"
+   ],
+   "media_url": "https://raw.githubusercontent.com/lelobbyactu/medias/main/posts/_alix/inspi-27.mp4",
+   "media_repo_path": "posts/_alix/inspi-27.mp4",
+   "angle": "Top d'Alix. Gros créateur FR + jeu du moment + verdict final : webcam en haut, jeu en bas, sous-titres, citation la plus tranchée, question ouverte en légende (tu es d'accord ?). Idée de titre : Gotaga a fini | GTA VI : son | *verdict* (à ajuster après écoute). Créditer aussi twitch.tv/gotaga en légende.",
+   "titles": [],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "choix d'Alix (inspi #27) : vidéo du post reprise, montage make_reel.py (docs/montage.md §7ter)",
+   "choix_alix": true,
+   "note_alix": 8.0,
+   "avertissement": "Reprise de @viewerofficiel (clip Twitch brut non retrouvé) : leur bandeau-titre est retiré, webcam et jeu recollés, logo VIEWER conservé. À vérifier au son : la citation, la fin du jeu et l'absence de spoiler.",
+   "reprise": true,
+   "credit": "instagram.com/viewerofficiel"
   }
  ]
 }
