@@ -1225,13 +1225,30 @@
   },
   {
    "id": "0054-01_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Anyme rate encore son saut à moto dans GTA 6",
    "origin": "anyme023",
    "source_tweet": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
    "queue_id": "c-20261130-1517-anyme-saut-moto-gta6-2026-11-29",
-   "reserved_at_utc": "2026-12-01T12:29:06Z"
+   "reserved_at_utc": "2026-12-01T12:29:06Z",
+   "clip": {
+    "url": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "anyme-saut-moto-gta6-2026-11-29",
+   "expires_at_utc": "2026-12-06T22:01:42Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-01T12:31:11Z",
+   "titre": "Mort au 1er essai,|Anyme retente|le saut *impossible*",
+   "legende": "Anyme n'a rien lâché sur ce saut à moto dans GTA 6, et la 2e tentative est la bonne 🏍️ Tu l'aurais réussi en combien d'essais ?\n\nClip : twitch.tv/anyme023\n\n#gta6 #gtavi #anyme #twitchfr #jeuxvideo",
+   "titres_alt": [
+    "Anyme se rate,|puis passe le saut|grâce à un *salto*"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
