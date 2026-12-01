@@ -162,6 +162,165 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-01T21:17:36Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 72 (comptes distincts : 29, dont tendance : 1)\nSources hors X : 15 lus (+1 en file)\nFile : +6 (dont 3 à sourcer ; meilleur : Kameto et le CEO de Pronote, 7/10 ; GTA 6 braquage et Fortnite saison à sourcer, 7/10)\nÉcartés journalisés : 13\nDrama brûlant : aucun (critères non réunis)",
+   "anomalie": "",
+   "questions": [
+    "Kameto : « 1 min 28 de leak NRP » (https://x.com/KametoTV/status/2127861766428242043, 25 600 vues). Écartée par défaut : fuite de conversation privée, et la communauté NRP compte parfois des très jeunes (mineurs possibles). Tu la veux ?",
+    "Layl : live « THE INTENSE SHOW » jeudi 3 déc. à 21 h sur Twitch (https://x.com/JeyLaylow/status/2127858155354779721). Par défaut : rien pour l'instant ; on reprend ses meilleurs moments après le live. Tu veux qu'on le suive ?",
+    "Dofla : origine « dofla » (login Twitch supposé, non vérifié) pour le crédit. Par défaut : on garde « dofla », à corriger si le login est différent."
+   ],
+   "stats": {
+    "tweets_lus": 72,
+    "comptes": 29,
+    "tweets_tendance": 1,
+    "sources_hors_x": 15,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ExuberantBadClipsmomResidentSleeper-AzaD0dy7hSe8hUM4",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/ArbitraryVivaciousRedpandaAMPTropPunch-5bqq5TSpVmaSP0KL",
+      "streamer": "Ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/CaringMistyClipsdadJonCarnage-aTsqrUJlvLTmU4GA",
+      "streamer": "SkyrrozTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/HeadstrongLuckyElkKreygasm-nI_bLaox8RSiFf1k",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/AverageDrabHumanPrimeMe-3c7tpq7upbV-QKX-",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/ScrumptiousObliqueSmoothieSquadGoals-vGnbu5cr9a6cLI-U",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/AwkwardIntelligentWormTebowing-uOJd6MujCyQsQDDn",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/FriendlyArbitraryKiwiThunBeast-n8Nua0WYb_B_NoTr",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/PlacidYawningMageNinjaGrumpy-Tue5ol7TYtBjigC6",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/PuzzledTangiblePineappleANELE-QxzW9I3GDrcwNqbG",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/AnnoyingOpenHerbsDxCat-cXG4G7DZjp-2iyO2",
+      "streamer": "HortyUnderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cocottee_/clip/EasyDarkUdonFrankerZ-C7T80b-i0NAf-E68",
+      "streamer": "Cocottee_",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/AdventurousObliviousWombatHassanChop-WONx4S4dQCkcCBfN",
+      "streamer": "TheGuill84",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/m4fgaming/clip/PoisedTemperedKittenChefFrank-gmCCuIGEdMmU_bQh",
+      "streamer": "m4fgaming",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/norianne/clip/ReliableSolidCattleNerfRedBlaster-Shqyb5UDIY5lU7iE",
+      "streamer": "Norianne",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/KametoTV/status/2127855931023339997",
+      "streamer": "Kameto",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127866540339151210",
+      "streamer": "Dofla",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2127872017894609227",
+      "streamer": "à identifier (GTA 6 braquage)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/KametoTV/status/2127864955064217918",
+      "streamer": "Kameto",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/KametoTV/status/2127861766428242043",
+      "streamer": "Kameto",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/GotagaTV/status/2127855044536172703",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/GotagaTV/status/2127869115507601513",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2127857049656492277",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2127867797560557628",
+      "streamer": "YOU",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127854587486826696",
+      "streamer": "inconnu (Dodge Charger)",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127843231442571578",
+      "streamer": "GMK",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Layl : live THE INTENSE SHOW jeudi 3 déc. 21h",
+      "tweets": 1,
+      "reactions": 2084,
+      "meilleur_tweet": "https://x.com/JeyLaylow/status/2127858155354779721",
+      "resultat": "écarté : annonce d'un live à venir, à reprendre après le live"
+     }
+    ]
+   }
   }
  ]
 }
