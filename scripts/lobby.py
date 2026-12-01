@@ -199,6 +199,7 @@ def cmd_add(a):
                     ex.update({"choix_alix": True, "note_alix": it.get("note_alix"), "expires_at_utc": iso(t + dt.timedelta(hours=ttl_h.get("alix", 168)))})
                     for k in ("avertissement", "angle", "note", "reprise", "credit", "media_url"):
                         if it.get(k): ex[k] = it[k]
+                if it.get("stats") and not ex.get("stats"): ex["stats"] = it["stats"]
                 ex["mentions"] = sorted(set(ex.get("mentions", [])) | set(it.get("mentions", [it["origin"]])))
                 ex["score"] = max(ex["score"], it["score"]); res["fusionnes"].append(ex["id"]); e = ex
             else:
@@ -215,7 +216,8 @@ def cmd_add(a):
                      "score": it["score"], "mentions": sorted(set(it.get("mentions", [it["origin"]]))),
                      "media_url": it.get("media_url", ""), "media_repo_path": "", "angle": it.get("angle", ""),
                      "titles": it.get("titles", []), "checks": it.get("checks", []),
-                     "photo_needed": it.get("photo_needed", ""), "a_sourcer": bool(it.get("a_sourcer")), "pistes": it.get("pistes", ""), "status": "en_attente", "note": it.get("note", "")}
+                     "photo_needed": it.get("photo_needed", ""), "a_sourcer": bool(it.get("a_sourcer")), "pistes": it.get("pistes", ""), "status": "en_attente", "note": it.get("note", ""),
+                     "stats": it.get("stats", {})}
                 if alix:
                     e.update({"choix_alix": True, "note_alix": it.get("note_alix")})
                     for k in ("avertissement", "reprise", "credit"):
@@ -500,6 +502,69 @@ def cmd_vus(a):
     n = transact(fn, f"vus: +{len(new)}", "state/vus.json") if new else 0
     out({"ok": True, "ajoutes": len(new), "total": n})
 
+TAIPEI = ZoneInfo("Asia/Taipei")
+JDIR = f"{ROOT}/state/journal"
+
+def cmd_journal(a):
+    """Trace de chaque passage d'une tâche planifiée (1er déc. 2026), lue par le bilan quotidien de 11 h 35 (Taipei). Gardée 10 jours."""
+    e = json.loads(open(a.file, encoding="utf-8").read())
+    if not e.get("tache"): raise SystemExit("champ tache manquant")
+    def fn():
+        t = now(); os.makedirs(JDIR, exist_ok=True)
+        f = f"{JDIR}/{t.astimezone(TAIPEI):%Y-%m-%d}.json"
+        d = load(f, {"_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.", "entrees": []})
+        d["entrees"].append({"utc": iso(t), **e}); save(f, d)
+        for x in os.listdir(JDIR):
+            if x.endswith(".json") and x[:10] < f"{(t - dt.timedelta(days=10)).astimezone(TAIPEI):%Y-%m-%d}": os.remove(f"{JDIR}/{x}")
+        return f
+    f = transact(fn, f"journal: {e['tache']}", "state/journal")
+    out({"ok": True, "fichier": os.path.relpath(f, ROOT)})
+
+def cmd_bilan(a):
+    """Matière du bilan quotidien : totaux des passages des dernières N heures, file, vus, ratés, questions."""
+    t = now(); dep = t - dt.timedelta(hours=a.heures); entrees = []
+    if os.path.isdir(JDIR):
+        for x in sorted(os.listdir(JDIR)):
+            if x.endswith(".json"):
+                entrees += [e for e in load(f"{JDIR}/{x}", {}).get("entrees", []) if parse(e["utc"]) >= dep]
+    passages = {}
+    for e in entrees: passages.setdefault(e["tache"], []).append(e["utc"])
+    veille = [e for e in entrees if e["tache"] == "veille"]
+    S = lambda k: sum(int((e.get("stats") or {}).get(k) or 0) for e in veille)
+    clips = {}
+    for e in veille:
+        for c in (e.get("stats") or {}).get("clips_vus", []):
+            if c.get("url"): clips[c["url"]] = c
+    streamers = {}
+    for c in clips.values():
+        k = (c.get("streamer") or "").strip() or "?"
+        streamers[k] = streamers.get(k, 0) + 1
+    tendances = [dict(x, passage_utc=e["utc"]) for e in veille for x in (e.get("stats") or {}).get("tendances", [])]
+    tendances.sort(key=lambda x: (x.get("reactions") or 0), reverse=True)
+    q = qload()
+    en_file = [{"id": c["id"], "titre": (c.get("titles") or [c["topic"]])[0], "sujet": c["topic"], "streamer": c.get("origin"),
+                "stats": c.get("stats", {}), "date_post_utc": c.get("source_time_utc"), "ajoute_utc": c["added_at_utc"],
+                "score": c.get("score"), "a_sourcer": c.get("a_sourcer", False), "statut": c.get("status"),
+                "found_by": c.get("found_by"), "lien": c.get("source_tweet")}
+               for c in q["candidates"] if parse(c["added_at_utc"]) >= dep and not c.get("choix_alix")]
+    vus = [x for x in load(VUS, {}).get("items", []) if parse(x["vu_utc"]) >= dep]
+    rates = []
+    rp = f"{ROOT}/juge/rates.md"
+    if os.path.exists(rp):
+        jours = {f"{(t - dt.timedelta(days=i)):%Y-%m-%d}" for i in range(a.heures // 24 + 2)}
+        rates = [l[2:].strip() for l in open(rp, encoding="utf-8") if l.startswith("- ") and l[2:12] in jours]
+    out({"fenetre": {"debut_utc": iso(dep), "fin_utc": iso(t)},
+         "passages": {k: len(v) for k, v in passages.items()}, "passages_detail": passages,
+         "veille": {"passages": len(veille), "tweets_lus": S("tweets_lus"), "tweets_tendance": S("tweets_tendance"),
+                    "sources_hors_x": S("sources_hors_x"), "clips_vus": len(clips),
+                    "top_streamers": sorted(streamers.items(), key=lambda x: -x[1])[:3], "tendances": tendances,
+                    "collectes_partielles": [e["utc"] for e in veille if (e.get("stats") or {}).get("collecte_partielle")]},
+         "en_file": en_file, "ecartes_journalises": len(vus), "rates": rates,
+         "anomalies": [{"tache": e["tache"], "utc": e["utc"], "anomalie": e["anomalie"]} for e in entrees if e.get("anomalie")],
+         "questions": [{"tache": e["tache"], "utc": e["utc"], "question": qq} for e in entrees for qq in e.get("questions", [])],
+         "rapports": [{"tache": e["tache"], "utc": e["utc"], "rapport": e.get("rapport", "")} for e in entrees],
+         "file_actuelle": {s: sum(1 for e in q["candidates"] if e["status"] == s) for s in ("en_attente", "pris", "publie", "expire", "ecarte")}})
+
 def cmd_status(a):
     q, p = qload(), pload(); n, last = today_stats(p["posts"])
     out({"file": {s: sum(1 for e in q["candidates"] if e["status"] == s) for s in ("en_attente", "pris", "publie", "expire", "ecarte")},
@@ -515,6 +580,8 @@ if __name__ == "__main__":
     s = sp.add_parser("proposer"); s.add_argument("post"); s.add_argument("fiche"); s.add_argument("--urgent", action="store_true")
     s = sp.add_parser("add"); s.add_argument("file", nargs="?")
     s = sp.add_parser("vus"); s.add_argument("file", nargs="?")
+    s = sp.add_parser("journal"); s.add_argument("file")
+    s = sp.add_parser("bilan"); s.add_argument("--heures", type=int, default=24)
     s = sp.add_parser("take"); s.add_argument("id"); s.add_argument("--no-twitch", action="store_true")
     s = sp.add_parser("reserve"); s.add_argument("id"); s.add_argument("type", choices=["reel"]); s.add_argument("categorie")
     s = sp.add_parser("done"); s.add_argument("post")
