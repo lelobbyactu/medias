@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #27 · clip-jv · 8.0/10 · 01/12/2026
+Gros créateur FR + jeu du moment + « il a terminé, voici son verdict » : titre en une ligne, citation tranchée, webcam en haut et jeu en bas, question ouverte au public.
+Source : https://www.instagram.com/reel/DgVQ4dxBs3V/?gwpx=MWVyOHQ4bWxoYXhmdg== · en file : `c-20261201-0302-inspi-27`
+
 ## #26 · clip-jv · 7.5/10 · 29/11/2026
 Compilation « un personnage, une lubie » (Jason et sa bière) dans GTA VI : scène la plus forte en ouverture, progression jour puis nuit, titre en français, musique rythmée.
 Source : https://www.instagram.com/reel/DgJq_AcAKV-/?cnvx=YzFxenJtaGZ5djQ2 · en file : `c-20261129-0300-inspi-26`
