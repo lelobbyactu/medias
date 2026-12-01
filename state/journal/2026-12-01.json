@@ -82,6 +82,41 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-01T11:15:38Z",
+   "tache": "veille",
+   "rapport": "Collecte hors X en retard : 124 min (dernière 09:08 UTC), rapport vide ; Twitch et Reddit non lus.\nTweets lus : 37 (comptes distincts : 17, dont tendance : 0)\nSources hors X : 0 lu (+0 en file)\nFile : +3 (dont 1 à sourcer ; meilleur : GTA 6 extensions après la sortie, Bloomberg, 7/10, à sourcer)\nÉcartés journalisés : 5\nDrama : aucun, pas de déclenchement.",
+   "anomalie": "Collecte hors X en retard : 124 min (dernière 09:08 UTC), rapport vide ; Twitch et Reddit non lus.",
+   "questions": [
+    "JL Tomy, clip #JLMiami « il y a eu des clips cette nuit ? » : score 5, entré en file par défaut ; vie perso peu accrocheuse, à garder ou jeter ? https://x.com/JLTomyTV/status/2127705313205952929",
+    "Sharvel (SOOP) tombe sur Faker en solo queue : streamer coréen inconnu en France, Faker connu. Défaut : en file, score 6. https://x.com/Sheep_Esports/status/2127713961063616621"
+   ],
+   "stats": {
+    "tweets_lus": 37,
+    "comptes": 17,
+    "tweets_tendance": 0,
+    "sources_hors_x": 0,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/JLTomyTV/status/2127705313205952929",
+      "streamer": "JLTomy",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Sheep_Esports/status/2127713961063616621",
+      "streamer": "Sharvel (SOOP)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2127712397632885208",
+      "streamer": "JLTomy",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
