@@ -1109,8 +1109,9 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
-   "note": "Autre tweet de Domingo à vérifier (19:26 UTC, vidéo 55 s, 56k vues, « Mais quelle légende ») : peut-être un autre moment ou le même, à trancher à l'écoute."
+   "status": "expire",
+   "note": "Autre tweet de Domingo à vérifier (19:26 UTC, vidéo 55 s, 56k vues, « Mais quelle légende ») : peut-être un autre moment ou le même, à trancher à l'écoute.",
+   "closed_at_utc": "2026-12-01T07:14:04Z"
   },
   {
    "id": "c-20261130-2116-jltomy-miami-nono-anglais",
@@ -1504,6 +1505,60 @@
    "pistes": "Streamer GTA 6 dont la PS5 ou la Xbox s'éteint, surchauffe ou plante en plein live (moment choc à clipper) ; mots-clés : GTA 6 PS5 éteinte, console surchauffe, plantage GTA 6 live, Xbox GTA 6 bug. Article d'origine non confirmé : ne pas affirmer le chiffre de l'atelier dans le titre.",
    "status": "en_attente",
    "note": ""
+  },
+  {
+   "id": "c-20261201-0714-fortnite-skins-doom-thor-cyclops-fuite-2",
+   "added_at_utc": "2026-12-01T07:14:04Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fuite de skins Fortnite Doctor Doom, Thor et Cyclops",
+   "topic_key": "fortnite-skins-doom-thor-cyclops-fuite-2026-12-01",
+   "origin": "ShiinaBR",
+   "source_tweet": "https://x.com/ShiinaBR/status/2127632328881271056",
+   "primary_source": "https://x.com/ShiinaBR/status/2127632328881271056",
+   "source_time_utc": "2026-12-01T05:14:11Z",
+   "expires_at_utc": "2026-12-01T17:14:11Z",
+   "fiabilite": "fuite d'insider (images non officielles), à confirmer avant publication",
+   "score": 6,
+   "mentions": [
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Premières images de skins Marvel (Doctor Doom, Thor, Cyclops) sur Fortnite, 5 892 likes et 310 reposts en quelques heures, sortie annoncée ce mois-ci : il faut un streamer qui réagit à ces skins.",
+   "titles": [
+    "Fortnite : Doctor Doom, Thor et Cyclops arrivent en skins",
+    "Le leak des skins Marvel sur Fortnite fait exploser X"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": {
+    "streamer": "streamer Fortnite FR qui réagit à la boutique ou aux nouveaux skins Marvel (Doctor Doom, Thor, Cyclops)",
+    "jeu": "Fortnite",
+    "moment": "réaction ou présentation des skins en boutique/casier",
+    "mots_cles": [
+     "Doctor Doom Fortnite",
+     "Cyclops Fortnite skin",
+     "Thor Fortnite skin",
+     "leak skins Fortnite"
+    ],
+    "liens": [
+     "https://x.com/ShiinaBR/status/2127632328881271056"
+    ],
+    "note": "origin provisoire = ShiinaBR (insider) : remplacer par le streamer d'origine du clip trouvé"
+   },
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 150734,
+    "likes": 5892,
+    "commentaires": 110,
+    "reprises": 310,
+    "abonnes": 1923299,
+    "releve_utc": "2026-12-01T07:13:00Z"
+   }
   }
  ]
 }
