@@ -29,6 +29,25 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-01T07:24:26Z",
+   "tache": "production",
+   "rapport": "Anomalie : aucun nouveau clip à la session de 15 h, les 3 vidéos de 11 h 27 (Taipei) comptaient encore dans la même session (fenêtre de 4 h de lobby.py).\nRAS production : déjà 3 vidéos produites pour cette session (aucun choix d'Alix en attente).\nRetouches traitées (2), renvoyées sur Telegram :\n- 0051 « Gotaga juge GTA VI, un jeu pour les darons ? » : 16:9 (Instagram seul), note 8/10, choix d'Alix. Clip Twitch d'origine retrouvé par le son (version verticale, sans filigrane VIEWER) : https://www.twitch.tv/gotaga/clip/PoisedRefinedMosquitoKappaRoss-xJY1WGu8wRk2Gqfw . Les sous-titres sont ceux incrustés dans le clip (comparés à la transcription) ; les nôtres retirés pour éviter le double texte. Fin prolongée jusqu'à la fin de sa phrase (41 s).\n- 0052 base militaire : 16:9 (Instagram seul), note 6.5/10, choix d'Alix. Vidéo d'origine de @noraneko_0826, sans filigrane : https://x.com/noraneko_0826/status/2126345310662520954 . Déjà validé avec ton nouveau titre (vérifié : toujours sans filigrane).\nLes légendes citent encore @viewerofficiel (0051) et @75secondes (0052), et l'avertissement Telegram date de l'ancienne version : lobby.py ne permet pas de les modifier. Les sources de retouche (posts/_alix/inspi-27 et 29) ont été remplacées par les versions sans filigrane.\nClips écartés : aucun.\nFile : 17 en attente, 0 pris, 20 expirés, 9 écartés ; 1 post aujourd'hui.",
+   "anomalie": "Aucun nouveau clip à la session de 15 h : les 3 vidéos de 11 h 27 comptaient encore dans la même session (fenêtre de 4 h).",
+   "questions": [
+    "0051 : je garde les sous-titres déjà incrustés dans le clip Twitch plutôt que les nôtres (https://www.twitch.tv/gotaga/clip/PoisedRefinedMosquitoKappaRoss-xJY1WGu8wRk2Gqfw) ; par défaut, gardés.",
+    "0051 et 0052 : la légende cite encore @viewerofficiel / @75secondes alors que leurs vidéos ne sont plus utilisées (https://x.com/noraneko_0826/status/2126345310662520954) ; par défaut, laissée telle quelle.",
+    "0052 : le titre « Le 1er joueur à infiltrer la base militaire sans prendre d'étoile » affirme un « 1er » que rien ne vérifie (https://x.com/noraneko_0826/status/2126345310662520954) ; par défaut, ton titre est gardé.",
+    "Veux-tu que la fenêtre qui définit une « session » passe de 4 h à 3 h, pour que le passage de 15 h puisse produire après celui de 11 h (https://github.com/lelobbyactu/medias/blob/main/scripts/lobby.py) ? Par défaut, rien n'est changé."
+   ],
+   "stats": {
+    "envoyes": 0,
+    "retouches": 2,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
