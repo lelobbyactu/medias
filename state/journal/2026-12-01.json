@@ -1,0 +1,34 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-01T07:14:14Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 13 (comptes distincts : 7, dont tendance : 0)\nSources hors X : 2 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Fuite de skins Fortnite Doctor Doom, Thor et Cyclops, score 6)\nÉcartés journalisés : 3\nDrama : aucun, pas de déclenchement",
+   "anomalie": "Outil add_repo indisponible dans cette session (dépôt public, clone/mise à jour faits sans lui)",
+   "questions": [
+    "Fuite de skins Fortnite (Doctor Doom, Thor, Cyclops) par ShiinaBR : rumeur ou vraie fuite ? Ce n'est que des images, pas de vidéo. Défaut : en file à sourcer (score 6), pas de vidéo. https://x.com/ShiinaBR/status/2127632328881271056"
+   ],
+   "stats": {
+    "tweets_lus": 13,
+    "comptes": 7,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/SpunkyTenuousBoarFeelsBadMan-n5uwvQvfMG-iHS0l",
+      "streamer": "Locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/PunchySourOpossumOneHand-FdOQChcwfg2Kh5Gt",
+      "streamer": "Kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
