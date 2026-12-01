@@ -1280,13 +1280,30 @@
   },
   {
    "id": "0056-01_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "JL Tomy à Miami : les clips de la nuit",
    "origin": "JLTomyTV",
    "source_tweet": "https://x.com/JLTomyTV/status/2127705313205952929",
    "queue_id": "c-20261201-1115-jltomy-clips-nuit-miami",
-   "reserved_at_utc": "2026-12-01T12:34:47Z"
+   "reserved_at_utc": "2026-12-01T12:34:47Z",
+   "clip": {
+    "url": "https://www.twitch.tv/jltomy/clip/VibrantSpookyLadiesPraiseIt-EmT3K446DudiXCEY",
+    "offset": 0.0,
+    "dur": 60.0
+   },
+   "topic_key": "jltomy-clips-nuit-miami",
+   "expires_at_utc": "2026-12-01T22:04:12Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-01T12:42:39Z",
+   "titre": "\"Il y a eu des|*clips* cette nuit ?\"|La réponse",
+   "legende": "Quelqu'un espérait des clips pendant la nuit du subathon à Miami, voilà la réponse 😭 Tu serais resté sur le live jusqu'au bout ?\n\nClip : twitch.tv/jltomy\n\n#jltomy #jlmiami #subathon #twitchfr #justchatting",
+   "titres_alt": [
+    "Chez JL Tomy,|la nuit, c'est|*5 minutes* de rien"
+   ],
+   "judge_score": "6/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
