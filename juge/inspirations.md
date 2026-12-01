@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #29 · clip-jv · 9.0/10 · 01/12/2026
+Exploit ou façon de jouer inattendue dans GTA VI (infiltration façon Hitman), titre « il tente de… » avec un objectif clair, action dès la 1re image ; fonctionne sans streamer, même avec un joueur étranger.
+Source : https://www.instagram.com/reel/DgS7kFUIvBs/?lqvp=MWI4bXJ0bGJnM2hvdQ== · en file : `c-20261201-0303-inspi-29`
+
 ## #28 · hors-ligne · 7.0/10 · 01/12/2026
 Compte @viewerofficiel (inspiration, pas un clip) : nom du créateur + conflit, réponse aux critiques ou objet insolite, titre court avec le nom en gras, source Twitch affichée sur la vidéo, question en légende.
 Source : https://www.instagram.com/viewerofficiel?cnvx=MTJ0dHhxenp6NW9wOA==
