@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.95,0:00:09.41,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MOI{\c&HFFFFFF&} JE VOIS L'ÉGALITÉ
+Dialogue: 0,0:00:09.41,0:00:09.57,Sub,,0,0,0,,{\pos(540,1340)}MOI {\c&H3DFFF2&}JE{\c&HFFFFFF&} VOIS L'ÉGALITÉ
+Dialogue: 0,0:00:09.57,0:00:09.67,Sub,,0,0,0,,{\pos(540,1340)}MOI JE {\c&H3DFFF2&}VOIS{\c&HFFFFFF&} L'ÉGALITÉ
+Dialogue: 0,0:00:09.67,0:00:10.07,Sub,,0,0,0,,{\pos(540,1340)}MOI JE VOIS {\c&H3DFFF2&}L'ÉGALITÉ{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.07,0:00:10.19,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} JE SAIS PAS,
+Dialogue: 0,0:00:10.19,0:00:10.25,Sub,,0,0,0,,{\pos(540,1340)}MAIS {\c&H3DFFF2&}JE{\c&HFFFFFF&} SAIS PAS,
+Dialogue: 0,0:00:10.25,0:00:10.35,Sub,,0,0,0,,{\pos(540,1340)}MAIS JE {\c&H3DFFF2&}SAIS{\c&HFFFFFF&} PAS,
+Dialogue: 0,0:00:10.35,0:00:11.05,Sub,,0,0,0,,{\pos(540,1340)}MAIS JE SAIS {\c&H3DFFF2&}PAS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.25,0:00:11.85,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}COMMENT{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:11.85,0:00:12.09,Sub,,0,0,0,,{\pos(540,1340)}COMMENT {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.09,0:00:13.47,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}L'ÉGALITÉ ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.47,0:00:13.47,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} CROIS QUE WATI
+Dialogue: 0,0:00:13.47,0:00:13.61,Sub,,0,0,0,,{\pos(540,1340)}JE {\c&H3DFFF2&}CROIS{\c&HFFFFFF&} QUE WATI
+Dialogue: 0,0:00:13.61,0:00:13.71,Sub,,0,0,0,,{\pos(540,1340)}JE CROIS {\c&H3DFFF2&}QUE{\c&HFFFFFF&} WATI
+Dialogue: 0,0:00:13.71,0:00:13.87,Sub,,0,0,0,,{\pos(540,1340)}JE CROIS QUE {\c&H3DFFF2&}WATI{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.87,0:00:14.07,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ARRIVE{\c&HFFFFFF&} UN PEU AVANT AH
+Dialogue: 0,0:00:14.07,0:00:14.17,Sub,,0,0,0,,{\pos(540,1340)}ARRIVE {\c&H3DFFF2&}UN{\c&HFFFFFF&} PEU AVANT AH
+Dialogue: 0,0:00:14.17,0:00:14.23,Sub,,0,0,0,,{\pos(540,1340)}ARRIVE UN {\c&H3DFFF2&}PEU{\c&HFFFFFF&} AVANT AH
+Dialogue: 0,0:00:14.23,0:00:14.45,Sub,,0,0,0,,{\pos(540,1340)}ARRIVE UN PEU {\c&H3DFFF2&}AVANT{\c&HFFFFFF&} AH
+Dialogue: 0,0:00:14.45,0:00:14.67,Sub,,0,0,0,,{\pos(540,1340)}ARRIVE UN PEU AVANT {\c&H3DFFF2&}AH{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.67,0:00:14.77,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON{\c&HFFFFFF&} MOI J'AURAIS DIT
+Dialogue: 0,0:00:14.77,0:00:14.89,Sub,,0,0,0,,{\pos(540,1340)}NON {\c&H3DFFF2&}MOI{\c&HFFFFFF&} J'AURAIS DIT
+Dialogue: 0,0:00:14.89,0:00:14.99,Sub,,0,0,0,,{\pos(540,1340)}NON MOI {\c&H3DFFF2&}J'AURAIS{\c&HFFFFFF&} DIT
+Dialogue: 0,0:00:14.99,0:00:15.11,Sub,,0,0,0,,{\pos(540,1340)}NON MOI J'AURAIS {\c&H3DFFF2&}DIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.11,0:00:15.37,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THOMAS{\c&HFFFFFF&} AVANT
+Dialogue: 0,0:00:15.37,0:00:16.21,Sub,,0,0,0,,{\pos(540,1340)}THOMAS {\c&H3DFFF2&}AVANT{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.97,0:00:18.61,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} THOMAS
+Dialogue: 0,0:00:18.61,0:00:18.81,Sub,,0,0,0,,{\pos(540,1340)}C'EST {\c&H3DFFF2&}THOMAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.81,0:00:18.95,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EN{\c&HFFFFFF&} PREMIER ?
+Dialogue: 0,0:00:18.95,0:00:19.91,Sub,,0,0,0,,{\pos(540,1340)}EN {\c&H3DFFF2&}PREMIER ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.73,0:00:21.05,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THOMAS{\c&HFFFFFF&} IL
+Dialogue: 0,0:00:21.05,0:00:21.77,Sub,,0,0,0,,{\pos(540,1340)}THOMAS {\c&H3DFFF2&}IL{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.99,0:00:22.13,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} A SORTI LA LANGUE
+Dialogue: 0,0:00:22.13,0:00:22.21,Sub,,0,0,0,,{\pos(540,1340)}IL {\c&H3DFFF2&}A{\c&HFFFFFF&} SORTI LA LANGUE
+Dialogue: 0,0:00:22.21,0:00:22.49,Sub,,0,0,0,,{\pos(540,1340)}IL A {\c&H3DFFF2&}SORTI{\c&HFFFFFF&} LA LANGUE
+Dialogue: 0,0:00:22.49,0:00:22.59,Sub,,0,0,0,,{\pos(540,1340)}IL A SORTI {\c&H3DFFF2&}LA{\c&HFFFFFF&} LANGUE
+Dialogue: 0,0:00:22.59,0:00:22.79,Sub,,0,0,0,,{\pos(540,1340)}IL A SORTI LA {\c&H3DFFF2&}LANGUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.79,0:00:23.03,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}POUR{\c&HFFFFFF&} L'ARRIVÉE
+Dialogue: 0,0:00:23.03,0:00:24.75,Sub,,0,0,0,,{\pos(540,1340)}POUR {\c&H3DFFF2&}L'ARRIVÉE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.09,0:00:27.41,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EGALITÉ{\c&HFFFFFF&} WATI WATI
+Dialogue: 0,0:00:27.41,0:00:27.73,Sub,,0,0,0,,{\pos(540,1340)}EGALITÉ {\c&H3DFFF2&}WATI{\c&HFFFFFF&} WATI
+Dialogue: 0,0:00:27.73,0:00:28.13,Sub,,0,0,0,,{\pos(540,1340)}EGALITÉ WATI {\c&H3DFFF2&}WATI{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.13,0:00:28.63,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EGALITÉ{\c&HFFFFFF&} THOMAS FLASH
+Dialogue: 0,0:00:28.63,0:00:29.17,Sub,,0,0,0,,{\pos(540,1340)}EGALITÉ {\c&H3DFFF2&}THOMAS{\c&HFFFFFF&} FLASH
+Dialogue: 0,0:00:29.17,0:00:29.67,Sub,,0,0,0,,{\pos(540,1340)}EGALITÉ THOMAS {\c&H3DFFF2&}FLASH{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.67,0:00:30.07,Sub,,0,0,0,,{\pos(540,1340)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MCQUEEN{\c&HFFFFFF&}
