@@ -1,0 +1,50 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-01T17:15:58Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 106 (comptes distincts : 30, dont tendance : 0). Sources hors X : 2 lus (+0 en file). File : +3 (dont 3 à sourcer ; meilleur : Fortnite Infinite teaser FPP, score 7). Écartés journalisés : 7. Pas de drama brûlant.",
+   "anomalie": "",
+   "questions": [
+    "Fortnite Infinite (teaser FPP, score 7, à sourcer) : streamer FR à cibler pour la réaction ? Défaut : aucun choix, la production cherche un live ou clip de réaction (https://x.com/HYPEX/status/2127797639391637578).",
+    "LEGRANDJD (ban Twitch d'une semaine pour musique protégée dans GTA 6, score 5, à sourcer) : le streamer est-il bien connu en France pour la liste blanche ? Défaut : entré en file à score 5 (https://x.com/youtube_replay1/status/2127785543681331553)."
+   ],
+   "stats": {
+    "tweets_lus": 106,
+    "comptes": 30,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/IgnorantGenerousFlamingoJKanStyle-Bh5emKFEkPEKE-U_",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/BoringNeighborlyPineapplePeoplesChamp-PjYVOPxNVmr677er",
+      "streamer": "Jirayalecochon",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127809101505720444",
+      "streamer": "LaFleche",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127796403921658182",
+      "streamer": "Anyme",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/DomingoTV/status/2127788867319144734",
+      "streamer": "Domingo",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
