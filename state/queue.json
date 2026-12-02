@@ -2,99 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261130-0516-jltomy-5-etoiles-police-subathon-miami",
-   "added_at_utc": "2026-11-30T05:16:18Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JLTomy fait monter 5 étoiles de police en 10 secondes sur GTA 6 (subathon Miami)",
-   "topic_key": "jltomy-5-etoiles-police-subathon-miami",
-   "origin": "jltomy",
-   "source_tweet": "https://x.com/JLTomyTV/status/2127222100305858955",
-   "primary_source": "https://x.com/JLTomyTV/status/2127222100305858955",
-   "source_time_utc": "2026-11-30T02:04:05Z",
-   "expires_at_utc": "2026-11-30T14:04:05Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127221992759631874/vid/avc1/1280x720/hezYdQVL54RR5P2T.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "L'escalade de police en quelques secondes se lit d'un coup d'œil, sans parole, et le contexte GTA 6 fait le reste.",
-   "titles": [
-    "JL Tomy fait monter *5 étoiles*|de police en 10 secondes",
-    "Le subathon GTA 6 de JLTomy|vire au *chaos* à Miami"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T15:17:08Z"
-  },
-  {
-   "id": "c-20261130-0516-jltomy-voiture-folle-subathon-miami",
-   "added_at_utc": "2026-11-30T05:16:18Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JLTomy : une voiture qui part en vrille pendant le subathon GTA 6 de Miami",
-   "topic_key": "jltomy-voiture-folle-subathon-miami",
-   "origin": "jltomy",
-   "source_tweet": "https://x.com/JLTomyTV/status/2127223032808669556",
-   "primary_source": "https://x.com/JLTomyTV/status/2127223032808669556",
-   "source_time_utc": "2026-11-30T02:07:47Z",
-   "expires_at_utc": "2026-11-30T14:07:47Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127222889132797952/vid/avc1/1280x720/zngsCVrnwk9HqVIX.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Une voiture qui devient folle, lisible d'un coup d'œil, dans un subathon GTA 6 suivi par la communauté.",
-   "titles": [
-    "JLTomy, sa *voiture* devient folle|en plein subathon GTA 6",
-    "Le subathon GTA 6 de JLTomy|tourne au *chaos* automobile"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T15:17:08Z"
-  },
-  {
-   "id": "c-20261130-0516-anyme-imitation-don-allemand-coupe-live",
-   "added_at_utc": "2026-11-30T05:16:18Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Anyme dérape en imitant un donateur allemand avant de couper son live",
-   "topic_key": "anyme-imitation-don-allemand-coupe-live",
-   "origin": "anyme023",
-   "source_tweet": "https://x.com/LaTwitchance/status/2127251958805180455",
-   "primary_source": "https://x.com/LaTwitchance/status/2127251958805180455",
-   "source_time_utc": "2026-11-30T04:02:44Z",
-   "expires_at_utc": "2026-11-30T16:02:44Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "LaTwitchance"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127251937095499776/vid/avc1/576x1024/cMHNQKTugHAf1o7J.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Une imitation qui dérape pendant un don, puis une coupure de live : la réaction se comprend sans les mots.",
-   "titles": [
-    "Anyme *dérape* en imitant|un donateur allemand",
-    "Un don en allemand et Anyme|perd le contrôle de son *imitation*"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T17:16:32Z"
-  },
-  {
    "id": "c-20261130-1319-jltomy-subathon-miami-2026-11-30",
    "added_at_utc": "2026-11-30T13:19:24Z",
    "found_by": "veille",
@@ -2604,6 +2511,200 @@
     "commentaires": 137,
     "reprises": 775,
     "releve_utc": "2026-12-02T15:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1717-dan-houser-jeu-satirique-2026-12-02",
+   "added_at_utc": "2026-12-02T17:17:45Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Dan Houser, cofondateur de Rockstar, prépare un jeu AAA satirique en monde ouvert",
+   "topic_key": "dan-houser-jeu-satirique-2026-12-02",
+   "origin": "ShadesFrance",
+   "source_tweet": "https://x.com/ShadesFrance/status/2128145828246143486",
+   "primary_source": "https://x.com/ShadesFrance/status/2128145828246143486",
+   "source_time_utc": "2026-12-02T15:14:39Z",
+   "expires_at_utc": "2026-12-03T03:14:39Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "@InsiderGamingIG",
+    "@ShadesFrance",
+    "@riyadinhoo_"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "L'ancien directeur créatif de GTA annonce un action-aventure satirique : 2 163 likes et 96 k vues sur ShadesFrance, repris par riyadinhoo_ et InsiderGaming.",
+   "titles": [
+    "Le cofondateur de GTA revient avec un jeu satirique en monde ouvert",
+    "Dan Houser, l'homme derrière GTA, prépare son nouveau jeu"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Réaction d'un gros streamer GTA FR à l'annonce (Domingo, Michou, Donatcho…) ; mots-clés : Dan Houser, Rockstar, jeu satirique. Aucune vidéo dans les posts : sans réaction de streamer, le sujet reste sans clip.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 96719,
+    "likes": 2163,
+    "commentaires": 26,
+    "reprises": 81,
+    "abonnes": 883307,
+    "releve_utc": "2026-12-02T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1717-gta6-jason-lucia-coups-secrets",
+   "added_at_utc": "2026-12-02T17:17:45Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA 6 : des coups secrets de Jason et Lucia que le jeu n'explique pas",
+   "topic_key": "gta6-jason-lucia-coups-secrets",
+   "origin": "Muaxh03",
+   "source_tweet": "https://x.com/GTAVI_Countdown/status/2128162498050228671",
+   "primary_source": "https://x.com/GTAVI_Countdown/status/2128162498050228671",
+   "source_time_utc": "2026-12-02T16:20:53Z",
+   "expires_at_utc": "2026-12-09T16:20:53Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "@GTAVI_Countdown"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Coups de combat cachés de Jason et Lucia dans GTA 6, montrés dans une vidéo relayée par GTAVI_Countdown : 635 likes, 44 reprises, 19 k vues ; le gameplay se comprend sans parole.",
+   "titles": [
+    "GTA 6 : les coups secrets de Jason et Lucia que le jeu ne dit pas",
+    "GTA 6 : Jason et Lucia ont des coups cachés, personne ne les avait vus"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Version brute : chaîne YouTube Muaxh03 (créditée dans le tweet) ou un streamer GTA 6 qui montre les coups en live. Retirer le filigrane du relais. Mots-clés : Jason Lucia coups GTA 6, Muaxh03.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 19539,
+    "likes": 635,
+    "commentaires": 10,
+    "reprises": 44,
+    "abonnes": 543801,
+    "releve_utc": "2026-12-02T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1717-skewmond-rejoint-karmine-corp-2026-12-02",
+   "added_at_utc": "2026-12-02T17:17:45Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "SkewMond rejoint la Karmine Corp",
+   "topic_key": "skewmond-rejoint-karmine-corp-2026-12-02",
+   "origin": "KarmineCorp",
+   "source_tweet": "https://x.com/KarmineCorp/status/2128172348662558796",
+   "primary_source": "https://x.com/KarmineCorp/status/2128172348662558796",
+   "source_time_utc": "2026-12-02T17:00:02Z",
+   "expires_at_utc": "2026-12-03T05:00:02Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "@KarmineCorp"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Arrivée de SkewMond dans la Karmine Corp, annoncée par le compte du club : 1 617 likes, 155 reprises, 17,6 k vues, premier match ce samedi.",
+   "titles": [
+    "SkewMond rejoint la Karmine Corp, la bête féroce est arrivée",
+    "SkewMond chez la Karmine Corp : la recrue qui fait parler"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip de stream de SkewMond qui réagit à son arrivée ou à ses débuts ce samedi (#KCWIN) ; mots-clés : SkewMond, Karmine Corp. La vidéo du club n'est pas un clip de stream.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 17607,
+    "likes": 1617,
+    "commentaires": 11,
+    "reprises": 155,
+    "abonnes": 572182,
+    "releve_utc": "2026-12-02T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1717-twitch-donatchottv-gta6-ces-quoi",
+   "added_at_utc": "2026-12-02T17:17:45Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA 6 : Donatcho ne comprend plus ce qui lui arrive en live",
+   "topic_key": "twitch-donatchottv-gta6-ces-quoi",
+   "origin": "donatchottv",
+   "source_tweet": "https://www.twitch.tv/donatchottv/clip/RepleteIncredulousRingPRChase-7mc4_LQ3Khres7SA",
+   "primary_source": "https://www.twitch.tv/donatchottv/clip/RepleteIncredulousRingPRChase-7mc4_LQ3Khres7SA",
+   "source_time_utc": "2026-11-26T22:19:26Z",
+   "expires_at_utc": "2026-12-03T22:19:26Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/donatchottv/clip/RepleteIncredulousRingPRChase-7mc4_LQ3Khres7SA",
+   "media_repo_path": "",
+   "angle": "Clip Twitch GTA 6 de 30 s : 5 837 vues, 42 vues par heure, streamer hors liste blanche ; le titre est vague, le contenu est à vérifier au visionnage.",
+   "titles": [
+    "GTA 6 : Donatcho ne comprend plus ce qui lui arrive en live",
+    "GTA 6 : le moment où Donatcho réagit à chaud en stream"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 5837,
+    "releve_utc": "2026-12-02T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1717-twitch-domingo-gta6-niko-bellic",
+   "added_at_utc": "2026-12-02T17:17:45Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA 6 : Domingo face au clin d'oeil à Niko Bellic en live",
+   "topic_key": "twitch-domingo-gta6-niko-bellic",
+   "origin": "domingo",
+   "source_tweet": "https://www.twitch.tv/domingo/clip/HumbleAffluentSandpiperRitzMitz-PtVA8uiafCmvZ7Pj",
+   "primary_source": "https://www.twitch.tv/domingo/clip/HumbleAffluentSandpiperRitzMitz-PtVA8uiafCmvZ7Pj",
+   "source_time_utc": "2026-12-01T13:52:40Z",
+   "expires_at_utc": "2026-12-08T13:52:40Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/domingo/clip/HumbleAffluentSandpiperRitzMitz-PtVA8uiafCmvZ7Pj",
+   "media_repo_path": "",
+   "angle": "Clip Twitch GTA 6 de 35 s d'un streamer connu en France : 566 vues, 21 vues par heure ; faible traction, le contenu est à vérifier au visionnage.",
+   "titles": [
+    "GTA 6 : Domingo et son moment Niko Bellic en live",
+    "GTA 6 : le clin d'oeil à Niko Bellic qui fait réagir Domingo"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 566,
+    "releve_utc": "2026-12-02T17:14:00Z"
    }
   }
  ]
