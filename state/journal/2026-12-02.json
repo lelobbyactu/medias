@@ -756,6 +756,77 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-02T11:17:33Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 47 (comptes distincts : 21, dont tendance : 0 ; 11 réponses ignorées)\nSources hors X : 4 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Booba, faux SOLD OUT, score 6)\nÉcartés journalisés : 10\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "Clip JL Tomy à Miami avec Wati (55 s, 7,2k vues, 123 likes) écarté : doublon d'un sujet #JLMiami expiré il y a moins de 48 h. Le reprendre ? Défaut : non. https://x.com/JLTomyTV/status/2128057753415671866",
+    "Booba dénonce les faux SOLD OUT (114k vues, 1 296 likes) entré en file à sourcer, score 6 : sujet musique, hors JV, sans clip. Le garder ? Défaut : oui. https://x.com/FrenchRapUS/status/2128069771937694193",
+    "Fortnite : Heures des Trésors x10 samedi 5 déc. 17h20-19h20 (63k vues) non mis en file aujourd'hui : la fenêtre de 12 h expirerait avant l'événement. Défaut : reprise samedi soir. https://x.com/FortniteFR/status/2128055535832588781"
+   ],
+   "stats": {
+    "tweets_lus": 47,
+    "comptes": 21,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/JLTomyTV/status/2128060715835543844",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128060293850735089",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128060110442492143",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128058411250311619",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128057753415671866",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128055163063541879",
+      "streamer": "JL Tomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LuckyCloudyClintmullinsPrimeMe-6SKpGNTift4XSOSN",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hugodelire/clip/FrozenDistinctFinchHoneyBadger-O1H1p9xnYClUjFp-",
+      "streamer": "HugoDelire",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hugodelire/clip/AbnegateEnergeticButterCoolCat-n5V5YIgxb25gMvlO",
+      "streamer": "HugoDelire",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/BombasticYawningYamDoritosChip-5ccTkJ_Qyn6JBERF",
+      "streamer": "Yann",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
