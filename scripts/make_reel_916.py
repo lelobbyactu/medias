@@ -18,7 +18,7 @@ Usage :
   python3 scripts/make_reel_916.py --video /tmp/clip.mp4 --post <nom> --title "Ligne 1|Ligne 2 *mot*" \
       [--start S --end E] [--channel kamet0] [--cam x,y,w,h | --no-cam] [--game-x X] [--save-layout] [--check-only]
 Sous-titres automatiques (scripts/subtitles.py) dans la bande du milieu, sauf --no-subs.\nSorties dans posts/<nom>/ : <nom>.mp4, <nom>_cover.jpg, <nom>_fond.png, <nom>_soustitres.ass, <nom>_planche.jpg (planche à faire relire : docs/juge.md §6bis).
-Refus (« ok": false, aucune vidéo) → secours `make_reel.py` (Instagram seul) : cinématique (bandes noires > 30 %), pas de place
+Refus (« ok": false, aucune vidéo) → secours `make_reel.py` (Instagram + TikTok depuis le 2 déc.) : cinématique (bandes noires > 30 %), pas de place
 pour un cadre 4:3 hors webcam, gameplay trop zoomé, passage > 90 s.
 « qr": true = QR code vu dans l'image (souvent un sponsor d'overlay) : à traiter comme un sponsor (verdict SPONSOR).
 Coordonnées --cam / --game-x : dans l'espace 1920x1080, quelle que soit la définition de la source.
@@ -334,7 +334,7 @@ def main():
     s = W / AW
 
     def stop(reason):
-        rep["reasons"].append(reason + " → secours make_reel.py (Instagram seul)")
+        rep["reasons"].append(reason + " → secours make_reel.py (16:9, Instagram + TikTok)")
         print(json.dumps(rep, ensure_ascii=False)); sys.exit(0)
 
     if length > 90:

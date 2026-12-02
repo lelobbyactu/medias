@@ -85,9 +85,9 @@ def clear_buttons(x):
 # ---------- utilitaires ----------
 def num(x): return x["id"][:4]
 def plat_list(x):
-    """Instagram toujours ; TikTok pour tout 9:16 (OK ou SPONSOR, décision d'Alix du 26/11), sauf pendant une pause."""
+    """Instagram + TikTok pour tout post, quel que soit le format (décision d'Alix du 02/12/2026), sauf pendant une pause."""
     c = L.cfg(); today = L.now().astimezone(L.PARIS).date().isoformat()
-    ok = x.get("format") == "9:16" and x.get("garde_fou") in ("OK", "SPONSOR") and today > (c.get("tiktok_pause_until") or "")
+    ok = today > (c.get("tiktok_pause_until") or "")
     return ["instagram", "tiktok"] if ok else ["instagram"]
 def score(x):
     m = re.match(r"\s*(\d+(?:[.,]\d+)?)", str(x.get("judge_score", "0")))

@@ -3,7 +3,7 @@
 
 Ligne éditoriale (doc projet claude/ligne-editoriale.md, 25 nov. 2026) : le format principal est le 9:16 de
 make_reel_916.py ; ce script ne sert que si la qualité de la webcam ou du gameplay recadré n'est pas acceptable
-(refus de make_reel_916.py ou garde-fou NON après une correction). Instagram seul.
+(refus de make_reel_916.py ou garde-fou NON après une correction). Instagram + TikTok (règle du 2 déc. 2026).
 
 Usage :
   python3 scripts/make_reel.py --video clip.mp4 --post 0005-19_11_2026-Clips \
