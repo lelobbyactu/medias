@@ -502,6 +502,91 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-02T07:16:25Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 24 (comptes distincts : 9, dont tendance : 2)\nSources hors X : 4 lus (+0 en file)\nFile : +2, les deux à sourcer (meilleur : acteur d'Andres de Leon et son NDA sur GTA VI, 7/10 ; ShiinaBR boucle GTA VI en 91 h, 7/10)\nÉcartés journalisés : 6 (JL Tomy à Miami, faible trafic ; token Fortnite doublon)\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "Wati banni de la villa de JL Tomy (vidéo native, 05:38 UTC) : ignoré car rattaché au sujet JL Tomy « Fake craque, Aenot sur la sellette » déjà expiré ; à rouvrir comme drama distinct ? Défaut : ne pas rouvrir.",
+    "ShiinaBR (1,9 M abonnés) : fin de GTA VI en 91 h, post en image seule ; langue et origine à vérifier par la production. Défaut : gardé en file à sourcer, écarté si le clip n'est pas compréhensible sans parole."
+   ],
+   "stats": {
+    "tweets_lus": 24,
+    "comptes": 9,
+    "tweets_tendance": 2,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/JLTomyTV/status/2128000934005403912",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128015482611806424",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128015168957202491",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128006482629460325",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128003516015038873",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2127997870414393403",
+      "streamer": "JLTomyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1yagcm9/blade_goes_live_after_surgery_to_show_his_leg_has/",
+      "streamer": "Blade",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tonton/clip/BenevolentSpineyPheasantBCouch-zEiYY-hdJXj26oHs",
+      "streamer": "tonton",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jagon___/clip/JazzyRichNightingaleSoonerLater-Sg8l5bUeeh8EkkQ1",
+      "streamer": "jagon___",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/emi_mge7/clip/GlutenFreeDeadYakinikuDuDudu-1X6Z8SGlmgsly-xV",
+      "streamer": "emi_mge7",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA VI : acteur d'Andres de Leon, NDA levé",
+      "tweets": 1,
+      "reactions": 3103,
+      "meilleur_tweet": "https://x.com/GTAVI_Countdown/status/2128000855320523003",
+      "resultat": "en file a_sourcer"
+     },
+     {
+      "sujet": "Fortnite : chance de token en Treasure Hour",
+      "tweets": 1,
+      "reactions": 1285,
+      "meilleur_tweet": "https://x.com/Sonic_X_Fort/status/2127996711633322312",
+      "resultat": "écarté : doublon fortnite-boost-gold-5-dec-2026 (pris)"
+     }
+    ]
+   }
   }
  ]
 }
