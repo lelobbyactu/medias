@@ -467,6 +467,41 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 3
    }
+  },
+  {
+   "utc": "2026-12-02T05:15:58Z",
+   "tache": "veille",
+   "rapport": "Collecte hors X en retard : 109 min (dernière collecte 03:24 UTC).\nTweets lus : 41 (comptes distincts : 16, dont tendance : 0)\nSources hors X : 2 lus (+0 en file)\nFile : +2 (dont 2 à sourcer ; meilleur : boost Fortnite x20 skins gold du 5 déc., score 8)\nÉcartés journalisés : 13\nPas de drama brûlant, aucun déclenchement.",
+   "anomalie": "Collecte hors X en retard : 109 min (dernière collecte 03:24 UTC).",
+   "questions": [
+    "Booba accuse PLK, Aya Nakamura et SDM de truquer leurs ventes (live TikTok, un seul relais FR dans la veille) : écarté par défaut comme accusation grave non vérifiée. Lien : https://x.com/riyadinhoo_/status/2127935282775241162 . Choix par défaut : écarté ; repris seulement si deux comptes FR indépendants le confirment.",
+    "Boost Fortnite (skins gold x20 et Pirate Token x10 le 5 déc.) : actu de jeu ou promo d'éditeur à exclure ? Lien : https://x.com/HYPEX/status/2127949226533679352 . Choix par défaut : en file en a_sourcer (actu de jeu, pas une pub)."
+   ],
+   "stats": {
+    "tweets_lus": 41,
+    "comptes": 16,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/OddGoldenSaladTheThing-gMOdOI0qynuEWcYL",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/PeppySullenCheesecakeCclamChamp-ZXIv0jauLix031tk",
+      "streamer": "Kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2127935282775241162",
+      "streamer": "Booba",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
