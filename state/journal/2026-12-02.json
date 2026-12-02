@@ -587,6 +587,24 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-02T07:23:55Z",
+   "tache": "production",
+   "rapport": "1 vidéo envoyée sur Telegram (lot de 3 demandé : file pauvre en sources vidéo propres).\n- « Le *glitch* qui transforme Jason en Superman » — 16:9 (gameplay sans webcam, pas de parole donc sans sous-titres), juge 6,5/10, origine : file (à sourcer, vidéo trouvée via Apify : @_GTAVI_, crédit relais faute de créateur d'origine).\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés : Nick Eh 30 (aucun clip Twitch ne montre le compteur, stats = 523 civils) ; Fortnite boost gold et GTA 6 criminels de Floride (tweets sans vidéo, aucune réaction de streamer FR trouvée) ; Domingo « GOAT » (retransmission de natation pro) ; wissksrr (promo de location de voitures) ; Bichou, Booba/Squeezie, Dofla (filigranes TikTok / sous-titres de tiers non masquables, version brute introuvable) ; « mec fou » (streamer non identifié, chat aléatoire) ; Cocottee (juge 5,5/10).\nFile : 6 en attente, 22 écartés, 1 vidéo envoyée en validation (voir lobby.py status).",
+   "anomalie": "Lot incomplet : 1 vidéo sur 3, la plupart des candidats n'avaient pas de vidéo brute exploitable (sans filigrane ni sous-titres de tiers).",
+   "questions": [
+    "Cocottee « saut sans parachute » GTA 6 (https://www.twitch.tv/cocottee_/clip/EasyDarkUdonFrankerZ-C7T80b-i0NAf-E68) : écarté de peu par le juge (5,5/10, streameuse peu connue, 1 432 vues). Choix par défaut : écarté ; dis-moi si un GTA 6 avec une petite streameuse doit passer quand même.",
+    "Booba ressort le pet de Squeezie (https://x.com/riyadinhoo_/status/2127918369089470575) : seule vidéo = relais avec sous-titres et filigrane « GÉNÉRAL H » sur le visage, impossibles à masquer. Choix par défaut : écarté ; faut-il tolérer un masquage partiel (flou) sur un visage ?",
+    "Fortnite boost x20 gold / x10 Pirate Token (https://x.com/HYPEX/status/2127949226533679352) : 36 k likes mais image seule, aucun clip FR. Choix par défaut : abandonné ; accepte-t-on une vidéo d'un joueur étranger qui trouve le Pirate Token pour représenter l'actu ?",
+    "ShiinaBR boucle GTA VI en 91 h (https://x.com/ShiinaBR/status/2127994899895394704) : créatrice brésilienne qui parle portugais ; non pris (non francophone qui parle). Choix par défaut : laissé en file."
+   ],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 10,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 4
+   }
   }
  ]
 }
