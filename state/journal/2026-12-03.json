@@ -471,6 +471,117 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-02T19:17:48Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 126 (comptes distincts : 41, dont tendance : 4 tweets) ; Sources hors X : 14 lus (+1 fusionné, 1 ignoré car déjà écarté) ; File : +8 traités (+4 nouveaux, 2 fusionnés, 2 ignorés car déjà écartés) ; meilleur : Dan Clancy quitte Twitch (score 6, à sourcer) ; Écartés journalisés : 6 ; pas de drama brûlant, pas d'urgence déclenchée.",
+   "anomalie": "",
+   "questions": [
+    "IShowSpeed lance sa marque Balun (https://x.com/Dexerto/status/2128180009307156677) : c'est la promo de sa propre marque, exclusion « placement de produit » possible. Défaut : gardé en file à sourcer, Alix tranche.",
+    "Teaser officiel Gambit (Fortnite x Avengers Doomsday, https://x.com/ShiinaBR/status/2128187682643652964) : trailer de MAJ, pas un clip de stream. Défaut : admis en actu (règle images/trailer de MAJ). Déjà écarté auparavant sous une autre clé : ignoré par la file, à confirmer.",
+    "Davy Jones GTA 6 (https://x.com/CeguetaGames/status/2128179616867061999) : relais brésilien, créateur d'origine introuvable. Défaut : gardé, crédit x.com/CeguetaGames."
+   ],
+   "stats": {
+    "tweets_lus": 126,
+    "comptes": 41,
+    "tweets_tendance": 4,
+    "sources_hors_x": 14,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/WonderfulToughGarbageAllenHuhu-U28jSeQr8iaOHrja",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EnticingSmoggyFlamingoDoggo-UHrRDMEc9ljYiQiE",
+      "streamer": "nickeh30",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/RelievedVenomousZebraJebaited-KRNJ4rjQXnMApe22",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/UglyRockyWrenSSSsss-PymewA-F8fOI9VlQ",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BashfulFriendlyBananaLeeroyJenkins-_WXsuwZcdJKxtv6z",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AlertStrongWalrusLitFam-qr-NsnL4pb2_oyyp",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AcceptableKathishQuailSuperVinlin-BFfhgosyIPb3NaG3",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RepleteReliableSheepWow-YK0Nrf5p8Nh5SK_0",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/DarlingHeadstrongToadHoneyBadger-PwocDd_RrjKFufJQ",
+      "streamer": "AVAMind",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/UnsightlyWonderfulLocustBCWarrior-MvyNV9e4qxKAtZMG",
+      "streamer": "shisheyu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/HelpfulCloudyPeanutDancingBaby-MxzqA3eJ22tSppWB",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/BitterDeterminedDonkeyUWot-zxpa36B5tG7pRRwo",
+      "streamer": "stizo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lemed/clip/BoxySuccessfulCheetahUncleNox-k7VmM1dd7Wq7jko8",
+      "streamer": "lemed",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mielcrapouille/clip/RoughFuriousPigeonPMSTwin-v0OhdWGRzorBahhp",
+      "streamer": "mielcrapouille",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/CeguetaGames/status/2128179616867061999/video/1",
+      "streamer": "relais CeguetaGames (créateur inconnu)",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Fortnite x Avengers Doomsday : teaser Gambit",
+      "tweets": 3,
+      "reactions": 929,
+      "meilleur_tweet": "https://x.com/AvengersUpdated/status/2128188572390060439",
+      "resultat": "écarté : déjà écarté auparavant (clé ignorée par la file)"
+     },
+     {
+      "sujet": "GTA 6 : Davy Jones percute un oiseau",
+      "tweets": 1,
+      "reactions": 640,
+      "meilleur_tweet": "https://x.com/CeguetaGames/status/2128179616867061999",
+      "resultat": "en file"
+     }
+    ]
+   }
   }
  ]
 }
