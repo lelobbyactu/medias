@@ -1319,7 +1319,7 @@
   },
   {
    "id": "0057-02_12_2026-Clips",
-   "status": "a_valider",
+   "status": "echec",
    "type": "reel",
    "topic": "Kameto et le CEO de Pronote",
    "origin": "KametoTV",
@@ -1343,7 +1343,8 @@
    "judge_score": "7/10",
    "format": "16:9",
    "garde_fou": "SECOURS",
-   "envoi_utc": "2026-12-02T03:21:38Z"
+   "envoi_utc": "2026-12-02T03:21:38Z",
+   "note": "[Errno 2] No such file or directory: '/home/runner/work/medias/medias/posts/0057-02_12_2026-Clips/0057-02_12_2026-Clips.mp4'"
   },
   {
    "id": "0058-02_12_2026-Clips",
