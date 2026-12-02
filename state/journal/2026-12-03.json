@@ -1,0 +1,143 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-02T17:18:23Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 102 (comptes distincts : 40, dont tendance : 3)\nSources hors X : 12 lus (+2 en file)\nFile : +5 (dont 3 à sourcer ; meilleur : Dan Houser, score 7, à sourcer)\nBloqués : 2 sujets Fortnite déjà expirés dans la file (Doom 8/10, Infinite 7/10), voir question\nÉcartés journalisés : 21\nPas de drama brûlant, aucune urgence déclenchée.",
+   "anomalie": "",
+   "questions": [
+    "Fortnite x Avengers Doomsday (5 940 likes, https://x.com/HYPEX/status/2128155817002278912) est bloqué : son sujet est déjà expiré dans la file, donc la veille ne le rouvre pas. Par défaut : on le laisse fermé. Tu veux le rouvrir ?",
+    "FUGU en garde à vue, accusation de violences (https://x.com/riyadinhoo_/status/2128164356928025029) : écarté, car faits divers et accusation grave d'un seul compte. Par défaut : écarté. Tu veux le suivre ?",
+    "donatchottv (clip GTA VI, 5 837 vues, 42 vues/h, https://www.twitch.tv/donatchottv/clip/RepleteIncredulousRingPRChase-7mc4_LQ3Khres7SA) est entré à score 5, streamer hors liste blanche. Par défaut : pas ajouté à la liste. Tu veux l'ajouter ?"
+   ],
+   "stats": {
+    "tweets_lus": 102,
+    "comptes": 40,
+    "tweets_tendance": 3,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/RepleteIncredulousRingPRChase-7mc4_LQ3Khres7SA",
+      "streamer": "donatchottv",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/HumbleAffluentSandpiperRitzMitz-PtVA8uiafCmvZ7Pj",
+      "streamer": "Domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/GTAVI_Countdown/status/2128162498050228671",
+      "streamer": "Muaxh03",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/MotionlessEphemeralPanBCouch-OKzc6auXhAeA4J1L",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PunchyPopularWormPlanking-BHrlW-cKiAvm2BqZ",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SleepyEnticingShingleDerp-YFsObdmh-QR-BFko",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PlausibleBloodyIcecreamBrokeBack-HGxThK19vy5T5xFC",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/DifferentGoodAnacondaHotPokket-QlKxhO-n1ZypOFHT",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TangentialFineBatRuleFive-ihwdktnsTJLZwdOh",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/FrailElegantHerbsGingerPower-WaP6nqabwGYZHT4o",
+      "streamer": "Altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/beyaz/clip/SquareSlickOtterChocolateRain-PqgeGc9iSqg86Uu8",
+      "streamer": "beyAz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/SwissThoughtfulOrcaHassanChop-g58pmBaicIZ1pDp_",
+      "streamer": "Marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/GiantAmazingOysterBCWarrior-T2V0Cj0C6Juhb3cb",
+      "streamer": "Yann",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2128157777277206639",
+      "streamer": "Ramzy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/DomingoTV/status/2128163193600053640",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128169835528065191",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128148464622346615",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128147574167093589",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Sheep_Esports/status/2128156436408528919",
+      "streamer": "Knight",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA 6 : coups secrets de Jason et Lucia",
+      "tweets": 1,
+      "reactions": 689,
+      "meilleur_tweet": "https://x.com/GTAVI_Countdown/status/2128162498050228671",
+      "resultat": "en file a_sourcer"
+     },
+     {
+      "sujet": "Fortnite Infinite : teaser Gambit (FireMonkey)",
+      "tweets": 1,
+      "reactions": 837,
+      "meilleur_tweet": "https://x.com/FireMonkey/status/2128148870807126133",
+      "resultat": "écarté : sujet bloqué, déjà expiré dans la file"
+     },
+     {
+      "sujet": "GTA VI : easter eggs en espagnol (DjMaRiiO)",
+      "tweets": 1,
+      "reactions": 782,
+      "meilleur_tweet": "https://x.com/DjMaRiiO/status/2128145610649780456",
+      "resultat": "écarté : non francophone"
+     }
+    ]
+   }
+  }
+ ]
+}
