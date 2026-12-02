@@ -387,6 +387,56 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-02T01:17:22Z",
+   "tache": "veille",
+   "rapport": "Anomalie : aucune.\nTweets lus : 68 (comptes distincts : 20, dont tendance : 0).\nSources hors X : 3 lus (+0 en file).\nFile : +6 (dont 3 à sourcer ; meilleur : Booba attaque Anyme en live TikTok, score 7).\nÉcartés journalisés : 6.\nDrama urgent : aucun (doute : le locuteur Booba n'est pas sur la liste blanche, Anyme oui ; file normale).",
+   "anomalie": "",
+   "questions": [
+    "Drama Booba / Anyme (https://x.com/riyadinhoo_/status/2127933180758073814) : Anyme, concerné, est sur la liste blanche, mais Booba qui parle ne l'est pas et c'est un live TikTok. Pas d'envoi en urgence par doute : file normale, score 7. Faut-il traiter ce cas en urgence la prochaine fois ?",
+    "Clip « mec fou / trop serein » (https://x.com/TopDeTwitch/status/2127911565550854374) : 150 likes, mais streamer non identifié. Entré en file à sourcer (score 5). Par défaut on cherche le live ; à ignorer si tu ne veux pas de clips sans streamer identifiable."
+   ],
+   "stats": {
+    "tweets_lus": 68,
+    "comptes": 20,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/riyadinhoo_/status/2127933180758073814",
+      "streamer": "Booba (live TikTok)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2127918369089470575",
+      "streamer": "Booba (live TikTok)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2127919799007392148",
+      "streamer": "Bichou",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/TopDeTwitch/status/2127911565550854374",
+      "streamer": "inconnu",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/TopDeTwitch/status/2127915958434251146",
+      "streamer": "inconnu",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/gta6hubfr/status/2127921572438573525",
+      "streamer": "inconnu",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
