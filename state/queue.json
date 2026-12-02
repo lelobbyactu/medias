@@ -95,109 +95,6 @@
    "closed_at_utc": "2026-11-30T17:16:32Z"
   },
   {
-   "id": "c-20261130-0915-gta6-casting-fete-sortie-2026-11-30",
-   "added_at_utc": "2026-11-30T09:15:45Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Le casting de GTA 6 se réunit pour fêter la sortie du jeu (post viral)",
-   "topic_key": "gta6-casting-fete-sortie-2026-11-30",
-   "origin": "FrenchRapUS",
-   "source_tweet": "https://x.com/FrenchRapUS/status/2127314689600237780",
-   "primary_source": "https://x.com/FrenchRapUS/status/2127314689600237780",
-   "source_time_utc": "2026-11-30T08:12:00Z",
-   "expires_at_utc": "2026-11-30T20:12:00Z",
-   "fiabilite": "haute : post d'un compte FR suivi, 103 k vues, 1,3 k likes, 71 RT, 45 réponses",
-   "score": 7,
-   "mentions": [
-    "FrenchRapUS"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Blague virale sur le casting de GTA 6 (Raul, Lucia, Jason, Karim, Mandy, Mattia, Dre'Quan) qui fête la sortie : le format est un meme que les fans vont reprendre (103 k vues, 1,3 k likes en 2 h). Il faut un clip de streamer FR qui réagit au jeu ou à ses persos.",
-   "titles": [
-    "Le casting de GTA 6 réuni cette nuit pour fêter la sortie",
-    "Quand tout le casting de GTA 6 se réunit pour fêter la sortie du jeu"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers FR qui jouent à GTA 6 en live et réagissent aux persos (Lucia, Jason, Raul, Dre'Quan) ou à la sortie ; comptes des grands streamers FR suivis dans lobby.py queries (Kameto, Inoxtag, ZeratoR, Michoucroute_, Domingo, Amine, Gotaga) ; mots-clés : « GTA 6 » « Lucia » « casting » « sortie » « en live » ; le crédit ira au streamer du clip retrouvé, pas à FrenchRapUS.",
-   "status": "ecarte",
-   "note": "source introuvable : recherche X Apify (casting/Lucia/Jason FR + EN, comptes relais, grands streamers FR) et clips Twitch 20 h des grandes chaînes : aucun clip de stream sur le casting",
-   "closed_at_utc": "2026-11-30T12:28:44Z"
-  },
-  {
-   "id": "c-20261130-1116-gta6-maj-correctifs-2026-11-30",
-   "added_at_utc": "2026-11-30T11:16:16Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Mise à jour GTA VI déployée en phases : correctifs des bugs (météo, missions bloquées, PNJ)",
-   "topic_key": "gta6-maj-correctifs-2026-11-30",
-   "origin": "_Tom_Henderson_",
-   "source_tweet": "https://x.com/_Tom_Henderson_/status/2127344967181914538",
-   "primary_source": "https://x.com/_Tom_Henderson_/status/2127344967181914538",
-   "source_time_utc": "2026-11-30T10:12:18Z",
-   "expires_at_utc": "2026-11-30T22:12:18Z",
-   "fiabilite": "haute",
-   "score": 6,
-   "mentions": [
-    "InsiderGamingIG",
-    "Pirat_Nation",
-    "Rockstar_Mag",
-    "_Tom_Henderson_"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Actu GTA VI qui touche tout le public : le tweet de Tom Henderson fait 388 j'aime et 47 000 vues, et la liste des correctifs (météo, missions bloquées, PNJ) donne matière à des réactions de streamers sur les bugs qu'ils ont vécus.",
-   "titles": [
-    "GTA VI : le patch qui corrige enfin les bugs",
-    "Le *patch* GTA VI débarque, les bugs sont corrigés"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Clip d'un streamer FR qui montre un bug de GTA VI corrigé par le patch (météo figée, mission bloquée, PNJ bugué) ou réaction en live à la mise à jour. Mots-clés : GTA 6 patch, mise à jour, bug, météo. Liens : posts Rockstar_Mag et Pirat_Nation (liste des correctifs).",
-   "status": "ecarte",
-   "note": "source introuvable : recherche X Apify (patch/bug/MAJ GTA VI FR + monde, grands streamers FR) et clips Twitch 20 h des grandes chaînes : aucun streamer FR sur le patch ou un bug corrigé",
-   "closed_at_utc": "2026-11-30T12:28:48Z"
-  },
-  {
-   "id": "c-20261130-1116-gta6-casting-soiree-lancement",
-   "added_at_utc": "2026-11-30T11:16:16Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Casting de GTA VI réuni à la soirée de lancement du jeu",
-   "topic_key": "gta6-casting-soiree-lancement",
-   "origin": "Kulturlesite_",
-   "source_tweet": "https://x.com/Kulturlesite_/status/2127345879942103467",
-   "primary_source": "https://x.com/Kulturlesite_/status/2127345879942103467",
-   "source_time_utc": "2026-11-30T10:15:56Z",
-   "expires_at_utc": "2026-11-30T22:15:56Z",
-   "fiabilite": "moyenne",
-   "score": 5,
-   "mentions": [
-    "Kulturlesite_",
-    "ShadesFrance"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Le casting de GTA VI (Lucia, Jason, Raul…) réuni à la soirée de lancement intéresse les fans ; 352 j'aime et 15 700 vues sur le post de Kulturlesite_, mais c'est une photo, pas un moment de jeu.",
-   "titles": [
-    "Le casting de GTA VI réuni pour le lancement",
-    "Lucia, Jason et toute la bande au *lancement* de GTA VI"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Clip vidéo d'un streamer FR ou d'un créateur présent à la soirée de lancement GTA VI, ou réaction en live au casting. Origine à confirmer (Kulturlesite_ et ShadesFrance sont des relais). Mots-clés : GTA VI lancement soirée, casting, Lucia, Jason.",
-   "status": "ecarte",
-   "note": "source introuvable : recherche X Apify (casting soirée de lancement FR + EN) et clips Twitch des grandes chaînes : aucun clip de stream ; même sujet que casting-fete-sortie",
-   "closed_at_utc": "2026-11-30T12:28:46Z"
-  },
-  {
    "id": "c-20261130-1319-jltomy-subathon-miami-2026-11-30",
    "added_at_utc": "2026-11-30T13:19:24Z",
    "found_by": "veille",
@@ -2275,7 +2172,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Clip de streamer FR qui joue ou réagit à Fortnite Infinite (saison 1) dans les heures qui suivent le lancement : streamers Fortnite de la liste blanche (Inoxtag, Michoucroute, ZeratoR...), mots-clés « Infinite », « saison 1 ». Éviter le trailer et les teasers (exclus). Ne pas confondre avec le skin Ember & Blade / Elf on the Shelf (sujet à part, faible).",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 33245,
@@ -2284,7 +2181,8 @@
     "reprises": 31,
     "abonnes": 1924016,
     "releve_utc": "2026-12-02T01:15:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T13:16:40Z"
   },
   {
    "id": "c-20261202-0515-fortnite-boost-gold-5-dec-2026",
@@ -2502,6 +2400,127 @@
     "dur": 39.74
    },
    "closed_at_utc": "2026-12-02T12:17:33Z"
+  },
+  {
+   "id": "c-20261202-1316-jltomy-serveurs-rp-gta6-2026-12-02",
+   "added_at_utc": "2026-12-02T13:16:40Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy annonce des serveurs RP sur GTA 6 d'ici un mois",
+   "topic_key": "jltomy-serveurs-rp-gta6-2026-12-02",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/LaTwitchance/status/2128093225558925735",
+   "primary_source": "https://x.com/LaTwitchance/status/2128093225558925735",
+   "source_time_utc": "2026-12-02T11:45:37Z",
+   "expires_at_utc": "2026-12-02T23:45:37Z",
+   "fiabilite": "moyenne",
+   "score": 6,
+   "mentions": [
+    "LaTwitchance"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128093197486133248/vid/avc1/576x1022/MU7x7bfHza5NMHyQ.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Annonce de JL Tomy sur les serveurs RP GTA 6 : 14 210 vues, 65 j'aime, 8 réponses ; la vidéo est un relais, il faut le clip brut du stream.",
+   "titles": [
+    "JL Tomy annonce ses serveurs|RP sur *GTA 6* dans un mois",
+    "Des serveurs RP sur GTA 6|d'ici un mois, JL Tomy|le confirme"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip brut de JL Tomy (JLTomyTV sur X, chaîne Twitch jltomy) où il annonce les serveurs RP de GTA 6 ; la vidéo du relais LaTwitchance (60 s) peut porter son bandeau : chercher l'original. Mots-clés : JL Tomy, serveurs RP, GTA 6. Lien : https://x.com/LaTwitchance/status/2128093225558925735",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 14210,
+    "likes": 65,
+    "commentaires": 8,
+    "reprises": 1,
+    "abonnes": 96582,
+    "releve_utc": "2026-12-02T13:12:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1316-fortnite-hololive-fubuki-pekora-2026-12",
+   "added_at_utc": "2026-12-02T13:16:40Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fubuki et Pekora (Hololive) arrivent dans Fortnite",
+   "topic_key": "fortnite-hololive-fubuki-pekora-2026-12-02",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/HYPEX/status/2128111661248664063",
+   "primary_source": "https://x.com/HYPEX/status/2128111661248664063",
+   "source_time_utc": "2026-12-02T12:58:53Z",
+   "expires_at_utc": "2026-12-03T00:58:53Z",
+   "fiabilite": "haute",
+   "score": 6,
+   "mentions": [
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Collab Fortnite x Fubuki et Pekora annoncée pour bientôt : 50 164 vues et 1 014 j'aime sur le post le plus relayé ; pas de vidéo, à illustrer par la réaction d'un streamer Fortnite FR.",
+   "titles": [
+    "Fubuki et Pekora|débarquent dans *Fortnite*",
+    "Fortnite fait venir|deux VTubers japonaises|dans le jeu"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Gros streamer Fortnite FR qui réagit à l'annonce de la collab Fubuki/Pekora (ou moment d'annonce en live). Mots-clés : Fubuki, Pekora, Fortnite, Hololive. Liens : https://x.com/HYPEX/status/2128111661248664063 ; https://x.com/ShiinaBR/status/2128112589762908455. Sortie annoncée « plus tard ce mois ».",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 50164,
+    "likes": 1014,
+    "commentaires": 36,
+    "reprises": 86,
+    "abonnes": 4433033,
+    "releve_utc": "2026-12-02T13:12:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-1316-gta6-criminalite-baisse-police-2026-12-0",
+   "added_at_utc": "2026-12-02T13:16:40Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "GTA 6 ferait baisser la criminalité aux États-Unis selon la police",
+   "topic_key": "gta6-criminalite-baisse-police-2026-12-02",
+   "origin": "FrenchRapUS",
+   "source_tweet": "https://x.com/FrenchRapUS/status/2128094075446342060",
+   "primary_source": "https://x.com/FrenchRapUS/status/2128094075446342060",
+   "source_time_utc": "2026-12-02T11:49:00Z",
+   "expires_at_utc": "2026-12-02T23:49:00Z",
+   "fiabilite": "moyenne",
+   "score": 6,
+   "mentions": [
+    "FrenchRapUS"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Stat virale sur GTA 6 (baisse de 33 % des vols de voiture, 50 % des vols à main armée selon la police US) : 48 219 vues, 1 857 j'aime, 163 reprises ; un streamer GTA qui réagit fait le clip.",
+   "titles": [
+    "GTA 6 ferait *baisser*|la criminalité aux USA ?",
+    "La police US constate|une baisse depuis GTA 6|*-33 %* de vols de voiture"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip d'un streamer GTA 6 FR qui réagit à la stat (ou moment drôle de police/braquage en jeu). Mots-clés : GTA 6, criminalité, police, baisse. Lien : https://x.com/FrenchRapUS/status/2128094075446342060. Crédit : vérifier la source policière citée ; à défaut, crédit du relais.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 48219,
+    "likes": 1857,
+    "commentaires": 24,
+    "reprises": 163,
+    "abonnes": 534909,
+    "releve_utc": "2026-12-02T13:12:00Z"
+   }
   }
  ]
 }
