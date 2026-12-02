@@ -582,6 +582,116 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-02T21:16:58Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 83 (comptes distincts : 34, dont tendance : 4)\nSources hors X : 11 lus (+0 nouveau ; Dan Clancy enrichi de 2 sources Reddit)\nFile : +5 (dont 4 à sourcer, 2 fusionnés) ; meilleur : GTA 6, caméra libre sur toute la map (score 7, clip prêt)\nÉcartés journalisés : 13\nDrama urgent : aucun",
+   "anomalie": "",
+   "questions": [
+    "ISHOWSPEED : les tweets parlent d'une marque « Speedy » à 50 €, la file disait « Balun ». Même projet ? Sans réponse, la fiche reste sous « Balun » et le clip est à sourcer. https://x.com/FrenchRapUS/status/2128224272292426233",
+    "Trailer Angry Birds x Fortnite (sortie le 16 déc.) : écarté comme promo, pas de clip de stream. Défaut : écarté. Veux-tu le monter en actu ? https://x.com/HYPEX/status/2128235108683424032",
+    "Speclizer_ (gameplay GTA 6, non-streamer, 7,8 k abonnés) : entré en file comme gameplay sans streamer. Défaut : gardé. https://x.com/Speclizer_/status/2128210899920138645"
+   ],
+   "stats": {
+    "tweets_lus": 83,
+    "comptes": 34,
+    "tweets_tendance": 4,
+    "sources_hors_x": 11,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/Speclizer_/status/2128210899920138645",
+      "streamer": "Speclizer_",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2128232402027675868",
+      "streamer": "Anyme",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/manniilperez/status/2128209585974460761",
+      "streamer": "manniilperez",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/FamousDaintyLadiesPartyTime-mWFf4E947xgnfkzd",
+      "streamer": "AntoineDaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SnappyExquisitePeafowlPunchTrees-G0DyAyhRyZ6TGFPI",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/AnimatedOptimisticSoymilkTheThing-cZ_zLvjrc6upSh4X",
+      "streamer": "Hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/clemquicourt/clip/NurturingSquareQueleaPlanking-VgsPiq9oHkBNcbNo",
+      "streamer": "ClemQuiCourt",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mrsal_59/clip/DifficultCorrectMelonRuleFive-ryGv2mOQ95oiv2k7",
+      "streamer": "MrSal_59",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/ManlyDelightfulKumquatDendiFace-gEKB1lNSz5k8SDJS",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/SeductiveCogentDinosaurKAPOW-RZJoRCdWdfdkszx-",
+      "streamer": "hakaiwrld",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/KnottyEphemeralTrayMau5-tGK5__AW769K994e",
+      "streamer": "HortyUnderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/ThirstyManlyNarwhalTakeNRG-psbqHXApkWuCZ7Wn",
+      "streamer": "Khadim",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA 6 : caméra libre qui dézoome sur toute la map",
+      "tweets": 1,
+      "reactions": 1949,
+      "meilleur_tweet": "https://x.com/Speclizer_/status/2128210899920138645",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "GTA 6 : fille qui court contente (extrait 5 s)",
+      "tweets": 1,
+      "reactions": 2644,
+      "meilleur_tweet": "https://x.com/manniilperez/status/2128209585974460761",
+      "resultat": "écarté : extrait trop court, contexte illisible"
+     },
+     {
+      "sujet": "Nick Eh 30 et GTA 6",
+      "tweets": 1,
+      "reactions": 543,
+      "meilleur_tweet": "https://x.com/ayeejuju/status/2128221203852910936",
+      "resultat": "écarté : doublon, déjà traité"
+     },
+     {
+      "sujet": "GoodGamers : Battle Arena Fortnite",
+      "tweets": 1,
+      "reactions": 636,
+      "meilleur_tweet": "https://x.com/GoodGamers/status/2128216075162755130",
+      "resultat": "écarté : promo de carte UEFN, pas de clip de stream"
+     }
+    ]
+   }
   }
  ]
 }
