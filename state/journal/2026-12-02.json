@@ -900,6 +900,90 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-02T15:16:25Z",
+   "tache": "veille",
+   "rapport": "Collecte hors X en retard : 121 min (dernière collecte 13:12 UTC).\nTweets lus : 110 (comptes distincts : 36, dont tendance : 6).\nSources hors X : 3 lus (+0 en file).\nFile : +2 (dont 2 à sourcer ; meilleur : Fortnite « Out of Time » avec Drake et Gambit, score 8).\nÉcartés journalisés : 6.\nDrama : aucun déclenchement.",
+   "anomalie": "Collecte hors X en retard : 121 min (dernière collecte 13:12 UTC)",
+   "questions": [
+    "Fortnite « Out of Time » (score 8, à sourcer) : entré sous une nouvelle clé (fortnite-out-of-time-drake-gambit-2026-12-02) car l'ancienne fortnite-infinite-s1-lancement-2026-12-02 est expirée et ignorée par add. Défaut : on garde l'entrée à sourcer pour la production. Lien : https://x.com/Fortnite/status/2128127259429212524",
+    "Booba / Anyme (« VA PLEURER » en live TikTok) : un seul relais FR (riyadinhoo_), donc pas d'urgence. Défaut : écarté (score 4). Lien : https://x.com/riyadinhoo_/status/2128127587650286033"
+   ],
+   "stats": {
+    "tweets_lus": 110,
+    "comptes": 36,
+    "tweets_tendance": 6,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/FunUnusualGnatPeoplesChamp-3MvkzLp5nGB40kWU",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/EasyGoldenLocustNononoCat-NwnM9ARVSnTGqxgz",
+      "streamer": "FairyPeak",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2128127587650286033",
+      "streamer": "Booba",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128140859384172887",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Nick247X/status/2128117938033193065",
+      "streamer": "non identifié",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/GTA_6_GamePlay/status/2128114995418521932",
+      "streamer": "non identifié",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Fortnite : teaser de l'événement « Out of Time » (Drake, Captain X)",
+      "tweets": 3,
+      "reactions": 1686,
+      "meilleur_tweet": "https://x.com/Jorge_Most/status/2128127509380190387",
+      "resultat": "en file a_sourcer"
+     },
+     {
+      "sujet": "GTA 6 : secrets cachés (compilation)",
+      "tweets": 1,
+      "reactions": 668,
+      "meilleur_tweet": "https://x.com/GTA_6_GamePlay/status/2128114995418521932",
+      "resultat": "écarté : compilation sans streamer identifié"
+     },
+     {
+      "sujet": "GTA 6 : GT-R cachée trouvée par un joueur étranger",
+      "tweets": 1,
+      "reactions": 600,
+      "meilleur_tweet": "https://x.com/Nick247X/status/2128117938033193065",
+      "resultat": "écarté : vidéo non francophone"
+     },
+     {
+      "sujet": "Fait divers au Tennessee (adolescent héros d'un incendie)",
+      "tweets": 1,
+      "reactions": 1145,
+      "meilleur_tweet": "https://x.com/mattvanswol",
+      "resultat": "écarté : fait divers"
+     }
+    ]
+   }
   }
  ]
 }
