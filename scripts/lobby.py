@@ -78,7 +78,7 @@ def sync():
     sh("git checkout -q origin/main -- state")
 def commit_push(msg, paths):
     if NOPUSH: return True
-    sh(f"git add -A -- {paths}")
+    sh(f"git add -A --sparse -- {paths}")  # --sparse : posts/ exclu du clone léger (2 déc. 2026)
     if not sh("git diff --cached --quiet", check=False).returncode: return True
     sh(f'{GIT} commit -q -m "{msg}"')
     if NOPUSH: return True
@@ -149,6 +149,21 @@ def covered(e, posts):
     return False
 
 
+# ---------- doublons (règle d'Alix, 2 déc. 2026) ----------
+_STOP = set("les des une un le la de du et en au aux pour par sur dans avec son ses sa qui que quoi est sont pas plus tout tous the and for with from his her its this that live stream streamer clip video vidéo".split())
+def _mots(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", (s or "").lower()).encode("ascii", "ignore").decode()
+    return {w for w in re.findall(r"[a-z0-9]+", s) if len(w) >= 3 and w not in _STOP}
+def proche(it, e):
+    """Même sujet sous un autre nom : au moins 3 mots clés du sujet en commun et la moitié des mots du plus court (40 % si même origine)."""
+    a = _mots(it.get("topic", "") + " " + it.get("topic_key", "").replace("-", " "))
+    b = _mots(e.get("topic", "") + " " + e.get("topic_key", "").replace("-", " "))
+    if not a or not b: return False
+    n = len(a & b); j = n / min(len(a), len(b))
+    meme = (it.get("origin") or "").lower() == (e.get("origin") or "").lower()
+    return n >= 3 and (j >= 0.5 or (meme and j >= 0.4))
+
 # ---------- commandes ----------
 def cmd_queries(a):
     c = cfg(); m = load(M, {}); t = now()
@@ -158,7 +173,11 @@ def cmd_queries(a):
     qs = [f"({' OR '.join('from:' + x for x in g)}) since:{since} -filter:retweets" for g in c["query_groups"]]
     xt = c.get("x_trends", {})
     if xt.get("on"): qs += [f"{q} min_faves:{xt.get('min_faves', 500)} since:{since} -filter:retweets" for q in xt.get("queries", [])]
-    out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs})
+    q = load(Q, {"candidates": []})
+    ouverts = [{"topic_key": e["topic_key"], "topic": e["topic"], "status": e["status"]} for e in q.get("candidates", [])
+               if e["status"] == "en_attente" or (t - parse(e["added_at_utc"])).total_seconds() < 48 * 3600]
+    out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs,
+         "sujets_deja_en_file": ouverts[-60:]})
 
 def cmd_sources(a):
     sys.path.insert(0, f"{ROOT}/scripts"); import sources as S
@@ -190,6 +209,9 @@ def cmd_add(a):
                    for x in p["posts"] if x.get("status") in (ACTIF if alix else PRIS)):
                 res["ignores"].append((it["topic_key"], "déjà monté ou publié")); continue
             ex = next((e for e in q["candidates"] if e.get("topic_key") == it["topic_key"] or e.get("source_tweet") == it["source_tweet"]), None)
+            if not ex:   # même sujet sous un autre nom, encore ouvert ou fermé depuis moins de 48 h → fusion, pas de doublon
+                ex = next((e for e in q["candidates"] if proche(it, e) and (e["status"] == "en_attente"
+                           or (t - parse(e.get("closed_at_utc") or e["added_at_utc"])).total_seconds() < 48 * 3600)), None)
             ttl_h = c["ttl_hours"]
             if ex:
                 if ex["status"] in CLOSED and (not alix or ex["status"] == "publie"):
@@ -285,9 +307,9 @@ def next_slot(t, slots):
             if x > loc: return x.astimezone(dt.timezone.utc)
 
 def produits_session(posts, t):
-    """Vidéos (hors urgences) montées depuis moins de 4 h = session de production en cours."""
+    """Vidéos (hors urgences) montées depuis moins de 3 h = session de production en cours (règle d'Alix, 2 déc. 2026 : 4 h → 3 h)."""
     return [x for x in posts if not x.get("urgent") and x.get("status") in PRIS and x.get("proposed_at_utc")
-            and (t - parse(x["proposed_at_utc"])).total_seconds() < 4 * 3600]
+            and (t - parse(x["proposed_at_utc"])).total_seconds() < 3 * 3600]
 
 def cmd_lot(a):
     """Session de production : les meilleurs candidats encore frais au prochain créneau (4 vidéos max)."""

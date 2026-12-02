@@ -15,7 +15,7 @@ Buts :
 1. **Mettre ses choix en production** (ci-dessus).
 2. **Calibrer le juge** : exemples « Top » et recette dans `juge/inspirations.md`, comparaison de la note du juge avec celle d'Alix (`inspi.py calib`).
 
-Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé avec certitude (meilleure qualité, montage complet dans notre DA) ; sinon **la vidéo du post** (« reprise ») : crédit au compte qui l'a publiée, **filigranes et signatures jamais rognés ni masqués**, notre titre (jamais le leur mot pour mot), `docs/montage.md` §7ter.
+Source à utiliser, dans l'ordre : le **clip Twitch brut** s'il est retrouvé avec certitude (meilleure qualité, montage complet dans notre DA) ; sinon **la vidéo du post** (« reprise ») : crédit au compte qui l'a publiée (dans la légende), **filigranes, signatures et bandeaux tiers retirés** (recadrage ou masquage, seulement notre DA ; règle d'Alix, 2 déc. 2026), notre titre (jamais le leur mot pour mot), `docs/montage.md` §7ter.
 
 ## Clips « RATÉ » (30 nov. 2026)
 Si la note d'Alix contient `RATÉ`, c'est un clip qu'elle a vu ailleurs et que le Lobby aurait dû lui proposer. Il est traité comme ses autres choix (mis en production), PLUS un diagnostic :
@@ -32,7 +32,7 @@ Ce fichier sert à la revue hebdo : sources à ajouter, juge à recalibrer.
    - **X** : Apify `xquik/x-tweet-scraper` (`searchTerms: ["conversation_id:<id>"]`, maxItems 1), puis `--media`.
    - Toujours rien : verdict `ecarte`, format `illisible`, à signaler.
 3. Lire UNE planche par lien (Read) + la légende. Pas de transcription.
-4. **Juge** : un seul sous-agent au contexte vierge (Agent, general-purpose) pour tout le lot : planches, légendes, stats, notes d'Alix, cette grille et la règle « choix d'Alix ». Pour chaque post : score /10, **pourquoi** (1-2 lignes), **recette** (2-3 lignes), format, `streamer` (login Twitch ou « aucun », d'après légende, pseudo à l'écran ou visage), `zone` du jeu ou de la webcam dans le reel (fractions `x,y,w,h` ; défaut `0,0.5,1,0.5`), zone à garder pour une reprise (sans bandes noires ni texte de titre, filigranes conservés) et tout point sensible.
+4. **Juge** : un seul sous-agent au contexte vierge (Agent, general-purpose) pour tout le lot : planches, légendes, stats, notes d'Alix, cette grille et la règle « choix d'Alix ». Pour chaque post : score /10, **pourquoi** (1-2 lignes), **recette** (2-3 lignes), format, `streamer` (login Twitch ou « aucun », d'après légende, pseudo à l'écran ou visage), `zone` du jeu ou de la webcam dans le reel (fractions `x,y,w,h` ; défaut `0,0.5,1,0.5`), zone à garder pour une reprise (sans bandes noires ni texte de titre, sans filigrane ni bandeau tiers) et tout point sensible.
    - Grille /10 : sujet + accroche 0-4 · nom connu / sujet hype pour notre public (créateurs FR, Twitch, JV mainstream ; GTA VI compte même sans streamer) 0-3 · clarté en 2 s 0-1 · actu / ce qui fait parler en ce moment 0-1 · originalité 0-1.
    - **On juge le CONTENU, jamais le format d'origine** (décision d'Alix du 30 nov.) : un post en 16:9, en capture, en carrousel vidéo ou mal monté ne perd aucun point, c'est nous qui le remontons dans notre DA.
    - Si `note_alix_sur_10` existe : le juge note d'abord à l'aveugle, puis voit l'écart (utile pour `calib`).

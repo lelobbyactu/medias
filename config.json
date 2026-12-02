@@ -131,7 +131,8 @@
   "Inoxtag": "inoxtag",
   "WankilStudio": "wankilstudio",
   "Michoucroute_": "michou",
-  "TraytonTV": "trayton"
+  "TraytonTV": "trayton",
+  "NickEh30": "nickeh30"
  },
  "tiktok_layouts": {
   "_doc": "Webcam mémorisée par chaîne Twitch (espace 1920x1080), écrite par make_reel_916.py --save-layout après relecture OK.",
@@ -249,7 +250,9 @@
     "fugu_fps",
     "skyrroztv",
     "skyrroz",
-    "trayton"
+    "trayton",
+    "nickeh30",
+    "legrandjd"
    ],
    "fixed_games": [
     "Grand Theft Auto VI",
@@ -305,11 +308,12 @@
   }
  },
  "x_trends": {
-  "_doc": "Recherche X par tendance (30 nov. 2026), en plus des comptes suivis, pour attraper les comptes inconnus qui postent un clip qui buzze. Coût Apify : chaque tweet lu est payé ; min_faves filtre côté X. Ajuster min_faves si la conso Apify dépasse le budget.",
+  "_doc": "Recherche X par tendance (30 nov. 2026), en plus des comptes suivis, pour attraper les comptes inconnus qui postent un clip qui buzze. Coût Apify : chaque tweet lu est payé ; min_faves filtre côté X. Ajuster min_faves si la conso Apify dépasse le budget. Règle d'Alix (2 déc. 2026) : seuil 500 likes ; requête internationale pour le gameplay pur (on ne garde pas un streamer non francophone qui parle).",
   "on": true,
-  "min_faves": 1000,
+  "min_faves": 500,
   "queries": [
-   "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lang:fr filter:videos"
+   "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lang:fr filter:videos",
+   "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecraft OR \"Call of Duty\" OR Warzone) filter:native_video -lang:fr"
   ]
  }
 }

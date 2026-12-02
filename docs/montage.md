@@ -4,7 +4,7 @@
 Deux formats, choisis par la qualité de la source (ligne éditoriale d'Alix) :
 - **9:16 (format principal)**, `make_reel_916.py`, même vidéo sur Instagram et TikTok : **titre en haut**, webcam du streamer, **sous-titres au milieu** (bande noire), **gameplay en bas** (recadré en 4:3). Seulement si la webcam ET le gameplay recadré sont de qualité acceptable.
 - **16:9 (secours)**, `make_reel.py` : le clip tel qu'on le voit en live, **titre en haut**, **sous-titres en bas** (sous la vidéo). **Instagram seul.**
-Dans les deux cas : pas de crédit ni de nombre de vues à l'écran (crédit dans la légende), sous-titres DA (Unbounded ExtraBold 58 px, capitales, blanc à contour noir, mot prononcé en jaune, une ligne sans mot coupé, gros mots masqués sauf la 1re lettre).
+Dans les deux cas : **uniquement nos sous-titres** (sous-titres incrustés d'un tiers : version brute ou zone masquée, jamais gardés) (règle d'Alix, 2 déc. 2026) ; pas de crédit ni de nombre de vues à l'écran (crédit dans la légende), sous-titres DA (Unbounded ExtraBold 58 px, capitales, blanc à contour noir, mot prononcé en jaune, une ligne sans mot coupé, gros mots masqués sauf la 1re lettre).
 
 1. Le clip est dans `/tmp/clip.mp4` (fait par `python3 scripts/lobby.py take <id>`). `take` cherche le même moment en clip Twitch et, s'il le trouve, remplace `/tmp/clip.mp4` par la version d'origine 1080p60 ou plus (original X dans `/tmp/clip_x.mp4`). Champ `twitch` : si `found`, crédit `twitch.tv/<chaîne>` et `twitch.channel` sert au montage ; sinon crédit X. `found: false` n'est jamais bloquant.
 2. Numéro et nom du post : `python3 scripts/lobby.py reserve <id> reel Clips` → `NNNN-JJ_MM_AAAA-Clips`.
@@ -21,7 +21,7 @@ Dans les deux cas : pas de crédit ni de nombre de vues à l'écran (crédit dan
 ## 7ter. Reprise d'un post choisi par Alix (`reprise: true`)
 Pas de clip Twitch brut : la source est la vidéo du post (déjà recadrée si besoin ; `take` la télécharge).
 - Toujours `make_reel.py` (jamais `make_reel_916.py`) : `python3 scripts/make_reel.py --video /tmp/clip.mp4 --post <nom> --title "…" [--start S --end E]`. Vertical → plein écran avec titre ; sinon cadre sous le titre. Format noté 16:9 → **Instagram seul** (une vidéo reprise est le cas « non original » que TikTok pénalise).
-- **Filigranes et signatures du compte d'origine : jamais rognés, floutés ni couverts.** Couper seulement un écran de fin ou les temps morts.
+- **Filigranes, signatures et bandeaux d'un tiers : retirés** (recadrage ou masquage) ; on ne garde que les éléments de notre DA, la source va dans la légende (règle d'Alix, 2 déc. 2026), remplace la règle du 28 nov. Chercher d'abord la version brute. Couper aussi écran de fin et temps morts.
 - Plus de 60 s : garder les 20 à 60 meilleures secondes (90 maximum).
 - Notre titre en français, jamais celui du post mot pour mot (reprendre l'idée ou l'humour qu'Alix a aimé : champ `angle`). Sous-titres seulement si quelqu'un parle (`--no-subs` sinon, ou si c'est une musique).
 - Légende : texte + question, puis `Vidéo : <credit>`, puis hashtags.

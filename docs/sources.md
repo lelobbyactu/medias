@@ -11,3 +11,5 @@ Champs à remplir pour un élément venu d'ici : `source_url` = `url`, `source_t
 | `reddit` | Post très voté de r/LivestreamFail (clips et dramas de streamers, surtout internationaux) | **Clip** si le streamer est connu en France ou si le moment se comprend sans parole ; sinon dernier recours (score ≤ 5). Crédit = le streamer d'origine (`metrics.link` donne souvent le clip Twitch d'origine : le mettre en `media_url` et `source_url`), jamais Reddit ni l'auteur du post. |
 
 Le rapport ajoute une ligne : « Sources hors X : N lus (+M en file) ». Si `collecte.retard_min` > 90 ou si `collecte.rapport` montre une erreur, l'écrire en 1re ligne (« Collecte hors X en panne : … »).
+
+**Reddit** (règle d'Alix, 2 déc. 2026) : la collecte (GitHub Actions via Apify, toutes les 6 h) marche ; c'est la session de veille qui ne peut pas ouvrir reddit.com (réseau de l'environnement limité). Ne jamais essayer d'ouvrir reddit.com : utiliser les champs de l'élément (`media_url`, `metrics.link` → clip Twitch d'origine, titre, votes). Sans vidéo exploitable : en file `a_sourcer` avec le lien, pas « ignoré ». Ce n'est pas une anomalie.
