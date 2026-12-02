@@ -449,6 +449,24 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-02T03:23:26Z",
+   "tache": "production",
+   "rapport": "Anomalie : 1er envoi Telegram en échec (les dossiers posts/ étaient exclus du clone léger, donc `push` n'a rien poussé avant `proposer`) ; corrigé (sparse-checkout add posts/<nom>, push, posts remis en a_valider via lobby.py), les 2 vidéos sont bien parties sur Telegram. Alix a pu voir 2 alertes « envoi impossible » juste avant.\n\n2 vidéos envoyées sur Telegram :\n- « Kameto passe pour le CEO de Pronote » : 16:9 (webcam plein cadre, pas de place pour le 4:3), Instagram seul, juge 7/10, origine file (veille), clip Twitch d'origine twitch.tv/kamet0 (intro noire coupée, sous-titres relus).\n- « Booba tire sur Anyme : « il manque de respect à tout le monde » » : vertical repris (make_reel.py, 17 s extraites), Instagram seul, juge 7,5/10, origine file. Limite : bandeau « Supplément SDM » incrusté dans la vidéo du relais, non retirable ; passage choisi sans les propos violents ni « misogyne » plus loin dans la vidéo ; crédit « Vidéo : Booba (live TikTok), via Supplément SDM ».\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés (a_sourcer, source introuvable) : GTA 6 bug de garage en vue FPS ; GTA 6 braquage 150 000 $ en 1 min ; Fortnite mode FPS/escalade (aucun streamer d'origine ni clip Twitch trouvés, seulement des relais).\nFile : 19 en attente, 1 + 2 vidéos à valider.",
+   "anomalie": "1er envoi Telegram en échec (posts/ exclu du clone léger : push à vide avant proposer) ; corrigé et renvoyé, 2 alertes « envoi impossible » ont pu s'afficher chez Alix.",
+   "questions": [
+    "Booba x Anyme (https://x.com/riyadinhoo_/status/2127933180758073814) : la seule vidéo trouvée est un relais avec bandeau « Supplément SDM » incrusté ; je l'ai envoyée quand même (Instagram seul, passage de 17 s) : OK pour ce type de relais ou on écarte quand le bandeau d'un tiers est visible ?",
+    "GTA 6 braquage 150 000 $ (https://x.com/FrenchRapUS/status/2127872017894609227, 132 k vues, vidéo 720p de 163 s) : écarté car aucun créateur d'origine identifiable ; faut-il le monter quand même en créditant le relais, faute de mieux ?",
+    "Kameto « CEO de Pronote » (https://x.com/KametoTV/status/2127855931023339997) : le clip ne montre ni ne dit « Pronote » (le chat dit « comptable / mec du CDI »), le titre reprend la blague de son tweet ; gardé par défaut, à corriger si tu préfères un titre sur les lunettes.",
+    "Production avec clone léger : faut-il ajouter dans PIPELINE.md l'étape `git sparse-checkout add /posts/<nom>/` avant `push` ? Sans elle les vidéos ne partent pas et l'envoi Telegram échoue."
+   ],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 3,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 3
+   }
   }
  ]
 }
