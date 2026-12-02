@@ -1319,13 +1319,30 @@
   },
   {
    "id": "0057-02_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Kameto et le CEO de Pronote",
    "origin": "KametoTV",
    "source_tweet": "https://x.com/KametoTV/status/2127855931023339997",
    "queue_id": "c-20261201-2116-kameto-ceo-pronote",
-   "reserved_at_utc": "2026-12-02T03:12:53Z"
+   "reserved_at_utc": "2026-12-02T03:12:53Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kamet0/clip/LuckyCloudyClintmullinsPrimeMe-6SKpGNTift4XSOSN",
+    "offset": -2.0,
+    "dur": 59.69
+   },
+   "topic_key": "kameto-ceo-pronote",
+   "expires_at_utc": "2026-12-02T08:02:42Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-02T03:21:17Z",
+   "titre": "Kameto passe|pour le *CEO*|de Pronote",
+   "legende": "Nouvelles lunettes pour Kameto, et le chat lui colle direct l'étiquette comptable. Lui se voit en CEO de Pronote : tu le vois à quel poste ?\nClip : twitch.tv/kamet0\n#kameto #twitchfr #pronote #justchatting #lunettes",
+   "titres_alt": [
+    "Kameto met des *lunettes*|et le chat l'allume"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   },
   {
    "id": "0058-02_12_2026-Clips",
