@@ -845,6 +845,61 @@
     "a_sourcer_trouves": 2,
     "a_sourcer_abandonnes": 1
    }
+  },
+  {
+   "utc": "2026-12-02T13:16:58Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 61 (comptes distincts : 24, dont tendance : 0)\nSources hors X : 3 lus (+0 en file)\nFile : +3 (dont 3 à sourcer ; meilleur : JL Tomy annonce des serveurs RP sur GTA 6, score 6)\nÉcartés journalisés : 10\nRAS drama : aucun drama brûlant",
+   "anomalie": "",
+   "questions": [
+    "JL Tomy (serveurs RP GTA 6) : la seule vidéo trouvée est un relais LaTwitchance, possible bandeau. Entré à sourcer (clip brut JL Tomy à trouver). Choix par défaut : garder à sourcer.",
+    "Collab Fortnite x Fubuki/Pekora (Hololive) : cœur de cible discutable, aucune vidéo. Entré à sourcer score 6. Choix par défaut : garder, Alix tranche."
+   ],
+   "stats": {
+    "tweets_lus": 61,
+    "comptes": 24,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2128093225558925735",
+      "streamer": "JLTomy",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2128105992009416978",
+      "streamer": "inconnu (gameplay GTA 6)",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2128086404764709000",
+      "streamer": "Joyca",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128096435895931250",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/FunUnusualGnatPeoplesChamp-3MvkzLp5nGB40kWU",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/EasyGoldenLocustNononoCat-NwnM9ARVSnTGqxgz",
+      "streamer": "FairyPeak",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
