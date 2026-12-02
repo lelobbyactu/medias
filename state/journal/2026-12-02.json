@@ -827,6 +827,24 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-02T12:20:55Z",
+   "tache": "production",
+   "rapport": "Anomalie : outil add_repo absent (dépôt déjà cloné, push OK) ; `lot` n'affiche pas `a_sourcer` : 3 `take` ont échoué (media_url vide) et laissé les candidats en « pris », sourcés ensuite à la main.\n2 vidéos envoyées sur Telegram :\n1) « 5 ans de SECRET sur GTA VI : l'acteur le dit enfin à son fils » (0060) : 16:9 (cadre sous le titre), juge 8/10, origine : file (a_sourcer sourcé via Apify, vidéo native du tweet GTAVI_Countdown). Sous-titres FR traduits à la main (dialogue en anglais, relu), crédit relais.\n2) « Anyme envoie des VAS PLEURER à Booba en plein live » (0061) : 9:16 plein écran (enregistrement écran live TikTok), juge 7/10, origine : file (a_sourcer sourcé via Apify, vidéo du tweet LaTwitchance). Intro de 3 s avec légende d'un autre compte coupée, sous-titres incertains retirés, description corrigée selon le juge.\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés : ShiinaBR « 91 h GTA VI » (source introuvable : post image seule d'un leaker Fortnite) ; NickEh30 mayhem (anglophone, séquence calme, sous-titres Twitch incrustés) ; JLTomy #JLMiami partie 2 (juge 4/10, rien ne se passe).\nFile : 1 en attente, 25 écartés, 38 expirés.",
+   "anomalie": "add_repo absent ; `lot` n'affiche pas a_sourcer : 3 take en échec (candidats laissés en pris puis traités)",
+   "questions": [
+    "Le live TikTok du clip Anyme/Booba (https://x.com/LaTwitchance/status/2128081139877429739) : on ne voit pas clairement que l'hôte est Booba (identification basée sur le tweet) ; envoyé quand même (juge 7/10), à toi de trancher à la validation.",
+    "JLTomy #JLMiami partie 2 (https://x.com/JLTomyTV/status/2128044346612060180) écarté (juge 4/10, rien ne se passe, transcription quasi vide) ; par défaut on écarte ces extraits sans action.",
+    "ShiinaBR « 91 h pour finir GTA VI » (https://x.com/ShiinaBR/status/2127994899895394704) : post image seule d'un leaker Fortnite, aucun clip trouvé ; écarté par défaut. Faut-il garder ces posts-stats sans vidéo en file ?",
+    "Clip GTA VI en anglais (acteur d'Andres de León) : envoyé avec sous-titres FR faits à la main, car la transcription auto est fixée sur le français. Par défaut on traduit ainsi les actus GTA VI visuelles ; OK ?"
+   ],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 3,
+    "a_sourcer_trouves": 2,
+    "a_sourcer_abandonnes": 1
+   }
   }
  ]
 }
