@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 02/12 · **Clip** · titre « Le *glitch* qui transforme Jason en Superman » · Un glitch fait voler Jason dans GTA 6 · juge 6.5/10
 - 01/12 · **Clip** · titre « "Il y a eu des *clips* cette nuit ?" La réponse » · JL Tomy à Miami : les clips de la nuit · juge 6/10
 - 28/11 · **abandonné par Alix après validation** · titre « Le taser de GTA VI est tellement *satisfaisant* 🤫 » · GTA VI : il tase des passants au hasard et enchaîne les réactions (plage, rue, bateaux) · juge 7.5/10
 - 28/11 · **Clip** · titre « Domingo croise le *fils de Michael* dans GTA 6 » · Domingo découvre qui est le fils de Michael dans GTA V · juge 7.5/10
