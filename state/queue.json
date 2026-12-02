@@ -2,37 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261129-1716-jltomy-decollage-fusee-jlmiami",
-   "added_at_utc": "2026-11-29T17:16:32Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JLTomy réagit au décollage d'une fusée",
-   "topic_key": "jltomy-decollage-fusee-jlmiami",
-   "origin": "JLTomyTV",
-   "source_tweet": "https://x.com/JLTomyTV/status/2127070884724908190",
-   "primary_source": "https://x.com/JLTomyTV/status/2127070884724908190",
-   "source_time_utc": "2026-11-29T16:03:12Z",
-   "expires_at_utc": "2026-11-30T04:03:12Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "JLTomyTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127070563935854592/vid/avc1/1920x1080/MemMa31HqAhW11Vy.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Un streamer FR réagit à un décollage de fusée : moment spectaculaire, clip de 138 s à couper.",
-   "titles": [
-    "JLTomy s'extasie devant le décollage d'une fusée",
-    "Le décollage de fusée qui fait réagir JLTomy"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T05:16:18Z"
-  },
-  {
    "id": "c-20261130-0516-jltomy-5-etoiles-police-subathon-miami",
    "added_at_utc": "2026-11-30T05:16:18Z",
    "found_by": "veille",
@@ -1728,7 +1697,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers FR sur Fortnite (Inoxtag, Kameto, WaZz, Domingo…) qui testent le mode à la première personne. Mots-clés : Fortnite Infinite, première personne, teaser. Liens : https://x.com/Fortnite/status/2127840383040376980 ; https://x.com/HYPEX/status/2127840700179869940",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 122917,
@@ -1736,7 +1705,8 @@
     "commentaires": 147,
     "reprises": 434,
     "releve_utc": "2026-12-01T19:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T07:10:07Z"
   },
   {
    "id": "c-20261201-1915-gta6-rockstar-prochains-jeux-13-ans",
@@ -1767,7 +1737,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers FR GTA 6 qui réagissent à l'annonce (moment : réaction en live à la nouvelle sur les prochains jeux Rockstar). Mots-clés : GTA 6, Rockstar, 13 ans. Lien : https://x.com/FrenchRapUS/status/2127835285757272076",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 21555,
@@ -1775,7 +1745,8 @@
     "commentaires": 25,
     "reprises": 55,
     "releve_utc": "2026-12-01T19:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T07:10:07Z"
   },
   {
    "id": "c-20261201-1915-gta6-patch-graphismes-digital-foundry",
@@ -1806,7 +1777,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers FR GTA 6 qui comparent les graphismes du patch en live. Mots-clés : GTA 6 patch, graphismes, downgrade. Lien : https://x.com/Pirat_Nation/status/2127825807850770606",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 31823,
@@ -1814,7 +1785,8 @@
     "commentaires": 29,
     "reprises": 5,
     "releve_utc": "2026-12-01T19:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T07:10:07Z"
   },
   {
    "id": "c-20261201-2116-dofla-6200-subs",
