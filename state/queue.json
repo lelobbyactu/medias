@@ -1968,7 +1968,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers FR Fortnite (Inoxtag, Domingo, ZeratoR) qui réagissent à l'annonce ou montrent le locker. Mots-clés : « Fortnite Infinite », « locker », « skins ». Source : x.com/ShiinaBR/status/2127865539653468213 (92 000 vues).",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 214100,
@@ -1976,7 +1976,8 @@
     "commentaires": 232,
     "reprises": 391,
     "releve_utc": "2026-12-01T21:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T09:15:35Z"
   },
   {
    "id": "c-20261201-2315-booba-gims-demdem-tribunal-2026-12-01",
@@ -2446,6 +2447,82 @@
     "reprises": 126,
     "abonnes": 545470,
     "releve_utc": "2026-12-02T07:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0915-nickeh30-gta6-mayhem",
+   "added_at_utc": "2026-12-02T09:15:35Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "NickEh30 : chaos sur GTA 6 (clip « mayhem »)",
+   "topic_key": "nickeh30-gta6-mayhem",
+   "origin": "nickeh30",
+   "source_tweet": "https://www.twitch.tv/nickeh30/clip/PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0",
+   "primary_source": "https://www.twitch.tv/nickeh30/clip/PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0",
+   "source_time_utc": "2026-11-27T00:11:19Z",
+   "expires_at_utc": "2026-12-04T00:11:19Z",
+   "fiabilite": "haute",
+   "score": 5,
+   "mentions": [
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/nickeh30/clip/PleasantDirtyWallabyDancingBanana-0knKCXLfB4Uw-FS0",
+   "media_repo_path": "",
+   "angle": "Clip GTA 6 de 30 s à 8 184 vues (63 vues/h), le plus vu des 20 clips de NickEh30 de la semaine. Streamer anglophone et titre vague : à regarder avant montage (on ne garde que s'il se comprend sans parole).",
+   "titles": [
+    "NickEh30 déclenche le *chaos* sur GTA 6",
+    "Le *mayhem* total de NickEh30 dans GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 8184,
+    "releve_utc": "2026-12-02T08:27:03Z"
+   }
+  },
+  {
+   "id": "c-20261202-0915-jltomy-jlmiami-clips-nuit-partie2",
+   "added_at_utc": "2026-12-02T09:15:35Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JLTomy : « J'espère qu'il y a eu des clips cette nuit » (#JLMiami, partie 2)",
+   "topic_key": "jltomy-jlmiami-clips-nuit-partie2",
+   "origin": "JLTomyTV",
+   "source_tweet": "https://x.com/JLTomyTV/status/2128044346612060180",
+   "primary_source": "https://x.com/JLTomyTV/status/2128044346612060180",
+   "source_time_utc": "2026-12-02T08:31:24Z",
+   "expires_at_utc": "2026-12-02T20:31:24Z",
+   "fiabilite": "haute",
+   "score": 5,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128044041006686208/vid/avc1/1280x720/vh1PJRX-cPyOfAMV.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Extrait de 40 s de la partie 2 du vlog #JLMiami de JLTomy (1,4 M sur Twitch). Peu de réactions pour l'instant (27 likes, 0 réponse, 2 124 vues) : sujet faible, à départager avec les autres #JLMiami en file.",
+   "titles": [
+    "JLTomy espère des *clips* après sa nuit à Miami",
+    "#JLMiami : la nuit de JLTomy à *Miami*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2124,
+    "likes": 27,
+    "commentaires": 0,
+    "reprises": 1,
+    "abonnes": 112329,
+    "releve_utc": "2026-12-02T09:13:44Z"
    }
   }
  ]
