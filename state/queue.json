@@ -2,69 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261129-1316-anyme-smic-streamer-2026-11-29",
-   "added_at_utc": "2026-11-29T13:16:02Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Anyme ne streamerait pas au SMIC",
-   "topic_key": "anyme-smic-streamer-2026-11-29",
-   "origin": "Anyme023",
-   "source_tweet": "https://x.com/LaTwitchance/status/2127000828518990160",
-   "primary_source": "https://x.com/LaTwitchance/status/2127000828518990160",
-   "source_time_utc": "2026-11-29T11:24:49Z",
-   "expires_at_utc": "2026-11-29T23:24:49Z",
-   "fiabilite": "moyenne",
-   "score": 6,
-   "mentions": [
-    "LaTwitchance",
-    "VODtwxtch"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2126998789764378624/vid/avc1/576x820/-rsh1uiHkGRJZe1a.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Question de la rémunération des streamers posée en direct par McFly et Carlito, réponse nette et courte : sujet qui divise et se comprend en quelques secondes.",
-   "titles": [
-    "Anyme ne streamerait plus|au *SMIC* : « ça ne sert à rien »",
-    "Anyme et le *SMIC* du streamer|« être connu sans avantages »"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T01:15:42Z"
-  },
-  {
-   "id": "c-20261129-1316-jltomy-fusee-camping-car-subathon-2026-1",
-   "added_at_utc": "2026-11-29T13:16:02Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JLTomy part voir une fusée décoller depuis un camping-car (subathon Miami)",
-   "topic_key": "jltomy-fusee-camping-car-subathon-2026-11-29",
-   "origin": "jltomy",
-   "source_tweet": "https://www.twitch.tv/jltomy/clip/ProudSparklingMarrowPunchTrees-toyrU-4ED1ZaDQjQ",
-   "primary_source": "https://www.twitch.tv/jltomy/clip/ProudSparklingMarrowPunchTrees-toyrU-4ED1ZaDQjQ",
-   "source_time_utc": "2026-11-29T11:27:49Z",
-   "expires_at_utc": "2026-11-29T23:27:49Z",
-   "fiabilite": "élevée",
-   "score": 6,
-   "mentions": [
-    "Twitch"
-   ],
-   "media_url": "https://www.twitch.tv/jltomy/clip/ProudSparklingMarrowPunchTrees-toyrU-4ED1ZaDQjQ",
-   "media_repo_path": "",
-   "angle": "Absurde et visuel : une fusée en camping-car pendant un subathon, clip qui prend 319 vues par heure dès sa sortie.",
-   "titles": [
-    "JLTomy part voir une *fusée*|décoller depuis son camping-car",
-    "Subathon à Miami : le *décollage*|d'une fusée en camping-car"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-11-30T01:15:42Z"
-  },
-  {
    "id": "c-20261129-1516-jltomy-transition-gta6-2026-11-28",
    "added_at_utc": "2026-11-29T15:16:37Z",
    "found_by": "veille",
@@ -1504,7 +1441,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Fortnite FR ; skins Doctor Doom, Thor, Cyclops ; chercher un streamer ou YouTuber FR qui montre ou commente les skins en live ou en clip Twitch ; mots-clés : Fortnite, Avengers, Doomsday, Doom, Cyclops.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 95384,
@@ -1513,7 +1450,8 @@
     "reprises": 148,
     "abonnes": 4430292,
     "releve_utc": "2026-12-01T13:16:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T01:17:00Z"
   },
   {
    "id": "c-20261201-1317-fortnite-teaser-infinite-code",
@@ -1545,7 +1483,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Fortnite ; teaser Infinite (vidéos à 19 h et 00 h UTC, image avec code IRL) ; chercher un streamer FR qui réagit ou part chercher le code ; mots-clés : Fortnite, Infinite, teaser, code IRL.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 64276,
@@ -1554,7 +1492,8 @@
     "reprises": 80,
     "abonnes": 4430292,
     "releve_utc": "2026-12-01T13:16:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T01:17:00Z"
   },
   {
    "id": "c-20261201-1317-jlmiami-fake-aenot",
@@ -1585,7 +1524,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "#JLMiami ; Fake (@Fakemonstre), Aenot, JL Tomy ; live ou vlog à Miami ; chercher le moment où Fake craque et la discussion sur la conduite d'Aenot ; vérifier qu'il s'agit bien d'un clash (contenu flou) ; clip Twitch de JL Tomy ou Fake.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 4889,
@@ -1594,7 +1533,8 @@
     "reprises": 2,
     "abonnes": 112332,
     "releve_utc": "2026-12-01T13:16:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T01:17:00Z"
   },
   {
    "id": "c-20261201-1317-gta6-ps5-remboursement-ce-108255",
@@ -1625,7 +1565,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "GTA 6 PS5 ; erreur CE-108255-1 à l'écran ; streamers PS5 FR qui montrent le crash en boucle ou annoncent le remboursement ; mots-clés : CE-108255, remboursement, crash, PS5.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 7786,
@@ -1634,7 +1574,8 @@
     "reprises": 2,
     "abonnes": 1844051,
     "releve_utc": "2026-12-01T13:16:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-02T01:17:00Z"
   },
   {
    "id": "c-20261201-1516-gta6-bug-garage-premiere-personne",
@@ -2326,6 +2267,249 @@
    "stats": {
     "vues": 1765,
     "releve_utc": "2026-12-01T23:13:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-booba-anyme-live-tiktok-2026-12-02",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Booba attaque Anyme dans un live TikTok (NRJ Music Awards)",
+   "topic_key": "booba-anyme-live-tiktok-2026-12-02",
+   "origin": "Booba",
+   "source_tweet": "https://x.com/riyadinhoo_/status/2127933180758073814",
+   "primary_source": "https://x.com/riyadinhoo_/status/2127933180758073814",
+   "source_time_utc": "2026-12-02T01:09:40Z",
+   "expires_at_utc": "2026-12-02T13:09:40Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "LaTwitchance",
+    "riyadinhoo_"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127933060041547776/vid/avc1/1080x1920/hRzomPrZ0t6r_u46.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Booba descend Anyme en live TikTok (« il manque de respect à tout le monde », « il n'a aucun talent ») ; Anyme vient de remporter la révélation masculine aux NRJ Music Awards et il est sur la liste blanche (concerné). Repris par riyadinhoo_ et LaTwitchance dans l'heure, mais réactions encore faibles (3 k vues max).",
+   "titles": [
+    "Booba charge Anyme en live sur TikTok",
+    "Booba tacle Anyme : le drama des NRJ Music Awards"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 54,
+    "likes": 0,
+    "commentaires": 0,
+    "reprises": 0,
+    "abonnes": 21136,
+    "releve_utc": "2026-12-02T01:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-booba-squeezie-pet-sdm-2026-12-02",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Booba ressort le pet de Squeezie sur SDM (live TikTok)",
+   "topic_key": "booba-squeezie-pet-sdm-2026-12-02",
+   "origin": "Booba",
+   "source_tweet": "https://x.com/riyadinhoo_/status/2127918369089470575",
+   "primary_source": "https://x.com/riyadinhoo_/status/2127918369089470575",
+   "source_time_utc": "2026-12-02T00:10:48Z",
+   "expires_at_utc": "2026-12-02T12:10:48Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "LaTwitchance",
+    "riyadinhoo_"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127918333324349440/vid/avc1/576x1024/HIaSbaQD6vgrimiW.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Booba revient sur la séquence où Squeezie a pété sur SDM (« il aime ça ») dans son live TikTok ; Squeezie est sur la liste blanche (concerné). Vidéo de 116 s à couper. Peu de réactions (2,2 k vues sur le meilleur tweet) : l'intérêt tient au nom de Squeezie, pas au buzz.",
+   "titles": [
+    "Booba ressort le pet de Squeezie sur SDM",
+    "Booba se moque du pet de Squeezie"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2177,
+    "likes": 15,
+    "commentaires": 0,
+    "reprises": 2,
+    "abonnes": 21136,
+    "releve_utc": "2026-12-02T01:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-bichou-124k-miami-kick-2026-12-02",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Bichou : 124 000 € gagnés en deux semaines de stream à Miami (Kick)",
+   "topic_key": "bichou-124k-miami-kick-2026-12-02",
+   "origin": "Bichou",
+   "source_tweet": "https://x.com/LaTwitchance/status/2127919799007392148",
+   "primary_source": "https://x.com/LaTwitchance/status/2127919799007392148",
+   "source_time_utc": "2026-12-02T00:16:29Z",
+   "expires_at_utc": "2026-12-02T12:16:29Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "LaTwitchance"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127919768501981184/vid/avc1/576x506/_rCa0rn4fCCrl0JF.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Bichou révèle 124 000 € en deux semaines de stream à Miami grâce à Kick : le sujet argent du Just Chatting fait réagir. Relais LaTwitchance seul (3,8 k vues, 23 likes, 1 citation). Crédit à vérifier : compte X ou chaîne de Bichou non identifié dans la veille.",
+   "titles": [
+    "Bichou gagne 124 000 € en deux semaines de stream",
+    "124 000 € à Miami : Bichou dévoile ses chiffres"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 3835,
+    "likes": 23,
+    "commentaires": 1,
+    "reprises": 1,
+    "abonnes": 95817,
+    "releve_utc": "2026-12-02T01:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-mec-fou-serein-topdetwitch-2026-12-01",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Un live tombe sur « un mec aussi fou » (streamer non identifié)",
+   "topic_key": "mec-fou-serein-topdetwitch-2026-12-01",
+   "origin": "inconnu",
+   "source_tweet": "https://x.com/TopDeTwitch/status/2127911565550854374",
+   "primary_source": "https://x.com/TopDeTwitch/status/2127911565550854374",
+   "source_time_utc": "2026-12-01T23:43:46Z",
+   "expires_at_utc": "2026-12-02T11:43:46Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "TopDeTwitch"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2127911523766894592/vid/avc1/1080x1350/iT7zHnC_xTHA9C1P.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Vidéo de 29 s au format 4:5 sans nom de streamer : un inconnu « trop sérein » face à un personnage fou. 150 likes, 6 réponses et 16 reprises en 1 h : bon signal de réaction, mais sujet illisible sans le clip d'origine.",
+   "titles": [
+    "Il tombe sur un mec complètement fou en live",
+    "Un live qui part en vrille : « trop serein »"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Identifier le streamer et le live d'origine à partir de la vidéo TopDeTwitch (2127911565550854374, 29 s, « You qui s'attendait tellement pas à être tombé sur un mec aussi fou… »). Chercher le clip Twitch ou la VOD (mots-clés « trop serein », « mec fou »). Crédit au streamer d'origine, jamais TopDeTwitch.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 10612,
+    "likes": 150,
+    "commentaires": 6,
+    "reprises": 16,
+    "abonnes": 48029,
+    "releve_utc": "2026-12-02T01:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-jltomy-jlmiami-degrade-nono-2026-12-01",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JLTomy à Miami : le « dégradé de Nono » (#JLMiami)",
+   "topic_key": "jltomy-jlmiami-degrade-nono-2026-12-01",
+   "origin": "jltomy",
+   "source_tweet": "https://x.com/JLTomyTV/status/2127914726256766993",
+   "primary_source": "https://x.com/JLTomyTV/status/2127914726256766993",
+   "source_time_utc": "2026-12-01T23:56:20Z",
+   "expires_at_utc": "2026-12-02T11:56:20Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "JLTomyTV"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Série de moments du stream à Miami (#JLMiami, 10 tweets en 3 h) : le chat se moque du dégradé de Nono. Meilleur tweet 212 likes et 4,9 k vues, mais ce sont des photos : il faut le clip vidéo du stream. JLTomy est sur la liste blanche (palier 2).",
+   "titles": [
+    "Le dégradé de Nono qui enflamme le chat de JLTomy",
+    "JLTomy à Miami : le dégradé de Nono"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Chercher le clip vidéo du stream JLTomy (Twitch « jltomy ») à Miami : moment « dégradé de Nono » (tweet 2127914726256766993, photo), « le coiffeur lui allume le crâne » (2127905868570120610), « C'est la seule meuf » (2127910796340441382). Mots-clés : dégradé, Nono, coiffeur, #JLMiami. Crédit jltomy.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 4860,
+    "likes": 212,
+    "commentaires": 2,
+    "reprises": 5,
+    "abonnes": 112324,
+    "releve_utc": "2026-12-02T01:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261202-0117-fortnite-infinite-s1-lancement-2026-12-0",
+   "added_at_utc": "2026-12-02T01:17:00Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fortnite Infinite : lancement de la saison 1 annoncé pour ce soir",
+   "topic_key": "fortnite-infinite-s1-lancement-2026-12-02",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/ShiinaBR/status/2127931048176812037",
+   "primary_source": "https://x.com/ShiinaBR/status/2127931048176812037",
+   "source_time_utc": "2026-12-02T01:01:11Z",
+   "expires_at_utc": "2026-12-02T13:01:11Z",
+   "fiabilite": "🟡",
+   "score": 5,
+   "mentions": [
+    "HYPEX",
+    "ShiinaBR"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Événement JV mainstream pour les 14-30 : teaser « for tonight » relayé par des insiders (plus de 1 000 likes sur les teasers). Sans trailer (exclu), il faut un moment de stream de streamers FR qui découvrent le mode ou réagissent.",
+   "titles": [
+    "Fortnite Infinite : les streamers découvrent le mode",
+    "Infinite ce soir : la réaction des streamers"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Clip de streamer FR qui joue ou réagit à Fortnite Infinite (saison 1) dans les heures qui suivent le lancement : streamers Fortnite de la liste blanche (Inoxtag, Michoucroute, ZeratoR...), mots-clés « Infinite », « saison 1 ». Éviter le trailer et les teasers (exclus). Ne pas confondre avec le skin Ember & Blade / Elf on the Shelf (sujet à part, faible).",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 33245,
+    "likes": 422,
+    "commentaires": 11,
+    "reprises": 31,
+    "abonnes": 1924016,
+    "releve_utc": "2026-12-02T01:15:00Z"
    }
   }
  ]
