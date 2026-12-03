@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:01.97,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OULÀ{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.17,0:00:04.31,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DARK{\c&HFFFFFF&} JASON ?
+Dialogue: 0,0:00:04.31,0:00:05.63,Sub,,0,0,0,,{\pos(540,1428)}DARK {\c&H3DFFF2&}JASON ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.09,0:00:06.67,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OH{\c&HFFFFFF&} C'EST NIKO BELLIC !
+Dialogue: 0,0:00:06.67,0:00:06.81,Sub,,0,0,0,,{\pos(540,1428)}OH {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} NIKO BELLIC !
+Dialogue: 0,0:00:06.81,0:00:08.45,Sub,,0,0,0,,{\pos(540,1428)}OH C'EST {\c&H3DFFF2&}NIKO BELLIC !{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.41,0:00:10.37,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.37,0:00:12.59,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON !{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.33,0:00:14.89,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUAH !{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.95,0:00:17.13,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUAH !{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.13,0:00:17.41,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} GTA 4 !
+Dialogue: 0,0:00:17.41,0:00:17.71,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}GTA{\c&HFFFFFF&} 4 !
+Dialogue: 0,0:00:17.71,0:00:19.11,Sub,,0,0,0,,{\pos(540,1428)}DE GTA {\c&H3DFFF2&}4 !{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.75,0:00:22.67,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}P***** !{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.87,0:00:27.09,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUAH !{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.09,0:00:28.29,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}INCROYABLE !{\c&HFFFFFF&}
