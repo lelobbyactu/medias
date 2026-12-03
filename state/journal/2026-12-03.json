@@ -1311,6 +1311,76 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-03T15:17:21Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte Twitch/Reddit en retard de 138 min (dernière 12:55Z), 0 source hors X lue.\nTweets lus : 99 (comptes distincts : 33, dont tendance : 4)\nSources hors X : 0 lus (+0 en file)\nFile : +4 (dont 1 à sourcer ; meilleur score : 6, GTA VI météo localisée, butin secrets, Walid Sax)\nÉcartés journalisés : 1\nDrama brûlant : aucun",
+   "anomalie": "Collecte Twitch/Reddit en retard de 138 min (dernière 12:55Z), 0 source hors X lue.",
+   "questions": [
+    "Teaser Fortnite Infinite « faisceau rouge / Cyclops » (3 déc. 14:04Z, 3,8k likes, 143k vues, https://x.com/HYPEX/status/2128490577884782687) : bloqué par l'anti-doublon (sujet fortnite-infinite-s1-lancement-2026-12-02 fermé il y a moins de 48 h). Défaut : rouvrir en nouvelle entrée à sourcer, à valider par vous ?",
+    "Procès MrBeast Burger (Dexerto, 79k vues, 1,4k likes, https://x.com/Dexerto/status/2128489445322076337) : écarté, hors streaming/JV et procès d'entreprise sans clip de stream possible. Défaut : écarté.",
+    "Réponse de Rockstar à Hideo Kojima (15,7k likes, https://x.com/RockstarGames/status/2128484359158325641) : entré à sourcer sans avoir lu le tweet d'origine de Kojima. Défaut : à sourcer, à retirer si rien de solide."
+   ],
+   "stats": {
+    "tweets_lus": 99,
+    "comptes": 33,
+    "tweets_tendance": 4,
+    "sources_hors_x": 0,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/youtube_replay1/status/2128481614141571441",
+      "streamer": "Walid Sax",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2128501765016260821",
+      "streamer": "Walid Sax",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/videotech/status/2128482425424535822",
+      "streamer": "non identifié",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Millzaatv_/status/2128489865834615262",
+      "streamer": "non identifié",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA VI : météo localisée (tonnerre / ciel dégagé)",
+      "tweets": 1,
+      "reactions": 957,
+      "meilleur_tweet": "https://x.com/videotech/status/2128482425424535822",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "GTA VI : spots de butin secrets",
+      "tweets": 1,
+      "reactions": 701,
+      "meilleur_tweet": "https://x.com/Millzaatv_/status/2128489865834615262",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Fortnite Infinite : teaser (Jorge_Most)",
+      "tweets": 1,
+      "reactions": 1258,
+      "meilleur_tweet": "https://x.com/Jorge_Most/status/2128490164032766383",
+      "resultat": "écarté : anti-doublon 48 h (voir question)"
+     },
+     {
+      "sujet": "Justice « Speedboat Sunset » (OST GTA 6)",
+      "tweets": 1,
+      "reactions": 796,
+      "meilleur_tweet": "https://x.com/SynthPotato/status/2128479009453609312",
+      "resultat": "écarté : musique officielle, droits"
+     }
+    ]
+   }
   }
  ]
 }
