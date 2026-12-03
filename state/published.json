@@ -1462,13 +1462,31 @@
   },
   {
    "id": "0062-03_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "La Menace affirme en direct qu'on lui a proposé de faire des vidéos pour inciter ses abonnés à voter David Lisnard à la présidentielle, et dit avoir refusé",
    "origin": "MarketBastard",
    "source_tweet": "https://x.com/MarketBastard/status/2127847364157137120",
    "queue_id": "c-20261203-0301-inspi-31",
-   "reserved_at_utc": "2026-12-03T03:17:11Z"
+   "reserved_at_utc": "2026-12-03T03:17:11Z",
+   "choix_alix": true,
+   "note_alix": 9.0,
+   "avertissement": "Politique, présidentielle 2027 + accusation sans preuve : La Menace ne dit pas qui l'a contacté (ni si c'est au nom de Lisnard) et soupçonne d'autres créateurs payés sans nom ni preuve. Source = extrait du live reposté sur X par @MarketBastard ; chat avec pubs casino Stake recadré.",
+   "clip": {
+    "url": "https://raw.githubusercontent.com/lelobbyactu/medias/main/posts/_alix/inspi-31.mp4",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "inspi-31",
+   "expires_at_utc": "2026-12-10T03:01:24Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-03T03:20:26Z",
+   "titre": "La Menace : on m'a|proposé de faire|voter *Lisnard*",
+   "legende": "La Menace dit qu'on lui a proposé de pousser un candidat pour 2027, et qu'il a refusé. Il ne dit pas qui l'a contacté. Un créateur devrait-il accepter ce genre d'offre ? 👀\n\nVidéo : x.com/MarketBastard\n\n#lamenace #davidlisnard #presidentielle2027 #twitchfr #drama",
+   "titres_alt": [],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
