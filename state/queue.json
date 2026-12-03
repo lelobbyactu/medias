@@ -41,42 +41,6 @@
    "closed_at_utc": "2026-12-01T12:18:33Z"
   },
   {
-   "id": "c-20261130-1716-fortnite-infinite-teaser",
-   "added_at_utc": "2026-11-30T17:16:32Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite tease Infinite, la communauté s'emballe",
-   "topic_key": "fortnite-infinite-teaser",
-   "origin": "Fortnite",
-   "source_tweet": "https://x.com/Fortnite/status/2127432415358636367",
-   "primary_source": "https://x.com/Fortnite/status/2127432415358636367",
-   "source_time_utc": "2026-11-30T15:12:27Z",
-   "expires_at_utc": "2026-12-01T03:12:27Z",
-   "fiabilite": "haute",
-   "score": 7,
-   "mentions": [
-    "Fortnite",
-    "FortniteFR",
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Le teaser officiel de Fortnite (28 k likes) et les keyarts et teasers de HYPEX et ShiinaBR (2 à 5 k likes chacun) : une annonce que tout le public Fortnite suit en direct.",
-   "titles": [
-    "Fortnite tease *Infinite* et la communauté s'emballe",
-    "Le teaser *Infinite* de Fortnite fait exploser les réactions"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Réactions de streamers FR Fortnite au teaser 'Infinite' (keyart, teaser de map). Clips Twitch 15-60 s : 'Infinite', 'teaser', 'keyart', 'nouvelle map'. Sinon, moment de jeu sur la nouvelle map annoncée.",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-12-01T05:14:06Z"
-  },
-  {
    "id": "c-20261130-1916-fortnite-infinite-teasers-map",
    "added_at_utc": "2026-11-30T19:16:08Z",
    "found_by": "veille",
@@ -138,37 +102,6 @@
    "status": "expire",
    "note": "Information relayée par un compte FR, pas de source Rockstar dans la collecte : à confirmer avant titrage. La version 'vrais visages des acteurs' est écartée (rumeur).",
    "closed_at_utc": "2026-12-01T07:09:12Z"
-  },
-  {
-   "id": "c-20261130-1916-jltomy-subathon-miami-sprint",
-   "added_at_utc": "2026-11-30T19:16:08Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Subathon de JLTomy à Miami : concours de sprint",
-   "topic_key": "jltomy-subathon-miami-sprint",
-   "origin": "jltomy",
-   "source_tweet": "https://www.twitch.tv/jltomy/clip/LitigiousSullenHippoFeelsBadMan-H6BOSk0hsA7BtP2W",
-   "primary_source": "https://www.twitch.tv/jltomy/clip/LitigiousSullenHippoFeelsBadMan-H6BOSk0hsA7BtP2W",
-   "source_time_utc": "2026-11-30T16:03:19Z",
-   "expires_at_utc": "2026-12-01T04:03:19Z",
-   "fiabilite": "🟢",
-   "score": 5,
-   "mentions": [
-    "twitch",
-    "x:@JLTomyTV"
-   ],
-   "media_url": "https://www.twitch.tv/jltomy/clip/LitigiousSullenHippoFeelsBadMan-H6BOSk0hsA7BtP2W",
-   "media_repo_path": "",
-   "angle": "Clip de subathon (Just Chatting) : 560 vues en 3 h, forte accélération ; le moment (concours de sprint, invité Nono) reste à comprendre à la vidéo.",
-   "titles": [],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "Score 5 au seuil ; titre vague. Titres à écrire après visionnage. Crédit twitch.tv/jltomy.",
-   "closed_at_utc": "2026-12-01T05:14:06Z"
   },
   {
    "id": "c-20261130-2116-domingo-etoiles-rayou-prime",
@@ -2339,7 +2272,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Réaction d'un gros streamer GTA FR à l'annonce (Domingo, Michou, Donatcho…) ; mots-clés : Dan Houser, Rockstar, jeu satirique. Aucune vidéo dans les posts : sans réaction de streamer, le sujet reste sans clip.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 96719,
@@ -2348,7 +2281,8 @@
     "reprises": 81,
     "abonnes": 883307,
     "releve_utc": "2026-12-02T17:14:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T05:15:51Z"
   },
   {
    "id": "c-20261202-1717-skewmond-rejoint-karmine-corp-2026-12-02",
@@ -2379,7 +2313,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Clip de stream de SkewMond qui réagit à son arrivée ou à ses débuts ce samedi (#KCWIN) ; mots-clés : SkewMond, Karmine Corp. La vidéo du club n'est pas un clip de stream.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 17607,
@@ -2388,7 +2322,8 @@
     "reprises": 155,
     "abonnes": 572182,
     "releve_utc": "2026-12-02T17:14:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T05:15:51Z"
   },
   {
    "id": "c-20261202-1717-twitch-donatchottv-gta6-ces-quoi",
