@@ -52,6 +52,101 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-03T19:17:20Z",
+   "tache": "veille",
+   "rapport": "Collecte hors X en retard : 96 min (dernière collecte 17:38 UTC) ; 8 clips Twitch lus, aucun retenu (vues trop faibles).\nTweets lus : 94 (comptes distincts : 38, dont tendance : 6)\nSources hors X : 8 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : NickEh30 x Fortnite, score 7) ; 2 rebuzz ignorés par le dédoublonnage (Drake x Fortnite, teaser Infinite : entrées expirées < 48 h)\nÉcartés journalisés : 7 ; drama déclenché : aucun",
+   "anomalie": "Collecte hors X en retard : 96 min (seuil 90)",
+   "questions": [
+    "Dofla « déban de Twitch » (doflaFR, 4 k likes, clip TopDeTwitch de 46 s déjà disponible) : drama FR fort, mais le tweet évoque l'extrême droite, donc écarté par défaut (politique). Tu le veux quand même ? https://x.com/doflaFR/status/2128544026643070993",
+    "Laylow : clip de 40 min en plan-séquence en live sur Twitch ce soir à 21 h (ShadesFrance). Rien à monter maintenant ; à couvrir demain ? https://x.com/ShadesFrance/status/2128555470294233555",
+    "Drake (Captain X) et teaser Fortnite Infinite : rebuzz ignorés par le dédoublonnage (entrées expirées il y a moins de 48 h). Défaut : laissés ignorés, sauf si tu veux les rouvrir à la main."
+   ],
+   "stats": {
+    "tweets_lus": 94,
+    "comptes": 38,
+    "tweets_tendance": 6,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/djilsi/clip/ProductiveDaintyAyeayeCeilingCat-ow4kKWaIWswjelcX",
+      "streamer": "djilsi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TriangularIronicWombatOneHand-L2FJbjiVj52RIp1h",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/MagnificentEvilWolfPipeHype-d-M_Xi6flQT2bFYO",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WealthyObservantRadishRalpherZ-7duv2_xo1_X-d1ei",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/catboat/clip/CuriousDiligentZebraTinyFace-m8PFahyl7fh2_0Ek",
+      "streamer": "catboat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/HorribleTenderSangPlanking-TDJuZ0x02ikFm7bM",
+      "streamer": "ragevl_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/PricklyPoisedWoodcockDancingBaby-7o_YpfEUHf9kVSqD",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zacknani/clip/ScaryEsteemedGrasshopperMau5-AyKbPlTWGjZWJekI",
+      "streamer": "zacknani",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/doflaFR/status/2128544026643070993",
+      "streamer": "Dofla",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Dofla déban de Twitch",
+      "tweets": 1,
+      "reactions": 4508,
+      "meilleur_tweet": "https://x.com/doflaFR/status/2128544026643070993",
+      "resultat": "question à Alix (politique ambigu)"
+     },
+     {
+      "sujet": "GTA 6 chapitre 3, spoiler Raul Bautista",
+      "tweets": 1,
+      "reactions": 3920,
+      "meilleur_tweet": "https://x.com/MannyPerez1/status/2128551915856220194",
+      "resultat": "écarté : aucune vidéo"
+     },
+     {
+      "sujet": "GTA 6 contenu adulte / promo VIP",
+      "tweets": 3,
+      "reactions": 1191,
+      "meilleur_tweet": "https://x.com/thatgreengirl22/status/2128546620354576831",
+      "resultat": "écarté : nudité / promo"
+     },
+     {
+      "sujet": "Animation fan Fortnite (poissons)",
+      "tweets": 1,
+      "reactions": 1340,
+      "meilleur_tweet": "https://x.com/Andrian1GB/status/2128548769620791345",
+      "resultat": "écarté : animation fan, pas de stream"
+     }
+    ]
+   }
   }
  ]
 }
