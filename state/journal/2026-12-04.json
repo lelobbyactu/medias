@@ -1,0 +1,57 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-03T17:17:10Z",
+   "tache": "veille",
+   "rapport": "Collecte hors X en retard : 100 min (dernière collecte 15:32 UTC).\nTweets lus : 119 (comptes distincts : 44, dont tendance : 4)\nSources hors X : 2 lus (+0 en file)\nFile : +2 (dont 1 à sourcer ; meilleur : Cyclops Mythic x Marvel, score 7). Fortnite Infinite (score 8) refusé par lobby.py : sujet expiré il y a moins de 48 h.\nÉcartés journalisés : 5\nDrama : aucun, pas de déclenchement.",
+   "anomalie": "Collecte hors X en retard : 100 min (dernière collecte 15:32 UTC).",
+   "questions": [
+    "Fortnite Infinite : nouveaux teasers de carte et statue Jonesy (HYPEX, 147 k vues, https://x.com/HYPEX/status/2128520658355114225) refusés par lobby.py car le sujet Infinite a expiré il y a moins de 48 h. Rouvrir à la main ? Défaut : non.",
+    "Luis Enrique « GTA VI finie en une semaine » (interview en espagnol de 39 s, 1 768 j'aime, https://x.com/B24PT/status/2128515629791563992) écartée faute de clip de stream. Accepter une interview hors stream sous-titrée ? Défaut : non."
+   ],
+   "stats": {
+    "tweets_lus": 119,
+    "comptes": 44,
+    "tweets_tendance": 4,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/WealthyCrispyCaribouKAPOW-k3DhkFya0zoSZm3g",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/UglySassyPeafowlHeyGuys--WjSi0abdS2bIKSr",
+      "streamer": "leothecrack",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Fortnite Infinite : teasers de carte (Jorge_Most)",
+      "tweets": 1,
+      "reactions": 656,
+      "meilleur_tweet": "https://x.com/Jorge_Most/status/2128520503044317530",
+      "resultat": "écarté : sujet Infinite expiré (lobby.py, moins de 48 h)"
+     },
+     {
+      "sujet": "Luis Enrique : GTA VI finie en une semaine",
+      "tweets": 1,
+      "reactions": 1844,
+      "meilleur_tweet": "https://x.com/B24PT/status/2128515629791563992",
+      "resultat": "écarté : interview en espagnol, pas de clip de stream"
+     },
+     {
+      "sujet": "Fortnite : meme « pirate token »",
+      "tweets": 1,
+      "reactions": 553,
+      "meilleur_tweet": "https://x.com/bubblegum_hd/status/2128515316837949724",
+      "resultat": "écarté : meme sans vidéo"
+     }
+    ]
+   }
+  }
+ ]
+}
