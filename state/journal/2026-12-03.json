@@ -830,6 +830,119 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-03T01:16:28Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 53 hors réponses (63 récupérés ; comptes distincts : 22, dont tendance : 7)\nSources hors X : 7 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Fortnite skins IA dès le 5 déc., score 8)\nÉcartés journalisés : 7\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "Alanzoka (portugais) pleure après la fin de GTA VI, 1,6 k likes : clip sans parole ? Défaut : écarté. https://x.com/Portal_Insider/status/2128268501940850750",
+    "Actu sans clip de stream (skins Fortnite IA du 5 déc.) : un trailer est-il acceptable comme vidéo de secours en attendant un clip de streamer ? Défaut : oui, en a_sourcer. https://x.com/ShiinaBR/status/2128279393785274837"
+   ],
+   "stats": {
+    "tweets_lus": 53,
+    "comptes": 22,
+    "tweets_tendance": 7,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ImportantTacitChinchillaPeteZaroll-2Pk0Slb6pKT4JTTZ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/walidacherchour/clip/ThankfulTemperedWitchKlappa-vvkJ4k79_wetsEeN",
+      "streamer": "walidacherchour",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/JollyAttractiveWeaselRitzMitz-D-AioC_eYwFps0B-",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/HelpfulSuccessfulStorkTinyFace-Le9FRthKZDrgWLEi",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/BrainySpeedySandpiperArsonNoSexy-41LtBR_0cRabR0Kg",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/walidacherchour/clip/HotPunchyMushroomTwitchRaid-BsqKdjZGCkMtWRYv",
+      "streamer": "walidacherchour",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/RelatedSmoothDonutDxAbomb-BTB8lTMRp-70hr2g",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128267903531429918",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Portal_Insider/status/2128268501940850750",
+      "streamer": "Alanzoka",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/ayeejuju/status/2128278569415852385",
+      "streamer": "NickEh30",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Skins Fortnite générées par IA (5 déc.)",
+      "tweets": 1,
+      "reactions": 2501,
+      "meilleur_tweet": "https://x.com/Jorge_Most/status/2128280683722281456",
+      "resultat": "en file a_sourcer"
+     },
+     {
+      "sujet": "PNJ de GTA 6 et NickEh30",
+      "tweets": 1,
+      "reactions": 955,
+      "meilleur_tweet": "https://x.com/ayeejuju/status/2128278569415852385",
+      "resultat": "écarté : même sujet que la fin de GTA 6 déjà écartée, montage d'un autre compte"
+     },
+     {
+      "sujet": "Alanzoka et la fin de GTA VI",
+      "tweets": 2,
+      "reactions": 1623,
+      "meilleur_tweet": "https://x.com/Portal_Insider/status/2128268501940850750",
+      "resultat": "écarté : streamer qui parle en portugais, sans-parole non vérifiable (question à Alix)"
+     },
+     {
+      "sujet": "Maison de joueurs Fortnite (Fifty)",
+      "tweets": 1,
+      "reactions": 568,
+      "meilleur_tweet": "https://x.com/userisstack/status/2128274857263780224",
+      "resultat": "écarté : sujet d'intérêt faible"
+     },
+     {
+      "sujet": "Typical Gamer et le token de la boutique pirate",
+      "tweets": 1,
+      "reactions": 622,
+      "meilleur_tweet": "https://x.com/LEGIQN/status/2128267825273782511",
+      "resultat": "déjà en file (fortnite-typical-gamer-pirate-token-2026-12-02)"
+     },
+     {
+      "sujet": "Cosplay de Vickie (GTA 6)",
+      "tweets": 1,
+      "reactions": 1072,
+      "meilleur_tweet": "https://x.com/luxlo_xo/status/2128275126651060689",
+      "resultat": "écarté : cosplay, pas un moment de stream"
+     }
+    ]
+   }
   }
  ]
 }
