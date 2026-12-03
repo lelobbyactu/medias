@@ -2,114 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261130-1319-jltomy-subathon-miami-2026-11-30",
-   "added_at_utc": "2026-11-30T13:19:24Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "JLTomy, subathon Miami : la villa qui se réveille et 36 000 subs annoncés",
-   "topic_key": "jltomy-subathon-miami-2026-11-30",
-   "origin": "JLTomyTV",
-   "source_tweet": "https://x.com/JLTomyTV/status/2127373370513866795",
-   "primary_source": "https://x.com/JLTomyTV/status/2127373370513866795",
-   "source_time_utc": "2026-11-30T12:05:10Z",
-   "expires_at_utc": "2026-12-01T00:05:10Z",
-   "fiabilite": "élevée : clip publié par le streamer lui-même, extrait de son live",
-   "score": 5,
-   "mentions": [
-    "JLTomyTV",
-    "twitch:jltomy"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127373291505537024/vid/avc1/1280x720/sDEYjI-uqHMa3-zv.mp4",
-   "media_repo_path": "",
-   "angle": "Subathon en cours : 36 000 subs annoncés et une villa qui se réveille. Le meilleur extrait fait 204 likes, mais il n'y a presque pas de reprise par d'autres comptes : c'est un live, pas un drama.",
-   "titles": [
-    "Le subathon Miami de JLTomy vire à la villa réveillée",
-    "36 000 subs pour JLTomy : le live Miami tourne au délire"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-12-01T01:14:22Z"
-  },
-  {
-   "id": "c-20261130-1319-gta6-maj-1-2026-11-30",
-   "added_at_utc": "2026-11-30T13:19:32Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Première grosse mise à jour de GTA 6 (PNJ, conduite, police, bugs) et glitch d'argent encore possible",
-   "topic_key": "gta6-maj-1-2026-11-30",
-   "origin": "à identifier (streamer à retrouver)",
-   "source_tweet": "https://x.com/DexertoFR/status/2127365632354050083",
-   "primary_source": "https://x.com/DexertoFR/status/2127365632354050083",
-   "source_time_utc": "2026-11-30T11:34:25Z",
-   "expires_at_utc": "2026-11-30T23:34:25Z",
-   "fiabilite": "élevée : MAJ de 2 Go confirmée par plusieurs médias (Dexerto, VGC, InsiderGaming, comptes FR)",
-   "score": 8,
-   "mentions": [
-    "DexertoFR",
-    "FrenchRapUS",
-    "InsiderGamingIG",
-    "Kulturlesite_",
-    "LaTwitchance",
-    "Pirat_Nation",
-    "Rockstar_Mag",
-    "VGC_News",
-    "riyadinhoo_"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "La MAJ de GTA 6 concentre les réactions : le fil sur les PNJ qui roulent mieux fait 1 530 likes (65 000 vues), la vidéo FrenchRapUS 478 likes, et le glitch d'argent qui marcherait encore après la MAJ 464 likes. Un streamer qui teste la MAJ ou se fait bloquer par un PNJ parle à tout le public GTA.",
-   "titles": [
-    "GTA 6 : la mise à jour qui devait tout corriger, et le glitch d'argent qui marche encore",
-    "Après la MAJ de GTA 6, les PNJ font encore n'importe quoi sur la route"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers et créateurs FR qui testent la MAJ de GTA 6 du 30 nov. : PNJ qui roulent ou bloquent la route, police, bugs de météo. Glitch d'argent (stash bag) encore fonctionnel selon Pirat_Nation : chercher un clip de streamer qui le montre. Mots-clés : GTA 6 mise à jour, PNJ, glitch argent, stash bag, MAJ 2 Go, météo GTA 6. Crédit = le streamer dont on retrouve le clip, jamais le relais.",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-12-01T01:14:22Z"
-  },
-  {
-   "id": "c-20261130-1319-gta6-bo-billboard-n1-2026-11-30",
-   "added_at_utc": "2026-11-30T13:19:32Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "La BO de GTA 6 entre numéro 1 du Billboard 200, une première pour un jeu vidéo",
-   "topic_key": "gta6-bo-billboard-n1-2026-11-30",
-   "origin": "à identifier (streamer à retrouver)",
-   "source_tweet": "https://x.com/Dexerto/status/2127387398560469159",
-   "primary_source": "https://x.com/Dexerto/status/2127387398560469159",
-   "source_time_utc": "2026-11-30T13:00:55Z",
-   "expires_at_utc": "2026-12-01T01:00:55Z",
-   "fiabilite": "moyenne : un seul compte veille (Dexerto), à confirmer",
-   "score": 5,
-   "mentions": [
-    "Dexerto"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Premier album de jeu vidéo numéro 1 du Billboard 200, avec Lana Del Rey, Dua Lipa, SZA et Travis Scott. Sujet plus culture que stream : clip de streamer difficile à trouver, à passer si rien n'existe.",
-   "titles": [
-    "La BO de GTA 6 numéro 1 du Billboard 200, une première pour un jeu vidéo",
-    "Lana Del Rey, Dua Lipa, SZA : la BO de GTA 6 cartonne"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers ou créateurs FR qui réagissent à la BO de GTA 6 (Lana Del Rey, Dua Lipa, SZA, Travis Scott) ou au Billboard. Mots-clés : GTA 6 soundtrack, Billboard, BO GTA 6. Si rien de convaincant, abandonner.",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-12-01T01:14:22Z"
-  },
-  {
    "id": "c-20261130-1517-fortnite-infinite-s1-reveal-2026-11-30",
    "added_at_utc": "2026-11-30T15:17:08Z",
    "found_by": "veille",
@@ -2337,7 +2229,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Clip brut de JL Tomy (JLTomyTV sur X, chaîne Twitch jltomy) où il annonce les serveurs RP de GTA 6 ; la vidéo du relais LaTwitchance (60 s) peut porter son bandeau : chercher l'original. Mots-clés : JL Tomy, serveurs RP, GTA 6. Lien : https://x.com/LaTwitchance/status/2128093225558925735",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 14210,
@@ -2346,7 +2238,8 @@
     "reprises": 1,
     "abonnes": 96582,
     "releve_utc": "2026-12-02T13:12:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T01:16:23Z"
   },
   {
    "id": "c-20261202-1316-fortnite-hololive-fubuki-pekora-2026-12",
@@ -2378,7 +2271,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Gros streamer Fortnite FR qui réagit à l'annonce de la collab Fubuki/Pekora (ou moment d'annonce en live). Mots-clés : Fubuki, Pekora, Fortnite, Hololive. Liens : https://x.com/HYPEX/status/2128111661248664063 ; https://x.com/ShiinaBR/status/2128112589762908455. Sortie annoncée « plus tard ce mois ».",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 50164,
@@ -2387,7 +2280,8 @@
     "reprises": 86,
     "abonnes": 4433033,
     "releve_utc": "2026-12-02T13:12:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T01:16:23Z"
   },
   {
    "id": "c-20261202-1316-gta6-criminalite-baisse-police-2026-12-0",
@@ -2419,7 +2313,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Clip d'un streamer GTA 6 FR qui réagit à la stat (ou moment drôle de police/braquage en jeu). Mots-clés : GTA 6, criminalité, police, baisse. Lien : https://x.com/FrenchRapUS/status/2128094075446342060. Crédit : vérifier la source policière citée ; à défaut, crédit du relais.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 48219,
@@ -2428,7 +2322,8 @@
     "reprises": 163,
     "abonnes": 534909,
     "releve_utc": "2026-12-02T13:12:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T01:16:23Z"
   },
   {
    "id": "c-20261202-1516-gta6-key-west-carte-coupee-2026-12-02",
