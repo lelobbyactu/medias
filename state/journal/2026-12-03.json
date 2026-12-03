@@ -1236,6 +1236,81 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 2
    }
+  },
+  {
+   "utc": "2026-12-03T13:18:47Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 50 (comptes distincts : 27, dont tendance : 0)\nSources hors X : 5 lus (+0 en file ; collecte à jour, retard 19 min)\nFile : +2 (dont 1 à sourcer ; meilleur : clip Big Youss, score 5) ; 3 candidats refusés par add (doublons de sujets expirés < 48 h, voir questions)\nÉcartés journalisés : 18\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "Trois sujets qui rebuzzent sont refusés par add comme doublons de sujets expirés il y a moins de 48 h : teasers Fortnite Infinite du jour (https://x.com/ShiinaBR/status/2128455457505243261), clash LoL Karmine / Myrtus-Trayton (https://x.com/KarmineCorp/status/2128449272831943031), JL Tomy « Fake réveille Nikos » (https://x.com/JLTomyTV/status/2128463853906460889). Choix par défaut : rien forcé ; à renvoyer par « Lobby inspi » si tu veux les voir en file.",
+    "Big Youss (clip de 60 s repris par youtube_replay1) : streamer à ajouter à la liste des comptes suivis, ou non ? Choix par défaut : non, on garde le clip sans l'ajouter."
+   ],
+   "stats": {
+    "tweets_lus": 50,
+    "comptes": 27,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2128470688256213463",
+      "streamer": "joueur GTA 6 non identifié",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2128452546352361833",
+      "streamer": "Big Youss",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128463853906460889",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128467799546769601",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/KarmineCorp/status/2128449272831943031",
+      "streamer": "joueurs LoL concernés (non identifiés)",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/TraytonTV/status/2128451929004986569",
+      "streamer": "Trayton (non identifié)",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ConcernedGeniusDaikonArsonNoSexy-6ce3hiZAjGea5p7T",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/InquisitiveBlightedAdminDendiFace-Li4Nob-xzfKU9Ntx",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/MistySpikyKalePeanutButterJellyTime-Vx-zNBOKF_sEhhwl",
+      "streamer": "Locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CleanSpikyHamsterBCWarrior-Py90hY10v6G39SL9",
+      "streamer": "Nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/BashfulConcernedSquidVoteYea-oQ0Z5hRj6tfszVQX",
+      "streamer": "Sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
