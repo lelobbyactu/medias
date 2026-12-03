@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #31 · clip-just-chatting · 8.0/10 · 03/12/2026
+Créateur FR qui révèle en direct une proposition qu'il a refusée (argent + politique) : titre-question avec le nom visé, puis trois temps (la proposition, pourquoi il refuse, les autres créateurs) ; propos attribués, question en légende.
+Source : https://www.instagram.com/p/DgcL9Z6JWkJ/?img_index=3&bqrl=OHBkYmRqeWpxY2xq · en file : `c-20261203-0301-inspi-31`
+
 ## #29 · clip-jv · 9.0/10 · 01/12/2026
 Exploit ou façon de jouer inattendue dans GTA VI (infiltration façon Hitman), titre « il tente de… » avec un objectif clair, action dès la 1re image ; fonctionne sans streamer, même avec un joueur étranger.
 Source : https://www.instagram.com/reel/DgS7kFUIvBs/?lqvp=MWI4bXJ0bGJnM2hvdQ== · en file : `c-20261201-0303-inspi-29`
