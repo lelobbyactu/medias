@@ -308,12 +308,13 @@
   }
  },
  "x_trends": {
-  "_doc": "Recherche X par tendance (30 nov. 2026), en plus des comptes suivis, pour attraper les comptes inconnus qui postent un clip qui buzze. Coût Apify : chaque tweet lu est payé ; min_faves filtre côté X. Ajuster min_faves si la conso Apify dépasse le budget. Règle d'Alix (2 déc. 2026) : seuil 500 likes ; requête internationale pour le gameplay pur (on ne garde pas un streamer non francophone qui parle).",
+  "_doc": "Recherche X par tendance (30 nov. 2026), en plus des comptes suivis, pour attraper les comptes inconnus qui postent un clip qui buzze. Coût Apify : chaque tweet lu est payé ; min_faves filtre côté X. Ajuster min_faves si la conso Apify dépasse le budget. Règle d'Alix (2 déc. 2026) : seuil 500 likes ; requête internationale pour le gameplay pur (on ne garde pas un streamer non francophone qui parle). Règle d'Alix (3 déc. 2026) : requête GTA VI toutes langues à 5 000 likes (raté de l'infiltration de base militaire).",
   "on": true,
   "min_faves": 500,
   "queries": [
    "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lang:fr filter:videos",
-   "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecraft OR \"Call of Duty\" OR Warzone) filter:native_video -lang:fr"
+   "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecraft OR \"Call of Duty\" OR Warzone) filter:native_video -lang:fr",
+   "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_faves:5000"
   ]
  }
 }

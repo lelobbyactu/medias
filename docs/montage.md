@@ -18,6 +18,11 @@ Dans les deux cas : **uniquement nos sous-titres** (sous-titres incrustés d'un 
 6. Après un OK ou un SPONSOR, si la chaîne n'est pas encore dans `config.json` → `tiktok_layouts` : `python3 scripts/make_reel_916.py --video /tmp/clip.mp4 --post <nom> --channel <chaîne> --check-only --save-layout --out-dir /tmp/chk 2>&1 | grep -v WARN` (mémorise la webcam ; `config.json` part avec le push du post).
 7. Vérifier la durée, le son (`has_audio`), la taille (< 100 Mo). `_planche.jpg` et `_fond.png` restent dans le dossier du post (archive), jamais publiés.
 
+### Règles d'Alix du 3 déc. 2026
+- **Actus GTA VI en anglais** : sous-titres FR traduits à la main et relus (ex. l'acteur qui le révèle à son fils : ça marche bien). (règle d'Alix, 3 déc. 2026)
+- **Crédit** : si on voit et entend clairement le créateur parler (ex. La Menace), on le crédite lui, même sans avoir retrouvé son clip d'origine (pas le relais). (règle d'Alix, 3 déc. 2026)
+- **Clips déjà montés par d'autres** : enlever tout ajout de montage non indispensable (noms de coups, touches de manette, textes incrustés). TikTok a retiré du « Pour toi » le clip des coups de Lucia (« pas assez original ») ; on évite de reprendre des montages tout faits. (règle d'Alix, 3 déc. 2026)
+
 ## 7ter. Reprise d'un post choisi par Alix (`reprise: true`)
 Pas de clip Twitch brut : la source est la vidéo du post (déjà recadrée si besoin ; `take` la télécharge).
 - Toujours `make_reel.py` (jamais `make_reel_916.py`) : `python3 scripts/make_reel.py --video /tmp/clip.mp4 --post <nom> --title "…" [--start S --end E]`. Vertical → plein écran avec titre ; sinon cadre sous le titre. Format noté 16:9 → **Instagram + TikTok** (règle du 2 déc. 2026) (une vidéo reprise est le cas « non original » que TikTok pénalise).

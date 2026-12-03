@@ -17,6 +17,22 @@ Le Lobby publie des **clips vidéo de stream** : jeu vidéo, Just Chatting, év�
 - **Vie perso / vlogs (#JLMiami)** : continuer à les proposer ; écarter seulement l'extrait où il ne se passe rien. (règle d'Alix, 2 déc. 2026)
 - **Actu sans clip de stream** (brevet, annonce, MAJ) : on peut monter une vidéo ou un montage qui représente l'actu (images du jeu ou trailer de la MAJ, réaction d'un gros streamer qui parle de l'actu, montage façon HugoDécrypte). Pour Fortnite : images du jeu de la MAJ, sinon un gros streamer qui commente l'actu Fortnite. **Aucune vidéo du tout → écarté** (ex. date de Kirby, fuite en images seules). (règle d'Alix, 2 déc. 2026)
 
+### Règles d'Alix du 3 déc. 2026 (priment sur les règles du 2 déc. et la suite de ce §4 en cas d'écart)
+- **Accusations / clashs avec vidéo des intéressés** : s'il existe un clip où les personnes impliquées parlent elles-mêmes du sujet, avec de la matière, pas besoin de 2 comptes FR pour valider ; ça passe en file (Alix tranche à la validation). La double reprise ne vaut que s'il n'y a pas cette vidéo. (règle d'Alix, 3 déc. 2026)
+- **Actu de jeu ou promo d'éditeur douteuse** (ex. boost Fortnite x20) : si le sujet est bon, on l'envoie, Alix juge s'il est assez gros. Une actu qui concerne aussi les Français peut être illustrée par la vidéo d'un joueur étranger, même inconnu. (règle d'Alix, 3 déc. 2026)
+- **Streamer non francophone** : pris seulement si le clip est vraiment intéressant et peut buzzer, ET qu'il parle peu ou que la parole n'est pas nécessaire (gameplay, moment visuel), ou que c'est un gros buzz qu'on sous-titre en français. Trop de parole, ou il faut comprendre ce qu'il dit sans que ce soit pertinent : non. Ex. NickEh30, streamer américain : on garde ses clips gameplay / peu parlés / qui buzzent, au cas où ; normal qu'il passe rarement le juge. (règle d'Alix, 3 déc. 2026)
+- **Clips sous le seuil de stats** (petits clips, même d'une streameuse connue comme Cocottee) : on n'envoie pas. Pas d'exception « sympa mais sans stats ». (règle d'Alix, 3 déc. 2026)
+- **Vlogs / drama JL Tomy, Wati (#JLMiami)** : clip intéressant → oui, même lié à un sujet expiré ; extrait nul → non. (règle d'Alix, 3 déc. 2026)
+- **Filigrane d'un autre compte** : petit et floutable sans abîmer le clip → on floute ; trop grand, impossible à enlever proprement → on écarte. (règle d'Alix, 3 déc. 2026)
+- **Rumeurs sans vidéo** (ex. GTA 6 Online, cross-plateforme) : écartées, sauf si beaucoup de comptes commencent à en parler. (règle d'Alix, 3 déc. 2026)
+- **Hors streaming / jeu vidéo** (ex. Booba seul sur les faux SOLD OUT, Booba contre Noah Lunsi) : moins intéressant, pas une priorité ; Booba a beaucoup été traité, ne passe que si c'est énorme avec des stats folles. (règle d'Alix, 3 déc. 2026)
+- **Post sans vidéo** (stats en image, ex. ShiinaBR « 91 h ») : pas en file si aucune vidéo. (règle d'Alix, 3 déc. 2026)
+- **Fortnite** : grosse actu ou grosse collaboration (ex. Hololive) → oui ; simple skin → non. Trailers d'actu (MAJ, collab, skins IA) acceptés comme vidéo si ce sont de grosses news qui font des stats. (règle d'Alix, 3 déc. 2026)
+- **Sujet expiré ou écarté qui rebuzze** : il est encore d'actu, on le rouvre (nouvelle entrée en file, en citant l'ancien topic_key dans `pistes`). (règle d'Alix, 3 déc. 2026)
+- **Streamer hors liste blanche** (ex. donatchottv) : pris s'il fait de bonnes stats de manière régulière. (règle d'Alix, 3 déc. 2026)
+- **Placement de produit / marque d'un streamer** (ex. marque d'IShowSpeed) : exclu ; streamer américain en plus, pas de news. (règle d'Alix, 3 déc. 2026)
+- **Relais ou gameplay sans streamer identifié** (ex. CeguetaGames, Speclizer_) : gardé, relais crédité. (règle d'Alix, 3 déc. 2026)
+
 ### Étape 1 — Le sujet est-il pertinent ? (sinon on jette)
 - **Actu** (sortie, annonce, record, grosse MAJ) : est-ce que ça intéresse beaucoup de monde dans notre public (14-30 ans, JV mainstream, créateurs FR) ? Il faudra un clip de stream qui en parle ou le montre (réaction d'un streamer, moment en live) : l'étape 2 le cherche.
 - **Drama** : la personne concernée est-elle connue en France, et le post fait-il réagir (commentaires, citations, reprises par plusieurs comptes) ?
