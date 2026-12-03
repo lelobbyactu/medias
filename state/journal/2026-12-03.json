@@ -943,6 +943,16 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-03T01:16:52Z",
+   "tache": "veille",
+   "rapport": "CORRECTION du passage de ce run : la file n'a PAS reçu le sujet « skins Fortnite générées par IA dès le 5 déc. » (le filtre de doublon l'a rapproché à tort de sujets Fortnite déjà écartés : fuite Doom/Thor/Cyclops, boost gold du 5 déc.). File : +0. Les autres chiffres du rapport précédent restent valables.",
+   "anomalie": "Doublon apparent à trancher : sujet Fortnite IA non ajouté (proximité avec des sujets écartés)",
+   "questions": [
+    "Skins Fortnite générées par IA dès le 5 déc. (vidéo ImmatureGamer, 6,1 k likes, 380 k vues) : le filtre l'a rapproché de sujets Fortnite écartés, mais c'est une actu distincte. À ajouter à la file ? Défaut : non ajouté. https://x.com/ShiinaBR/status/2128279393785274837"
+   ],
+   "stats": {}
   }
  ]
 }
