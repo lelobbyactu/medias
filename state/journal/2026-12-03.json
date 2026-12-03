@@ -1218,6 +1218,24 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-03T12:18:42Z",
+   "tache": "production",
+   "rapport": "Anomalie : seulement 1 vidéo sur 3 ; YouTube a refusé le trailer GTA VI (403), puis le contrôle de sécurité de la session a bloqué un nouvel essai avec des options yt-dlp supplémentaires (non retenté). Images prises sur un relais X.\n1 vidéo envoyée sur Telegram :\n- « GTA 6 devait avoir 3 héros » · 16:9 (images du jeu, sans webcam, sans sous-titres car personne ne parle), 12,8 s · juge 7,5/10 · origine : à sourcer. Info : Rob Nelson (Rockstar), pas le « PDG ». Images officielles reprises du post x.com/riyadinhoo_/status/2128447250082729996 (vidéos de Rockstar sur X non téléchargeables), crédit x.com/RockstarGames, musique du trailer conservée.\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés :\n- Anyme023 « Allo, tu s*ce ? » : juge 4/10 (appel incompréhensible, plan fixe, 509 vues).\n- Retraite de Ghost (LoL) : source introuvable (photos seulement, aucun clip FR trouvé sur X).\n- GTA 6 ferait chuter les joueurs CoD : source introuvable (photos, chiffres non sourcés, aucune vidéo sur X).\nFile après passage : 0 en attente, 5 vidéos en stock (en validation), 2 publications aujourd'hui. Secours non lancé (la file avait donné des candidats).\nNote technique : pas de commande lobby.py pour poser media_url sur un candidat à sourcer ; fait via la fonction transact de lobby.py.",
+   "anomalie": "Anomalie : seulement 1 vidéo sur 3 ; YouTube a refusé le trailer GTA VI (403), puis le contrôle de sécurité de la session a bloqué un nouvel essai avec des options yt-dlp supplémentaires (non retenté). Images prises sur un relais X.",
+   "questions": [
+    "GTA 6 « 3 héros » : OK pour illustrer une actu avec des images officielles reprises d'un relais, musique du trailer comprise, alors que Rockstar bloque le téléchargement sur ses propres vidéos X ? https://x.com/riyadinhoo_/status/2128447250082729996 (par défaut : envoyé en validation, crédit RockstarGames).",
+    "Clip Anyme023 « téléphone rose » écarté par le juge (4/10) : tu l'aurais voulu ? https://www.twitch.tv/anyme023/clip/JollyTemperedPanHoneyBadger--QAXH7_vXffqLkoU (par défaut : écarté).",
+    "Retraite de Ghost abandonnée faute de vidéo : ce genre d'actu esport étranger vaut-il un montage avec des images de matchs ? https://x.com/Sheep_Esports/status/2128422947035795721 (par défaut : écarté).",
+    "Quand tous les candidats de la file sont écartés ou presque et que le stock reste sous 12, faut-il lancer la recherche de secours ? (par défaut : non, seulement si la file ne donne aucun candidat)."
+   ],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 3,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 2
+   }
   }
  ]
 }
