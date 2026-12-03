@@ -983,6 +983,70 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-03T05:15:56Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 34 (hors réponses : 18 ; comptes distincts : 12, dont tendance : 2)\nSources hors X : 2 lus (+0 en file)\nFile : RAS depuis 03:56 (Paris), aucun sujet nouveau retenu ; le clip Walid Sax (LaTwitchance) est déjà en file\nÉcartés journalisés : 6\nDrama brûlant : aucun",
+   "anomalie": "",
+   "questions": [
+    "Walid Sax / Chez Wawa (clip relayé par LaTwitchance, déjà en file : walid-chez-wawa-walid-sax-live-2026-12-02) : origine du live non identifiée, crédit = relais. Défaut : on garde la fiche en file telle quelle, sans nouveau candidat."
+   ],
+   "stats": {
+    "tweets_lus": 34,
+    "comptes": 12,
+    "tweets_tendance": 2,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SpicyHandsomeCatHeyGuys-SeIUvW_GgrrraLQh",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/GloriousPiercingSandpiperCeilingCat-n_huFoUvcQzOSQw6",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128322982963810769",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/socialistadri/status/2128332334000992616",
+      "streamer": "Hasan Piker",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/TypicalGamer/status/2128325010809082180",
+      "streamer": "Typical Gamer",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2128329266777457007",
+      "streamer": "Walid Sax",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Hasan Piker finit GTA VI, dons CHIRLA",
+      "tweets": 1,
+      "reactions": 896,
+      "meilleur_tweet": "https://x.com/socialistadri/status/2128332334000992616",
+      "resultat": "écarté : politique + streamer non francophone"
+     },
+     {
+      "sujet": "Typical Gamer trouve le token de la boutique pirate Fortnite",
+      "tweets": 1,
+      "reactions": 5687,
+      "meilleur_tweet": "https://x.com/TypicalGamer/status/2128325010809082180",
+      "resultat": "écarté : déjà écarté (fortnite-typical-gamer-pirate-token-2026-12-02)"
+     }
+    ]
+   }
   }
  ]
 }
