@@ -1047,6 +1047,30 @@
      }
     ]
    }
+  },
+  {
+   "utc": "2026-12-03T07:14:36Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte hors X en retard de 144 min (dernière collecte 04:50 UTC).\nTweets lus : 15 (comptes distincts : 6, dont tendance : 1).\nSources hors X : 0 lus (+0 en file).\nFile : RAS depuis 06:10 (Paris).\nÉcartés journalisés : 0.\nDrama brûlant : aucun.",
+   "anomalie": "Collecte hors X en retard de 144 min (dernière collecte 04:50 UTC).",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 15,
+    "comptes": 6,
+    "tweets_tendance": 1,
+    "sources_hors_x": 0,
+    "collecte_partielle": false,
+    "clips_vus": [],
+    "tendances": [
+     {
+      "sujet": "Spam à caractère sexuel sans rapport avec le jeu",
+      "tweets": 1,
+      "reactions": 1169,
+      "meilleur_tweet": "https://x.com/sincensurashowx/status/2128365181025636545",
+      "resultat": "écarté : hors sujet"
+     }
+    ]
+   }
   }
  ]
 }
