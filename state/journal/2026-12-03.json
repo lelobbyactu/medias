@@ -967,6 +967,22 @@
     "en_production": 1,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-03T03:24:38Z",
+   "tache": "production",
+   "rapport": "Anomalie : Mise en page 16:9 : sur une vidéo presque carrée, un titre de 4 lignes passe sous la vidéo (mot surligné coupé). Contourné en 3 lignes avant envoi ; scripts/make_reel.py reste à corriger.\n3 vidéos envoyées sur Telegram (toutes en 16:9) :\n1. « La Menace : on m'a proposé de faire voter Lisnard » · juge 7/10 (info) · choix d'Alix · reprise, 70 s, sous-titres relus. À regarder avant de poster : politique, il ne dit pas qui l'a contacté et soupçonne d'autres créateurs sans les nommer. Pas d'autre titre proposé.\n2. « Le jeu ne te le dit pas : Lucia peut casser un bras » · juge 7,5/10 · à sourcer (vidéo retrouvée sur le tweet GTAVI_Countdown, 7 800 likes) · filigrane Muaxh03 masqué, noms des coups en anglais conservés, aucune parole.\n3. « Il dézoome jusqu'à voir toute la map de GTA 6 » · juge 7/10 · file · filigrane Speclizer recadré, aucune parole.\nRetouches : aucune.\nÉcarté : Fortnite, Typical Gamer et le token pirate (juge 5/10 : streamer non francophone qui parle).\nFile : 17 en attente, 34 expirés, 23 écartés ; stock à valider : 4 après ce passage.",
+   "anomalie": "Mise en page 16:9 : sur une vidéo presque carrée, un titre de 4 lignes passe sous la vidéo (mot surligné coupé). Contourné en 3 lignes avant envoi ; scripts/make_reel.py reste à corriger.",
+   "questions": [
+    "Fortnite : Typical Gamer trouve le token pirate après 196 880 coffres ouverts au compteur (https://x.com/SamLeakss/status/2128243205036761190) : faut-il prendre un streamer anglophone qui parle quand l'image suffit à comprendre ? Par défaut : écarté.",
+    "Coups cachés GTA 6 (https://x.com/GTAVI_Countdown/status/2128162498050228671) : j'ai gardé les noms des coups et les touches en anglais incrustés par le créateur, car ce ne sont pas des sous-titres. Garder ce type de légendes à l'avenir ? Par défaut : oui."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
