@@ -2403,7 +2403,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers Fortnite FR qui réagissent au teaser ou à l'événement (Inoxtag, Kameto, Domingo, Zerator, Michoucroute, SamuelEtienne, Wankil) ; moment : événement « Out of Time » sam. 5 déc. ; mots-clés : Fortnite, Out of Time, Captain X, Drake, Gambit, Peely ; lien : tweet officiel Fortnite.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 248844,
@@ -2411,7 +2411,8 @@
     "commentaires": 137,
     "reprises": 775,
     "releve_utc": "2026-12-02T15:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-03T03:01:24Z"
   },
   {
    "id": "c-20261202-1717-dan-houser-jeu-satirique-2026-12-02",
@@ -3180,6 +3181,41 @@
     "reprises": 13,
     "releve_utc": "2026-12-02T23:14:00Z"
    }
+  },
+  {
+   "id": "c-20261203-0301-inspi-31",
+   "added_at_utc": "2026-12-03T03:01:24Z",
+   "found_by": "inspi-alix",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "La Menace affirme en direct qu'on lui a proposé de faire des vidéos pour inciter ses abonnés à voter David Lisnard à la présidentielle, et dit avoir refusé",
+   "topic_key": "inspi-31",
+   "origin": "MarketBastard",
+   "source_tweet": "https://x.com/MarketBastard/status/2127847364157137120",
+   "primary_source": "https://x.com/MarketBastard/status/2127847364157137120",
+   "source_time_utc": "2026-12-01T19:28:39Z",
+   "expires_at_utc": "2026-12-10T03:01:24Z",
+   "fiabilite": "🟢",
+   "score": 8.0,
+   "mentions": [
+    "MarketBastard"
+   ],
+   "media_url": "https://raw.githubusercontent.com/lelobbyactu/medias/main/posts/_alix/inspi-31.mp4",
+   "media_repo_path": "posts/_alix/inspi-31.mp4",
+   "angle": "Alix : « Top - drama / politique », 9/10 avec le clip d'origine (retrouvé : extrait 1080p du direct, 135 s, identique aux 3 vidéos du carrousel inspi). Titre attribué, ex. « La Menace : on m'a proposé de faire *voter Lisnard* ». Couper vers --start 13 --end 84 (proposition, refus, créateurs qu'il soupçonne), 90 s max, ne pas aller au-delà (spéculation sur d'autres partis). Sous-titres. Garder le crop : le chat de la source contient des pubs casino. Légende factuelle « selon La Menace » + question ; inspiration : menbase.fr.",
+   "titles": [],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "choix d'Alix (inspi #31) : vidéo du post reprise, montage make_reel.py (docs/montage.md §7ter)",
+   "stats": {},
+   "choix_alix": true,
+   "note_alix": 9.0,
+   "avertissement": "Politique, présidentielle 2027 + accusation sans preuve : La Menace ne dit pas qui l'a contacté (ni si c'est au nom de Lisnard) et soupçonne d'autres créateurs payés sans nom ni preuve. Source = extrait du live reposté sur X par @MarketBastard ; chat avec pubs casino Stake recadré.",
+   "reprise": true,
+   "credit": "x.com/MarketBastard"
   }
  ]
 }
