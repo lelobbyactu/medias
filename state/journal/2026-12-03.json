@@ -1157,6 +1157,67 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-03T11:18:28Z",
+   "tache": "veille",
+   "rapport": "Anomalie : dédoublonnage : 2 sujets distincts rejetés à tort (Karmine Corp, JL Tomy #JLMiami), marqués « déjà expiré » par faux positif de proche().\nTweets lus : 46 (comptes distincts : 22, dont tendance : 0)\nSources hors X : 5 lus (+0 en file)\nFile : +2 (les 2 à sourcer : Ghost, retraite LoL, score 6 ; GTA 6 et CoD, score 5) ; 1 fusion (trois protagonistes GTA 6)\nÉcartés journalisés : 15\nDrama brûlant : aucun, pas déclenché",
+   "anomalie": "Dédoublonnage : 2 sujets distincts rejetés à tort (Karmine Corp, JL Tomy #JLMiami), marqués « déjà expiré » par faux positif de proche().",
+   "questions": [
+    "Dédoublonnage : Karmine Corp (réunion Le Petit Prince / El Diablo / Busio, score 7, 4 744 likes) et JL Tomy #JLMiami (vanne Hunter, vidéo) ont été rejetés « déjà expiré » : proche() les rapproche à tort de sujets expirés (SkewMond, Dan Houser, JL Miami) à cause des dates et de l'origine commune. Choix par défaut : rien ; à corriger côté script, ou à me dire de les réinsérer. Lien : https://x.com/KarmineCorp/status/2128436046782464327",
+    "Port PC GTA 6 (Pirat_Nation, Dexerto) : développeur accusé d'exploit IA, poursuites de l'entreprise. Écarté (faits divers / procédure judiciaire, individu privé, pas de streamer). Choix par défaut : écarté. Lien : https://x.com/Pirat_Nation/status/2128423954947670519",
+    "FrenchRapUS : « GTA 6 fait chuter les joueurs de CoD sur PlayStation (-56 %) », chiffres sans source, photos seules. Entré en file à sourcer, score 5. Choix par défaut : garder, la production vérifie les chiffres avant tout titre. Lien : https://x.com/FrenchRapUS/status/2128435323759996930"
+   ],
+   "stats": {
+    "tweets_lus": 46,
+    "comptes": 22,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/InexpensiveCheerfulEyeballSmoocherZ-goyf8zkA93SMauvP",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TangentialAttractiveHeronPeteZarollTie-AJFsA-i3d6eeJCaD",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/WanderingUnusualVultureTooSpicy-7OdyBUHidEeQURoH",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kennystream/clip/SweetInterestingBarracudaBCWarrior-RndGhuMYAnzbYj7e",
+      "streamer": "KennyStream",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/SassyBashfulMelonWutFace-cUm7RLC30IMhLZz-",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128420015426998671",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128421550189645870",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2128419537670611103",
+      "streamer": "JLTomy",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
