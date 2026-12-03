@@ -2,39 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261201-0514-gta6-consoles-pannes-atelier-pologne",
-   "added_at_utc": "2026-12-01T05:14:06Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Consoles qui lâchent depuis la sortie de GTA VI : un atelier polonais ne prend plus de réparations",
-   "topic_key": "gta6-consoles-pannes-atelier-pologne",
-   "origin": "Pirat_Nation",
-   "source_tweet": "https://x.com/Pirat_Nation/status/2127614666654601372",
-   "primary_source": "https://x.com/Pirat_Nation/status/2127614666654601372",
-   "source_time_utc": "2026-12-01T04:04:00Z",
-   "expires_at_utc": "2026-12-01T16:04:00Z",
-   "fiabilite": "relais non vérifié",
-   "score": 5,
-   "mentions": [
-    "@Pirat_Nation (relais d'un article polonais, source : technicien de l'atelier Modibox)"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "PS5 et Xbox qui surchauffent, s'éteignent ou ne démarrent plus depuis GTA VI selon un atelier ; 342 j'aime, 24 réponses, 36 reposts, 15,5 k vues en une heure. Sujet GTA VI : fort pour le public, mais le lien avec un clip de stream reste à trouver.",
-   "titles": [
-    "Ses consoles lâchent depuis GTA 6 : cet atelier ne prend plus de réparations",
-    "GTA 6 : les PS5 et Xbox tombent en panne, la preuve en live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamer GTA 6 dont la PS5 ou la Xbox s'éteint, surchauffe ou plante en plein live (moment choc à clipper) ; mots-clés : GTA 6 PS5 éteinte, console surchauffe, plantage GTA 6 live, Xbox GTA 6 bug. Article d'origine non confirmé : ne pas affirmer le chiffre de l'atelier dans le titre.",
-   "status": "expire",
-   "note": "",
-   "closed_at_utc": "2026-12-01T17:15:46Z"
-  },
-  {
    "id": "c-20261201-0914-gta6-nick-eh-30-fin-498k-civils",
    "added_at_utc": "2026-12-01T09:14:21Z",
    "found_by": "sources:reddit",
@@ -2601,6 +2568,95 @@
     "reprises": 13,
     "abonnes": 21909,
     "releve_utc": "2026-12-03T15:15:00Z"
+   }
+  },
+  {
+   "id": "c-20261203-1716-fortnite-cyclops-mythic-teaser-2026-12-0",
+   "added_at_utc": "2026-12-03T17:16:47Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fortnite x Marvel : Cyclops en skin Mythic, teaser « Seeing red »",
+   "topic_key": "fortnite-cyclops-mythic-teaser-2026-12-03",
+   "origin": "Fortnite",
+   "source_tweet": "https://x.com/Fortnite/status/2128535019631374419",
+   "primary_source": "https://x.com/Fortnite/status/2128535019631374419",
+   "source_time_utc": "2026-12-03T17:01:00Z",
+   "expires_at_utc": "2026-12-04T05:01:00Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "Fortnite",
+    "HYPEX"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128534757906800640/vid/avc1/1920x1080/GzuXX1DoeSM46bxt.mp4?tag=16",
+   "media_repo_path": "",
+   "angle": "Teaser officiel de la collab Marvel de Fortnite (Cyclops en Mythic, lié à Avengers Doomsday) : 2 805 j'aime et 130 k vues sur le post Fortnite, relayé par HYPEX (3 544 j'aime sur le teaser HD). Collab Marvel qui fait réagir.",
+   "titles": [
+    "Cyclops débarque dans Fortnite en Mythic : le teaser « Seeing red »",
+    "Fortnite x Marvel : Cyclops en Mythic, le premier teaser fait réagir"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 130084,
+    "likes": 2805,
+    "commentaires": 98,
+    "reprises": 287,
+    "abonnes": 19624503,
+    "releve_utc": "2026-12-03T17:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261203-1716-marvel-iron-man-reveal-2027-2026-12-03",
+   "added_at_utc": "2026-12-03T17:16:47Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Marvel's Iron Man : premier trailer, sortie prévue en 2027 sur PS5, Xbox et PC",
+   "topic_key": "marvel-iron-man-reveal-2027-2026-12-03",
+   "origin": "PlayStation",
+   "source_tweet": "https://x.com/PlayStation/status/2128527304745754808",
+   "primary_source": "https://x.com/PlayStation/status/2128527304745754808",
+   "source_time_utc": "2026-12-03T16:30:00Z",
+   "expires_at_utc": "2026-12-04T04:30:00Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "Dexerto",
+    "FrenchRapUS",
+    "Kulturlesite_",
+    "Pirat_Nation",
+    "Platinside",
+    "PlayStation",
+    "ShadesFrance",
+    "gaak_fr",
+    "riyadinhoo_"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128504337571684353/vid/avc1/1920x1080/RuM0w4BUNjGoWAkB.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Reveal de Marvel's Iron Man (EA, Motive) : repris par la quasi-totalité des comptes FR de la veille (FrenchRapUS 1 810 j'aime sur le trailer, 154 k vues sur le post PlayStation). Trailer de 3 min : à couper pour un format de 60-90 s.",
+   "titles": [
+    "Marvel's Iron Man dévoilé : le premier trailer, sortie prévue en 2027",
+    "Iron Man sur PS5 en 2027 : le reveal qui fait réagir"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Réactions de streamers FR au reveal de Marvel's Iron Man : chercher un live ou un clip où un gros streamer découvre le trailer. Sinon extrait de 60-90 s du trailer officiel (https://x.com/PlayStation/status/2128527304745754808, 3 min) ; à valider sur la note d'éditeur.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 154283,
+    "likes": 3455,
+    "commentaires": 168,
+    "reprises": 494,
+    "abonnes": 44109289,
+    "releve_utc": "2026-12-03T17:14:00Z"
    }
   }
  ]
