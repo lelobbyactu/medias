@@ -1612,13 +1612,30 @@
   },
   {
    "id": "0067-03_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Révélation sur la création de GTA 6 : trois protagonistes au départ, histoire d'amour jugée risquée",
    "origin": "FrenchRapUS",
    "source_tweet": "https://x.com/FrenchRapUS/status/2128408565870162205",
    "queue_id": "c-20261203-0916-gta6-rockstar-trois-protagonistes",
-   "reserved_at_utc": "2026-12-03T12:17:01Z"
+   "reserved_at_utc": "2026-12-03T12:17:01Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128447220491898880/vid/avc1/1080x608/3DXrqnqhGtB-6ItJ.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-rockstar-trois-protagonistes",
+   "expires_at_utc": "2026-12-03T20:38:40Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-03T12:17:27Z",
+   "titre": "GTA 6 devait|avoir *3 héros*",
+   "legende": "Jason et Lucia ont failli ne pas être que deux. Rob Nelson, de Rockstar, raconte que l'équipe a d'abord envisagé trois protagonistes avant de miser sur un couple. Tu aurais préféré un trio ? 👀\n\nVidéo : x.com/RockstarGames\n\n#gta6 #gtavi #rockstargames #jeuxvideo #gaming",
+   "titres_alt": [
+    "Rockstar a failli|faire GTA 6|*à trois*"
+   ],
+   "judge_score": "7.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
