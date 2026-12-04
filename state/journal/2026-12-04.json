@@ -755,6 +755,56 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T11:23:00Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 13 tweets, run RUNNING après 8 relances (Xquik occupé, « results arrive slowly »).\nTweets lus : 13 (comptes distincts : 9, dont tendance : 0)\nSources hors X : 5 lus (+0 en file)\nFile : +1 (dont 0 à sourcer ; meilleur : GTA 6, Lucia ramenée devant sa prison, score 7)\nÉcartés journalisés : 14\nRAS drama : aucun déclenchement.",
+   "anomalie": "Collecte partielle : 13 tweets, run RUNNING après 8 relances (Xquik occupé).",
+   "questions": [
+    "Clip GTA 6 « Lucia ramenée devant sa prison » (file, score 7) : vidéo de 2 min 40 d'un relais (@jusdeev, 1k abonnés), joueur d'origine inconnu. Défaut : on monte le moment seul et on crédite @jusdeev ; dis-moi si tu préfères le retirer ou le sourcer. https://x.com/LaTwitchance/status/2128785062019879147",
+    "Dédoublonnage trop large : mon sujet « Lucia prison » a été pris pour un doublon de « GTA 6 : un joueur finit le mode histoire sans tuer » (écarté, même mot-clé « joueur »). J'ai reformulé le titre ; à voir côté lobby.py (proche())."
+   ],
+   "stats": {
+    "tweets_lus": 13,
+    "comptes": 9,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2128785062019879147",
+      "streamer": "joueur inconnu (relais jusdeev)",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AgileQuaintCasetteDoritosChip-2FQFw-zEC01e8s6v",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/PerfectEphemeralNightingaleOhMyDog-to_8Om7lstK-G9uT",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/AltruisticNimbleDolphinKAPOW-JGz4_vhWlkIS2oM7",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/SnappyHealthySageKeyboardCat-oz-t7kQIz14LoDy-",
+      "streamer": "Joueur_du_Grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/DarkUgliestOctopusRuleFive-R4wwH53M32v6q2L0",
+      "streamer": "mistermv",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
