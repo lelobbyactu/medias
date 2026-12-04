@@ -2,46 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261201-2315-booba-gims-demdem-tribunal-2026-12-01",
-   "added_at_utc": "2026-12-01T23:15:54Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Booba s'exprime sur GIMS et DemDem au tribunal",
-   "topic_key": "booba-gims-demdem-tribunal-2026-12-01",
-   "origin": "Booba (compte à confirmer)",
-   "source_tweet": "https://x.com/FrenchRapUS/status/2127886073879474388",
-   "primary_source": "https://x.com/FrenchRapUS/status/2127886073879474388",
-   "source_time_utc": "2026-12-01T22:02:28Z",
-   "expires_at_utc": "2026-12-02T10:02:28Z",
-   "fiabilite": "Tweet relayé par FrenchRapUS (534 813 abonnés) ; propos à confirmer sur le compte de Booba",
-   "score": 6,
-   "mentions": [
-    "FrenchRapUS"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Booba parle de GIMS et de sa femme DemDem laissée seule au tribunal : 1 627 likes, 115 742 vues, 117 reposts. Sujet très FR et très partagé ; aucun streamer identifié pour l'instant, donc aucun clip.",
-   "titles": [
-    "Booba revient sur GIMS et DemDem au tribunal",
-    "Booba charrie GIMS : la réaction qui fait débat"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers et créateurs FR qui réagissent à Booba, GIMS ou DemDem (mots-clés : Booba GIMS, DemDem, tribunal). Clip de réaction, pas un extrait d'audience. Procédure judiciaire en cours : validation d'Alix obligatoire.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 115742,
-    "likes": 1627,
-    "commentaires": 20,
-    "reprises": 117,
-    "releve_utc": "2026-12-01T23:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T11:16:34Z"
-  },
-  {
    "id": "c-20261202-0117-jltomy-jlmiami-degrade-nono-2026-12-01",
    "added_at_utc": "2026-12-02T01:17:00Z",
    "found_by": "veille",
