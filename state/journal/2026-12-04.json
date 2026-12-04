@@ -805,6 +805,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T12:36:32Z",
+   "tache": "production",
+   "rapport": "make_reel_916.py plante sur les sources pas exactement en 16:9 (1288x720, 1280x714) : contourné en redimensionnant en 1280x720, script à corriger.\n3 vidéos envoyées sur Telegram (toutes en 9:16 sans webcam, garde-fou OK, sous-titres FR traduits à la main) :\n1. « Lucia saute et Jason la suit... sans parachute » : 7/10, file. 18 s, avec un ralenti zoomé final sur la chute de Jason. Crédit x.com/popcorngobbler.\n2. « Il braque la banque, l'otage lui propose d'aller pêcher » : 6,5/10, file (à sourcer : passage monté depuis la vidéo d'origine de 7 min 30, ramenée à 71 s). Crédit x.com/Evenosukebe.\n3. « Il ramène Lucia à sa prison et une détenue l'interpelle » : 6/10, file. 56 s, pas d'autre titre acceptable. Crédit x.com/jusdeev.\nRetouches : aucune. Choix d'Alix : aucun. Écartés : aucun. Secours non lancé (stock passé de 3 à 6).\nFile : 0 en attente, 0 pris, 25 expirés, 10 écartés ; 6 vidéos en stock ; 1 post publié aujourd'hui.",
+   "anomalie": "make_reel_916.py plante sur les sources pas exactement en 16:9 (1288x720, 1280x714) : contourné en redimensionnant en 1280x720, script à corriger.",
+   "questions": [
+    "Sur les GTA 6, on garde les sous-titres natifs du jeu (anglais ou japonais, ex. le braquage https://x.com/choquei/status/2128606524243108299) sous nos sous-titres français, ou on les masque ? Par défaut : gardés (le masque flou abîmait l'image).",
+    "Sur le saut de Lucia et Jason (https://x.com/popcorngobbler/status/2127801276985405821), la chute de Jason était minuscule : j'ai ajouté un ralenti zoomé à la fin. D'accord pour refaire ce genre d'ajout ? Par défaut : oui quand l'action du titre se voit à peine."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 0,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
