@@ -1,0 +1,50 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-04T17:22:35Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 18 tweets lus, run Apify toujours RUNNING après 8 interrogations (Xquik busy).\nTweets lus : 18 (comptes distincts : 7, dont tendance : 0)\nSources hors X : 5 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : PS5 reconditionnée 800 € / GTA 6, score 6)\nÉcartés journalisés : 4\nDrame brûlant : aucun",
+   "anomalie": "Collecte X partielle : 18 tweets lus, run Apify toujours RUNNING après 8 interrogations (Xquik busy).",
+   "questions": [
+    "GTA 6 version PC annoncée par FrenchRapUS (515 j'aime, 20 k vues), un seul relais, aucune vidéo : écartée par défaut (rumeur sans vidéo). https://x.com/FrenchRapUS/status/2128893273125134565 : on la sourçe quand même ?",
+    "Clip Michou « coup impossible » GTA VI : 304 vues, 3 vues/h, écarté pour stats faibles malgré un nom connu. https://www.twitch.tv/michou/clip/EagerDignifiedTruffleBrainSlug-tyyH7S0xAk9OOp1X : confirmer le seuil ?"
+   ],
+   "stats": {
+    "tweets_lus": 18,
+    "comptes": 7,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ZanyCulturedSmoothieTBTacoLeft-ClKnFpO4J4cAQ5OM",
+      "streamer": "AntoineDaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableBelovedQuailYouWHY-Sv09XnWpy7iz7sC7",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/EagerDignifiedTruffleBrainSlug-tyyH7S0xAk9OOp1X",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/SpicyBeautifulWormKappaPride-WEg5TuZDhEMGZnBP",
+      "streamer": "TraYtoNlol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wipr/clip/GiantUninterestedLegBloodTrail-P-FPf8Lns-Lctn9Z",
+      "streamer": "WiPR",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
