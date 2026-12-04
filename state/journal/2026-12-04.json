@@ -723,6 +723,38 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 1
    }
+  },
+  {
+   "utc": "2026-12-04T09:20:46Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 2 tweets seulement, run Apify encore RUNNING après 8 interrogations (Xquik occupé, runId nyBJtlp46ORWn1YcT).\nTweets lus : 2 (comptes distincts : 2, dont tendance : 0)\nSources hors X : 3 lus (+0 en file) ; collecte Twitch/Reddit à 68 min de retard, sous le seuil\nFile : +0 (RAS ce passage)\nÉcartés journalisés : 1 (rumeur GTA 6 Online sans vidéo)\nAucun drama brûlant.",
+   "anomalie": "Collecte X partielle : 2 tweets, run Apify nyBJtlp46ORWn1YcT toujours RUNNING après 8 interrogations (Xquik occupé).",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 2,
+    "comptes": 2,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/FragileModernVultureSoBayed-VS_MA8FmQ2mdoSrb",
+      "streamer": "Mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/TenaciousFaithfulShingleHoneyBadger-AV72Yya_5_K8Pswk",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/VenomousPolishedJaguarSmoocherZ-53K4S3rM53liA1lU",
+      "streamer": "XababTV",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
