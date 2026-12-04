@@ -1854,13 +1854,31 @@
   },
   {
    "id": "0075-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : saut à deux, Jason semble n'avoir aucun parachute",
    "origin": "popcorngobbler",
    "source_tweet": "https://x.com/LaTwitchance/status/2128105992009416978",
    "queue_id": "c-20261204-0725-gta6-jason-saut-sans-parachute-lucia",
-   "reserved_at_utc": "2026-12-04T12:20:20Z"
+   "reserved_at_utc": "2026-12-04T12:20:20Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2127801203421503488/vid/avc1/1288x720/BPJ7ygvYGrLPL6cX.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-jason-saut-sans-parachute-lucia",
+   "expires_at_utc": "2026-12-08T16:25:31Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-04T12:34:27Z",
+   "titre": "Lucia saute et|Jason la suit...|sans *parachute*",
+   "legende": "La confiance totale ou l'inconscience totale, Jason a choisi 😅 Toi, tu sautes pour la suivre ?\n\nVidéo : x.com/popcorngobbler\n\n#gta6 #gtavi #lucia #gameplay #jeuxvideo",
+   "titres_alt": [
+    "Lucia a pris son|parachute. Jason|*pas du tout*",
+    "Jason saute|*sans parachute*|avec Lucia"
+   ],
+   "judge_score": "7/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   },
   {
    "id": "0076-04_12_2026-Clips",
