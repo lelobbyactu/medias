@@ -239,6 +239,63 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T23:21:34Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 14 tweets, run Apify encore RUNNING après 8 interrogations (Xquik occupé)\nTweets lus : 14 (dont 2 réponses ignorées ; comptes distincts : 8, dont tendance : 0)\nSources hors X : 8 lus (+0 en file)\nFile : RAS depuis 22:17 (Paris)\nÉcartés journalisés : 3\nDrama : aucun, rien envoyé en urgence",
+   "anomalie": "Collecte partielle : 14 tweets, run Apify RUNNING après 8 interrogations (Xquik occupé)",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 14,
+    "comptes": 8,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/QuaintTalentedLobsterPRChase-JBqT6xck2Vp0xIlA",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pinkgeektv/clip/HedonisticDreamyVanillaMingLee-SydmDSlaHWSzt0Dr",
+      "streamer": "PinkGeekTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/ThirstyArbitraryWhaleEagleEye-LwHNU9oTklSerVe0",
+      "streamer": "Loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/OnerousReliableWitchBleedPurple-bI46V2Fwq5EBFpLZ",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ColdbloodedDependableYogurtImGlitch-WBItZrfeBtngx9XQ",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/BlueTransparentGrassPraiseIt-Ta_v8W8AHEV8QLhE",
+      "streamer": "Ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/BeautifulHealthyFoxFrankerZ-5-XftBNiRQTlR9Wy",
+      "streamer": "Tatiana_TV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/PoisedSmokyZebraPraiseIt-2YCPz7b1rIajAA-D",
+      "streamer": "Mawkzy_",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
