@@ -45,6 +45,110 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T19:21:44Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : run Apify toujours RUNNING après 8 interrogations (Xquik busy), 5 tweets seulement ; recherche par tendance non revenue.\nTweets lus : 4 (comptes distincts : 2, dont tendance : 0)\nSources hors X : 17 lus (+0 en file)\nFile : +0, RAS depuis 18:17 (Paris)\nÉcartés journalisés : 2\nAucun drama, rien à déclencher.",
+   "anomalie": "Collecte partielle : run Apify toujours RUNNING après 8 interrogations (Xquik busy), 5 tweets seulement ; recherche par tendance non revenue.",
+   "questions": [
+    "Clip Warzone de donatchottv (« top 1 », 1,46 k vues, 45 vues/h) écarté de peu : streamer hors liste blanche et trafic faible ; défaut : écarté. https://www.twitch.tv/donatchottv/clip/GrossBashfulAmazonKappaPride-skhpRs-sfbitgYbY"
+   ],
+   "stats": {
+    "tweets_lus": 4,
+    "comptes": 2,
+    "tweets_tendance": 0,
+    "sources_hors_x": 17,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/PoorBigPeachFreakinStinkin-ZfZCD1wSVTycZSzo",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CredulousShortLaptopSMOrc-W3HM5t_yw96FpHaT",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ExuberantAwkwardGorillaSquadGoals-YmjiaLNsIZKiNgHe",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/SmoothShyCroissantTF2John-QNk3U5j2PxLC3yxH",
+      "streamer": "HortyUnderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/UglyShyBeanBudBlast-B-WlHfVwMxuHYZD4",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/VainPleasantBaconFeelsBadMan-QELNFEBb2qLq0oDa",
+      "streamer": "Altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yumeptitsinge/clip/AnimatedPlacidClipsdadBrokeBack-DrNE_Wgc38i30uBr",
+      "streamer": "YumePtitSinge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yumeptitsinge/clip/ChillyLightHabaneroPeanutButterJellyTime-W32Nzkn-MYwSUUe_",
+      "streamer": "YumePtitSinge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mystk/clip/UninterestedFlirtyPeafowlGrammarKing-33-nF57VhQzf40RP",
+      "streamer": "mystk",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/FairAntediluvianTofuPrimeMe-zCDKssb0zUMTRfdj",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/SparklingFuriousBoarBigBrother-oRcNLPWSWV8vhgCu",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/HealthyLuckyAlpacaDancingBaby-3EMaobptG3iNuOgF",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/EnchantingBlazingEmuGivePLZ-do3vkaTNjqZPye5M",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/GrossBashfulAmazonKappaPride-skhpRs-sfbitgYbY",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/SpikyShortBisonDoubleRainbow-Cn1Ol9N-wlNgygOp",
+      "streamer": "lestwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/SilkyCallousOcelotPeteZaroll-pgLluRkJFuBo16nC",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/crocodyletv/clip/AmorphousCrowdedPandaBudBlast-BwgIAe8BhBkAROdk",
+      "streamer": "crocodyletv",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
