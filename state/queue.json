@@ -2,48 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261202-0117-fortnite-infinite-s1-lancement-2026-12-0",
-   "added_at_utc": "2026-12-02T01:17:00Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite Infinite : lancement de la saison 1 annoncé pour ce soir",
-   "topic_key": "fortnite-infinite-s1-lancement-2026-12-02",
-   "origin": "Fortnite",
-   "source_tweet": "https://x.com/ShiinaBR/status/2127931048176812037",
-   "primary_source": "https://x.com/ShiinaBR/status/2127931048176812037",
-   "source_time_utc": "2026-12-02T01:01:11Z",
-   "expires_at_utc": "2026-12-02T13:01:11Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Événement JV mainstream pour les 14-30 : teaser « for tonight » relayé par des insiders (plus de 1 000 likes sur les teasers). Sans trailer (exclu), il faut un moment de stream de streamers FR qui découvrent le mode ou réagissent.",
-   "titles": [
-    "Fortnite Infinite : les streamers découvrent le mode",
-    "Infinite ce soir : la réaction des streamers"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Clip de streamer FR qui joue ou réagit à Fortnite Infinite (saison 1) dans les heures qui suivent le lancement : streamers Fortnite de la liste blanche (Inoxtag, Michoucroute, ZeratoR...), mots-clés « Infinite », « saison 1 ». Éviter le trailer et les teasers (exclus). Ne pas confondre avec le skin Ember & Blade / Elf on the Shelf (sujet à part, faible).",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 33245,
-    "likes": 422,
-    "commentaires": 11,
-    "reprises": 31,
-    "abonnes": 1924016,
-    "releve_utc": "2026-12-02T01:15:00Z"
-   },
-   "closed_at_utc": "2026-12-02T13:16:40Z"
-  },
-  {
    "id": "c-20261202-1316-jltomy-serveurs-rp-gta6-2026-12-02",
    "added_at_utc": "2026-12-02T13:16:40Z",
    "found_by": "veille",
