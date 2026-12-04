@@ -149,6 +149,96 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T21:22:50Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 15 tweets, run GHi34QHT3Fe7iMy0p encore RUNNING (Xquik busy) après 8 interrogations.\nTweets lus : 15 (comptes distincts : 8, dont tendance : 0 identifiés)\nSources hors X : 14 lus (+1 en file)\nFile : +3 (dont 2 à sourcer ; meilleur : GTA 6 Liberty City, score 7)\nÉcartés journalisés : 15\nDrama brûlant : aucun, pas de déclenchement urgence.",
+   "anomalie": "Collecte partielle : 15 tweets, run GHi34QHT3Fe7iMy0p encore RUNNING (Xquik busy) après 8 interrogations.",
+   "questions": [
+    "Fortnite : jeton 10x ce week-end (68 959 vues, promo d'éditeur). Comme le boost x20, Alix juge ? Défaut : en file a_sourcer, score 6, à trouver un clip de streamer FR.",
+    "Asmongold met son stream en pause pour nettoyer sa maison (3 791 votes Reddit). Streamer US peu connu en France : défaut en file a_sourcer, score plafonné à 5."
+   ],
+   "stats": {
+    "tweets_lus": 15,
+    "comptes": 8,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AverageEnergeticCroquetteBloodTrail-NdR4b0dkKQdxBvca",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/DistinctRoundRamenBigBrother-fDm4zqdFGvPpSSm4",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/AdventurousSparklingOtterKevinTurtle-neiFIzAsXsJi9OgQ",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gom4rt/clip/ConsiderateGleamingWrenBudStar-IoB7TxMys6nhdtQJ",
+      "streamer": "gom4rt",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AmorphousGoodNeanderthalRitzMitz-XS-FVO5XVJM99uPF",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RelentlessLuckyWrenShazBotstix-UAPb_p6fwn_MBXAT",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/FriendlyFaintGarageBudStar--HTsRUTJH5U-MxEk",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/SnappyRenownedNuggetsTwitchRaid-TgRSmPmjUoThqJXJ",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/VibrantLittleTubersHassanChop-_mFNMux7DMdD4XU-",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ap6_/clip/BlazingTransparentOkapiSpicyBoy-aMsbfGm5WSvyMpCi",
+      "streamer": "ap6_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/LuckyBlazingButterflyCorgiDerp-52U4GkSca_uAhvoK",
+      "streamer": "hakaiwrld",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/VibrantIgnorantArtichokeDAESuppy-DhP0mDFxrV51xIPD",
+      "streamer": "stizo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1ycpe7y/chris_hemsworth_attacked_during_live_interview/",
+      "streamer": "r/LivestreamFail",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Media_FrenchRap/status/2128953808541852023",
+      "streamer": "inconnu (moddeur, relais Media_FrenchRap)",
+      "retenu": true
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
