@@ -1761,13 +1761,31 @@
   },
   {
    "id": "0072-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : un joueur pose 100 bombes collantes sur un camion à l'aéroport",
    "origin": "kkp8D",
    "source_tweet": "https://x.com/LaTwitchance/status/2128470688256213463",
    "queue_id": "c-20261203-1317-gta6-aeroport-bombes-collantes-camion-20",
-   "reserved_at_utc": "2026-12-04T07:30:39Z"
+   "reserved_at_utc": "2026-12-04T07:30:39Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128118238928371712/vid/avc1/984x1080/zRicQDL03o1OojbH.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-aeroport-bombes-collantes-camion-2026-12-03",
+   "expires_at_utc": "2026-12-10T12:45:31Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-04T07:31:22Z",
+   "titre": "Il colle *100 bombes*|sur un van|à l'aéroport",
+   "legende": "Cent bombes collantes, un van, un aéroport : tu devines la suite 💥 Tu aurais tenu combien de temps face aux flics ?\nVidéo : x.com/kkp8D\n#gta6 #gtavi #gameplay #jeuxvideo #gtamoments",
+   "titres_alt": [
+    "Il piège un van|avec *100 bombes*|puis s'éloigne",
+    "GTA 6 : il change|l'aéroport en|*feu d'artifice*"
+   ],
+   "judge_score": "9/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
