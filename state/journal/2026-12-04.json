@@ -687,6 +687,24 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T07:22:54Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 0 tweet, run Apify 9nRIjfVgxbIPyTw6y toujours RUNNING après 8 relances (Xquik occupé).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 1 lu (+1 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Twitch annonce Stephen Gillett comme CEO, score 5)\nÉcartés journalisés : 0\nDrama : aucun déclenchement.",
+   "anomalie": "Collecte partielle : 0 tweet, run Apify 9nRIjfVgxbIPyTw6y toujours RUNNING après 8 relances (Xquik occupé).",
+   "questions": [
+    "Sujet Twitch CEO (Stephen Gillett), score 5 pile, à sourcer, expire vers 08 h 34 UTC avant la prochaine production : gardé en file par défaut. https://www.reddit.com/r/LivestreamFail/comments/1yc4oie/twitch_new_ceo_is_stephen_gillett/"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": true,
+    "clips_vus": [],
+    "tendances": []
+   }
   }
  ]
 }
