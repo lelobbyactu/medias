@@ -633,6 +633,23 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-04T03:28:22Z",
+   "tache": "production",
+   "rapport": "Anomalie : 0068 (Street Trash III) non envoyé au premier essai, vidéo de 58 Mo > limite Telegram 50 Mo (make_reel_916.py avait sorti 115 Mo, ma compression visait seulement < 100 Mo comme dit docs/montage.md) ; remis en file et renvoyé en 0071 à 43 Mo (sans media_url : en cas de retouche, resourcer depuis le tweet).\n3 vidéos envoyées sur Telegram : (1) 0071 « GTA 6 cache un deuxième jeu dans le jeu », 9:16, juge 6,5/10, file, à valider. (2) 0070 « Laylow : vous faites pas bouffer par le digital », 16:9 sous-titré, juge 6,5/10, file (2e extrait trouvé via X Apify, le 1er étant 47 s de musique refusé par le juge), déjà refusé par Alix (Sujet). (3) 0069 « GTA 6 : l'orage éclate à l'autre bout de la map », 9:16, juge 6/10, file, déjà refusé par Alix (Clip).\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés : GTA 6 « journée avec Jason » (nudité intégrale à l'image) ; spots de butin Millzaatv_ (tuto anglais déjà monté, sous-titres incrustés au centre et filigrane) ; 1er extrait Laylow (musique à droits).\nFile : 7 en attente.",
+   "anomalie": "0068 non envoyé : 58 Mo > limite Telegram 50 Mo ; renvoyé en 0071 à 43 Mo. docs/montage.md indique < 100 Mo : à corriger à 49 Mo (et débit de make_reel_916.py sur les longs clips).",
+   "questions": [
+    "Tu as refusé le sujet Laylow (https://x.com/FrenchRapUS/status/2128598683272847450) : faut-il écarter en général les lives musicaux de rappeurs sans streamer ? Par défaut : on ne les priorise plus.",
+    "Spots de butin GTA VI (https://x.com/Millzaatv_/status/2128489865834615262), tuto anglais avec sous-titres incrustés et filigrane : tu aurais voulu le sujet refait avec d'autres images ? Par défaut : écarté.",
+    "0071 Street Trash III (https://x.com/Speclizer_/status/2128613848026620187) : le lien avec le mini-jeu de Jason et Cal repose seulement sur le tweet, à vérifier avant de poster. Par défaut : envoyé."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 2,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
