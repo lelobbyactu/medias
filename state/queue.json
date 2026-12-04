@@ -2,262 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261201-0914-gta6-nick-eh-30-fin-498k-civils",
-   "added_at_utc": "2026-12-01T09:14:21Z",
-   "found_by": "sources:reddit",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Nick Eh 30 termine GTA 6 avec 498 276 civils tués",
-   "topic_key": "gta6-nick-eh-30-fin-498k-civils",
-   "origin": "Nick Eh 30",
-   "source_tweet": "https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/",
-   "primary_source": "https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/after_12_days_of_playing_gta_6_nick_eh_30_has/",
-   "source_time_utc": "2026-12-01T01:53:49Z",
-   "expires_at_utc": "2026-12-08T01:53:49Z",
-   "fiabilite": "moyenne",
-   "score": 5,
-   "mentions": [
-    "reddit r/LivestreamFail",
-    "theloadout.com (article)"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Le final d'un playthrough GTA 6 de 12 jours avec 498 276 civils tués : un chiffre qui se comprend sans parole, très partagé sur r/LivestreamFail (4 509 votes, 289 commentaires). Streamer anglophone peu connu en France, d'où un clip à chercher.",
-   "titles": [
-    "Nick Eh 30 finit GTA 6 avec 498 000 civils tués",
-    "12 jours de GTA 6 et un final à 498 276 civils tués"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamer : Nick Eh 30 (login Twitch à vérifier, probablement nick_eh_30). Jeu : GTA 6. Moment : fin de l'histoire après 12 jours de jeu, bilan de 498 276 civils tués. Mots-clés : Nick Eh 30 GTA 6 ending, civilian kill count. Liens : https://www.reddit.com/r/LivestreamFail/comments/1y9ql7o/ ; https://theloadout.com/nickeh30-gets-gta-6-worst-ending-after-12-days-played",
-   "status": "ecarte",
-   "note": "source introuvable : clips Twitch nickeh30 (96 h) vérifiés, aucun ne montre le compteur de 498 276 civils (clip stats = 523 civils tués, anglophone qui parle), lien Reddit = article seul",
-   "stats": {
-    "likes": 4509,
-    "commentaires": 289,
-    "releve_utc": "2026-12-01T09:12:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:10:35Z",
-   "closed_at_utc": "2026-12-02T07:13:47Z"
-  },
-  {
-   "id": "c-20261201-1516-domingo-goat-video-2026-12-01",
-   "added_at_utc": "2026-12-01T15:16:34Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Domingo : vidéo de 54 s, « le GOAT » (contexte à identifier au visionnage)",
-   "topic_key": "domingo-goat-video-2026-12-01",
-   "origin": "DomingoTV",
-   "source_tweet": "https://x.com/DomingoTV/status/2127761875521683527",
-   "primary_source": "https://x.com/DomingoTV/status/2127761875521683527",
-   "source_time_utc": "2026-12-01T13:48:57Z",
-   "expires_at_utc": "2026-12-08T13:48:57Z",
-   "fiabilite": "haute",
-   "score": 5,
-   "mentions": [
-    "DomingoTV"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127761740779667456/vid/avc1/1280x720/V0lC0SvZ5WPg1ONj.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Une vidéo de 54 s postée par Domingo avec « Tellement le GOAT ce mec » : 509 likes et 20 070 vues en 1 h 25, sans contexte dans le texte. C'est la vidéo qui doit dire ce qui se passe.",
-   "titles": [
-    "Domingo, le *GOAT* du jour",
-    "À regarder jusqu'au bout"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "Vidéo native X, 54 s, variante 1280x720 retenue (la 2560 px dépasse 1920). Le texte ne dit pas ce qui se passe : à visionner à la production ; si ce n'est pas un moment de stream, écarter. Titres provisoires, à réécrire après visionnage. Tweet : https://x.com/DomingoTV/status/2127761875521683527",
-   "status": "ecarte",
-   "note": "contenu éliminatoire : retransmission de natation pro (finale 200 m 4 nages, droits évidents) à l'écran + contexte illisible sans le live",
-   "stats": {
-    "vues": 20070,
-    "likes": 509,
-    "commentaires": 0,
-    "reprises": 6,
-    "abonnes": 256960,
-    "releve_utc": "2026-12-01T15:13:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:16:34Z",
-   "clip": {
-    "url": "https://www.twitch.tv/domingo/clip/ResilientCorrectCaribouTheThing-zEbU-dJ4V4MgnBRD",
-    "offset": 0.0,
-    "dur": 54.466667
-   },
-   "closed_at_utc": "2026-12-02T07:19:06Z"
-  },
-  {
-   "id": "c-20261201-1915-fortnite-infinite-premiere-personne-2026",
-   "added_at_utc": "2026-12-01T19:15:36Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite Infinite : teasers du mode à la première personne",
-   "topic_key": "fortnite-infinite-premiere-personne-2026-12",
-   "origin": "Fortnite",
-   "source_tweet": "https://x.com/Fortnite/status/2127840383040376980",
-   "primary_source": "https://x.com/Fortnite/status/2127840383040376980",
-   "source_time_utc": "2026-12-01T19:00:55Z",
-   "expires_at_utc": "2026-12-02T07:00:55Z",
-   "fiabilite": "🟢",
-   "score": 8,
-   "mentions": [
-    "Fortnite",
-    "FortniteFR",
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Epic dévoile en teasers un mode Fortnite à la première personne : 3,7k likes et 122,9k vues sur le compte officiel, 4,9k likes sur le teaser de HYPEX, gros pic d'attention chez les 14-30 ans.",
-   "titles": [
-    "Fortnite passe à la première personne ?",
-    "Le nouveau mode Fortnite Infinite dévoilé en teasers"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers FR sur Fortnite (Inoxtag, Kameto, WaZz, Domingo…) qui testent le mode à la première personne. Mots-clés : Fortnite Infinite, première personne, teaser. Liens : https://x.com/Fortnite/status/2127840383040376980 ; https://x.com/HYPEX/status/2127840700179869940",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 122917,
-    "likes": 3743,
-    "commentaires": 147,
-    "reprises": 434,
-    "releve_utc": "2026-12-01T19:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T07:10:07Z"
-  },
-  {
-   "id": "c-20261201-1915-gta6-rockstar-prochains-jeux-13-ans",
-   "added_at_utc": "2026-12-01T19:15:36Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "GTA 6 : Rockstar annonce que ses prochains jeux ne prendront plus 13 ans",
-   "topic_key": "gta6-rockstar-prochains-jeux-13-ans",
-   "origin": "RockstarGames",
-   "source_tweet": "https://x.com/FrenchRapUS/status/2127835285757272076",
-   "primary_source": "https://x.com/FrenchRapUS/status/2127835285757272076",
-   "source_time_utc": "2026-12-01T18:40:40Z",
-   "expires_at_utc": "2026-12-02T06:40:40Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "FrenchRapUS"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Annonce qui touche au cœur de la communauté GTA 6 : 1 030 likes et 21,5k vues sur le relais FR, réactions attendues de streamers sur le calendrier des prochains jeux Rockstar.",
-   "titles": [
-    "GTA 6 : fini les 13 ans d'attente entre deux jeux Rockstar ?",
-    "Rockstar confirme : ses prochains jeux sortiront plus vite grâce à GTA 6"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers FR GTA 6 qui réagissent à l'annonce (moment : réaction en live à la nouvelle sur les prochains jeux Rockstar). Mots-clés : GTA 6, Rockstar, 13 ans. Lien : https://x.com/FrenchRapUS/status/2127835285757272076",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 21555,
-    "likes": 1030,
-    "commentaires": 25,
-    "reprises": 55,
-    "releve_utc": "2026-12-01T19:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T07:10:07Z"
-  },
-  {
-   "id": "c-20261201-1915-gta6-patch-graphismes-digital-foundry",
-   "added_at_utc": "2026-12-01T19:15:36Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "GTA 6 : le premier patch a-t-il vraiment dégradé les graphismes ?",
-   "topic_key": "gta6-patch-graphismes-digital-foundry",
-   "origin": "Digital Foundry (presse, relayé par Pirat_Nation)",
-   "source_tweet": "https://x.com/Pirat_Nation/status/2127825807850770606",
-   "primary_source": "https://x.com/Pirat_Nation/status/2127825807850770606",
-   "source_time_utc": "2026-12-01T18:03:00Z",
-   "expires_at_utc": "2026-12-02T06:03:00Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "Pirat_Nation"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Test technique du premier patch GTA 6 : 375 likes et 31,8k vues sur le relais, sujet de débat chez les fans ; un streamer qui compare en direct donnerait un vrai moment.",
-   "titles": [
-    "GTA 6 : le patch a-t-il vraiment abîmé les graphismes ?",
-    "Patch GTA 6 : la baisse graphique est-elle réelle ?"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers FR GTA 6 qui comparent les graphismes du patch en live. Mots-clés : GTA 6 patch, graphismes, downgrade. Lien : https://x.com/Pirat_Nation/status/2127825807850770606",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 31823,
-    "likes": 375,
-    "commentaires": 29,
-    "reprises": 5,
-    "releve_utc": "2026-12-01T19:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T07:10:07Z"
-  },
-  {
-   "id": "c-20261201-2116-dofla-6200-subs",
-   "added_at_utc": "2026-12-01T21:16:40Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Dofla reçoit 6 200 subs d'un seul spectateur",
-   "topic_key": "dofla-6200-subs",
-   "origin": "dofla",
-   "source_tweet": "https://x.com/LaTwitchance/status/2127866540339151210",
-   "primary_source": "https://x.com/LaTwitchance/status/2127866540339151210",
-   "source_time_utc": "2026-12-01T20:44:51Z",
-   "expires_at_utc": "2026-12-02T08:44:51Z",
-   "fiabilite": "relais LaTwitchance : chiffres du post, à vérifier sur le stream",
-   "score": 5,
-   "mentions": [
-    "LaTwitchance"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127866490917404672/vid/avc1/576x1024/EyESpeFubnZMuQiw.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Un spectateur aurait payé environ 30 000 € de subs en un seul stream : argent et Twitch, très partageable, mais les réactions restent modestes (16 likes).",
-   "titles": [
-    "6 200 subs en un stream : un spectateur a payé 30 000 €",
-    "Dofla et les 30 000 € de subs : le détail qui fait tout"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "montage TikTok d'un tiers (filigrane, sous-titres incrustés, extrait politique Mélenchon à l'écran), version brute introuvable",
-   "stats": {
-    "vues": 3151,
-    "likes": 16,
-    "commentaires": 1,
-    "reprises": 1,
-    "releve_utc": "2026-12-01T21:13:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:21:28Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2127866490917404672/vid/avc1/576x1024/EyESpeFubnZMuQiw.mp4?tag=29",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-02T07:22:07Z"
-  },
-  {
    "id": "c-20261201-2116-cocottee-pas-de-parachute",
    "added_at_utc": "2026-12-01T21:16:40Z",
    "found_by": "sources:twitch_clip",
@@ -382,191 +126,6 @@
    "closed_at_utc": "2026-12-02T11:16:34Z"
   },
   {
-   "id": "c-20261201-2315-twitch-wissksrr-newloc-2026-11-28",
-   "added_at_utc": "2026-12-01T23:15:54Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Clip Twitch de wissksrr « newloc » (rythme de vues élevé)",
-   "topic_key": "twitch-wissksrr-newloc-2026-11-28",
-   "origin": "wissksrr",
-   "source_tweet": "https://www.twitch.tv/wissksrr/clip/MoldySaltyBisonCoolStoryBob-iOIsKJWO3DtMw74i",
-   "primary_source": "https://www.twitch.tv/wissksrr/clip/MoldySaltyBisonCoolStoryBob-iOIsKJWO3DtMw74i",
-   "source_time_utc": "2026-11-28T20:47:30Z",
-   "expires_at_utc": "2026-12-05T20:47:30Z",
-   "fiabilite": "Clip Twitch, streamer hors liste blanche ; moment non identifié",
-   "score": 5,
-   "mentions": [
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/wissksrr/clip/MoldySaltyBisonCoolStoryBob-iOIsKJWO3DtMw74i",
-   "media_repo_path": "",
-   "angle": "Clip Twitch de 60 s à 1 765 vues, soit 23 vues par heure (meilleur rythme de la collecte hors X), mais streamer peu connu et titre vague : à regarder avant montage. Score au seuil.",
-   "titles": [
-    "« newloc » : le clip Twitch qui monte vite",
-    "Un streamer peu connu, un clip qui décolle"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "contenu éliminatoire : le clip est une promo de location de voitures (Newslock : « allez voir leur story, contactez-les »), placement de produit",
-   "stats": {
-    "vues": 1765,
-    "releve_utc": "2026-12-01T23:13:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:14:02Z",
-   "clip": {
-    "url": "https://www.twitch.tv/wissksrr/clip/MoldySaltyBisonCoolStoryBob-iOIsKJWO3DtMw74i",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-02T07:20:17Z"
-  },
-  {
-   "id": "c-20261202-0117-booba-squeezie-pet-sdm-2026-12-02",
-   "added_at_utc": "2026-12-02T01:17:00Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Booba ressort le pet de Squeezie sur SDM (live TikTok)",
-   "topic_key": "booba-squeezie-pet-sdm-2026-12-02",
-   "origin": "Booba",
-   "source_tweet": "https://x.com/riyadinhoo_/status/2127918369089470575",
-   "primary_source": "https://x.com/riyadinhoo_/status/2127918369089470575",
-   "source_time_utc": "2026-12-02T00:10:48Z",
-   "expires_at_utc": "2026-12-02T12:10:48Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "LaTwitchance",
-    "riyadinhoo_"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127918333324349440/vid/avc1/576x1024/HIaSbaQD6vgrimiW.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Booba revient sur la séquence où Squeezie a pété sur SDM (« il aime ça ») dans son live TikTok ; Squeezie est sur la liste blanche (concerné). Vidéo de 116 s à couper. Peu de réactions (2,2 k vues sur le meilleur tweet) : l'intérêt tient au nom de Squeezie, pas au buzz.",
-   "titles": [
-    "Booba ressort le pet de Squeezie sur SDM",
-    "Booba se moque du pet de Squeezie"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "sous-titres incrustés d'un tiers + filigrane GÉNÉRAL H sur le visage, non masquables sans couvrir Booba ; version brute (live TikTok) introuvable ; peu de réactions",
-   "stats": {
-    "vues": 2177,
-    "likes": 15,
-    "commentaires": 0,
-    "reprises": 2,
-    "abonnes": 21136,
-    "releve_utc": "2026-12-02T01:15:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:10:18Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2127918333324349440/vid/avc1/576x1024/HIaSbaQD6vgrimiW.mp4?tag=29",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-02T07:22:05Z"
-  },
-  {
-   "id": "c-20261202-0117-bichou-124k-miami-kick-2026-12-02",
-   "added_at_utc": "2026-12-02T01:17:00Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Bichou : 124 000 € gagnés en deux semaines de stream à Miami (Kick)",
-   "topic_key": "bichou-124k-miami-kick-2026-12-02",
-   "origin": "Bichou",
-   "source_tweet": "https://x.com/LaTwitchance/status/2127919799007392148",
-   "primary_source": "https://x.com/LaTwitchance/status/2127919799007392148",
-   "source_time_utc": "2026-12-02T00:16:29Z",
-   "expires_at_utc": "2026-12-02T12:16:29Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "LaTwitchance"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127919768501981184/vid/avc1/576x506/_rCa0rn4fCCrl0JF.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Bichou révèle 124 000 € en deux semaines de stream à Miami grâce à Kick : le sujet argent du Just Chatting fait réagir. Relais LaTwitchance seul (3,8 k vues, 23 likes, 1 citation). Crédit à vérifier : compte X ou chaîne de Bichou non identifié dans la veille.",
-   "titles": [
-    "Bichou gagne 124 000 € en deux semaines de stream",
-    "124 000 € à Miami : Bichou dévoile ses chiffres"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "filigrane TikTok mobile (@cliip2bichouu) + bandeau Kick du relais sur vidéo 576 px, version brute Kick introuvable (clips Kick de bichouu listés, moment non retrouvé)",
-   "stats": {
-    "vues": 3835,
-    "likes": 23,
-    "commentaires": 1,
-    "reprises": 1,
-    "abonnes": 95817,
-    "releve_utc": "2026-12-02T01:15:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:20:20Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2127919768501981184/vid/avc1/576x506/_rCa0rn4fCCrl0JF.mp4?tag=29",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-02T07:22:00Z"
-  },
-  {
-   "id": "c-20261202-0117-mec-fou-serein-topdetwitch-2026-12-01",
-   "added_at_utc": "2026-12-02T01:17:00Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Un live tombe sur « un mec aussi fou » (streamer non identifié)",
-   "topic_key": "mec-fou-serein-topdetwitch-2026-12-01",
-   "origin": "inconnu",
-   "source_tweet": "https://x.com/TopDeTwitch/status/2127911565550854374",
-   "primary_source": "https://x.com/TopDeTwitch/status/2127911565550854374",
-   "source_time_utc": "2026-12-01T23:43:46Z",
-   "expires_at_utc": "2026-12-02T11:43:46Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "TopDeTwitch"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2127911523766894592/vid/avc1/1080x1350/iT7zHnC_xTHA9C1P.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Vidéo de 29 s au format 4:5 sans nom de streamer : un inconnu « trop sérein » face à un personnage fou. 150 likes, 6 réponses et 16 reprises en 1 h : bon signal de réaction, mais sujet illisible sans le clip d'origine.",
-   "titles": [
-    "Il tombe sur un mec complètement fou en live",
-    "Un live qui part en vrille : « trop serein »"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Identifier le streamer et le live d'origine à partir de la vidéo TopDeTwitch (2127911565550854374, 29 s, « You qui s'attendait tellement pas à être tombé sur un mec aussi fou… »). Chercher le clip Twitch ou la VOD (mots-clés « trop serein », « mec fou »). Crédit au streamer d'origine, jamais TopDeTwitch.",
-   "status": "ecarte",
-   "note": "streamer non identifié, vidéo de chat aléatoire (inconnus à l'écran) au format relais flouté, clip d'origine introuvable",
-   "stats": {
-    "vues": 10612,
-    "likes": 150,
-    "commentaires": 6,
-    "reprises": 16,
-    "abonnes": 48029,
-    "releve_utc": "2026-12-02T01:15:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:20:29Z",
-   "clip": {
-    "url": "https://video.twimg.com/amplify_video/2127911523766894592/vid/avc1/1080x1350/iT7zHnC_xTHA9C1P.mp4?tag=29",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-02T07:22:02Z"
-  },
-  {
    "id": "c-20261202-0117-jltomy-jlmiami-degrade-nono-2026-12-01",
    "added_at_utc": "2026-12-02T01:17:00Z",
    "found_by": "veille",
@@ -648,91 +207,6 @@
     "releve_utc": "2026-12-02T01:15:00Z"
    },
    "closed_at_utc": "2026-12-02T13:16:40Z"
-  },
-  {
-   "id": "c-20261202-0515-fortnite-boost-gold-5-dec-2026",
-   "added_at_utc": "2026-12-02T05:15:49Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite : boost x20 des skins gold et x10 du Pirate Token le 5 décembre",
-   "topic_key": "fortnite-boost-gold-5-dec-2026",
-   "origin": "HYPEX",
-   "source_tweet": "https://x.com/HYPEX/status/2127949226533679352",
-   "primary_source": "https://x.com/HYPEX/status/2127949226533679352",
-   "source_time_utc": "2026-12-02T02:13:25Z",
-   "expires_at_utc": "2026-12-02T14:13:25Z",
-   "fiabilite": "🟡",
-   "score": 8,
-   "mentions": [
-    "Fortnite",
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Annonce qui fait exploser les réactions : 31,8 k likes et 1,6 M de vues sur le boost x10 du Pirate Token, et 6 k likes pour ShiinaBR sur le x20 des skins gold. Tout le public Fortnite est concerné, mais il n'y a pas encore de clip de stream.",
-   "titles": [
-    "Fortnite booste les skins gold x20 le 5 décembre : les joueurs deviennent fous",
-    "Le boost Fortnite du 5 décembre : la réaction des streamers"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Chercher un clip de streamer FR Fortnite (liste blanche) qui réagit à l'annonce ou ouvre des coffres gold. Mots-clés : « boost gold », « Pirate Token », « Treasure Hours », « Out of Time ». Fenêtre actu : 12 h après 02:13 UTC (donc jusqu'à environ 14 h UTC). Sinon, le live du 5 déc. (11 h 20 ET, soit 16 h 20 UTC) est à évaluer. origin = HYPEX PROVISOIRE : à remplacer par le streamer d'origine du clip trouvé.",
-   "status": "ecarte",
-   "note": "source introuvable : tweet HYPEX = image seule ; recherches X Apify (Pirate Token / boost gold, FR, vidéos) ne ramènent que des mèmes de joueurs étrangers, aucun streamer FR ni vidéo de l'annonce",
-   "stats": {
-    "vues": 1597984,
-    "likes": 31829,
-    "commentaires": 503,
-    "reprises": 1630,
-    "abonnes": 4432306,
-    "releve_utc": "2026-12-02T05:13:00Z"
-   },
-   "taken_at_utc": "2026-12-02T07:10:16Z",
-   "closed_at_utc": "2026-12-02T07:13:51Z"
-  },
-  {
-   "id": "c-20261202-0515-gta6-rockstar-criminels-floride-2026-12",
-   "added_at_utc": "2026-12-02T05:15:49Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "GTA 6 : Rockstar a étudié le crime organisé de Floride pour ses méchants",
-   "topic_key": "gta6-rockstar-criminels-floride-2026-12-02",
-   "origin": "Dexerto",
-   "source_tweet": "https://x.com/Dexerto/status/2127946004338970848",
-   "primary_source": "https://x.com/Dexerto/status/2127946004338970848",
-   "source_time_utc": "2026-12-02T02:00:37Z",
-   "expires_at_utc": "2026-12-02T14:00:37Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "Dexerto"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Sujet GTA 6 très fort (2 158 likes, 42 k vues sur l'annonce), mais c'est une interview de développeurs et pas un moment de stream : il faut un streamer qui joue les méchants ou réagit au personnage. Clip probablement difficile à trouver.",
-   "titles": [
-    "GTA 6 : les méchants inspirés de vrais criminels de Floride",
-    "Rockstar a copié de vrais criminels pour GTA 6, les joueurs réagissent"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Pas de clip de stream à ce stade. Chercher un streamer FR sur GTA 6 qui réagit à un méchant, un braquage ou une mort dans Vice City. Mots-clés : « GTA 6 », « Vice City », « méchant », « criminel », « Rockstar ». Fenêtre actu : 12 h après 02:00 UTC. origin = Dexerto PROVISOIRE : relais jamais crédité, à remplacer par le streamer d'origine.",
-   "status": "ecarte",
-   "note": "source introuvable : tweet Dexerto = interview texte/image sans vidéo ; aucune réaction de streamer FR sur ce sujet (recherche X Apify FR GTA 6 vidéos)",
-   "stats": {
-    "vues": 42035,
-    "likes": 2158,
-    "commentaires": 60,
-    "reprises": 68,
-    "abonnes": 1455454,
-    "releve_utc": "2026-12-02T05:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T07:13:54Z"
   },
   {
    "id": "c-20261202-0715-gta6-shiina-fin-histoire-91h-2026-12-02",
@@ -2379,6 +1853,44 @@
     "dur": null
    },
    "closed_at_utc": "2026-12-04T03:09:48Z"
+  },
+  {
+   "id": "c-20261204-0722-twitch-nouveau-ceo-stephen-gillett-2026",
+   "added_at_utc": "2026-12-04T07:22:43Z",
+   "found_by": "sources:reddit",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Twitch annonce Stephen Gillett comme nouveau CEO",
+   "topic_key": "twitch-nouveau-ceo-stephen-gillett-2026-12-03",
+   "origin": "Twitch",
+   "source_tweet": "https://www.reddit.com/r/LivestreamFail/comments/1yc4oie/twitch_new_ceo_is_stephen_gillett/",
+   "primary_source": "https://www.reddit.com/r/LivestreamFail/comments/1yc4oie/twitch_new_ceo_is_stephen_gillett/",
+   "source_time_utc": "2026-12-03T20:34:53Z",
+   "expires_at_utc": "2026-12-04T08:34:53Z",
+   "fiabilite": "🟢 annonce officielle relayée sur Reddit",
+   "score": 5,
+   "mentions": [
+    "reddit r/LivestreamFail",
+    "x @Twitch"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Changement à la tête de Twitch après le départ de Dan Clancy : le post a fait 2 223 votes et 1 142 commentaires sur r/LivestreamFail. Pas encore de clip de stream qui en parle.",
+   "titles": [
+    "Twitch a son nouveau CEO : Stephen Gillett prend la tête de la plateforme",
+    "Stephen Gillett nommé CEO de Twitch : ce que ça change pour les streamers"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Trouver un streamer FR qui réagit à la nomination (mots-clés : Stephen Gillett, CEO Twitch, Dan Clancy). Suite de twitch-ceo-dan-clancy-depart-2026-12-02 (expiré). Annonce officielle : https://x.com/Twitch/status/2128587159221223631 . Sans clip de stream, pas de montage autorisé sans vidéo : écarter si rien trouvé.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "likes": 2223,
+    "commentaires": 1142,
+    "releve_utc": "2026-12-04T07:13:00Z"
+   }
   }
  ]
 }
