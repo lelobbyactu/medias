@@ -1790,13 +1790,31 @@
   },
   {
    "id": "0073-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Rouler avec le gang de motards sur GTA 6 tourne mal (Wasted)",
    "origin": "theStarWarsHQ",
    "source_tweet": "https://x.com/anyx_fx/status/2128474148955476368",
    "queue_id": "c-20261204-0726-gang-motards-wasted-2026-12-02",
-   "reserved_at_utc": "2026-12-04T07:31:25Z"
+   "reserved_at_utc": "2026-12-04T07:31:25Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128169510154977280/vid/avc1/2560x1440/yqD4TYilTqFCQ_ew.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gang-motards-wasted-2026-12-02",
+   "expires_at_utc": "2026-12-09T16:49:59Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-04T07:32:13Z",
+   "titre": "Il rejoint un gang|de motards et|le *regrette*",
+   "legende": "Il voulait se faire de nouveaux potes, le gang n'était pas du même avis 🏍️ Tu les aurais suivis ?\nVidéo : x.com/theStarWarsHQ\n#gta6 #gtavi #gameplay #jeuxvideo #gtamoments",
+   "titres_alt": [
+    "GTA 6 : ne suis|*jamais* ce gang|de motards",
+    "Il voulait juste|rouler avec|les *motards*"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
