@@ -2,47 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261201-2116-fortnite-infinite-locker",
-   "added_at_utc": "2026-12-01T21:16:50Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite Infinite : tous les skins et emotes du locker sont conservés",
-   "topic_key": "fortnite-infinite-locker",
-   "origin": "à trouver",
-   "source_tweet": "https://x.com/HYPEX/status/2127865705701802233",
-   "primary_source": "https://x.com/HYPEX/status/2127865705701802233",
-   "source_time_utc": "2026-12-01T20:41:32Z",
-   "expires_at_utc": "2026-12-02T08:41:32Z",
-   "fiabilite": "annonce Fortnite reprise par HYPEX et ShiinaBR",
-   "score": 6,
-   "mentions": [
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Fortnite confirme que le locker (skins, emotes) passe dans la version « Infinite ». Très partagé : 214 000 vues, 7 500 likes et 232 réponses sur HYPEX. Il faut un streamer qui réagit à l'annonce ou montre le locker.",
-   "titles": [
-    "Fortnite Infinite : tous vos skins sont gardés, ça change quoi ?",
-    "Fortnite Infinite : la réaction des streamers au locker"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers FR Fortnite (Inoxtag, Domingo, ZeratoR) qui réagissent à l'annonce ou montrent le locker. Mots-clés : « Fortnite Infinite », « locker », « skins ». Source : x.com/ShiinaBR/status/2127865539653468213 (92 000 vues).",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 214100,
-    "likes": 7507,
-    "commentaires": 232,
-    "reprises": 391,
-    "releve_utc": "2026-12-01T21:13:00Z"
-   },
-   "closed_at_utc": "2026-12-02T09:15:35Z"
-  },
-  {
    "id": "c-20261201-2315-booba-gims-demdem-tribunal-2026-12-01",
    "added_at_utc": "2026-12-01T23:15:54Z",
    "found_by": "veille",
@@ -1703,7 +1662,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Vidéo de 452 s, trop longue : chercher le passage du braquage (banque, police absente) dans le compte Evenosukebe, crédit x.com/Evenosukebe. Streamer non francophone : on ne garde que si le moment se comprend sans parole (règle du 3 déc.), à trancher à la production.",
-   "status": "pris",
+   "status": "en_attente",
    "note": "",
    "stats": {
     "vues": 58540,
@@ -1796,13 +1755,14 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Trouver un streamer FR qui réagit à la nomination (mots-clés : Stephen Gillett, CEO Twitch, Dan Clancy). Suite de twitch-ceo-dan-clancy-depart-2026-12-02 (expiré). Annonce officielle : https://x.com/Twitch/status/2128587159221223631 . Sans clip de stream, pas de montage autorisé sans vidéo : écarter si rien trouvé.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "likes": 2223,
     "commentaires": 1142,
     "releve_utc": "2026-12-04T07:13:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-04T09:20:36Z"
   },
   {
    "id": "c-20261204-0725-gta6-jason-saut-sans-parachute-lucia",
