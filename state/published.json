@@ -1677,13 +1677,30 @@
   },
   {
    "id": "0069-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA VI : la météo localisée, il tonne de l'autre côté de la carte et le ciel reste dégagé ici",
    "origin": "videotech",
    "source_tweet": "https://x.com/videotech/status/2128482425424535822",
    "queue_id": "c-20261203-1516-gta6-meteo-localisee-tonnerre-2026-12-03",
-   "reserved_at_utc": "2026-12-04T03:15:53Z"
+   "reserved_at_utc": "2026-12-04T03:15:53Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128482366234492928/vid/avc1/1920x1080/Yz9N2thAfULx7u8O.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-meteo-localisee-tonnerre-2026-12-03",
+   "expires_at_utc": "2026-12-10T13:32:10Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-04T03:20:21Z",
+   "titre": "GTA 6 : L'ORAGE|ÉCLATE À L'AUTRE|BOUT DE LA *MAP*",
+   "legende": "Ici il fait calme, et là-bas ça pète déjà. Rockstar est allé jusqu'à la météo locale. C'est le détail le plus fou que t'as vu ?\n\nVidéo : x.com/videotech\n\n#gta6 #gtavi #gameplay #jeuxvideo",
+   "titres_alt": [
+    "CE DÉTAIL MÉTÉO|DE GTA 6 EST|*INCROYABLE*"
+   ],
+   "judge_score": "6/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
