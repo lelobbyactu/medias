@@ -843,6 +843,66 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T15:23:10Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 23 tweets, run encore RUNNING après 8 interrogations (Xquik busy).\nTweets lus : 23 (comptes distincts : 8, dont tendance : 0)\nSources hors X : 6 lus (+1 en file)\nFile : +3 (dont 0 à sourcer ; meilleur : carjacking GTA VI, score 7)\nÉcartés journalisés : 13\nDrama brûlant : aucun.",
+   "anomalie": "Collecte partielle : 23 tweets, run RUNNING après 8 interrogations (Xquik busy, run non terminé)",
+   "questions": [
+    "HasanAbi (Reddit, anglophone, clip de Just Chatting) entré en file à score 6 : gros buzz qu'on sous-titre en français. Par défaut gardé ; à écarter si tu préfères. https://www.reddit.com/r/LivestreamFail/comments/1ycgm2w/hasanabi_loses_his_composure_on_stream_when_his/",
+    "Denzel Curry en DWNPLY (GTA VI, clip de Jo_kesh_55 relancé par Platinside) entré en file à score 5, pile au seuil. Par défaut gardé ; à écarter si tu le juges trop faible. https://x.com/Platinside/status/2128850033080414457"
+   ],
+   "stats": {
+    "tweets_lus": 23,
+    "comptes": 8,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2128847851937792367",
+      "streamer": "inconnu (NoCntextGTA, relais)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Platinside/status/2128850033080414457",
+      "streamer": "inconnu (Jo_kesh_55)",
+      "retenu": true
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1ycgm2w/hasanabi_loses_his_composure_on_stream_when_his/",
+      "streamer": "hasanabi",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/SpikyPoliteFishSaltBae-hEnlrN_LwAlr6_qg",
+      "streamer": "Altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SneakyUnusualNuggetsPartyTime-0KSJHhXzX0hiLvG6",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/ConcernedThoughtfulGrassGingerPower-L8HLjm2jTQSP8TVe",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HonorableTriangularMeerkatRickroll-y_tUa4E8ZsB6FKr2",
+      "streamer": "Etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/ConsiderateKnottyDeerCmonBruh-y1wD2YiNl2V6KjUq",
+      "streamer": "Sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
