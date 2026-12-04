@@ -2398,7 +2398,7 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 17136,
@@ -2407,7 +2407,8 @@
     "reprises": 11,
     "abonnes": 21901,
     "releve_utc": "2026-12-03T13:15:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-04T01:16:39Z"
   },
   {
    "id": "c-20261203-1516-rockstar-kojima-reponse-2026-12-03",
@@ -2897,6 +2898,46 @@
     "commentaires": 8,
     "reprises": 10,
     "releve_utc": "2026-12-03T23:14:00Z"
+   }
+  },
+  {
+   "id": "c-20261204-0116-gta6-jason-typical-day-killystein-2026-1",
+   "added_at_utc": "2026-12-04T01:16:39Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA 6 : « une journée typique avec Jason » (gameplay drôle, sans streamer identifié)",
+   "topic_key": "gta6-jason-typical-day-killystein-2026-12-03",
+   "origin": "Killystein1",
+   "source_tweet": "https://x.com/Killystein1/status/2128634419585995120",
+   "primary_source": "https://x.com/Killystein1/status/2128634419585995120",
+   "source_time_utc": "2026-12-03T23:36:08Z",
+   "expires_at_utc": "2026-12-10T23:36:08Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "Killystein1"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128633976248061952/vid/avc1/1080x1440/W6OpjLVPkErasivW.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Tweet ironique qui fait réagir fort pour sa taille (525 j'aime, 46 reposts, ~6 000 vues) ; la vidéo verticale est native sur X, contenu à regarder en production (créateur peu connu).",
+   "titles": [
+    "GTA 6 : la journée « typique » de Jason tourne mal",
+    "Jason, GTA 6 et une journée qui part en vrille"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 5996,
+    "likes": 525,
+    "commentaires": 3,
+    "reprises": 46,
+    "abonnes": 124544,
+    "releve_utc": "2026-12-04T01:14:00Z"
    }
   }
  ]
