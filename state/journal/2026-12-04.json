@@ -821,6 +821,28 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-04T13:21:37Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 7 tweets, run Apify encore RUNNING après 8 interrogations (Xquik busy).\nTweets lus : 7 (comptes distincts : 5, dont tendance : 0)\nSources hors X : 1 lu (+0 en file)\nFile : RAS depuis 12:17 (Paris)\nÉcartés journalisés : 3",
+   "anomalie": "Collecte partielle : 7 tweets, run Apify encore RUNNING après 8 interrogations (Xquik busy).",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 7,
+    "comptes": 5,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/MuddyPricklyStorkCopyThis-TbUfutjjyJPr8UW-",
+      "streamer": "Sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
