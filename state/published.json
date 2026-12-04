@@ -1819,13 +1819,31 @@
   },
   {
    "id": "0074-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : un créateur américain trouve une hypercar dans le dernier conteneur du port",
    "origin": "BlueThunderReal",
    "source_tweet": "https://x.com/Liilouz/status/2128585426210369788",
    "queue_id": "c-20261204-0725-gta6-hypercar-conteneur-bluethunder",
-   "reserved_at_utc": "2026-12-04T07:34:38Z"
+   "reserved_at_utc": "2026-12-04T07:34:38Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128582956361105408/vid/avc1/1920x1080/heaCRGrzaOa4i2yT.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-hypercar-conteneur-bluethunder",
+   "expires_at_utc": "2026-12-10T20:12:23Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-04T07:35:32Z",
+   "titre": "Il fouille tous les|conteneurs de GTA 6|et trouve *ÇA*",
+   "legende": "Un conteneur jaune au port, et dedans la voiture dont tout le monde rêve 🚗 Tu l'avais déjà trouvée ?\nVidéo : x.com/BlueThunderReal\n#gta6 #gtavi #astuce #gameplay #jeuxvideo",
+   "titres_alt": [
+    "Le dernier|conteneur cachait|une *hypercar*",
+    "Des jours à ouvrir|des conteneurs pour|cette *supercar*"
+   ],
+   "judge_score": "7.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
