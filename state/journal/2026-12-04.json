@@ -650,6 +650,43 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-04T05:20:06Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 14 (comptes distincts : 5, dont tendance : 0)\nSources hors X : 4 lus (+0 en file)\nFile : +0, RAS depuis 04:19 (Paris)\nÉcartés journalisés : 11\nPas de drama brûlant, rien envoyé en urgence.",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 14,
+    "comptes": 5,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AveragePluckyWallabyMingLee-rW_AgcYpEJg6czmu",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/LightBlatantLobsterDogFace-V4zw40br9XN1Je72",
+      "streamer": "SkyrrozTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ap_r0se/clip/SlickShortLardFreakinStinkin-vv9Z6xfV6lhuxf_q",
+      "streamer": "AP_R0se",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/niasenn9/clip/TubularBlueBottleBloodTrail-YzmIuIKtKkOKdwmd",
+      "streamer": "niasenn9",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
