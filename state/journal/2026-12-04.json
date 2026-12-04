@@ -705,6 +705,24 @@
     "clips_vus": [],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-04T07:36:02Z",
+   "tache": "production",
+   "rapport": "Anomalie : Apify très lent ce passage (runs jusqu'à 22 min, une recherche refusée pour limite de 5 runs simultanés) ; le secours Just Chatting n'a ramené que 5 tweets, aucun retenu.\n3 vidéos envoyées sur Telegram (toutes en 16:9, gameplay GTA 6) :\n1. « Il colle 100 bombes sur un van à l'aéroport », 9/10, file (à sourcer : original x.com/kkp8D, 12,3 M vues), sous-titres chinois du jeu coupés, sans sous-titres (personne ne commente).\n2. « Il rejoint un gang de motards et le regrette », 8/10, secours X (x.com/theStarWarsHQ), sans sous-titres (aucune parole).\n3. « Il fouille tous les conteneurs de GTA 6 et trouve ÇA », 7,5/10, secours X (x.com/BlueThunderReal), créateur anglophone sous-titré en français à la main.\n16:9 : pas de facecam exploitable (aucune, ou petit médaillon rond sur le n°3).\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés : « GTA 6 fini sans tuer personne » (source introuvable : photos seulement) ; Donatcho Warzone (juge 2/10, combat banal, 1 451 vues).\nGardés en file : braquage du joueur japonais (6/10) et saut de Jason sans parachute (7/10, à vérifier avant montage).\nÉtat : stock 4 vidéos à valider ; en file 2 en attente + le braquage (réservé, libéré automatiquement).",
+   "anomalie": "Apify très lent (runs jusqu'à 22 min, limite de 5 runs simultanés atteinte) : secours Just Chatting incomplet. Aussi : lobby.py add a rejeté à tort les motards comme doublon de « fini sans tuer » (mots communs gta / joueur / finit).",
+   "questions": [
+    "Aéroport (https://x.com/kkp8D/status/2128118474291724491) : explosion puis fusillade avec la police dans un aéroport, sensible pour TikTok ; envoyé quand même, tu tranches. Ce type de carnage en jeu te va ?",
+    "Conteneur (https://x.com/BlueThunderReal/status/2128583143489978815) : créateur américain qui parle beaucoup, sous-titré en français à la main ; envoyé par défaut. On continue ce type de clip ?",
+    "« GTA 6 fini sans tuer personne » (https://x.com/FrenchRapUS/status/2128582456387289494) : aucune vidéo du joueur trouvée ; abandonné par défaut. Tu aurais voulu un montage d'illustration ?",
+    "Dofla déban de Twitch (https://x.com/doflaFR/status/2128544026643070993) : vu dans le secours à plus de 12 h ; non monté par défaut (fraîcheur drama). Tu voulais quand même l'avoir ?"
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 2,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 1
+   }
   }
  ]
 }
