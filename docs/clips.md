@@ -33,6 +33,16 @@ Le Lobby publie des **clips vidéo de stream** : jeu vidéo, Just Chatting, év�
 - **Placement de produit / marque d'un streamer** (ex. marque d'IShowSpeed) : exclu ; streamer américain en plus, pas de news. (règle d'Alix, 3 déc. 2026)
 - **Relais ou gameplay sans streamer identifié** (ex. CeguetaGames, Speclizer_) : gardé, relais crédité. (règle d'Alix, 3 déc. 2026)
 
+### Règles d'Alix du 4 déc. 2026 (priment sur les règles précédentes de ce §4 en cas d'écart)
+- **Sujet expiré ou écarté qui rebuzze** : on le rouvre. Dans `/tmp/add.json`, mettre `"rouvrir": true` sur l'élément (même `topic_key` que l'ancien) : `lobby.py add` remet alors l'ancienne entrée `expire` ou `ecarte` en attente avec la nouvelle source, au lieu de l'ignorer (jamais un sujet déjà publié). À utiliser seulement s'il y a une nouvelle vidéo ou de nouvelles réactions fortes. (règle d'Alix, 4 déc. 2026)
+- **Politique** : acceptée quand c'est un streamer ou un youtubeur qui en parle ou qui est concerné (ex. Dofla débanni de Twitch). Reste exclue la politique sans créateur (médias, politiciens seuls). (règle d'Alix, 4 déc. 2026)
+- **Lives musicaux de rappeurs / artistes qui ne sont pas streamers** (ex. Laylow qui chante son album sur Twitch) : exclus. (règle d'Alix, 4 déc. 2026)
+- **Vlogs (#JLMiami, JL Tomy)** : peu de réactions = non (remplace « continuer à les proposer » du 2 déc. et « même lié à un sujet expiré » du 3 déc. pour les clips sans traction). (règle d'Alix, 4 déc. 2026)
+- **Actu sans clip de stream** : montages faits avec les trailers ou images officielles (même reprises d'un relais, crédit à l'éditeur), et images de matchs pour une actu esport (ex. retraite de Ghost) : oui. (règle d'Alix, 4 déc. 2026)
+- **Personnalité française hors stream qui parle de jeu vidéo** (ex. Luis Enrique, PSG, « GTA VI finie en une semaine ») : oui, même en interview et dans une autre langue, sous-titrée en français. (règle d'Alix, 4 déc. 2026)
+- **Score 5 pile au seuil, gameplay GTA 6 qui buzze sans streamer** (ex. braquage du joueur japonais) : gardé en file. (règle d'Alix, 4 déc. 2026)
+- **Liste blanche** : streamer qu'Alix ne connaît pas (ex. Big Youss, donatchottv) → pas ajouté ; ses clips passent seulement sur leurs stats. (règle d'Alix, 4 déc. 2026)
+
 ### Étape 1 — Le sujet est-il pertinent ? (sinon on jette)
 - **Actu** (sortie, annonce, record, grosse MAJ) : est-ce que ça intéresse beaucoup de monde dans notre public (14-30 ans, JV mainstream, créateurs FR) ? Il faudra un clip de stream qui en parle ou le montre (réaction d'un streamer, moment en live) : l'étape 2 le cherche.
 - **Drama** : la personne concernée est-elle connue en France, et le post fait-il réagir (commentaires, citations, reprises par plusieurs comptes) ?
@@ -69,6 +79,7 @@ DA du Lobby (`docs/montage.md`), sous-titres relus, et **toujours un clip vidéo
 - un titre drôle qui reprend la blague du streamer ou du chat est bon même si le mot n'est pas dit dans le clip (ex. Kameto « CEO de Pronote ») (règle d'Alix, 2 déc. 2026) ;
 - si le texte du tweet d'origine est déjà très bon, le reprendre ;
 - drama / accusation : factuel, attribue (« selon X »), ne tranche jamais ;
+- **spoiler** : autorisé même dans le titre ; le titre commence alors par « spoiler : GTA VI » (ou le jeu concerné) (règle d'Alix, 4 déc. 2026) ;
 - jamais le nombre de vues ; garder les mots de la commu (« leak », skin, stream).
 **Description (légende)**, dans cet ordre :
 1. **Texte court et pertinent**, sans répéter ce qu'on voit : 1re phrase très catchy (la seule visible avant « plus ») ; une phrase de contexte seulement si elle apporte une info absente du clip (rappeler le contexte d'un drama) ; **la dernière phrase est toujours une question courte** qui fait commenter (inspirée des réponses au tweet si possible). Ex. : « Domingo a trouvé LA méthode pour semer la police dans GTA 6. Tu aurais pensé au jet-ski ? »

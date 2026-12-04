@@ -197,7 +197,7 @@ def cmd_add(a):
     c = cfg(); res = {"ajoutes": [], "fusionnes": [], "ignores": [], "hot": []}
 
     def apply():
-        res.update({"ajoutes": [], "fusionnes": [], "ignores": [], "hot": []})
+        res.update({"ajoutes": [], "fusionnes": [], "ignores": [], "hot": [], "rouverts": []})
         q, p = qload(), pload(); t = now()
         n_exp, n_del = ménage(q, p)
         for it in items:
@@ -215,7 +215,16 @@ def cmd_add(a):
             ttl_h = c["ttl_hours"]
             if ex:
                 if ex["status"] in CLOSED and (not alix or ex["status"] == "publie"):
-                    res["ignores"].append((it["topic_key"], f"déjà {ex['status']}")); continue
+                    if it.get("rouvrir") and ex["status"] != "publie":   # rebuzz : on rouvre (règle d'Alix, 4 déc. 2026)
+                        ancien = ex["status"]; ex["status"] = "en_attente"; ex.pop("closed_at_utc", None)
+                        for k in ("source_tweet", "source_time_utc", "media_url", "stats", "angle", "titles", "pistes"):
+                            if it.get(k): ex[k] = it[k]
+                        ex["a_sourcer"] = bool(it.get("a_sourcer")); ex["rouvert_utc"] = iso(t)
+                        ttl = ttl_h.get(it.get("nature") or ex.get("nature") or "defaut", ttl_h.get("defaut", 12))
+                        ex["expires_at_utc"] = iso(parse(ex["source_time_utc"]) + dt.timedelta(hours=ttl))
+                        res.setdefault("rouverts", []).append((ex["id"], ancien))
+                    else:
+                        res["ignores"].append((it["topic_key"], f"déjà {ex['status']}")); continue
                 if alix:   # son choix passe avant tout : le sujet est marqué, rouvert s'il avait été écarté ou expiré
                     if ex["status"] in CLOSED: ex["status"] = "en_attente"; ex.pop("closed_at_utc", None)
                     ex.update({"choix_alix": True, "note_alix": it.get("note_alix"), "expires_at_utc": iso(t + dt.timedelta(hours=ttl_h.get("alix", 168)))})
