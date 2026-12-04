@@ -1,6 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
-- 04/12 · **Clip** · titre « Il braque la banque, l'otage lui propose d'aller *pêcher* » · Braquage de banque dans GTA 6 : un joueur japonais, police absente · juge 6.5/10
+- 04/12 · **Clip** · titre « Il ramène Lucia à sa prison et une *détenue* l'interpelle » · GTA 6 : Lucia ramenée devant sa prison, aucun marqueur sur la carte · juge 6/10
 - 04/12 · **Clip** · titre « GTA 6 CACHE UN *DEUXIÈME* JEU DANS LE JEU » · GTA 6 : la carte du mini-jeu Street Trash III, énorme et détaillée · juge 6.5/10
 - 04/12 · **Sujet** · titre « LAYLOW : « VOUS FAITES PAS *BOUFFER* PAR LE DIGITAL » » · Laylow chante son nouvel album en live sur Twitch, suspendu dans les airs · juge 6.5/10
 - 04/12 · **Clip** · titre « GTA 6 : L'ORAGE ÉCLATE À L'AUTRE BOUT DE LA *MAP* » · GTA VI : la météo localisée, il tonne de l'autre côté de la carte et le ciel reste dégagé ici · juge 6/10
