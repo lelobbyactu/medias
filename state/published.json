@@ -1708,13 +1708,30 @@
   },
   {
    "id": "0070-04_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Laylow chante son nouvel album en live sur Twitch, suspendu dans les airs",
    "origin": "Laylow",
    "source_tweet": "https://x.com/FrenchRapUS/status/2128601879152152972",
    "queue_id": "c-20261203-2316-laylow-live-twitch-album-2026-12-03",
-   "reserved_at_utc": "2026-12-04T03:21:04Z"
+   "reserved_at_utc": "2026-12-04T03:21:04Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128601626067738624/vid/avc1/1180x648/JXQR8MfkeK-WJH0S.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "laylow-live-twitch-album-2026-12-03",
+   "expires_at_utc": "2026-12-04T09:26:50Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-04T03:23:06Z",
+   "titre": "LAYLOW : « VOUS|FAITES PAS *BOUFFER*|PAR LE DIGITAL »",
+   "legende": "Cinq ans d'absence, un live Twitch, et ce message avant de couper. Tu le rejoins là-dessus ?\n\nVidéo : Laylow (live Twitch)\n\n#laylow #intense #twitchfr #rapfr",
+   "titres_alt": [
+    "LE MESSAGE DE|LAYLOW AVANT DE|*COUPER* LE LIVE"
+   ],
+   "judge_score": "6.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
