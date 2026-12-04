@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 04/12 · **Clip** · titre « GTA 6 : L'ORAGE ÉCLATE À L'AUTRE BOUT DE LA *MAP* » · GTA VI : la météo localisée, il tonne de l'autre côté de la carte et le ciel reste dégagé ici · juge 6/10
 - 03/12 · **Clip** · titre « GTA 6 devait avoir *3 héros* » · Révélation sur la création de GTA 6 : trois protagonistes au départ, histoire d'amour jugée risquée · juge 7.5/10
 - 03/12 · **Clip** · titre « Domingo n'en revient pas : *Niko Bellic* est dans GTA 6 » · GTA 6 : Domingo face au clin d'oeil à Niko Bellic en live · juge 8.5/10
 - 02/12 · **Clip** · titre « Le *glitch* qui transforme Jason en Superman » · Un glitch fait voler Jason dans GTA 6 · juge 6.5/10
