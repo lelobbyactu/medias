@@ -740,6 +740,101 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-05T15:24:30Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 27 tweets lus, run Apify encore RUNNING après 8 interrogations (Xquik occupé, 0 facture).\nTweets lus : 27 (comptes distincts : 8, dont tendance : 0)\nSources hors X : 12 lus (+0 en file)\nFile : +2 (dont 1 à sourcer ; meilleur : Fortnite Infinite, trailer, score 6)\nÉcartés journalisés : 6\nPas de drama brûlant, pas d'urgence déclenchée.",
+   "anomalie": "Collecte X partielle : 27 tweets lus, run Apify encore RUNNING après 8 interrogations (Xquik occupé)",
+   "questions": [
+    "MasterSnakou (« LES TRAINS DÉRAILLENT », 3,8k vues, 45 vues/h) n'est pas sur la liste blanche : pris sur ses stats, pas ajouté. Lien : https://www.twitch.tv/mastersnakou/clip/CooperativePuzzledFungusPRChase-OQ2gGx3EBaEwaKFs . Défaut : ne pas l'ajouter. (Déjà écarté plus tôt, non rouvert faute de nouvelle traction.)",
+    "Drone contre-la-montre GTA 6 (Platinside, tweet sans vidéo, origine possible « nydeer » sur TikTok) : chercher le clip en production, ou écarter ? Lien : https://x.com/Platinside/status/2129215582302089701 . Défaut : chercher."
+   ],
+   "stats": {
+    "tweets_lus": 27,
+    "comptes": 8,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ShinyToughCheetahTooSpicy-LtVWyOEJkZgXFjZS",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/EasySpookyDillShazBotstix-jDWUrbMAQ0ivyV8S",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ElatedScaryEndiveTriHard-S4R0eWRChwLeknmF",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CooperativePuzzledFungusPRChase-OQ2gGx3EBaEwaKFs",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/GlamorousAntediluvianWoodcockMrDestructoid-pKerNPpS1iGXGlLY",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SmoothShortMonkeyPanicVis-4qMisMlsKRRUt9ws",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/EnchantingJazzyMeerkatFeelsBadMan-WIuFUGTpZTezktsI",
+      "streamer": "JeanMassiet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/AdventurousImportantVultureANELE-Z46ldzT9almhfkUS",
+      "streamer": "JeanMassiet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/BlitheInspiringKiwiPermaSmug-SttVkBvfj2vvJGTM",
+      "streamer": "Hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/HumbleOddPenguinRaccAttack-e8IJ0tcvNXet4cg3",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/TangibleLazySushiGOWSkull-saL14rNokp3QJ0hQ",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/TawdryInnocentSowWTRuck-FSfEnUnbWjhT3lbu",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129221341702189103",
+      "streamer": "joueur non identifié",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2129218053649145964",
+      "streamer": "joueur non identifié",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129208851694289011",
+      "streamer": "LaFleche",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
