@@ -315,9 +315,18 @@ def next_slot(t, slots):
             x = (loc + dt.timedelta(days=d)).replace(hour=int(s[:2]), minute=0, second=0, microsecond=0)
             if x > loc: return x.astimezone(dt.timezone.utc)
 
+def est_evt(x):
+    """Soirée Fokus de Kaatsup (demande d'Alix du 5 déc. 2026) : 2 clips par heure, hors plafond des sessions de production. Expire le 7 déc."""
+    if now() > parse("2026-12-07T00:00:00Z"): return False
+    return str(x.get("topic_key", "")).startswith("fokus-") or str(x.get("origin", "")).lower().lstrip("@") == "kaatsup"
+
+def evt_recents(posts, t):
+    return [x for x in posts if est_evt(x) and x.get("status") in PRIS and x.get("proposed_at_utc")
+            and (t - parse(x["proposed_at_utc"])).total_seconds() < 45 * 60]
+
 def produits_session(posts, t):
     """Vidéos (hors urgences) montées depuis moins de 3 h = session de production en cours (règle d'Alix, 2 déc. 2026 : 4 h → 3 h)."""
-    return [x for x in posts if not x.get("urgent") and x.get("status") in PRIS and x.get("proposed_at_utc")
+    return [x for x in posts if not x.get("urgent") and not est_evt(x) and x.get("status") in PRIS and x.get("proposed_at_utc")
             and (t - parse(x["proposed_at_utc"])).total_seconds() < 3 * 3600]
 
 def cmd_lot(a):
@@ -371,7 +380,10 @@ def cmd_proposer(a):
         e = next((i for i in q["candidates"] if i["id"] == x.get("queue_id")), None)
         alix = bool(e and e.get("choix_alix"))
         if a.urgent and alix: raise SystemExit("choix d'Alix : jamais en urgence, elle valide elle-même sur Telegram")
-        if not a.urgent and not alix and len(produits_session(p["posts"], t)) >= c.get("lot_max", 4):
+        evt = bool(e and est_evt(e))
+        if evt and not alix and len(evt_recents(p["posts"], t)) >= 2:
+            raise SystemExit("soirée Fokus : 2 vidéos déjà envoyées cette heure")
+        if not a.urgent and not alix and not evt and len(produits_session(p["posts"], t)) >= c.get("lot_max", 4):
             raise SystemExit(f"plafond de {c.get('lot_max', 4)} vidéos par session atteint")
         if alix:
             x.update({"choix_alix": True, "note_alix": e.get("note_alix")})
