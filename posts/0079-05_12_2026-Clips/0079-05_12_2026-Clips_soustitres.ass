@@ -1,0 +1,86 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:00.74,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EXPÉRIENCE{\c&HFFFFFF&} POUR TOI, VA
+Dialogue: 0,0:00:00.74,0:00:00.88,Sub,,0,0,0,,{\pos(540,1562)}EXPÉRIENCE {\c&H3DFFF2&}POUR{\c&HFFFFFF&} TOI, VA
+Dialogue: 0,0:00:00.88,0:00:01.08,Sub,,0,0,0,,{\pos(540,1562)}EXPÉRIENCE POUR {\c&H3DFFF2&}TOI,{\c&HFFFFFF&} VA
+Dialogue: 0,0:00:01.08,0:00:01.16,Sub,,0,0,0,,{\pos(540,1562)}EXPÉRIENCE POUR TOI, {\c&H3DFFF2&}VA{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.16,0:00:01.30,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} SPOTIFY ET CHERCHE
+Dialogue: 0,0:00:01.30,0:00:01.70,Sub,,0,0,0,,{\pos(540,1562)}SUR {\c&H3DFFF2&}SPOTIFY{\c&HFFFFFF&} ET CHERCHE
+Dialogue: 0,0:00:01.70,0:00:01.94,Sub,,0,0,0,,{\pos(540,1562)}SUR SPOTIFY {\c&H3DFFF2&}ET{\c&HFFFFFF&} CHERCHE
+Dialogue: 0,0:00:01.94,0:00:02.24,Sub,,0,0,0,,{\pos(540,1562)}SUR SPOTIFY ET {\c&H3DFFF2&}CHERCHE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.24,0:00:03.58,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUBLIE-MOI.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.70,0:00:04.06,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AH{\c&HFFFFFF&} SI UN MEC
+Dialogue: 0,0:00:04.06,0:00:04.20,Sub,,0,0,0,,{\pos(540,1562)}AH {\c&H3DFFF2&}SI{\c&HFFFFFF&} UN MEC
+Dialogue: 0,0:00:04.20,0:00:04.30,Sub,,0,0,0,,{\pos(540,1562)}AH SI {\c&H3DFFF2&}UN{\c&HFFFFFF&} MEC
+Dialogue: 0,0:00:04.30,0:00:04.44,Sub,,0,0,0,,{\pos(540,1562)}AH SI UN {\c&H3DFFF2&}MEC{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.44,0:00:04.58,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUI{\c&HFFFFFF&} L'A POSTÉ, IL VA
+Dialogue: 0,0:00:04.58,0:00:04.68,Sub,,0,0,0,,{\pos(540,1562)}QUI {\c&H3DFFF2&}L'A{\c&HFFFFFF&} POSTÉ, IL VA
+Dialogue: 0,0:00:04.68,0:00:05.08,Sub,,0,0,0,,{\pos(540,1562)}QUI L'A {\c&H3DFFF2&}POSTÉ,{\c&HFFFFFF&} IL VA
+Dialogue: 0,0:00:05.08,0:00:05.10,Sub,,0,0,0,,{\pos(540,1562)}QUI L'A POSTÉ, {\c&H3DFFF2&}IL{\c&HFFFFFF&} VA
+Dialogue: 0,0:00:05.10,0:00:05.18,Sub,,0,0,0,,{\pos(540,1562)}QUI L'A POSTÉ, IL {\c&H3DFFF2&}VA{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.18,0:00:05.34,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AVOIR{\c&HFFFFFF&} DES GROS SOUCIS.
+Dialogue: 0,0:00:05.34,0:00:05.44,Sub,,0,0,0,,{\pos(540,1562)}AVOIR {\c&H3DFFF2&}DES{\c&HFFFFFF&} GROS SOUCIS.
+Dialogue: 0,0:00:05.44,0:00:05.60,Sub,,0,0,0,,{\pos(540,1562)}AVOIR DES {\c&H3DFFF2&}GROS{\c&HFFFFFF&} SOUCIS.
+Dialogue: 0,0:00:05.60,0:00:06.58,Sub,,0,0,0,,{\pos(540,1562)}AVOIR DES GROS {\c&H3DFFF2&}SOUCIS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.70,0:00:09.02,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUBLIE-MOI.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.90,0:00:10.62,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}D'ANYME{\c&HFFFFFF&} DU COUP.
+Dialogue: 0,0:00:10.62,0:00:10.78,Sub,,0,0,0,,{\pos(540,1562)}D'ANYME {\c&H3DFFF2&}DU{\c&HFFFFFF&} COUP.
+Dialogue: 0,0:00:10.78,0:00:11.54,Sub,,0,0,0,,{\pos(540,1562)}D'ANYME DU {\c&H3DFFF2&}COUP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.08,0:00:13.14,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}T'ES{\c&HFFFFFF&} DANS LA M****.
+Dialogue: 0,0:00:13.14,0:00:13.28,Sub,,0,0,0,,{\pos(540,1562)}T'ES {\c&H3DFFF2&}DANS{\c&HFFFFFF&} LA M****.
+Dialogue: 0,0:00:13.28,0:00:13.42,Sub,,0,0,0,,{\pos(540,1562)}T'ES DANS {\c&H3DFFF2&}LA{\c&HFFFFFF&} M****.
+Dialogue: 0,0:00:13.42,0:00:14.00,Sub,,0,0,0,,{\pos(540,1562)}T'ES DANS LA {\c&H3DFFF2&}M****.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.00,0:00:14.10,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} TE LE DIS IMMÉDIAT.
+Dialogue: 0,0:00:14.10,0:00:14.20,Sub,,0,0,0,,{\pos(540,1562)}JE {\c&H3DFFF2&}TE{\c&HFFFFFF&} LE DIS IMMÉDIAT.
+Dialogue: 0,0:00:14.20,0:00:14.26,Sub,,0,0,0,,{\pos(540,1562)}JE TE {\c&H3DFFF2&}LE{\c&HFFFFFF&} DIS IMMÉDIAT.
+Dialogue: 0,0:00:14.26,0:00:14.34,Sub,,0,0,0,,{\pos(540,1562)}JE TE LE {\c&H3DFFF2&}DIS{\c&HFFFFFF&} IMMÉDIAT.
+Dialogue: 0,0:00:14.34,0:00:15.36,Sub,,0,0,0,,{\pos(540,1562)}JE TE LE DIS {\c&H3DFFF2&}IMMÉDIAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.84,0:00:16.18,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÇA{\c&HFFFFFF&} PEUT VITE MAL
+Dialogue: 0,0:00:16.18,0:00:16.34,Sub,,0,0,0,,{\pos(540,1562)}ÇA {\c&H3DFFF2&}PEUT{\c&HFFFFFF&} VITE MAL
+Dialogue: 0,0:00:16.34,0:00:16.56,Sub,,0,0,0,,{\pos(540,1562)}ÇA PEUT {\c&H3DFFF2&}VITE{\c&HFFFFFF&} MAL
+Dialogue: 0,0:00:16.56,0:00:16.72,Sub,,0,0,0,,{\pos(540,1562)}ÇA PEUT VITE {\c&H3DFFF2&}MAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.72,0:00:17.08,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOURNER{\c&HFFFFFF&} CES HISTOIRES.
+Dialogue: 0,0:00:17.08,0:00:17.30,Sub,,0,0,0,,{\pos(540,1562)}TOURNER {\c&H3DFFF2&}CES{\c&HFFFFFF&} HISTOIRES.
+Dialogue: 0,0:00:17.30,0:00:18.34,Sub,,0,0,0,,{\pos(540,1562)}TOURNER CES {\c&H3DFFF2&}HISTOIRES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.20,0:00:19.56,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} OUI, SAIS
+Dialogue: 0,0:00:19.56,0:00:19.86,Sub,,0,0,0,,{\pos(540,1562)}ET {\c&H3DFFF2&}OUI,{\c&HFFFFFF&} SAIS
+Dialogue: 0,0:00:19.86,0:00:20.06,Sub,,0,0,0,,{\pos(540,1562)}ET OUI, {\c&H3DFFF2&}SAIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.06,0:00:20.18,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} QUI IL Y A
+Dialogue: 0,0:00:20.18,0:00:20.30,Sub,,0,0,0,,{\pos(540,1562)}PAS {\c&H3DFFF2&}QUI{\c&HFFFFFF&} IL Y A
+Dialogue: 0,0:00:20.30,0:00:20.38,Sub,,0,0,0,,{\pos(540,1562)}PAS QUI {\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A
+Dialogue: 0,0:00:20.38,0:00:20.38,Sub,,0,0,0,,{\pos(540,1562)}PAS QUI IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A
+Dialogue: 0,0:00:20.38,0:00:20.38,Sub,,0,0,0,,{\pos(540,1562)}PAS QUI IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.38,0:00:20.74,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DERRIÈRE{\c&HFFFFFF&} TOI.
+Dialogue: 0,0:00:20.74,0:00:21.54,Sub,,0,0,0,,{\pos(540,1562)}DERRIÈRE {\c&H3DFFF2&}TOI.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.68,0:00:23.04,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} VA VITE LE SAVOIR.
+Dialogue: 0,0:00:23.04,0:00:23.16,Sub,,0,0,0,,{\pos(540,1562)}IL {\c&H3DFFF2&}VA{\c&HFFFFFF&} VITE LE SAVOIR.
+Dialogue: 0,0:00:23.16,0:00:23.32,Sub,,0,0,0,,{\pos(540,1562)}IL VA {\c&H3DFFF2&}VITE{\c&HFFFFFF&} LE SAVOIR.
+Dialogue: 0,0:00:23.32,0:00:23.44,Sub,,0,0,0,,{\pos(540,1562)}IL VA VITE {\c&H3DFFF2&}LE{\c&HFFFFFF&} SAVOIR.
+Dialogue: 0,0:00:23.44,0:00:24.38,Sub,,0,0,0,,{\pos(540,1562)}IL VA VITE LE {\c&H3DFFF2&}SAVOIR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.34,0:00:29.06,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}COURAGE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.06,0:00:29.26,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} Y EN A
+Dialogue: 0,0:00:29.26,0:00:29.28,Sub,,0,0,0,,{\pos(540,1562)}IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} EN A
+Dialogue: 0,0:00:29.28,0:00:29.36,Sub,,0,0,0,,{\pos(540,1562)}IL Y {\c&H3DFFF2&}EN{\c&HFFFFFF&} A
+Dialogue: 0,0:00:29.36,0:00:29.44,Sub,,0,0,0,,{\pos(540,1562)}IL Y EN {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.44,0:00:29.56,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUI{\c&HFFFFFF&} ONT TESTÉ IL Y
+Dialogue: 0,0:00:29.56,0:00:29.66,Sub,,0,0,0,,{\pos(540,1562)}QUI {\c&H3DFFF2&}ONT{\c&HFFFFFF&} TESTÉ IL Y
+Dialogue: 0,0:00:29.66,0:00:31.00,Sub,,0,0,0,,{\pos(540,1562)}QUI ONT {\c&H3DFFF2&}TESTÉ{\c&HFFFFFF&} IL Y
+Dialogue: 0,0:00:31.00,0:00:31.14,Sub,,0,0,0,,{\pos(540,1562)}QUI ONT TESTÉ {\c&H3DFFF2&}IL{\c&HFFFFFF&} Y
+Dialogue: 0,0:00:31.14,0:00:31.16,Sub,,0,0,0,,{\pos(540,1562)}QUI ONT TESTÉ IL {\c&H3DFFF2&}Y{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.16,0:00:31.20,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EN{\c&HFFFFFF&} A QUI ONT VOULU
+Dialogue: 0,0:00:31.20,0:00:31.28,Sub,,0,0,0,,{\pos(540,1562)}EN {\c&H3DFFF2&}A{\c&HFFFFFF&} QUI ONT VOULU
+Dialogue: 0,0:00:31.28,0:00:31.38,Sub,,0,0,0,,{\pos(540,1562)}EN A {\c&H3DFFF2&}QUI{\c&HFFFFFF&} ONT VOULU
+Dialogue: 0,0:00:31.38,0:00:31.46,Sub,,0,0,0,,{\pos(540,1562)}EN A QUI {\c&H3DFFF2&}ONT{\c&HFFFFFF&} VOULU
+Dialogue: 0,0:00:31.46,0:00:31.60,Sub,,0,0,0,,{\pos(540,1562)}EN A QUI ONT {\c&H3DFFF2&}VOULU{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.60,0:00:32.48,Sub,,0,0,0,,{\pos(540,1562)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ESSAYER{\c&HFFFFFF&}
