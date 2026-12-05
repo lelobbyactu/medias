@@ -681,6 +681,65 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-05T13:22:00Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 1 tweet lu, run Apify encore RUNNING après 8 relevés (« Xquik is busy »).\nTweets lus : 1 (comptes distincts : 1, dont tendance : 0)\nSources hors X : 8 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Cellerica/Andy GTA 6, score 5)\nÉcartés journalisés : 0 tweet (7 clips Twitch écartés : trop peu de vues, placements ou clips sans contexte)\nDrama déclenché : aucun",
+   "anomalie": "Collecte partielle : 1 tweet lu, run Apify encore RUNNING après 8 relevés",
+   "questions": [
+    "Révélation GTA 6 sur les missions Cellerica avec Andy (tweet FrenchRapUS, 20 160 vues), entrée en file « à sourcer » faute de clip de stream : à garder comme actu à illustrer ? Par défaut : gardé en file, score 5. https://x.com/FrenchRapUS/status/2129189040247214392"
+   ],
+   "stats": {
+    "tweets_lus": 1,
+    "comptes": 1,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DistinctDeliciousYogurtPartyTime-uHESA-trfpOgTYmB",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AmazonianSpotlessOryxPraiseIt-U5CikF6F08mLJznP",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AliveLachrymoseWatermelonCoolStoryBro-ZTckR7zP5rAyz7hr",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/HonorableNiceHawkDeIlluminati-12l3oKDwnasvUuR7",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/ResourcefulBreakableDiamondUWot-9dNgf5hLyjrvHENx",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyyart/clip/ScarySoftBorkPrimeMe-yePQPZIUClxUnKjf",
+      "streamer": "Skyyart",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/low4n/clip/WrongAmazonianBurritoHoneyBadger-1Cj8cWkOUHwc6sp1",
+      "streamer": "Low4n",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyyart/clip/PopularCuteHamburgerMingLee-84OpxPXcQ1yF67oM",
+      "streamer": "Skyyart",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
