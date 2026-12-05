@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} GRANDE GAGNANTE
+Dialogue: 0,0:00:00.64,0:00:00.90,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}GRANDE{\c&HFFFFFF&} GAGNANTE
+Dialogue: 0,0:00:00.90,0:00:01.42,Sub,,0,0,0,,{\pos(540,1428)}LA GRANDE {\c&H3DFFF2&}GAGNANTE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.42,0:00:01.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} CETTE PREMIÈRE
+Dialogue: 0,0:00:01.64,0:00:01.86,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}CETTE{\c&HFFFFFF&} PREMIÈRE
+Dialogue: 0,0:00:01.86,0:00:02.16,Sub,,0,0,0,,{\pos(540,1428)}DE CETTE {\c&H3DFFF2&}PREMIÈRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.16,0:00:02.72,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÉDITION{\c&HFFFFFF&} DE FOKUS,
+Dialogue: 0,0:00:02.72,0:00:02.86,Sub,,0,0,0,,{\pos(540,1428)}ÉDITION {\c&H3DFFF2&}DE{\c&HFFFFFF&} FOKUS,
+Dialogue: 0,0:00:02.86,0:00:03.90,Sub,,0,0,0,,{\pos(540,1428)}ÉDITION DE {\c&H3DFFF2&}FOKUS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.60,0:00:05.04,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÉDITION{\c&HFFFFFF&} ESCALADE CÔTÉ
+Dialogue: 0,0:00:05.04,0:00:05.64,Sub,,0,0,0,,{\pos(540,1428)}ÉDITION {\c&H3DFFF2&}ESCALADE{\c&HFFFFFF&} CÔTÉ
+Dialogue: 0,0:00:05.64,0:00:06.00,Sub,,0,0,0,,{\pos(540,1428)}ÉDITION ESCALADE {\c&H3DFFF2&}CÔTÉ{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.00,0:00:06.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FEMME,{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:06.54,0:00:06.92,Sub,,0,0,0,,{\pos(540,1428)}FEMME, {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.92,0:00:09.04,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}KAATSUP !{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.94,0:00:11.34,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} CHAMPIONNE,
+Dialogue: 0,0:00:11.34,0:00:12.42,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}CHAMPIONNE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.42,0:00:12.74,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ELLE{\c&HFFFFFF&} EST ALLÉE JUSQU'À
+Dialogue: 0,0:00:12.74,0:00:12.84,Sub,,0,0,0,,{\pos(540,1428)}ELLE {\c&H3DFFF2&}EST{\c&HFFFFFF&} ALLÉE JUSQU'À
+Dialogue: 0,0:00:12.84,0:00:13.10,Sub,,0,0,0,,{\pos(540,1428)}ELLE EST {\c&H3DFFF2&}ALLÉE{\c&HFFFFFF&} JUSQU'À
+Dialogue: 0,0:00:13.10,0:00:13.44,Sub,,0,0,0,,{\pos(540,1428)}ELLE EST ALLÉE {\c&H3DFFF2&}JUSQU'À{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.44,0:00:13.64,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SE{\c&HFFFFFF&} BLESSER, SE FAIRE
+Dialogue: 0,0:00:13.64,0:00:14.28,Sub,,0,0,0,,{\pos(540,1428)}SE {\c&H3DFFF2&}BLESSER,{\c&HFFFFFF&} SE FAIRE
+Dialogue: 0,0:00:14.28,0:00:14.38,Sub,,0,0,0,,{\pos(540,1428)}SE BLESSER, {\c&H3DFFF2&}SE{\c&HFFFFFF&} FAIRE
+Dialogue: 0,0:00:14.38,0:00:14.64,Sub,,0,0,0,,{\pos(540,1428)}SE BLESSER, SE {\c&H3DFFF2&}FAIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.64,0:00:15.22,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAL,{\c&HFFFFFF&} POUR ALLER
+Dialogue: 0,0:00:15.22,0:00:16.06,Sub,,0,0,0,,{\pos(540,1428)}MAL, {\c&H3DFFF2&}POUR{\c&HFFFFFF&} ALLER
+Dialogue: 0,0:00:16.06,0:00:16.24,Sub,,0,0,0,,{\pos(540,1428)}MAL, POUR {\c&H3DFFF2&}ALLER{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.24,0:00:16.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CHERCHER{\c&HFFFFFF&} L'ÉNERGIE
+Dialogue: 0,0:00:16.66,0:00:17.26,Sub,,0,0,0,,{\pos(540,1428)}CHERCHER {\c&H3DFFF2&}L'ÉNERGIE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.26,0:00:17.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QU'IL{\c&HFFFFFF&} FALLAIT, AFIN D'ÊTRE
+Dialogue: 0,0:00:17.54,0:00:18.28,Sub,,0,0,0,,{\pos(540,1428)}QU'IL {\c&H3DFFF2&}FALLAIT,{\c&HFFFFFF&} AFIN D'ÊTRE
+Dialogue: 0,0:00:18.28,0:00:18.84,Sub,,0,0,0,,{\pos(540,1428)}QU'IL FALLAIT, {\c&H3DFFF2&}AFIN{\c&HFFFFFF&} D'ÊTRE
+Dialogue: 0,0:00:18.84,0:00:19.20,Sub,,0,0,0,,{\pos(540,1428)}QU'IL FALLAIT, AFIN {\c&H3DFFF2&}D'ÊTRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.20,0:00:19.38,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} MEILLEURE PARMI
+Dialogue: 0,0:00:19.38,0:00:19.82,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}MEILLEURE{\c&HFFFFFF&} PARMI
+Dialogue: 0,0:00:19.82,0:00:20.22,Sub,,0,0,0,,{\pos(540,1428)}LA MEILLEURE {\c&H3DFFF2&}PARMI{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.22,0:00:20.38,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} MEILLEURES.
+Dialogue: 0,0:00:20.38,0:00:21.44,Sub,,0,0,0,,{\pos(540,1428)}LES {\c&H3DFFF2&}MEILLEURES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.50,0:00:22.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}KAATSUP{\c&HFFFFFF&} PREMIÈRE !
+Dialogue: 0,0:00:22.18,0:00:23.44,Sub,,0,0,0,,{\pos(540,1428)}KAATSUP {\c&H3DFFF2&}PREMIÈRE !{\c&HFFFFFF&}
