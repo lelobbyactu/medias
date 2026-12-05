@@ -342,6 +342,65 @@
    "stats": {
     "envoyes": 2
    }
+  },
+  {
+   "utc": "2026-12-05T23:23:53Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 5 tweets, run Apify RUNNING après 10 relances (Xquik busy).\nTweets lus : 5 (comptes distincts : 4, dont tendance : 0)\nSources hors X : 8 lus (+0 en file)\nFile : +0, RAS (aucun clip ni sujet retenu ; tout sous le seuil de stats ou hors sujet)\nÉcartés journalisés : 4 tweets vidéo (+ 8 clips Twitch vus, non retenus)\nDrama brûlant : aucun déclenchement",
+   "anomalie": "Collecte partielle : 5 tweets, run Apify RUNNING après 10 relances (Xquik busy)",
+   "questions": [
+    "Seuil de vues pour les streamers suivis : Kamet0 « Nisqy trauma » (311 vues, 39/h), Kaatsup « Lonni » (365 vues, 114/h) et Gotaga « 1 » (303 vues) sont écartés sous le seuil de stats. Dites-moi si un petit clip d'un streamer suivi doit passer. Défaut : écartés."
+   ],
+   "stats": {
+    "tweets_lus": 5,
+    "comptes": 4,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/GracefulStormyShieldPRChase-4QHNE4qbXkJTvx6s",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/PowerfulMildPotatoHassanChop-uVg1i5mFw6UQjUMh",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/GrossElatedTofuThisIsSparta-coco1b-hs2MS0w4l",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/EmpathicNeighborlyRuffSSSsss-qYS-7_1eT0VS0eXB",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/IronicInterestingPie4Head-RtQlsH0hHhH6pCcU",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/SavoryDreamyWatercressPMSTwin-kw63HqPZPD-eRRA1",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/InexpensiveSpotlessYamGOWSkull-fvoQiOEXRq7GXurP",
+      "streamer": "Snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furax22/clip/CautiousRichMangoKreygasm-hBGyLgktXYbqaf3U",
+      "streamer": "Furax22",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
