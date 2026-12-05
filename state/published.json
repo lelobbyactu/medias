@@ -2067,13 +2067,30 @@
   },
   {
    "id": "0082-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : il commande un RydeMe en plein braquage de banque après avoir vu la pub",
    "origin": "NikTek",
    "source_tweet": "https://x.com/__booga_b_/status/2128968839270731994",
    "queue_id": "c-20261205-0715-gta6-rydeme-braquage-banque",
-   "reserved_at_utc": "2026-12-05T07:25:13Z"
+   "reserved_at_utc": "2026-12-05T07:25:13Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128649098261659648/vid/avc1/1920x1080/PSqqzcXyNScf7Rdy.mp4",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-rydeme-braquage-banque",
+   "expires_at_utc": "2026-12-11T21:45:00Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-05T07:27:16Z",
+   "titre": "Son *VTC* la lâche|en plein braquage|sur GTA 6",
+   "legende": "La pub RydeMe de GTA VI promet une fuite tranquille après un braquage… le chauffeur n'était pas prévenu pour les balles 😭 Tu aurais tenté le coup ?\n\nVidéo : x.com/NikTek\n\n#gta6 #gtavi #gameplay #braquage #jeuxvideo",
+   "titres_alt": [
+    "Elle braque une banque|et commande un *VTC*|pour s'enfuir"
+   ],
+   "judge_score": "8.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
