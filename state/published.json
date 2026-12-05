@@ -2038,13 +2038,31 @@
   },
   {
    "id": "0081-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Aneyaris tombe sur JOLAVANILLE en direct sur Azar et skip",
    "origin": "Aneyaris",
    "source_tweet": "https://x.com/LaTwitchance/status/2129002942485197283",
    "queue_id": "c-20261205-0122-aneyaris-azar-jolavanille-skip-2026-12-0",
-   "reserved_at_utc": "2026-12-05T07:19:42Z"
+   "reserved_at_utc": "2026-12-05T07:19:42Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2129002907605299200/vid/avc1/576x1024/7bTHlpjbOVQwMKVz.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "aneyaris-azar-jolavanille-skip-2026-12-05",
+   "expires_at_utc": "2026-12-05T12:00:31Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-05T07:23:55Z",
+   "titre": "Aneyaris *skippe*|Jolavanille sur Azar|sans le reconnaître",
+   "legende": "Aneyaris a zappé Jolavanille avant même de le reconnaître 😭 Il a fallu que son chat la prévienne. Tu l'aurais reconnu, toi ?\n\nVidéo : twitch.tv/aneyaris_\n\n#aneyaris #jolavanille #azar #twitchfr #stream",
+   "titres_alt": [
+    "Aneyaris zappe|*Jolavanille*|et son chat explose",
+    "Elle croyait tomber|sur un taré...|c'était *Jolavanille*"
+   ],
+   "judge_score": "7.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
