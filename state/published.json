@@ -1975,13 +1975,31 @@
   },
   {
    "id": "0079-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Anyme découvre que son morceau inédit a été publié sur Spotify par un inconnu et le menace",
    "origin": "Anyme023",
    "source_tweet": "https://x.com/LaTwitchance/status/2128993732280328617",
    "queue_id": "c-20261205-0122-anyme-spotify-morceau-inedit-2026-12-04",
-   "reserved_at_utc": "2026-12-05T03:22:30Z"
+   "reserved_at_utc": "2026-12-05T03:22:30Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128993680799244289/vid/avc1/576x568/b8CJEQYLx_UZdoll.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "anyme-spotify-morceau-inedit-2026-12-04",
+   "expires_at_utc": "2026-12-05T11:23:55Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-05T03:24:09Z",
+   "titre": "Un inconnu sort|le son d'*Anyme*|avant lui sur Spotify",
+   "legende": "Quelqu'un a mis sur Spotify un morceau qu'Anyme n'avait pas encore sorti, et il ne compte pas laisser passer. Tu penses qu'il va le retrouver ?\n\nClip : twitch.tv/anyme023\n\n#anyme #spotify #twitchfr #stream",
+   "titres_alt": [
+    "On lui vole son son :|Anyme *prévient*|le coupable en live",
+    "Anyme découvre son|son *inédit* publié|par un inconnu"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
