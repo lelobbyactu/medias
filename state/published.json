@@ -2394,13 +2394,30 @@
   },
   {
    "id": "0093-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : en finale, Louise saute à plus de 10 m et atteint le top",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/AcceptableCorrectInternCharlieBitMe-oi1Mi9G3hfZMvYkM",
    "queue_id": "c-20261205-2118-fokus-finale-louise-top",
-   "reserved_at_utc": "2026-12-05T21:20:42Z"
+   "reserved_at_utc": "2026-12-05T21:20:42Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/AcceptableCorrectInternCharlieBitMe-oi1Mi9G3hfZMvYkM",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-finale-louise-top",
+   "expires_at_utc": "2026-12-06T09:00:39Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T21:23:45Z",
+   "titre": "Tout le monde crie *saute*,|Louise décroche|le TOP",
+   "legende": "Tout le monde lui criait de sauter, Louise est quand même allée chercher le TOP. Tu aurais sauté, toi ?\n\nClip : twitch.tv/kaatsup\n\n#fokus #kaatsup #louise #escalade #twitchfr",
+   "titres_alt": [
+    "Louise va chercher|le *TOP* en finale"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   },
   {
    "id": "0094-05_12_2026-Clips",
