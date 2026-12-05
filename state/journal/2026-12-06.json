@@ -191,6 +191,63 @@
    "stats": {
     "envoyes": 2
    }
+  },
+  {
+   "utc": "2026-12-05T19:23:01Z",
+   "tache": "veille",
+   "rapport": "Collecte X vide : run Apify DiXQ2P7juIrLq0iAM encore RUNNING après 8 interrogations (environ 7 min, « Xquik is busy »), 0 tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 8 lus (+0 en file)\nFile : +0, RAS (passage 20:14 Paris)\nÉcartés journalisés : 8\nDrama : aucun déclenchement.",
+   "anomalie": "Collecte X vide : run Apify DiXQ2P7juIrLq0iAM encore RUNNING après 8 interrogations (environ 7 min, « Xquik is busy »), 0 tweet lu.",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BraveMoistKuduSoBayed-UJWWS0SghtTcsVZ0",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/PeppyAmazonianOstrichPanicVis-smUuWaFK2JEYrH_Y",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/VivaciousPluckyMochaWow-RYXVnRCyPRhLL8Ov",
+      "streamer": "HortyUnderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AmazonianFlirtyHerdTBCheesePull-LmlctPGOQ4PDK6r7",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AggressiveCrowdedLaptopKreygasm-hNTl3aG3a0ootDIV",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/EagerSmoothNoodleHotPokket-pxmgHcm0qIx-VaI-",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xari/clip/PoisedEsteemedOrangeCeilingCat-3aavtejBY5zHM0bu",
+      "streamer": "Xari",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/MushyClumsyPepperNotLikeThis-wpQvgI8p6uk20QSu",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
