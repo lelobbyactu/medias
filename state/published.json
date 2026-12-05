@@ -2421,13 +2421,30 @@
   },
   {
    "id": "0094-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : finale, Lonni lâche et Raska gagne à une prise près",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/ApatheticHandsomeChimpanzeeKAPOW-Bc3yH809Vkau5Vla",
    "queue_id": "c-20261205-2118-fokus-finale-lonni-raska",
-   "reserved_at_utc": "2026-12-05T21:20:45Z"
+   "reserved_at_utc": "2026-12-05T21:20:45Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/ApatheticHandsomeChimpanzeeKAPOW-Bc3yH809Vkau5Vla",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-finale-lonni-raska",
+   "expires_at_utc": "2026-12-06T09:02:48Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T21:23:51Z",
+   "titre": "Lonni lâche|à *une prise*|de la victoire",
+   "legende": "Lonni était le dernier arrivé dans le projet, et il a failli tout renverser. Tu aurais tenu une prise de plus ?\n\nClip : twitch.tv/kaatsup\n\n#fokus #kaatsup #lonni #escalade #twitchfr",
+   "titres_alt": [
+    "Lonni tombe,|*Raska* rafle la finale"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
