@@ -353,6 +353,23 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-05T03:28:03Z",
+   "tache": "production",
+   "rapport": "Fortnite : à valider avant 15 h Taipei (8 h Paris), sinon expiré. `lobby.py take` a planté sur ce candidat à sourcer (media_url vide) : vidéo officielle téléchargée à la main, source non enregistrée dans la file (retouche à reprendre depuis x.com/Fortnite/status/2128680344622887138).\n3 vidéos envoyées sur Telegram :\n- « Un inconnu sort le son d'Anyme avant lui sur Spotify », 16:9 (une seule caméra), 8/10, file. Repost TikTok d'un fan : filigrane flouté 5 s, ses sous-titres rognés, les nôtres relus. Expire à 19 h 23 Taipei.\n- « Fortnite : skin doré gratuit ce soir à 20 h », 16:9 (bande-annonce officielle, sans sous-titres car personne ne parle), 7,5/10, à sourcer (trouvé). Expire à 15 h 18 Taipei.\n- « Il remplit une péniche entière de voitures volées », 16:9 (pas de webcam), 7/10, file. Bandes noires et texte russe retirés, coupé à 57 s, sans sous-titres. Expire le 11/12.\nRetouches : aucune. Choix d'Alix : aucun.\nÉcarté : mode zombie GTA 6 / ville façon New York, même vidéo Speclizer que le 0071 refusé le 04/12.\nSecours non lancé (stock à 5). File : 3 en attente, 0 pris.",
+   "anomalie": "Fortnite : à valider avant 15 h Taipei (8 h Paris), sinon expiré. `lobby.py take` a planté sur ce candidat à sourcer (media_url vide) : vidéo officielle téléchargée à la main, source non enregistrée dans la file (retouche à reprendre depuis x.com/Fortnite/status/2128680344622887138).",
+   "questions": [
+    "Carte zombie GTA 6 (Street Trash III) : tu avais refusé « Clip » le 04/12 ; voulais-tu un autre montage ? https://x.com/Media_FrenchRap/status/2128953808541852023 Par défaut : écarté, on ne la renvoie pas.",
+    "Anyme/Spotify : aucun clip Twitch brut trouvé, seulement un repost TikTok de fan (filigrane flouté, sous-titres rognés), crédité twitch.tv/anyme023 ; ça te va ? https://x.com/LaTwitchance/status/2128993732280328617 Par défaut : envoyé.",
+    "Péniche GTA 6 : le titre dit « Il » alors qu'on voit un personnage féminin à l'écran ; ça te gêne ? https://x.com/LaTwitchance/status/2128847851937792367 Par défaut : titre jugé gardé."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
