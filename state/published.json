@@ -2478,13 +2478,28 @@
   },
   {
    "id": "0096-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : Kaatsup remporte son propre événement côté femmes",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/ScrumptiousBravePancakeKappaWealth-GObu3vIyKvPdrZd3",
    "queue_id": "c-20261205-2214-fokus-kaatsup-victoire",
-   "reserved_at_utc": "2026-12-05T22:16:44Z"
+   "reserved_at_utc": "2026-12-05T22:16:44Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/ScrumptiousBravePancakeKappaWealth-GObu3vIyKvPdrZd3",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-kaatsup-victoire",
+   "expires_at_utc": "2026-12-06T09:27:00Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T22:19:12Z",
+   "titre": "Kaatsup gagne|son *propre*|événement",
+   "legende": "Organiser la soirée ne lui suffisait pas : Kaatsup repart avec le trophée 🏆 Victoire méritée selon toi ?\n\nClip : twitch.tv/kaatsup\n\n#fokus #kaatsup #escalade #twitchfr",
+   "titres_alt": [],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
