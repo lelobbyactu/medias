@@ -665,6 +665,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-05T12:31:39Z",
+   "tache": "production",
+   "rapport": "Anomalie : recherche X Apify (xquik) très lente (« Xquik is busy »), 4 recherches interrompues avec des résultats partiels (26 tweets GTA 6, 2 côté streamers FR) ; le choix côté streamers a été réduit.\n3 vidéos envoyées sur Telegram (file vide, stock 4 → 7, toutes en secours X) :\n- 0084 « Il se laisse arrêter exprès... et finit dans une cage » · 16:9 (gameplay sans webcam), 57 s, dialogues du jeu traduits à la main · juge 8/10 · x.com/TheHiddenOneAC\n- 0085 « \"C'est MOI le Père Noël\" : Kameto s'énerve » · 16:9 (pas de place pour le cadre 4:3 hors webcam) · juge 7/10 · crédit twitch.tv/kamet0 (clip Twitch brut non retrouvé, vidéo du relais x.com/Shinikana08)\n- 0086 « spoiler : GTA VI Il saute la barrière et tombe dans un piège » · 16:9, 46 s, dialogues traduits à la main · juge 6,5/10 · x.com/gaisericss\nRetouches : aucune. Non retenu : « le flic veut l'embarquer » (x.com/SirDunkaREAL, 6/10, réserve du juge, lot complet, non mis en file) ; voiture façon Supernatural écartée (320x568).\nÉtat de la file : 0 en attente, 10 expirés, 6 écartés ; 7 vidéos en validation ou validées.",
+   "anomalie": "Recherche X Apify (xquik) très lente : 4 recherches interrompues, résultats partiels côté streamers FR.",
+   "questions": [
+    "Le clip Kameto « père Noël » (https://x.com/Shinikana08/status/2129071499256398148) semble dater d'un ancien Noël et on ne sait pas qui ouvre les cadeaux : envoyé quand même (0085), tu tranches à la validation.",
+    "Un gameplay GTA 6 « le flic veut l'embarquer » (https://x.com/anyx_fx/status/2128883779007582304, origine SirDunkaREAL) a eu 6/10 mais restait hors lot : non mis en file par défaut, tu le voulais ?"
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
