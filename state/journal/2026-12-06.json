@@ -268,6 +268,60 @@
    "stats": {
     "envoyes": 2
    }
+  },
+  {
+   "utc": "2026-12-05T21:23:20Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 10 tweets lus, run Apify toujours RUNNING après 8 interrogations (Xquik occupé).\nTweets lus : 9 (comptes distincts : 4, dont tendance : 0) ; 1 réponse ignorée.\nSources hors X : 6 lus (+0 en file ; Bayonetta_TV déjà écarté, non rouvert).\nFile : +1 (dont 0 à sourcer ; meilleur : Inoxtag faux GTA 6, score 5).\nÉcartés journalisés : 11.\nDrama : RAS, aucun déclenchement.",
+   "anomalie": "Collecte partielle : 10 tweets, run Apify RUNNING après 8 interrogations (Xquik occupé).",
+   "questions": [
+    "Inoxtag offre un faux GTA 6 à un viewer (gag de concours), entré en file à score 5 : à retirer si tu considères les gags de concours comme exclus ? https://x.com/TopDeTwitch/status/2129308833915019429 (défaut : garde)"
+   ],
+   "stats": {
+    "tweets_lus": 9,
+    "comptes": 4,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/TopDeTwitch/status/2129308833915019429",
+      "streamer": "inoxtag",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/bayonetta_tv/clip/AnimatedSpineyGooseOptimizePrime-UfMvAdM-XCC-sj9t",
+      "streamer": "bayonetta_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TangibleAthleticSaladOptimizePrime-JPk7Oxf7kHG4gFBE",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/maghla/clip/RelievedRelentlessBurritoRitzMitz-dwB61SV9i2H9nEam",
+      "streamer": "maghla",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/OriginalCulturedMartenAllenHuhu-zmalSJy7UuYxoUyi",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/ScaryCarelessJayCorgiDerp-K2JRTPTaAn9qLG01",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/juliettearz/clip/HardSparklySaladBudStar-GRam2452V5DV1pP-",
+      "streamer": "juliettearz",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
