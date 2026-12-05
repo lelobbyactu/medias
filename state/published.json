@@ -2298,13 +2298,31 @@
   },
   {
    "id": "0090-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : Max La Compagnie marque à la dernière seconde (3e bloc)",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/EphemeralRealClintYee-y6rkK752O0uDyvBj",
    "queue_id": "c-20261205-1918-fokus-max-buzzer",
-   "reserved_at_utc": "2026-12-05T19:22:29Z"
+   "reserved_at_utc": "2026-12-05T19:22:29Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/EphemeralRealClintYee-y6rkK752O0uDyvBj",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-max-buzzer",
+   "expires_at_utc": "2026-12-06T06:57:36Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T19:25:33Z",
+   "titre": "3e bloc à la|*dernière*|seconde",
+   "legende": "Max La Compagnie a joué avec le chrono sur Fokus. Tu aurais lâché avant ?\n\nClip : twitch.tv/kaatsup\n\n#maxlacompagnie #kaatsup #fokus #escalade #twitchfr",
+   "titres_alt": [
+    "Max valide|son bloc au|*buzzer*",
+    "Max arrache|son bloc quand|le chrono *meurt*"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
