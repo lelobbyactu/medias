@@ -2,90 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261202-1717-dan-houser-jeu-satirique-2026-12-02",
-   "added_at_utc": "2026-12-02T17:17:45Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Dan Houser, cofondateur de Rockstar, prépare un jeu AAA satirique en monde ouvert",
-   "topic_key": "dan-houser-jeu-satirique-2026-12-02",
-   "origin": "ShadesFrance",
-   "source_tweet": "https://x.com/ShadesFrance/status/2128145828246143486",
-   "primary_source": "https://x.com/ShadesFrance/status/2128145828246143486",
-   "source_time_utc": "2026-12-02T15:14:39Z",
-   "expires_at_utc": "2026-12-03T03:14:39Z",
-   "fiabilite": "🟡",
-   "score": 7,
-   "mentions": [
-    "@InsiderGamingIG",
-    "@ShadesFrance",
-    "@riyadinhoo_"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "L'ancien directeur créatif de GTA annonce un action-aventure satirique : 2 163 likes et 96 k vues sur ShadesFrance, repris par riyadinhoo_ et InsiderGaming.",
-   "titles": [
-    "Le cofondateur de GTA revient avec un jeu satirique en monde ouvert",
-    "Dan Houser, l'homme derrière GTA, prépare son nouveau jeu"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Réaction d'un gros streamer GTA FR à l'annonce (Domingo, Michou, Donatcho…) ; mots-clés : Dan Houser, Rockstar, jeu satirique. Aucune vidéo dans les posts : sans réaction de streamer, le sujet reste sans clip.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 96719,
-    "likes": 2163,
-    "commentaires": 26,
-    "reprises": 81,
-    "abonnes": 883307,
-    "releve_utc": "2026-12-02T17:14:00Z"
-   },
-   "closed_at_utc": "2026-12-03T05:15:51Z"
-  },
-  {
-   "id": "c-20261202-1717-skewmond-rejoint-karmine-corp-2026-12-02",
-   "added_at_utc": "2026-12-02T17:17:45Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "SkewMond rejoint la Karmine Corp",
-   "topic_key": "skewmond-rejoint-karmine-corp-2026-12-02",
-   "origin": "KarmineCorp",
-   "source_tweet": "https://x.com/KarmineCorp/status/2128172348662558796",
-   "primary_source": "https://x.com/KarmineCorp/status/2128172348662558796",
-   "source_time_utc": "2026-12-02T17:00:02Z",
-   "expires_at_utc": "2026-12-03T05:00:02Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "@KarmineCorp"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Arrivée de SkewMond dans la Karmine Corp, annoncée par le compte du club : 1 617 likes, 155 reprises, 17,6 k vues, premier match ce samedi.",
-   "titles": [
-    "SkewMond rejoint la Karmine Corp, la bête féroce est arrivée",
-    "SkewMond chez la Karmine Corp : la recrue qui fait parler"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Clip de stream de SkewMond qui réagit à son arrivée ou à ses débuts ce samedi (#KCWIN) ; mots-clés : SkewMond, Karmine Corp. La vidéo du club n'est pas un clip de stream.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 17607,
-    "likes": 1617,
-    "commentaires": 11,
-    "reprises": 155,
-    "abonnes": 572182,
-    "releve_utc": "2026-12-02T17:14:00Z"
-   },
-   "closed_at_utc": "2026-12-03T05:15:51Z"
-  },
-  {
    "id": "c-20261202-1717-twitch-donatchottv-gta6-ces-quoi",
    "added_at_utc": "2026-12-02T17:17:45Z",
    "found_by": "sources:twitch_clip",
@@ -1341,7 +1257,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Streamers ou YouTubers FR qui réagissent à la PS5 reconditionnée à 800 € et à la pénurie de PS5 liée à GTA 6. Mots-clés : PS5 800 euros, PS5 reconditionnée, pénurie PS5, GTA 6. Source : tweet de FrenchRapUS (photos seules).",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 36726,
@@ -1350,7 +1266,8 @@
     "reprises": 58,
     "abonnes": 535201,
     "releve_utc": "2026-12-04T17:30:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-05T05:22:48Z"
   },
   {
    "id": "c-20261204-2122-gta6-liberty-city-zombie-mini-jeu-2026-1",
