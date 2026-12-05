@@ -513,6 +513,21 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-05T07:29:49Z",
+   "tache": "production",
+   "rapport": "Anomalie : la recherche X de secours était très lente (Xquik saturé) : la requête GTA 6 a répondu, la requête Twitch / Just Chatting n'a pas été exploitée (run arrêté). Le dépôt déjà présent avait des docs et scripts en retard au démarrage : rafraîchis avant la production.\n\n3 vidéos envoyées sur Telegram :\n1. « Aneyaris skippe Jolavanille sur Azar sans le reconnaître » : 16:9 (vertical plein écran), juge 7,5/10, file. Filigrane TikTok du relais masqué, passages douteux des sous-titres retirés, aucun clip Twitch brut. Expire à 13 h Paris : à valider avant le créneau de 12 h.\n2. « Son VTC la lâche en plein braquage sur GTA 6 » : 16:9 (sans webcam, notification RydeMe à garder à l'image), juge 8,5/10, secours X (x.com/NikTek). Sans sous-titres : dialogues anglais du jeu seulement.\n3. « Il fouille une épave sur GTA 6 et tombe sur un coffre secret » : 16:9 (sans webcam), juge 7/10, secours X (x.com/EnigmaGamingX), logo tiers recadré, personne ne parle.\n\nRetouches : aucune. Écarté : GTA 6 Denzel Curry / DWNPLY (juge 4/10 : traction très faible, relance d'un clip du 23 nov., cinématique en anglais).\n\nFile : 0 en attente, 0 pris, 18 expirés, 9 écartés ; stock 5, 6 vidéos en validation.",
+   "anomalie": "Recherche X de secours très lente (Xquik saturé) : la requête Twitch / Just Chatting n'a pas été exploitée.",
+   "questions": [
+    "Clip Aneyaris monté depuis un repost TikTok (https://x.com/LaTwitchance/status/2129002942485197283) avec filigrane et bandeau masqués et des passages peu audibles sans sous-titres : envoyé par défaut, le rendu te convient ?"
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
