@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.97,0:00:02.13,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} FRÈRE,
+Dialogue: 0,0:00:02.13,0:00:02.47,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}FRÈRE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.47,0:00:02.61,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} POURQUOI
+Dialogue: 0,0:00:02.61,0:00:02.85,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}POURQUOI{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.85,0:00:03.03,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} OUVREZ VOS
+Dialogue: 0,0:00:03.03,0:00:03.39,Sub,,0,0,0,,{\pos(540,1428)}VOUS {\c&H3DFFF2&}OUVREZ{\c&HFFFFFF&} VOS
+Dialogue: 0,0:00:03.39,0:00:03.53,Sub,,0,0,0,,{\pos(540,1428)}VOUS OUVREZ {\c&H3DFFF2&}VOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.53,0:00:03.83,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CADEAUX{\c&HFFFFFF&} DE NOËL ?
+Dialogue: 0,0:00:03.83,0:00:03.93,Sub,,0,0,0,,{\pos(540,1428)}CADEAUX {\c&H3DFFF2&}DE{\c&HFFFFFF&} NOËL ?
+Dialogue: 0,0:00:03.93,0:00:04.51,Sub,,0,0,0,,{\pos(540,1428)}CADEAUX DE {\c&H3DFFF2&}NOËL ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.51,0:00:05.75,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}POURQUOI{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.94,0:00:11.16,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} OUVREZ VOS
+Dialogue: 0,0:00:11.16,0:00:11.34,Sub,,0,0,0,,{\pos(540,1428)}VOUS {\c&H3DFFF2&}OUVREZ{\c&HFFFFFF&} VOS
+Dialogue: 0,0:00:11.34,0:00:11.44,Sub,,0,0,0,,{\pos(540,1428)}VOUS OUVREZ {\c&H3DFFF2&}VOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.44,0:00:11.60,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CADEAUX{\c&HFFFFFF&} DE NOËL ?
+Dialogue: 0,0:00:11.60,0:00:11.66,Sub,,0,0,0,,{\pos(540,1428)}CADEAUX {\c&H3DFFF2&}DE{\c&HFFFFFF&} NOËL ?
+Dialogue: 0,0:00:11.66,0:00:11.88,Sub,,0,0,0,,{\pos(540,1428)}CADEAUX DE {\c&H3DFFF2&}NOËL ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.88,0:00:12.04,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} CALL COMME
+Dialogue: 0,0:00:12.04,0:00:12.22,Sub,,0,0,0,,{\pos(540,1428)}VOUS {\c&H3DFFF2&}CALL{\c&HFFFFFF&} COMME
+Dialogue: 0,0:00:12.22,0:00:12.66,Sub,,0,0,0,,{\pos(540,1428)}VOUS CALL {\c&H3DFFF2&}COMME{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.66,0:00:12.82,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DES{\c&HFFFFFF&} ENFANTS C'EST MOI
+Dialogue: 0,0:00:12.82,0:00:13.62,Sub,,0,0,0,,{\pos(540,1428)}DES {\c&H3DFFF2&}ENFANTS{\c&HFFFFFF&} C'EST MOI
+Dialogue: 0,0:00:13.62,0:00:13.88,Sub,,0,0,0,,{\pos(540,1428)}DES ENFANTS {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MOI
+Dialogue: 0,0:00:13.88,0:00:14.04,Sub,,0,0,0,,{\pos(540,1428)}DES ENFANTS C'EST {\c&H3DFFF2&}MOI{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.04,0:00:14.20,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} PÈRE NOËL !
+Dialogue: 0,0:00:14.20,0:00:14.46,Sub,,0,0,0,,{\pos(540,1428)}LE {\c&H3DFFF2&}PÈRE{\c&HFFFFFF&} NOËL !
+Dialogue: 0,0:00:14.46,0:00:14.80,Sub,,0,0,0,,{\pos(540,1428)}LE PÈRE {\c&H3DFFF2&}NOËL !{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.80,0:00:14.96,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MOI QUI DÉCIDE SI
+Dialogue: 0,0:00:14.96,0:00:15.08,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}MOI{\c&HFFFFFF&} QUI DÉCIDE SI
+Dialogue: 0,0:00:15.08,0:00:15.24,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI {\c&H3DFFF2&}QUI{\c&HFFFFFF&} DÉCIDE SI
+Dialogue: 0,0:00:15.24,0:00:15.74,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI QUI {\c&H3DFFF2&}DÉCIDE{\c&HFFFFFF&} SI
+Dialogue: 0,0:00:15.74,0:00:16.10,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI QUI DÉCIDE {\c&H3DFFF2&}SI{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.10,0:00:16.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} OUVRE LES CADEAUX
+Dialogue: 0,0:00:16.18,0:00:16.42,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}OUVRE{\c&HFFFFFF&} LES CADEAUX
+Dialogue: 0,0:00:16.42,0:00:16.50,Sub,,0,0,0,,{\pos(540,1428)}ON OUVRE {\c&H3DFFF2&}LES{\c&HFFFFFF&} CADEAUX
+Dialogue: 0,0:00:16.50,0:00:16.70,Sub,,0,0,0,,{\pos(540,1428)}ON OUVRE LES {\c&H3DFFF2&}CADEAUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.70,0:00:16.76,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} NOËL !
+Dialogue: 0,0:00:16.76,0:00:17.18,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}NOËL !{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.18,0:00:17.46,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BON{\c&HFFFFFF&} VILAIN PETIT LUTIN,
+Dialogue: 0,0:00:17.46,0:00:17.88,Sub,,0,0,0,,{\pos(540,1428)}BON {\c&H3DFFF2&}VILAIN{\c&HFFFFFF&} PETIT LUTIN,
+Dialogue: 0,0:00:17.88,0:00:18.14,Sub,,0,0,0,,{\pos(540,1428)}BON VILAIN {\c&H3DFFF2&}PETIT{\c&HFFFFFF&} LUTIN,
+Dialogue: 0,0:00:18.14,0:00:18.72,Sub,,0,0,0,,{\pos(540,1428)}BON VILAIN PETIT {\c&H3DFFF2&}LUTIN,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.72,0:00:18.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MOI LE PÈRE NOËL !
+Dialogue: 0,0:00:18.92,0:00:19.08,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}MOI{\c&HFFFFFF&} LE PÈRE NOËL !
+Dialogue: 0,0:00:19.08,0:00:19.26,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI {\c&H3DFFF2&}LE{\c&HFFFFFF&} PÈRE NOËL !
+Dialogue: 0,0:00:19.26,0:00:19.46,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI LE {\c&H3DFFF2&}PÈRE{\c&HFFFFFF&} NOËL !
+Dialogue: 0,0:00:19.46,0:00:19.90,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI LE PÈRE {\c&H3DFFF2&}NOËL !{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.90,0:00:20.12,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} PAS VOUS !
+Dialogue: 0,0:00:20.12,0:00:20.24,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}PAS{\c&HFFFFFF&} VOUS !
+Dialogue: 0,0:00:20.24,0:00:20.88,Sub,,0,0,0,,{\pos(540,1428)}C'EST PAS {\c&H3DFFF2&}VOUS !{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.88,0:00:21.14,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VA{\c&HFFFFFF&} DANS TON LIT
+Dialogue: 0,0:00:21.14,0:00:21.34,Sub,,0,0,0,,{\pos(540,1428)}VA {\c&H3DFFF2&}DANS{\c&HFFFFFF&} TON LIT
+Dialogue: 0,0:00:21.34,0:00:21.50,Sub,,0,0,0,,{\pos(540,1428)}VA DANS {\c&H3DFFF2&}TON{\c&HFFFFFF&} LIT
+Dialogue: 0,0:00:21.50,0:00:21.70,Sub,,0,0,0,,{\pos(540,1428)}VA DANS TON {\c&H3DFFF2&}LIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.70,0:00:22.04,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} DORS SUR TES DEUX
+Dialogue: 0,0:00:22.04,0:00:22.26,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}DORS{\c&HFFFFFF&} SUR TES DEUX
+Dialogue: 0,0:00:22.26,0:00:22.46,Sub,,0,0,0,,{\pos(540,1428)}ET DORS {\c&H3DFFF2&}SUR{\c&HFFFFFF&} TES DEUX
+Dialogue: 0,0:00:22.46,0:00:22.60,Sub,,0,0,0,,{\pos(540,1428)}ET DORS SUR {\c&H3DFFF2&}TES{\c&HFFFFFF&} DEUX
+Dialogue: 0,0:00:22.60,0:00:22.72,Sub,,0,0,0,,{\pos(540,1428)}ET DORS SUR TES {\c&H3DFFF2&}DEUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.72,0:00:23.20,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OREILLES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.20,0:00:23.36,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} VA PAS OUVRIR TES
+Dialogue: 0,0:00:23.36,0:00:23.50,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}VA{\c&HFFFFFF&} PAS OUVRIR TES
+Dialogue: 0,0:00:23.50,0:00:23.68,Sub,,0,0,0,,{\pos(540,1428)}ET VA {\c&H3DFFF2&}PAS{\c&HFFFFFF&} OUVRIR TES
+Dialogue: 0,0:00:23.68,0:00:24.00,Sub,,0,0,0,,{\pos(540,1428)}ET VA PAS {\c&H3DFFF2&}OUVRIR{\c&HFFFFFF&} TES
+Dialogue: 0,0:00:24.00,0:00:24.14,Sub,,0,0,0,,{\pos(540,1428)}ET VA PAS OUVRIR {\c&H3DFFF2&}TES{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.14,0:00:24.46,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CADEAUX{\c&HFFFFFF&} MAINTENANT
+Dialogue: 0,0:00:24.46,0:00:24.72,Sub,,0,0,0,,{\pos(540,1428)}CADEAUX {\c&H3DFFF2&}MAINTENANT{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.72,0:00:25.10,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PETIT{\c&HFFFFFF&} GARNEMENT.
+Dialogue: 0,0:00:25.10,0:00:25.70,Sub,,0,0,0,,{\pos(540,1428)}PETIT {\c&H3DFFF2&}GARNEMENT.{\c&HFFFFFF&}
