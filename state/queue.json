@@ -2,56 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261202-1516-fortnite-out-of-time-drake-gambit-2026-1",
-   "added_at_utc": "2026-12-02T15:16:12Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite : événement « Out of Time » samedi 5 déc., avec Drake (Captain X) et Gambit d'Avengers",
-   "topic_key": "fortnite-out-of-time-drake-gambit-2026-12-02",
-   "origin": "Fortnite",
-   "source_tweet": "https://x.com/Fortnite/status/2128127259429212524",
-   "primary_source": "https://x.com/Fortnite/status/2128127259429212524",
-   "source_time_utc": "2026-12-02T14:00:00Z",
-   "expires_at_utc": "2026-12-03T02:00:00Z",
-   "fiabilite": "officiel (comptes Fortnite / Epic), teasers relayés par les leakers",
-   "score": 8,
-   "mentions": [
-    "FN_Assist",
-    "Fortnite",
-    "FortniteFR",
-    "HYPEX",
-    "Jorge_Most",
-    "Kurrco",
-    "ShiinaBR",
-    "SpushFNBR",
-    "Wensoing",
-    "riyadinhoo_",
-    "yoxics"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Teaser officiel du prochain événement Fortnite (5 déc.) : 5,5k likes et 249k vues sur le post Fortnite, 1,6k likes sur le relais espagnol ; Drake et Gambit (Avengers) se font déjà repérer dans le jeu, de quoi faire réagir les fans FR.",
-   "titles": [
-    "Fortnite : Drake débarque dans le jeu pour l'événement du 5 décembre",
-    "Le teaser qui fait exploser les fans de Fortnite avant l'événement"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Streamers Fortnite FR qui réagissent au teaser ou à l'événement (Inoxtag, Kameto, Domingo, Zerator, Michoucroute, SamuelEtienne, Wankil) ; moment : événement « Out of Time » sam. 5 déc. ; mots-clés : Fortnite, Out of Time, Captain X, Drake, Gambit, Peely ; lien : tweet officiel Fortnite.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 248844,
-    "likes": 5549,
-    "commentaires": 137,
-    "reprises": 775,
-    "releve_utc": "2026-12-02T15:13:00Z"
-   },
-   "closed_at_utc": "2026-12-03T03:01:24Z"
-  },
-  {
    "id": "c-20261202-1717-dan-houser-jeu-satirique-2026-12-02",
    "added_at_utc": "2026-12-02T17:17:45Z",
    "found_by": "veille",
