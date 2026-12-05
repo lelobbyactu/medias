@@ -1,0 +1,186 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-05T17:23:31Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte X vide. Run fOlx0SEiohWnUbgm0 toujours RUNNING après 8 interrogations (Xquik occupé), 0 tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 33 lus (+4 en file)\nFile : +4 (dont 1 à sourcer ; meilleur : GTA VI, flamant rose de mistermv, score 7)\nÉcartés journalisés : 28\nDrama : aucun, rien déclenché.",
+   "anomalie": "Collecte X vide : run fOlx0SEiohWnUbgm0 toujours RUNNING après 8 interrogations (Xquik occupé), 0 tweet lu.",
+   "questions": [
+    "Clip mistermv « flamand rose igoré » (8 s, https://www.twitch.tv/mistermv/clip/HealthyObedientLapwingTheTarFu-lG8aWEj5gK5T4LCA) : entré en à sourcer car trop court. Défaut : chercher le moment complet du live.",
+    "Clip Gotaga (3 167 vues, https://www.twitch.tv/gotaga/clip/AssiduousCorrectPeppermintNotATK-pLkoqMubosdyG4Hg) : titre source vide « x », score 6 sans avoir vu le contenu. Défaut : entré, à regarder avant titrage.",
+    "Clip Locklear « KEKYou » (2 749 vues, https://www.twitch.tv/locklear/clip/CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d) : score 5, pile au seuil. Défaut : entré."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 33,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d",
+      "streamer": "Locklear",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/HealthyObedientLapwingTheTarFu-lG8aWEj5gK5T4LCA",
+      "streamer": "mistermv",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
+      "streamer": "AntoineDaniel",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/AssiduousCorrectPeppermintNotATK-pLkoqMubosdyG4Hg",
+      "streamer": "Gotaga",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/AnnoyingMoralCheesecakeChocolateRain-w8ZAWiiGiBLbRtED",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CourageousBoredBisonYouDontSay-B-vEqbdqljpiFnEJ",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TsundereCutePlumberKappaRoss-rvR0FXqLZYPx8IVw",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ProudSparklingMarrowPunchTrees-toyrU-4ED1ZaDQjQ",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/PlumpRelatedAlmondCclamChamp--QEUSYl1U-quxWd_",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/SullenEagerMouseSoBayed-4_2WYqNeCYQMcicg",
+      "streamer": "Altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ApatheticSuavePastaNotATK--02hTKpp4lMv3q5t",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TransparentFitHeronUncleNox-Yajl3qvYozohfckb",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TriangularScrumptiousGiraffePanicBasket-1x936JnuM_Tl-RyA",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/VainAgreeableLionEagleEye-4ii_T3tdA_1J5PH1",
+      "streamer": "WankilStudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/InterestingEmpathicRabbitKreygasm-k_wTXkUcLmtskGd6",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ScrumptiousDeafHareDatSheffy-eFgQmJPm8hXeSD97",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/CovertAffluentChickpeaDoritosChip-vbnFFoxcS5zHQzog",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/PopularGiftedWallabyPastaThat-yI-2ePtenTonXs5q",
+      "streamer": "Mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/LaconicDiligentElephantSeemsGood-AA5htbBi2bG_RArZ",
+      "streamer": "WaZz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/NiceVibrantTarsierPJSugar-zYM0S42nRGbjXsRE",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TriangularScrumptiousElkAliens-EJDXeRqMSzN99kHH",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/GrossCoyLegM4xHeh-ZD_MI55IvmwUkY6i",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/WittyProductiveSnakeOSsloth-LwBFyGowTZmmCqLh",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ShinyTemperedHyenaChefFrank-8_nWwIerpgP3tzqH",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AbstruseColorfulCiderPMSTwin-27qLGD5Frc6b7zWa",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AgileIcyCaterpillarPartyTime-tu_FNxXwefvnqZrU",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ShinyAmazingOilDoritosChip-9YNDRk87udJ4Mq5k",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/CrackyHilariousParrotDancingBanana-5uZiTl4CYgMB8I85",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chinoir/clip/FunSuccessfulLampPoooound-7k82JxixqKA1YQkl",
+      "streamer": "Chinoir",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/FunTallTarsierTheThing--A69sHOlUknK8Mmh",
+      "streamer": "leothecrack",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/PlainSwissHippoDoggo-u9iFAtU1mDMQT6BY",
+      "streamer": "NoahLunsi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mathox/clip/InnocentSpunkyWasabiBCWarrior-n22cSFellCYKGoUu",
+      "streamer": "MathoX",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
