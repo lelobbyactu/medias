@@ -2095,13 +2095,30 @@
   },
   {
    "id": "0083-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : un yacht échoué cache une montre à 2 millions de dollars",
    "origin": "EnigmaGamingX",
    "source_tweet": "https://x.com/__mansour__8/status/2128950650075807962",
    "queue_id": "c-20261205-0715-gta6-yacht-echoue-montre-2-millions",
-   "reserved_at_utc": "2026-12-05T07:27:19Z"
+   "reserved_at_utc": "2026-12-05T07:27:19Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128927679655370752/vid/avc1/1080x1080/BzTB1i1Q3MlJ3ETS.mp4",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-yacht-echoue-montre-2-millions",
+   "expires_at_utc": "2026-12-11T20:32:43Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-05T07:28:06Z",
+   "titre": "Il fouille une épave|sur GTA 6 et tombe|sur un *coffre secret*",
+   "legende": "Ce yacht échoué sur GTA VI cache un coffre-fort avec une montre et du cash 💰 Tu serais allé fouiller jusque là ?\n\nVidéo : x.com/EnigmaGamingX\n\n#gta6 #gtavi #gameplay #easteregg #jeuxvideo",
+   "titres_alt": [
+    "GTA 6 : un *coffre-fort*|est caché dans|ce yacht échoué"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
