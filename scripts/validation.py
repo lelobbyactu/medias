@@ -153,7 +153,7 @@ def legende_message(x):
     c = L.cfg(); titre = x["titre"].replace("|", " ").replace("*", "")
     tete = (f"🚨 URGENT · #{num(x)}\nPart dans {c.get('urgent_delay_min', 20)} min si tu n'annules pas."
             if x.get("urgent") else f"🎬 #{num(x)} · à valider avant le {hm(x['expires_at_utc'])} (Taipei)")
-    if x.get("immediat"): tete = f"⚡ #{num(x)} · part dès que tu cliques « Poster »"
+    if (L.est_evt(x) or x.get("immediat")) and not x.get("urgent"): tete = f"⚡ #{num(x)} · part dès que tu cliques « Poster »"
     reseaux = " + ".join("Instagram" if p == "instagram" else "TikTok" for p in plat_list(x))
     notes = f"Juge : {x['judge_score']}"
     if x.get("choix_alix"):
@@ -276,9 +276,10 @@ def decider(n, action, valeur=""):
         if not update(pid, {"status": "valide", "validated_at_utc": L.iso(L.now())}, f"validation: {pid} validé", ("a_valider",)):
             return say(f"#{n} : déjà traité ({st}).")
         clear_buttons(x)
-        if x.get("immediat"):
+        if L.est_evt(x) or x.get("immediat"):
             say(f"✅ #{n} validé, publication immédiate en cours.")
             publier(cible=pid)
+            if L.est_evt(x): immediats()
         else:
             quand = ("au prochain créneau libre, avant les autres (ton choix)" if x.get("choix_alix")
                      else f"à un créneau selon sa note ({x['judge_score']})")
@@ -416,6 +417,12 @@ def streamer_bloque(posts):
     noms = {streamer(x) for x in partis}
     return noms.pop() if len(partis) == n and len(noms) == 1 else None
 
+def immediats():
+    """Soirée Fokus (demande d'Alix du 6 déc.) : tout clip de l'événement validé part tout de suite, sans attendre un créneau."""
+    L.sync()
+    for x in sorted([x for x in L.pload()["posts"] if x["status"] == "valide" and (L.est_evt(x) or x.get("immediat"))], key=ordre):
+        publier(cible=x["id"])
+
 def publier(essai=False, confirmer=False, cible=None):
     L.sync(); t = L.now()
     # 1. urgences programmées et publications interrompues : on relit l'état chez Zernio
@@ -446,15 +453,17 @@ def publier(essai=False, confirmer=False, cible=None):
                      key=ordre)
     if cible: valides = [x for x in valides if x["id"] == cible]
     if not valides: return print("aucune vidéo validée")
-    bloque = streamer_bloque(posts)
+    bloque = None if cible else streamer_bloque(posts)   # publication immédiate : ni règle streamer ni espacement
     if bloque:
         autres = [x for x in valides if streamer(x) != bloque]
         if not autres:
             say(f"⏸️ Créneau sauté : seules des vidéos de {bloque} sont validées, et les 2 derniers posts sont déjà de lui.")
             return print("règle streamer : rien à publier")
         valides = autres
-    if n >= c["cap_per_day"]: return print("plafond du jour atteint")
-    if last and abs((t - last).total_seconds()) < c["min_gap_min"] * 60: return print("post trop récent ou programmé bientôt")
+    if n >= c["cap_per_day"]:
+        if cible: say(f"⏸️ #{cible[:4]} : plafond de {c['cap_per_day']} posts du jour atteint, il attend un créneau.")
+        return print("plafond du jour atteint")
+    if not cible and last and abs((t - last).total_seconds()) < c["min_gap_min"] * 60: return print("post trop récent ou programmé bientôt")
     x = valides[0]
     if essai: return print("essai :", x["id"], json.dumps(zr_body(x), ensure_ascii=False))
     x = update(x["id"], {"status": "publication", "published_at_utc": L.iso(t)}, f"journal: publication {x['id']}", ("valide",))
@@ -479,5 +488,7 @@ if __name__ == "__main__":
     elif a[0] == "decider" and len(a) >= 3:
         if not re.fullmatch(r"\d{4}", a[1]): raise SystemExit("numéro invalide")
         decider(a[1], a[2], a[3] if len(a) > 3 else "")
-    elif a[0] == "publier": publier("--essai" in a, "--confirmer" in a)
+    elif a[0] == "publier":
+        if "--essai" not in a: immediats()
+        publier("--essai" in a, "--confirmer" in a)
     else: raise SystemExit(__doc__)
