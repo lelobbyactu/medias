@@ -296,6 +296,51 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-05T01:22:34Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : run Apify encore RUNNING après 8 interrogations (« Xquik is busy »), 4 tweets lus seulement.\nTweets lus : 4 (comptes distincts : 1, dont tendance : 0)\nSources hors X : 2 lus (+0 en file)\nFile : +2 (dont 0 à sourcer ; meilleur : Anyme, son inédit publié sur Spotify, score 6)\nÉcartés journalisés : 3\nDrama urgent : aucun",
+   "anomalie": "Collecte X partielle : run Apify 9vhEw2oZejesyhTgJ encore RUNNING après 8 interrogations (« Xquik is busy »), 4 tweets lus seulement.",
+   "questions": [
+    "Aneyaris (clip Azar avec JOLAVANILLE, score 5, seuil) : streamer connu en France ? Login Twitch à confirmer pour le crédit. Défaut : garde en file, crédit x.com/Aneyaris. https://x.com/LaTwitchance/status/2129002942485197283",
+    "Anyme (son inédit publié sur Spotify, score 6) : un seul compte relais, donc pas de buzz prouvé pour l'urgence. Défaut : file normale, pas d'urgence. https://x.com/LaTwitchance/status/2128993732280328617"
+   ],
+   "stats": {
+    "tweets_lus": 4,
+    "comptes": 1,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2129016899233276165",
+      "streamer": "EnigmaGaming",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129002942485197283",
+      "streamer": "Aneyaris",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2128993732280328617",
+      "streamer": "Anyme023",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ResilientDeafKangarooSeemsGood-whkpupytnA0SkOuj",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/HomelyCulturedInternShazBotstix-Xh38q9YRQiCKdJJx",
+      "streamer": "loupiote3",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
