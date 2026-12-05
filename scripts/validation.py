@@ -423,6 +423,21 @@ def immediats():
     for x in sorted([x for x in L.pload()["posts"] if x["status"] == "valide" and (L.est_evt(x) or x.get("immediat"))], key=ordre):
         publier(cible=x["id"])
 
+ECART_EVT_MIN = 7   # soirée Fokus : minutes entre deux clips de l'événement (demande d'Alix, 6 déc.)
+
+def reserver_evt(pid):
+    """Réserve l'heure de départ d'un clip Fokus, 7 min après le précédent ; calcul et réservation dans la même transaction."""
+    def apply():
+        p = L.pload(); x = next(i for i in p["posts"] if i["id"] == pid)
+        if x["status"] != "valide": return None
+        t = L.now()
+        avant = [L.parse(i["published_at_utc"]) for i in p["posts"]
+                 if i["id"] != pid and L.est_evt(i) and i["status"] in L.PARTI and i.get("published_at_utc")]
+        quand = max([t] + [d + dt.timedelta(minutes=ECART_EVT_MIN) for d in avant])
+        x.update({"status": "publication", "published_at_utc": L.iso(quand)})
+        L.save(L.P, p); return dict(x), (quand if (quand - t).total_seconds() > 30 else None)
+    return L.transact(apply, f"journal: publication {pid}", "state")
+
 def publier(essai=False, confirmer=False, cible=None):
     L.sync(); t = L.now()
     # 1. urgences programmées et publications interrompues : on relit l'état chez Zernio
@@ -466,8 +481,23 @@ def publier(essai=False, confirmer=False, cible=None):
     if not cible and last and abs((t - last).total_seconds()) < c["min_gap_min"] * 60: return print("post trop récent ou programmé bientôt")
     x = valides[0]
     if essai: return print("essai :", x["id"], json.dumps(zr_body(x), ensure_ascii=False))
-    x = update(x["id"], {"status": "publication", "published_at_utc": L.iso(t)}, f"journal: publication {x['id']}", ("valide",))
-    if not x: return
+    plus_tard = None
+    if cible and L.est_evt(x):
+        r = reserver_evt(x["id"])
+        if not r: return
+        x, plus_tard = r
+    else:
+        x = update(x["id"], {"status": "publication", "published_at_utc": L.iso(t)}, f"journal: publication {x['id']}", ("valide",))
+        if not x: return
+    if plus_tard:   # programmé chez Zernio, relu ensuite comme les urgences
+        code, j = zr_create(x, L.iso(plus_tard))
+        if code in (200, 201):
+            update(x["id"], {"status": "programme", "zernio_post_id": j["post"]["_id"]}, f"journal: programmé {x['id']}")
+            say(f"🕒 #{num(x)} programmé à {plus_tard.astimezone(L.PARIS):%H:%M} (Paris), {ECART_EVT_MIN} min après le précédent.")
+        else:
+            update(x["id"], {"status": "echec", "note": f"zernio {code} {str(j)[:150]}"}, f"journal: échec {x['id']}")
+            say(f"⚠️ #{num(x)} : programmation Zernio refusée ({code}).")
+        return
     code, j = zr_create(x); post = j.get("post") or {}; ok, ko = zr_result(post)
     if ok:
         update(x["id"], {"status": "publie", "zernio_post_id": post.get("_id"), "published_at_utc": L.iso(L.now()), **ok},
