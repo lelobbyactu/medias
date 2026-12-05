@@ -2005,13 +2005,30 @@
   },
   {
    "id": "0080-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : un joueur réalise le plus gros carjacking jamais vu",
    "origin": "NoCntextGTA",
    "source_tweet": "https://x.com/LaTwitchance/status/2128847851937792367",
    "queue_id": "c-20261204-1523-gta6-carjacking-record-2026-12-04",
-   "reserved_at_utc": "2026-12-05T03:25:27Z"
+   "reserved_at_utc": "2026-12-05T03:25:27Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128720929836732416/vid/avc1/1080x1080/lnl2G3rP6eHiMXdG.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-carjacking-record-2026-12-04",
+   "expires_at_utc": "2026-12-11T05:20:38Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-05T03:26:27Z",
+   "titre": "Il remplit une|*péniche* entière|de voitures volées",
+   "legende": "Pourquoi voler une seule voiture quand on peut vider tout le quartier ? Tu mettrais laquelle sur ta péniche ?\n\nVidéo : x.com/NoCntextGTA\n\n#gta6 #gtavi #gameplay #jeuxvideo",
+   "titres_alt": [
+    "Voler une voiture ?|Lui remplit toute|une *péniche*"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
