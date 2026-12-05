@@ -943,12 +943,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 4492,
     "releve_utc": "2026-12-05T17:25:00Z"
-   }
+   },
+   "closed_at_utc": "2026-12-05T22:14:32Z"
   },
   {
    "id": "c-20261205-1918-fokus-duo-suspense",
@@ -1000,7 +1001,8 @@
    "fiabilite": "🟡",
    "score": 5,
    "mentions": [
-    "kaatsup"
+    "kaatsup",
+    "twitch.tv/kaatsup"
    ],
    "media_url": "https://www.twitch.tv/kaatsup/clip/CleverSpikyHornetMrDestructoid-pXxaBVOlwDrkk5c5",
    "media_repo_path": "",
@@ -1057,6 +1059,78 @@
     "commentaires": 2,
     "reprises": 1,
     "releve_utc": "2026-12-05T21:22:00Z"
+   }
+  },
+  {
+   "id": "c-20261205-2214-fokus-raska-champion",
+   "added_at_utc": "2026-12-05T22:14:32Z",
+   "found_by": "evenement",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fokus : Raska sacré champion, il fond en larmes",
+   "topic_key": "fokus-raska-champion",
+   "origin": "kaatsup",
+   "source_tweet": "https://www.twitch.tv/kaatsup/clip/SuperHealthySnoodImGlitch-NZXYHrfS60ET_rSC",
+   "primary_source": "https://www.twitch.tv/kaatsup/clip/SuperHealthySnoodImGlitch-NZXYHrfS60ET_rSC",
+   "source_time_utc": "2026-12-05T21:25:00Z",
+   "expires_at_utc": "2026-12-06T09:25:00Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "twitch.tv/kaatsup"
+   ],
+   "media_url": "https://www.twitch.tv/kaatsup/clip/SuperHealthySnoodImGlitch-NZXYHrfS60ET_rSC",
+   "media_repo_path": "",
+   "angle": "Le grand vainqueur hommes craque à l'annonce",
+   "titles": [
+    "Raska gagne Fokus|et fond en *larmes*",
+    "Sacré champion,|Raska *craque*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1,
+    "releve_utc": "2026-12-05T22:08:00Z"
+   }
+  },
+  {
+   "id": "c-20261205-2214-fokus-kaatsup-victoire",
+   "added_at_utc": "2026-12-05T22:14:32Z",
+   "found_by": "evenement",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Fokus : Kaatsup remporte son propre événement côté femmes",
+   "topic_key": "fokus-kaatsup-victoire",
+   "origin": "kaatsup",
+   "source_tweet": "https://www.twitch.tv/kaatsup/clip/ScrumptiousBravePancakeKappaWealth-GObu3vIyKvPdrZd3",
+   "primary_source": "https://www.twitch.tv/kaatsup/clip/ScrumptiousBravePancakeKappaWealth-GObu3vIyKvPdrZd3",
+   "source_time_utc": "2026-12-05T21:27:00Z",
+   "expires_at_utc": "2026-12-06T09:27:00Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "twitch.tv/kaatsup"
+   ],
+   "media_url": "https://www.twitch.tv/kaatsup/clip/ScrumptiousBravePancakeKappaWealth-GObu3vIyKvPdrZd3",
+   "media_repo_path": "",
+   "angle": "L'organisatrice gagne la première édition",
+   "titles": [
+    "Kaatsup gagne|son *propre*|événement",
+    "Elle crée Fokus|et le *remporte*"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2,
+    "releve_utc": "2026-12-05T22:08:00Z"
    }
   }
  ]
