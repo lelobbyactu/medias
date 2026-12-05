@@ -528,6 +528,81 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-05T09:23:10Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 2 tweets lus, run Apify toujours RUNNING après 8 vérifications (Xquik busy).\nTweets lus : 2 (comptes distincts : 2, dont tendance : 0)\nSources hors X : 10 lus (+0 en file)\nFile : RAS depuis 08:18 (Paris)\nÉcartés journalisés : 1\nDrama déclenché : non",
+   "anomalie": "Collecte X partielle : 2 tweets lus, run Apify toujours RUNNING après 8 vérifications (Xquik busy).",
+   "questions": [
+    "Clip GTA VI de helydia (4,5 k vues, titre « XBOX », 28 vues/h) écarté à 4/10 : on le reprend ? https://www.twitch.tv/helydia/clip/StylishObeseIguanaSeemsGood-3quCvwx2_UR8r77a — défaut : écarté.",
+    "ISHOWSPEED regrette sa célébrité (FrenchRapUS, 15,8 k vues) écarté : parole en anglais trop longue. Il faudrait un clip sous-titré en français pour le prendre. https://x.com/FrenchRapUS/status/2129132417331986816 — défaut : écarté."
+   ],
+   "stats": {
+    "tweets_lus": 2,
+    "comptes": 2,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/FrenchRapUS/status/2129132417331986816",
+      "streamer": "IShowSpeed",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/helydia/clip/StylishObeseIguanaSeemsGood-3quCvwx2_UR8r77a",
+      "streamer": "helydia",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/CogentProtectiveCarabeefPhilosoraptor-PopNxt_Nv2wh5-v6",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/NurturingStrongHorseradishResidentSleeper-v0ELkQ5NsbCbjlSY",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/LongFurtiveKoalaTBCheesePull-24XmsTDGsiIwMn0J",
+      "streamer": "SkyrrozTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/PhilanthropicSucculentSangKappaWealth-m6wEkpjJnu9vlY-8",
+      "streamer": "Mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/ConcernedVivaciousPicklesKeyboardCat-4HTTR6abCt39Ikdo",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/LittleThirstyChimpanzeeVoHiYo-Hwe0Dzg233ujlXVt",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/RealProtectiveScorpionKAPOW-LF60PuYsT7Bz-Srf",
+      "streamer": "ZetFarTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rebeudeter/clip/StormyEnchantingCougarPeteZaroll-veJqwROqSSf-CV2m",
+      "streamer": "RebeuDeter",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/BetterSplendidWerewolfPipeHype-DbgRyKCF1Zymr2_E",
+      "streamer": "XababTV",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
