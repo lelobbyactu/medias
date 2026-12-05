@@ -603,6 +603,68 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-05T11:22:39Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 9 tweets lus, run Apify umOFNzevWiolAmh7e toujours RUNNING après 8 interrogations (Xquik occupé, 300 demandés).\nTweets lus : 9 (comptes distincts : 6, dont tendance : 0)\nSources hors X : 9 lus (+0 en file)\nFile : +0 : RAS\nÉcartés journalisés : 11\nDrama brûlant : aucun, pas de déclenchement.",
+   "anomalie": "Collecte partielle : run Apify umOFNzevWiolAmh7e RUNNING après 8 interrogations, 9 tweets lus sur 300 demandés (Xquik occupé).",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 9,
+    "comptes": 6,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/FriendlyPrettyElephantDatBoi-4Jeg6C_67PIghTBB",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ColdTolerantPangolinArsonNoSexy-vN4MBvKTOSFVg3qJ",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/SparklingKnottyLarkCoolCat-G-WEK7XjK-TyNuhP",
+      "streamer": "AnaisMRN",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/MoistAmorphousDuckFreakinStinkin-Cb4HD8dqvjmkqJ36",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/RichSneakyPuppyAMPEnergy-ysARsGu9W15dtnCK",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/AffluentWildStorkTakeNRG-MplAjjVdrqJp5Kbd",
+      "streamer": "WankilStudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/splinter/clip/WealthyTenderFiddleheadsCoolCat-b7qatLm2qqX66TZh",
+      "streamer": "Splinter",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/AdventurousDirtySaladOMGScoots-vBNvHrVMFAid9x9s",
+      "streamer": "AnaisMRN",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/SlickThirstyCatGrammarKing-rPn11onnyJ-UnoRC",
+      "streamer": "PayriiXx",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
