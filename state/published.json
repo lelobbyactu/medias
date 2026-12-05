@@ -2363,13 +2363,30 @@
   },
   {
    "id": "0092-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : Lonni arrive au top du bloc violet, le plateau explose",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/EmpathicNeighborlyRuffSSSsss-qYS-7_1eT0VS0eXB",
    "queue_id": "c-20261205-2015-fokus-lonni-violette",
-   "reserved_at_utc": "2026-12-05T20:17:34Z"
+   "reserved_at_utc": "2026-12-05T20:17:34Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/EmpathicNeighborlyRuffSSSsss-qYS-7_1eT0VS0eXB",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-lonni-violette",
+   "expires_at_utc": "2026-12-06T07:11:31Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T20:21:12Z",
+   "titre": "Son pied *zippe*,|mais Lonni va|au bout",
+   "legende": "Le bloc violet vient de trouver son maître à la soirée Fokus 🔥 Tu tiendrais combien de secondes sur ce mur ?\n\nClip : twitch.tv/kaatsup\n#fokus #kaatsup #lonni #escalade #twitchfr",
+   "titres_alt": [
+    "Le plateau *hurle* :|Lonni arrive|au top"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
