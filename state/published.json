@@ -2154,13 +2154,30 @@
   },
   {
    "id": "0085-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Kameto s'énerve : c'est lui le père Noël, personne n'ouvre ses cadeaux avant",
    "origin": "kamet0",
    "source_tweet": "https://x.com/Shinikana08/status/2129071499256398148",
    "queue_id": "c-20261205-1223-kameto-cadeaux-noel-pere-noel-2026-12-05",
-   "reserved_at_utc": "2026-12-05T12:29:17Z"
+   "reserved_at_utc": "2026-12-05T12:29:17Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2129071248260890624/vid/avc1/1280x720/2yd3msj0RXFg9Cs-.mp4?tag=14",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "kameto-cadeaux-noel-pere-noel-2026-12-05",
+   "expires_at_utc": "2026-12-12T04:32:56Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-05T12:30:32Z",
+   "titre": "\"C'est MOI|le *Père Noël*\" :|Kameto s'énerve",
+   "legende": "Chez Kameto, les cadeaux de Noël ne s'ouvrent pas sans l'accord du patron 🎅 Toi, tu les ouvres le 24 ou le 25 ?\n\nClip : twitch.tv/kamet0\n\n#kameto #twitchfr #leagueoflegends #noel #jeuxvideo",
+   "titres_alt": [
+    "Kameto pète un|plomb : *PERSONNE*|n'ouvre ses|cadeaux !"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
