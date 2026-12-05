@@ -2336,13 +2336,30 @@
   },
   {
    "id": "0091-05_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Fokus : Billy fait une pause croissant en plein bloc et tombe en repartant",
    "origin": "kaatsup",
    "source_tweet": "https://www.twitch.tv/kaatsup/clip/ClearFrozenAlmondSuperVinlin-nMNYoFpLgGFH5trN",
    "queue_id": "c-20261205-2015-fokus-billy-croissant",
-   "reserved_at_utc": "2026-12-05T20:17:31Z"
+   "reserved_at_utc": "2026-12-05T20:17:31Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kaatsup/clip/ClearFrozenAlmondSuperVinlin-nMNYoFpLgGFH5trN",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "fokus-billy-croissant",
+   "expires_at_utc": "2026-12-06T07:51:49Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-05T20:21:05Z",
+   "titre": "Billy repart la|*bouche pleine*|et se vautre",
+   "legende": "Le ravitaillement le plus tranquille de la soirée Fokus 😅 Tu aurais pris le temps de manger, toi ?\n\nClip : twitch.tv/kaatsup\n#fokus #kaatsup #billy #escalade #twitchfr",
+   "titres_alt": [
+    "Billy s'offre un|*goûter* en|plein chrono"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   },
   {
    "id": "0092-05_12_2026-Clips",
