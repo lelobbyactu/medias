@@ -553,6 +553,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-06T07:21:10Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 0 tweet, run M3b8xqayOGOwQQw4V toujours RUNNING (Xquik busy) après 9 vérifications, dataset vide.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 0 lus (+0 en file) ; retard de collecte 42 min, aucune erreur\nFile : +0 ; RAS (aucun sujet ajouté, collecte vide)\nÉcartés journalisés : 0\nDrama déclenché : aucun",
+   "anomalie": "Collecte partielle : 0 tweet, run Apify M3b8xqayOGOwQQw4V toujours RUNNING après 9 vérifications (Xquik busy), dataset vide.",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 0,
+    "collecte_partielle": true,
+    "clips_vus": [],
+    "tendances": []
+   }
   }
  ]
 }
