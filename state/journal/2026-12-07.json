@@ -1,0 +1,94 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-06T17:23:40Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 0 tweet, run iddpZEtqm09pZadVo encore RUNNING après 8 interrogations (Xquik busy)\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 14 lus (+0 en file)\nFile : +0, RAS depuis 16:19 (Paris)\nÉcartés journalisés : 14\nDrama : aucun déclenchement",
+   "anomalie": "Collecte partielle : 0 tweet, run iddpZEtqm09pZadVo encore RUNNING après 8 interrogations (Xquik busy)",
+   "questions": [
+    "Clip mannyy « Le presque leak a oxyz » (951 vues, 3 déc., streamer inconnu, contenu non identifié) : écarté faute de contexte. Défaut : écarté. https://www.twitch.tv/mannyy/clip/AmorphousSoftPastaOSsloth-LWzfo-bWsQ1ylvc0"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ObeseAntsyReuben4Head-1iKJaXFCiwcKcFs8",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CulturedPlausibleHerdEagleEye-SlHXygykFwsx0cmY",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SuperInexpensiveFiddleheadsPJSugar-hAMuTHOKF7V1sBSK",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/NeighborlyDoubtfulTurtleAllenHuhu-5Jc-ISX6GF9p3vJ0",
+      "streamer": "AntoineDaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/BlitheCalmTeaSoBayed-979ypwOYqILaVJnk",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/IgnorantDreamyLyrebirdWholeWheat-3vEg0I8-I5ZatDRQ",
+      "streamer": "TraYtoNlol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SnappyDifficultWalrusPastaThat-rYGK3AdwddFqm-tF",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/StormyFantasticSwanEagleEye-HaSFVCGlwqy7xjTH",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/AmorphousSoftPastaOSsloth-LWzfo-bWsQ1ylvc0",
+      "streamer": "Mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/titoune/clip/WildNastyDootFeelsBadMan-NRwkWrekGDHIMmvQ",
+      "streamer": "TITOUNE",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lu_k/clip/JazzyBlazingDragonfruitPanicVis-AhQgTv6jwWAUAVF_",
+      "streamer": "Lu_K",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/AgitatedEasyScorpionDendiFace-7l7f3gudICtXuoNj",
+      "streamer": "D4WS7N",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wakzlol/clip/FlirtyFlirtyTurnipCclamChamp-HSXd6_p3Ro1iJUwR",
+      "streamer": "WakzLoL",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/OpenSaltyMinkFunRun-Lnu4uVd9Ke0D5lJa",
+      "streamer": "Stizo_",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
