@@ -2722,13 +2722,30 @@
   },
   {
    "id": "0104-06_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : des joueurs organisent un braquage logistique digne d'un cartel",
    "origin": "Sheikh_Saliu",
    "source_tweet": "https://x.com/Sheikh_Saliu/status/2129382870447722746",
    "queue_id": "c-20261206-1210-gta6-braquage-logistique-cartel-2026-12",
-   "reserved_at_utc": "2026-12-06T12:14:26Z"
+   "reserved_at_utc": "2026-12-06T12:14:26Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2125389422816337920/vid/avc1/1288x720/9tygyxUUvzCYUdyb.mp4?tag=14",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-braquage-logistique-cartel-2026-12-06",
+   "expires_at_utc": "2026-12-13T01:10:12Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-06T12:16:42Z",
+   "titre": "Il braque une|bijouterie et fuit|sur une *dépanneuse*",
+   "legende": "Un joueur de GTA 6 braque une bijouterie, puis charge sa voiture sur une dépanneuse en pleine poursuite. Tu aurais osé ? 😂\n\nVidéo : x.com/bratclipps\n\n#gta6 #gtavi #gameplay #jeuxvideo #gta",
+   "titres_alt": [
+    "Braquage : sa voiture|de fuite *disparaît*|sur une remorque"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
