@@ -519,6 +519,40 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 2
    }
+  },
+  {
+   "utc": "2026-12-06T05:21:27Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 0 tweet, run 0vAXvX9DdJ7XeRbs2 toujours RUNNING après ~7 min (Xquik occupé).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 3 lus (+0 en file)\nFile : +0 ; RAS : aucun candidat à 07:13 (Paris)\nÉcartés journalisés : 3\nDrama : aucun",
+   "anomalie": "Collecte X partielle : 0 tweet, run 0vAXvX9DdJ7XeRbs2 toujours RUNNING après ~7 min (Xquik occupé).",
+   "questions": [
+    "Le run Apify 0vAXvX9DdJ7XeRbs2 (xquik/x-tweet-scraper) est resté RUNNING sans résultat (« Xquik is busy ») pendant ~7 min : faut-il l'arrêter (abort) quand ça arrive, ou le laisser finir ? Défaut : le laisser."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/YawningBlatantOwlKappaPride-xSgzcr8ZzYFYjudh",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/emi_mge7/clip/CautiousSneakyGorillaSeemsGood-tBBWnw8B1dG-SBS4",
+      "streamer": "emi_mge7",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/emi_mge7/clip/CarefulSincereAntNerfRedBlaster-cyj4QzRu0Khxfmkp",
+      "streamer": "emi_mge7",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
