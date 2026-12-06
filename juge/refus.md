@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 06/12 · **Clip** · titre « Il lâche un *tigre* face à un crocodile dans GTA 6 » · GTA VI : il lâche un tigre face à un crocodile dans les Everglades · juge 6.5/10
 - 06/12 · **Clip** · titre « Le même *braquage* en 2013 et en 2026 » · GTA VI : braquage d'épicerie comparé à GTA V (2013 vs 2026) · juge 7.5/10
 - 06/12 · **Clip** · titre « Le braquage *parfait* : il disparaît dans les toilettes » · GTA 6 : il braque une banque, se cache dans les toilettes du magasin et la police repart sans le trouver · juge 7/10
 - 05/12 · **Clip** · titre « 3e bloc à la *dernière* seconde » · Fokus : Max La Compagnie marque à la dernière seconde (3e bloc) · juge 6/10
