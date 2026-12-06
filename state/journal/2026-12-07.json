@@ -89,6 +89,95 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-06T19:22:16Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 0 tweet, run Apify gveV2epnZKPAyPwXp toujours RUNNING (Xquik occupé, 8 interrogations).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 14 lus (+1 en file)\nFile : +1 (meilleur : GTA VI, le croco de Marcus Zeboulet, score 5)\nÉcartés journalisés : 13\nDrama : aucun déclenchement",
+   "anomalie": "Collecte partielle : 0 tweet, run Apify gveV2epnZKPAyPwXp toujours RUNNING (Xquik occupé)",
+   "questions": [
+    "Marcus Zeboulet (twitch.tv/marcuszeboulet, GTA VI, 6 153 vues) : streamer inconnu, entré en file au score 5 sans l'ajouter à la liste blanche. Défaut : pas ajouté. Dis-moi si tu le connais ; le titre « il a eu son croco » est vague, à vérifier au montage."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/marcuszeboulet/clip/ResilientKnottyPuffinTBCheesePull-qDrGyCuunZgBC_ix",
+      "streamer": "MarcusZeBoulet",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BumblingHardSnakeBigBrother-dPik65If0jAH1djs",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/OriginalGloriousCardCopyThis-545cAu8W72RKO5z_",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/SingleDeafCarrotPraiseIt-bVjp55SnE-B_A-v1",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/RespectfulSneakyWalrusNononoCat-L5xe927POLhMWn6K",
+      "streamer": "etostark__",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/FaintNiceRavenBabyRage-Jw64QYWNKwXkwNGf",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/TenuousEmpathicBeaverCoolStoryBro-f-xASSdmE4Rz8wNC",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/PunchySuspiciousOstrichKippa-1SqPTGhKtrG3JlUT",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/FastBovineHerbsBIRB-u5f8USuKmG5JO-_W",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/PlacidArborealRhinocerosDAESuppy-1cnOO8RdLmKAXSw8",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/MoralPowerfulOwlTwitchRPG-hqOF07YVO1A6wprZ",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xo_trixy/clip/HilariousHandsomeWallabyDansGame-XmATnlnQOSX-2_Dr",
+      "streamer": "xo_trixy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kurama_203/clip/BrainyVibrantRutabagaSpicyBoy-FnN5bmJyrwY1QYpJ",
+      "streamer": "kurama_203",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/VastPrettiestStaplePanicVis-5k2ciEbdtwMXKWr1",
+      "streamer": "alphacast",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
