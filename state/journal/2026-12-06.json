@@ -585,6 +585,33 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-06T09:21:33Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 1 tweet lu, run Apify toujours RUNNING après 10 interrogations (Xquik occupé).\nTweets lus : 1 (comptes distincts : 1, dont tendance : 0)\nSources hors X : 2 lus (+0 en file)\nFile : +0, RAS depuis 08:16 (Paris)\nÉcartés journalisés : 3\nDrama : aucun déclenchement.",
+   "anomalie": "Collecte partielle : 1 tweet lu, run Apify RUNNING (Xquik occupé, 10 interrogations)",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 1,
+    "comptes": 1,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/inoxtag/clip/PreciousInnocentClipzSmoocherZ-JdRNKzsiNMmueMzW",
+      "streamer": "Inoxtag",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wipr/clip/HardAnnoyingBottleOSkomodo-VuIZfDoPUhfFn0qo",
+      "streamer": "WiPR",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
