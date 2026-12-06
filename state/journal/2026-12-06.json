@@ -401,6 +401,95 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-06T01:22:17Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 4 tweets lus, run Apify UYoWA1asz8wjuJQxb toujours RUNNING (Xquik occupé) après 8 interrogations.\nTweets lus : 4 (comptes distincts : 2, dont tendance : 0)\nSources hors X : 10 lus (+0 en file ; tous sous le seuil de traction)\nFile : +1 (dont 0 à sourcer ; meilleur : Wiss et You, vigile qui refuse la poignée de main, score 5)\nÉcartés journalisés : 13\nDrama brûlant : aucun, pas de déclenchement",
+   "anomalie": "Collecte partielle : 4 tweets lus, run Apify UYoWA1asz8wjuJQxb toujours RUNNING (Xquik occupé) après 8 interrogations.",
+   "questions": [
+    "Clip Wiss et You (vigile qui refuse la poignée de main) : créateur d'origine non retrouvé, crédit au relais LaTwitchance ; score 5 pile au seuil. Défaut : en file, tu tranches à la validation. https://x.com/LaTwitchance/status/2129359370030895160"
+   ],
+   "stats": {
+    "tweets_lus": 4,
+    "comptes": 2,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/LaTwitchance/status/2129359370030895160",
+      "streamer": "Wiss et You",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129377538032210135",
+      "streamer": "So La Lune",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129379999392174454",
+      "streamer": "non identifié",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2129375716236206462",
+      "streamer": "LeBouseuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/JollyFrigidLapwingMoreCowbell-94MPuqCnpziafuNE",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AntsyTrappedClamNotATK-gqXWc7cv88QXb00H",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/HumbleFragileMooseWoofer-vTGm89o1ZcVKI8M6",
+      "streamer": "Joueur_du_Grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RelentlessEnjoyableKoalaCharlieBitMe-4b7TvCzx286C_wGz",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/PoisedTenuousAlmondPermaSmug-90A2CnXoPR5i-K34",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/GracefulAgileBasenjiHeyGirl-qK8ULj4wsVbggRXw",
+      "streamer": "Ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/DignifiedAgitatedChimpanzeeRiPepperonis-8BV7iv6lCz07D3x_",
+      "streamer": "ragevl_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/DeadYummySalamanderYouWHY-3j7hkkJwb52gxLZC",
+      "streamer": "ragevl_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/EntertainingKindHorseRickroll-Bh1OpN1l_tUla9Kw",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/SeductivePerfectElephantArgieB8-7_j-0r_JAk1JdUOD",
+      "streamer": "Talmo",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
