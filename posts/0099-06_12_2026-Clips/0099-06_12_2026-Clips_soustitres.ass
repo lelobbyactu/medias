@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.52,0:00:24.04,Sub,,0,0,0,,{\pos(540,1760)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}P*****{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.73,0:00:54.29,Sub,,0,0,0,,{\pos(540,1760)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} TOUT, NE DÉPENSE
+Dialogue: 0,0:00:54.29,0:00:54.73,Sub,,0,0,0,,{\pos(540,1760)}C'EST {\c&H3DFFF2&}TOUT,{\c&HFFFFFF&} NE DÉPENSE
+Dialogue: 0,0:00:54.73,0:00:55.73,Sub,,0,0,0,,{\pos(540,1760)}C'EST TOUT, {\c&H3DFFF2&}NE{\c&HFFFFFF&} DÉPENSE
+Dialogue: 0,0:00:55.73,0:00:56.01,Sub,,0,0,0,,{\pos(540,1760)}C'EST TOUT, NE {\c&H3DFFF2&}DÉPENSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.01,0:00:56.19,Sub,,0,0,0,,{\pos(540,1760)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} TOUT D'UN COUP
+Dialogue: 0,0:00:56.19,0:00:56.39,Sub,,0,0,0,,{\pos(540,1760)}PAS {\c&H3DFFF2&}TOUT{\c&HFFFFFF&} D'UN COUP
+Dialogue: 0,0:00:56.39,0:00:56.53,Sub,,0,0,0,,{\pos(540,1760)}PAS TOUT {\c&H3DFFF2&}D'UN{\c&HFFFFFF&} COUP
+Dialogue: 0,0:00:56.53,0:00:57.43,Sub,,0,0,0,,{\pos(540,1760)}PAS TOUT D'UN {\c&H3DFFF2&}COUP{\c&HFFFFFF&}
