@@ -2541,13 +2541,30 @@
   },
   {
    "id": "0098-06_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA 6 : Inoxtag offre un faux GTA 6 à un viewer (gag de stream)",
    "origin": "inoxtag",
    "source_tweet": "https://x.com/TopDeTwitch/status/2129308833915019429",
    "queue_id": "c-20261205-2123-inoxtag-faux-gta6-gag-2026-12-05",
-   "reserved_at_utc": "2026-12-06T03:22:12Z"
+   "reserved_at_utc": "2026-12-06T03:22:12Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2129308655673561088/vid/avc1/1080x1350/58W7Gasd6wVOP5Gp.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "inoxtag-faux-gta6-gag-2026-12-05",
+   "expires_at_utc": "2026-12-12T20:16:01Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-06T03:31:08Z",
+   "titre": "Il croque dans le|GTA 6 d'Inoxtag :|c'était un *gâteau*",
+   "legende": "Un viewer d'Inoxtag croit tenir GTA 6 en cadeau, hésite à l'échanger… puis mord dedans. Tu aurais gardé ton cadeau ?\n\nClip : twitch.tv/inoxtag\n\n#gta6 #inoxtag #twitchfr #jeuxvideo",
+   "titres_alt": [
+    "Inoxtag offre un faux GTA 6 à son viewer… c'était du *gâteau*"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
