@@ -569,6 +569,22 @@
     "clips_vus": [],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-06T07:22:02Z",
+   "tache": "production",
+   "rapport": "3 vidéos envoyées sur Telegram (file vide : secours X Apify, aucun choix d'Alix ni retouche) :\n1. « Le même braquage en 2013 et en 2026 » · 16:9 (cadre sous le titre) · juge 7,5/10 · secours X (créateur Vshots3464, relais IncomprisSage 3,2 M vues) · filigrane S4NA flouté, bandes noires rognées, sous-titres FR traduits à la main.\n2. « Il retape une épave et en fait un bolide » · 16:9 (cover) · juge 6/10 · secours X (Mame_Xa17, 993 k vues) · coupé à 60 s, pas de sous-titres (personne ne parle).\n3. « Il lâche un tigre face à un crocodile dans GTA 6 » · 16:9 (cadre carré) · juge 6,5/10 · secours X (EnigmaGamingX, relayé par LaTwitchance, 717 k vues ; sujet rouvert car vu hier à 2,7 k vues) · logo de chaîne flouté, pas de sous-titres.\nRetouches : aucune. Écartés : Supernatural du titre B2 refusé par le juge (voiture finale rouge), 4 autres tweets du secours non retenus (clip de 4 min, montage trop long, traction faible ou contenu sensible).\n",
+   "anomalie": "",
+   "questions": [
+    "Le clip « Impala » (https://x.com/Mame_Xa17/status/2128797219927306360) est envoyé avec le titre prudent « Il retape une épave et en fait un bolide », car la voiture finale est rouge et non celle de Dean (Supernatural) : tu préfères le titre avec Supernatural malgré tout ? Par défaut : titre prudent.",
+    "Les 3 clips du secours X sont en 16:9 : la source étant verticale ou carrée sans webcam, make_reel_916 n'a pas été utilisé (pas de webcam à cadrer). OK ou tu veux un autre rendu pour le gameplay sans streamer ? Par défaut : 16:9 make_reel.py."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
