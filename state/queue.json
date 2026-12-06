@@ -2,49 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261203-1916-nickeh30-fortnite-boutique-2026-12-03",
-   "added_at_utc": "2026-12-03T19:16:59Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite : NickEh30 revient dans la boutique, clin d'oeil à ses streams GTA 6 family friendly",
-   "topic_key": "nickeh30-fortnite-boutique-2026-12-03",
-   "origin": "NickEh30",
-   "source_tweet": "https://x.com/Fortnite/status/2128551387428794407",
-   "primary_source": "https://x.com/Fortnite/status/2128551387428794407",
-   "source_time_utc": "2026-12-03T18:06:11Z",
-   "expires_at_utc": "2026-12-04T06:06:11Z",
-   "fiabilite": "🟡",
-   "score": 7,
-   "mentions": [
-    "Fortnite",
-    "HYPEX",
-    "ShiinaBR"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Le compte officiel Fortnite relaie les streams GTA 6 de NickEh30 : 21,7 k likes, 1 666 reposts, 588 k vues en quelques heures ; les gros comptes Fortnite le reprennent.",
-   "titles": [
-    "Fortnite rend hommage à NickEh30 sur GTA 6",
-    "Le retour de NickEh30 dans la boutique Fortnite"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Clip du stream de NickEh30 sur GTA 6 (family friendly, gameplay peu parle). La video Fortnite du tweet source est une promo boutique : ne pas la prendre comme clip. Tweet : https://x.com/Fortnite/status/2128551387428794407",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 588624,
-    "likes": 21708,
-    "commentaires": 479,
-    "reprises": 1666,
-    "abonnes": 19624675,
-    "releve_utc": "2026-12-03T19:14:00Z"
-   },
-   "closed_at_utc": "2026-12-04T07:09:00Z"
-  },
-  {
    "id": "c-20261203-2116-donatcho-warzone-flip-2026-12-02",
    "added_at_utc": "2026-12-03T21:16:02Z",
    "found_by": "sources:twitch_clip",
@@ -781,6 +738,117 @@
     "dur": null
    },
    "closed_at_utc": "2026-12-06T03:13:19Z"
+  },
+  {
+   "id": "c-20261206-0711-gta6-braquage-epicerie-vs-gta5-2026-12-0",
+   "added_at_utc": "2026-12-06T07:11:50Z",
+   "found_by": "secours-x",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA VI : braquage d'épicerie comparé à GTA V (2013 vs 2026)",
+   "topic_key": "gta6-braquage-epicerie-vs-gta5-2026-12-05",
+   "origin": "Vshots3464",
+   "source_tweet": "https://x.com/IncomprisSage/status/2129162460338815391",
+   "primary_source": "https://x.com/Vshots3464/status/2128852759940382831",
+   "source_time_utc": "2026-12-05T10:34:23Z",
+   "expires_at_utc": "2026-12-12T10:34:23Z",
+   "fiabilite": "🟡",
+   "score": 7,
+   "mentions": [
+    "Vshots3464"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128852689664794624/vid/avc1/720x1280/9Iu7bhklmDXGGJiI.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "",
+   "titles": [],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "relais IncomprisSage, créateur d'origine Vshots3464, watermark S4NA à flouter, bandes noires à rogner",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 3200318,
+    "likes": 9427,
+    "commentaires": 140,
+    "reprises": 369,
+    "abonnes": 39075,
+    "releve_utc": "2026-12-06T07:09:00Z"
+   }
+  },
+  {
+   "id": "c-20261206-0711-gta6-impala-supernatural-2026-12-04",
+   "added_at_utc": "2026-12-06T07:11:50Z",
+   "found_by": "secours-x",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA VI : il retape une épave pour recréer l'Impala de Supernatural",
+   "topic_key": "gta6-impala-supernatural-2026-12-04",
+   "origin": "Mame_Xa17",
+   "source_tweet": "https://x.com/Mame_Xa17/status/2128797219927306360",
+   "primary_source": "https://x.com/Mame_Xa17/status/2128797219927306360",
+   "source_time_utc": "2026-12-04T10:23:03Z",
+   "expires_at_utc": "2026-12-11T10:23:03Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "Mame_Xa17"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128797138142257152/vid/avc1/720x1280/LPi-ZVfs9_O8o7G5.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "",
+   "titles": [],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "gameplay GTA VI sans streamer, créateur Mame_Xa17",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 993499,
+    "likes": 4283,
+    "commentaires": 89,
+    "reprises": 276,
+    "abonnes": 9925,
+    "releve_utc": "2026-12-06T07:09:00Z"
+   }
+  },
+  {
+   "id": "c-20261206-0711-gta6-tigre-vs-crocodile-2026-12-05",
+   "added_at_utc": "2026-12-06T07:11:50Z",
+   "found_by": "secours-x",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "GTA VI : il lâche un tigre face à un crocodile dans les Everglades",
+   "topic_key": "gta6-tigre-vs-crocodile-2026-12-05",
+   "origin": "EnigmaGamingX",
+   "source_tweet": "https://x.com/LaTwitchance/status/2129052515643904216",
+   "primary_source": "https://x.com/EnigmaGamingX/status/2128930803203862763",
+   "source_time_utc": "2026-12-05T03:17:30Z",
+   "expires_at_utc": "2026-12-12T03:17:30Z",
+   "fiabilite": "🟡",
+   "score": 6,
+   "mentions": [
+    "EnigmaGamingX"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2128930672001888256/vid/avc1/1080x1080/61k2kS2C06L3LUXa.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "",
+   "titles": [],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "vidéo d'origine EnigmaGamingX (1080x1080), logo de chaîne en haut à gauche à flouter ; rebuzz (vu hier à 2,7 k vues)",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 717415,
+    "likes": 3269,
+    "commentaires": 24,
+    "reprises": 129,
+    "abonnes": 97805,
+    "releve_utc": "2026-12-06T07:09:00Z"
+   }
   }
  ]
 }
