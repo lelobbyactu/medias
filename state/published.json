@@ -2633,13 +2633,28 @@
   },
   {
    "id": "0101-06_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "GTA VI : il lâche un tigre face à un crocodile dans les Everglades",
    "origin": "EnigmaGamingX",
    "source_tweet": "https://x.com/LaTwitchance/status/2129052515643904216",
    "queue_id": "c-20261206-0711-gta6-tigre-vs-crocodile-2026-12-05",
-   "reserved_at_utc": "2026-12-06T07:14:48Z"
+   "reserved_at_utc": "2026-12-06T07:14:48Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2128930672001888256/vid/avc1/1080x1080/61k2kS2C06L3LUXa.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gta6-tigre-vs-crocodile-2026-12-05",
+   "expires_at_utc": "2026-12-12T03:17:30Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-06T07:21:49Z",
+   "titre": "Il lâche un *tigre*|face à un crocodile|dans GTA 6",
+   "legende": "Il emmène un tigre dans les Everglades de GTA 6 pour le confronter à un crocodile. Tu paries sur qui ?\n\nVidéo : x.com/EnigmaGamingX\n\n#gta6 #gtavi #gameplay #animaux #jeuxvideo",
+   "titres_alt": [],
+   "judge_score": "6.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
