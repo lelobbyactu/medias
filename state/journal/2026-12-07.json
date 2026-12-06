@@ -292,6 +292,86 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-06T23:21:41Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 0 tweet, run VNsLecM5DOHy9UUTm encore RUNNING après 8 interrogations (Xquik occupé, « results arrive slowly »).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 12 lus (+0 en file)\nFile : RAS depuis 22:16 (Paris)\nÉcartés journalisés : 0 tweet ; 12 clips Twitch/Reddit écartés (voir journal)\nDrama brûlant : aucun, rien déclenché",
+   "anomalie": "Collecte partielle : 0 tweet, run VNsLecM5DOHy9UUTm encore RUNNING après 8 interrogations (Xquik occupé)",
+   "questions": [
+    "Clip Anyme « saut à moto dans GTA VI » (8 020 vues, anyme023, liste blanche) : 7 j + 1 h, gameplay limité à 7 j, écarté de peu. Le faire passer malgré l'âge ? Par défaut : non. https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+    "Reddit r/LivestreamFail « Hasan Piker répond sur la business class » (1 610 points, 1 412 commentaires) : streamer US qui parle beaucoup, post de plus de 12 h. Le garder en file ? Par défaut : non. https://www.reddit.com/r/LivestreamFail/comments/1ye74zu/hasan_piker_responds_to_viewer_question_about/"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/TsundereCrowdedSeahorsePartyTime--jl6jYFkH4giYeKt",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/finnyzyy/clip/InnocentDifficultWombatPastaThat-RmICsvMwIy3-QE07",
+      "streamer": "finnyzyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TsunderePoisedWalletLitFam-nqZFwwfBaTQQRnbw",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/LivelyTriangularSwordWow-LBRwJ-UfKWal6m5A",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/ElegantDependableWeaselNinjaGrumpy-5Os3fJhLmNW6OVck",
+      "streamer": "Qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/FilthyHeadstrongSnailBudBlast-ACiJKki74MrKzvBZ",
+      "streamer": "bisouuuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1ye74zu/hasan_piker_responds_to_viewer_question_about/",
+      "streamer": "Hasan Piker",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ColorfulSavageUdonPastaThat-ODYa7iM6FBIXsN5m",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/PricklyGenerousEggplantRuleFive-sscJDlDfftsmQaBD",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/SavagePrettiestTroutNinjaGrumpy-f0q8AQwSTafBP4V3",
+      "streamer": "AlphaCast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/atowwwww/clip/DepressedVainBisonTBTacoRight-34sX4VxvonEPoBe0",
+      "streamer": "atowwwww",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furax22/clip/ObesePerfectQueleaSaltBae-KhoHDLn620EQxrqZ",
+      "streamer": "Furax22",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
