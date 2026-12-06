@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 06/12 · **Clip** · titre « Le braquage *parfait* : il disparaît dans les toilettes » · GTA 6 : il braque une banque, se cache dans les toilettes du magasin et la police repart sans le trouver · juge 7/10
 - 05/12 · **Clip** · titre « 3e bloc à la *dernière* seconde » · Fokus : Max La Compagnie marque à la dernière seconde (3e bloc) · juge 6/10
 - 05/12 · **Clip** · titre « Il remplit une *péniche* entière de voitures volées » · GTA 6 : un joueur réalise le plus gros carjacking jamais vu · juge 7/10
 - 04/12 · **Clip** · titre « Il ramène Lucia à sa prison et une *détenue* l'interpelle » · GTA 6 : Lucia ramenée devant sa prison, aucun marqueur sur la carte · juge 6/10
