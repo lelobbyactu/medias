@@ -502,6 +502,23 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-06T03:31:26Z",
+   "tache": "production",
+   "rapport": "2 vidéos envoyées sur Telegram :\n1) « Le braquage *parfait* : il disparaît dans les toilettes » : 16:9 (9:16 refusé au garde-fou : webcam pixelisée), juge 7/10, secours X (relais Mansour_mmss, 4,8 M de vues ; original iGreedZz, sous-titres FR traduits du japonais), crédit x.com/iGreedZz.\n2) « Il croque dans le GTA 6 d'Inoxtag : c'était un *gâteau* » : 16:9 (source 4:5 recadrée sur la partie centrale, sans les flous ni le logo Twitch), juge 6/10, origine file, crédit twitch.tv/inoxtag. Un filigrane Twitch très discret reste visible dans l'image.\nRetouches : aucune. Choix d'Alix : aucun.\nÉcartés : flamant mistermv (clip de 8 s seul, VOD réservé aux abonnés) ; Wiss/You (montage TikTok du clippeur tonytonyclippeur, filigrane et sous-titres incrustés, original introuvable) ; Fokus grimpeur (juge 5/10) ; Gotaga (juge 3/10, ce n'est pas du GTA VI mais un direct Delta Force) ; drone GTA 6 (source introuvable).\nLot de 2 sur 3 : pas assez de candidats valables, stock à 8 donc pas de secours inspi. État de la file : 1 en attente, 0 pris.",
+   "anomalie": "",
+   "questions": [
+    "Fokus grimpeur bloqué (kaatsup, juge 5/10, https://www.twitch.tv/kaatsup/clip/CleverSpikyHornetMrDestructoid-pXxaBVOlwDrkk5c5) : écarté de peu, le moment drôle tient au son. Tu l'aurais pris ?",
+    "Flamant rose de mistermv (clip de 8 s, 10 k vues, https://www.twitch.tv/mistermv/clip/HealthyObedientLapwingTheTarFu-lG8aWEj5gK5T4LCA) : écarté car trop court. Accepter les clips de moins de 15 s quand ils buzzent ? Par défaut : non.",
+    "Wiss et You, vigile (https://x.com/LaTwitchance/status/2129359370030895160) : seule source = montage TikTok filigrané avec sous-titres du clippeur, écarté. Par défaut, on écarte ce type de relais sans original brut."
+   ],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 5,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 2
+   }
   }
  ]
 }
