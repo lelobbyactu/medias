@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 06/12 · **Clip** · titre « Son drift part en tonneau et finit *debout* sur ses roues » · GTA 6 : il pense rater son drift et retombe sur ses roues après une rotation · juge 6.5/10
 - 06/12 · **Montage** · titre « Il retape une *épave* et en fait un bolide » · GTA VI : il retape une épave pour recréer l'Impala de Supernatural · juge 6/10
 - 06/12 · **Clip** · titre « Le même *braquage* en 2013 et en 2026 » · GTA VI : braquage d'épicerie comparé à GTA V (2013 vs 2026) · juge 7.5/10
 - 06/12 · **Clip** · titre « Le braquage *parfait* : il disparaît dans les toilettes » · GTA 6 : il braque une banque, se cache dans les toilettes du magasin et la police repart sans le trouver · juge 7/10
