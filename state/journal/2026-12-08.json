@@ -32,6 +32,115 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-07T19:23:08Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 0 tweet lu, run clbRS8mvvHctIcva0 toujours RUNNING après ~10 min (Xquik busy). Pas relancé : débuté il y a moins de 3 h.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 18 lus (17 clips Twitch, 1 post Reddit) ; Reddit rouvert en file, Twitch écartés\nFile : +0 nouveau ; 1 sujet rouvert (IShowSpeed, conversation en chinois, score 7, en attente)\nÉcartés journalisés : 0 tweet ; 17 clips Twitch écartés (sous le seuil de stats, 300 à 1 000 vues)\nDrama brûlant : aucun",
+   "anomalie": "Collecte X partielle : 0 tweet lu, run clbRS8mvvHctIcva0 toujours RUNNING après ~10 min (Xquik busy).",
+   "questions": [
+    "IShowSpeed : le clip Reddit « conversation complète en chinois avec un fan » (8 120 votes) a rouvert le sujet expiré « tournée en Asie, en mandarin ». Défaut : garder en file, sous-titres FR, crédit IShowSpeed faute de clip d'origine. Lien : https://www.reddit.com/r/LivestreamFail/comments/1yez09g/ishowspeed_had_a_full_conversation_in_chinese/"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 18,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1yez09g/ishowspeed_had_a_full_conversation_in_chinese/",
+      "streamer": "IShowSpeed",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/VainDeafSalsifyWholeWheat-Csa6HStLqQ-yOIg-",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/CaringKnottyCrabsPrimeMe-IhY6tY0RkIcTSEzo",
+      "streamer": "Joueur_du_Grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/ShakingBetterMosquitoPlanking-LwAXzA-obEuQhfdv",
+      "streamer": "LesTwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yumeptitsinge/clip/ObliqueJollyPineappleAsianGlow-wlJTLqIi4KBYAw9_",
+      "streamer": "YumePtitSinge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/GorgeousGleamingCarabeefPeanutButterJellyTime-Xwd-hgq1o089Wyte",
+      "streamer": "PayriiXx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/SolidBusyEelTheRinger-uV1gpyrTrRtF7hd-",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/VastPleasantMinkPRChase-UM9vWrSc97K2teOx",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EnchantingDelightfulCakeShazBotstix-r1KRorwSbjX62rSQ",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/InquisitiveEncouragingHerdCoolCat-dZhmCVb8ZJe2mVRb",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/GrossRudeWitchWoofer-QknJoiXTwP4aPzXR",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/DifferentEmpathicAmazonOhMyDog-Sh81TYTnDDlDaqIt",
+      "streamer": "Mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/FaintHeadstrongSkunkCharlietheUnicorn-RjAa9amrVbh_XhjN",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/CogentHomelyLadiesAsianGlow-wbPbq5K9yqculCrW",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/DependableDeadGooseKreygasm-FjdIT0RWJbHgDRsr",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/SwissComfortableKathyArsonNoSexy-4esrrDU2OeHUULoE",
+      "streamer": "Rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/DifferentWimpyGiraffeFUNgineer-MbwpVsgyDsz1imPq",
+      "streamer": "Mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/InquisitiveArtsyCodRitzMitz-YOaKKdDYk0NuriuH",
+      "streamer": "Stizo_",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
