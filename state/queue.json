@@ -242,43 +242,6 @@
    "closed_at_utc": "2026-12-05T23:23:42Z"
   },
   {
-   "id": "c-20261205-1723-antoinedaniel-garde-la-monnaie-2026-11-2",
-   "added_at_utc": "2026-12-05T17:23:16Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Antoine Daniel : « Garde la Monnaie » en stream",
-   "topic_key": "antoinedaniel-garde-la-monnaie-2026-11-28",
-   "origin": "antoinedaniel",
-   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
-   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
-   "source_time_utc": "2026-11-28T21:43:50Z",
-   "expires_at_utc": "2026-12-05T21:43:50Z",
-   "fiabilite": "🟡",
-   "score": 6,
-   "mentions": [
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/antoinedaniel/clip/HeartlessComfortableKuduKeepo--BjEHZ8cGFc2bKMz",
-   "media_repo_path": "",
-   "angle": "Clip GTA VI de 60 s, 4 492 vues et environ 27 vues/h ; streamer français connu, titre du clip vague (« Garde la Monnaie ») : le contexte se voit à l'image, à vérifier au montage.",
-   "titles": [
-    "Antoine Daniel garde|*la monnaie* dans GTA 6",
-    "AntoineDaniel, GTA 6 et|un moment *qui part* en vrille"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 4492,
-    "releve_utc": "2026-12-05T17:25:00Z"
-   },
-   "closed_at_utc": "2026-12-05T22:14:32Z"
-  },
-  {
    "id": "c-20261205-1918-fokus-duo-suspense",
    "added_at_utc": "2026-12-05T19:18:59Z",
    "found_by": "evenement",
@@ -434,14 +397,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "Sujet expiré qui rebuzze : tournée en Asie, en mandarin (ancien topic_key). Sous-titres français obligatoires (streamer non francophone, gros buzz). Clip d'origine Twitch ou YouTube à chercher pour le crédit ; à défaut, crédit IShowSpeed.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "likes": 8120,
     "commentaires": 663,
     "releve_utc": "2026-12-07T19:20:00Z"
    },
-   "rouvert_utc": "2026-12-07T19:22:48Z"
+   "rouvert_utc": "2026-12-07T19:22:48Z",
+   "closed_at_utc": "2026-12-07T23:21:33Z"
   },
   {
    "id": "c-20261207-1216-gta6-barge-carjacking-supercars-2026-12",
@@ -565,6 +529,47 @@
     "commentaires": 1,
     "reprises": 2,
     "releve_utc": "2026-12-07T21:25:00Z"
+   }
+  },
+  {
+   "id": "c-20261207-2321-kai-cenat-marathon-marvel-twitch-2026-12",
+   "added_at_utc": "2026-12-07T23:21:33Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Kai Cenat lance un marathon de 15 films Marvel en live sur Twitch",
+   "topic_key": "kai-cenat-marathon-marvel-twitch-2026-12-07",
+   "origin": "kaicenat",
+   "source_tweet": "https://x.com/FrenchRapUS/status/2130061555786219940",
+   "primary_source": "https://x.com/FrenchRapUS/status/2130061555786219940",
+   "source_time_utc": "2026-12-07T22:07:04Z",
+   "expires_at_utc": "2026-12-08T10:07:04Z",
+   "fiabilite": "🟡",
+   "score": 8,
+   "mentions": [
+    "FrenchRapUS",
+    "Kulturlesite_",
+    "riyadinhoo_"
+   ],
+   "media_url": "",
+   "media_repo_path": "",
+   "angle": "Annonce d'un marathon Marvel en live le 9 décembre (« Road to Doomsday », 15 films, droits exclusifs selon les comptes FR). Tweet à 71 k vues, 2,2 k likes, 138 reposts, repris par 3 comptes FR.",
+   "titles": [
+    "Kai Cenat va regarder 15 films Marvel en live",
+    "Le marathon Marvel de Kai Cenat sur Twitch"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": true,
+   "pistes": "Kai Cenat (twitch.tv/kaicenat) : annonce du marathon « Road to Doomsday », 15 films Marvel en direct dès le 9 déc. Chercher un clip de Kai Cenat qui parle de l'annonce ou de ses réactions ; à défaut, montage avec les visuels Marvel officiels et l'annonce (règle d'Alix, 4 déc.). Origine à vérifier.",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 71630,
+    "likes": 2189,
+    "commentaires": 12,
+    "reprises": 138,
+    "releve_utc": "2026-12-07T23:21:32Z"
    }
   }
  ]
