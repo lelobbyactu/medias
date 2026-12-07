@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 07/12 · **Clip** · titre « Il se prend pour *John Wick* dans une casse sur GTA 6 » · Façon John Wick : molotovs, machette et fusillade dans une casse auto (Los Santos) · juge 7/10
 - 07/12 · **Clip** · titre « Éjecté de sa moto, il *vole* par-dessus la grille sur GTA 6 » · GTA 6 : un joueur éjecté de sa moto en course vole par-dessus la grille · juge 7.5/10
 - 06/12 · **Clip** · titre « Son drift part en tonneau et finit *debout* sur ses roues » · GTA 6 : il pense rater son drift et retombe sur ses roues après une rotation · juge 6.5/10
 - 06/12 · **Montage** · titre « Il retape une *épave* et en fait un bolide » · GTA VI : il retape une épave pour recréer l'Impala de Supernatural · juge 6/10
