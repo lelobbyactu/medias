@@ -271,6 +271,112 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-07T23:22:38Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 15 tweets, run Apify AHJs0dq8CYyFleEjE toujours RUNNING après 8 interrogations (« Xquik is busy »).\nTweets lus : 15 (comptes distincts : 6, dont tendance : 0)\nSources hors X : 13 lus (+0 en file)\nFile : +1 (dont 1 à sourcer ; meilleur : Kai Cenat, marathon Marvel en live, score 8)\nÉcartés journalisés : 17\nDrama brûlant : aucun, rien déclenché.",
+   "anomalie": "Collecte partielle : 15 tweets, run Apify AHJs0dq8CYyFleEjE toujours RUNNING après 8 interrogations (« Xquik is busy »). Outil add_repo introuvable dans la session (dépôt public, non bloquant).",
+   "questions": [
+    "Clip Anaee « FLY !!! » (GTA VI, 5 639 vues, 101 vues/h, https://www.twitch.tv/anaee/clip/RealOriginalShingleAsianGlow-kSeGOx_mxt7ZrkX7) non ajouté : le dédoublonnage le rapproche d'un clip Gotaga écarté le 29 nov. Choix par défaut : non ajouté. Faut-il l'ajouter à la main ?",
+    "Dédoublonnage trop large : lobby.py proche rapproche des sujets différents qui partagent « GTA VI », « clip », « Twitch » ou la date (ex. clip Anaee vs clip Gotaga, Cellerica). Faut-il resserrer la règle dans lobby.py ? Choix par défaut : rien changé.",
+    "Kai Cenat, marathon Marvel en live (a_sourcer, score 8) : origine créditée « kaicenat », non vérifiée (le tweet vient de FrenchRapUS, https://x.com/FrenchRapUS/status/2130061555786219940). Choix par défaut : gardé tel quel, à vérifier en production."
+   ],
+   "stats": {
+    "tweets_lus": 15,
+    "comptes": 6,
+    "tweets_tendance": 0,
+    "sources_hors_x": 13,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anaee/clip/RealOriginalShingleAsianGlow-kSeGOx_mxt7ZrkX7",
+      "streamer": "Anaee",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/HedonisticCourteousArugulaKevinTurtle-lglFxty3CNpJcN04",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/BetterAmericanSharkWoofer-iW_eiH7lovg5lWvv",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/finnyzyy/clip/PeppyExquisiteTitanPeteZarollTie-5QKolHnZunwOu3qz",
+      "streamer": "finnyzyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CourageousCrepuscularArmadilloSeemsGood-9iPic6tYSwgxFGnJ",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/DependableBlueBeanBibleThump-2VI_lrai6-cwufgK",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/AmazingAntediluvianSkirretJebaited-uw-3H9o5J1CbgwZI",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/InquisitiveViscousStorkBloodTrail-rSpG-0OLqNG5Wma6",
+      "streamer": "Squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImpartialCheerfulSangBudBlast-l-IarZlMH_j1ItBl",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lu_k/clip/CogentFreezingJayRalpherZ-A8Y_4lOo1f8xEzbx",
+      "streamer": "Lu_K",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/minos/clip/SwissBumblingReindeerPoooound-Ask7QESb-OoGLmvc",
+      "streamer": "Minos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/ExquisiteTiredClipzCharlieBitMe-V6smrU0eIBd2IH_m",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/TransparentFurryCodTBTacoRight-r05lbw0B9_RQfWDW",
+      "streamer": "Tatiana_TV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2130063899051340140",
+      "streamer": "inconnu",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2130069306289336815",
+      "streamer": "inconnu",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2130058851126792307",
+      "streamer": "Benny Prestige",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2130059524916523292",
+      "streamer": "Benny Prestige",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
