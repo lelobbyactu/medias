@@ -372,6 +372,55 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-07T01:22:49Z",
+   "tache": "veille",
+   "rapport": "Collecte X partielle : 0 tweet lu, run vFNe7xHadeXno4vRL encore RUNNING après ~9 interrogations (Xquik busy, aucun résultat)\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus (+0 en file)\nFile : +0, RAS (02:13 Paris)\nÉcartés journalisés : 6\nDrama : aucun déclenchement",
+   "anomalie": "Collecte X partielle : 0 tweet après ~9 interrogations, run vFNe7xHadeXno4vRL toujours RUNNING (Xquik busy)",
+   "questions": [
+    "Xquik est resté « busy » tout le passage (0 tweet, run non terminé) : faut-il changer d'acteur Apify pour la prochaine veille ? Défaut : rien, on relance au prochain créneau."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/GiantPoliteToothKippa-26cTkzFX8a-9ebQA",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/FunBombasticPeppermintGivePLZ-X_Y_zFz-1snZsWa1",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/FunCharmingRuffANELE-YHiWOVarImqtKmn0",
+      "streamer": "Kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/GloriousResourcefulPeafowlHotPokket-nsl9KHgGzxImMUYW",
+      "streamer": "Kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/waolol1/clip/EntertainingAggressiveScallionFUNgineer-kXMbInGCWXIemWgE",
+      "streamer": "Waolol1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/ProtectiveWonderfulLeopardTF2John-3nVY9zw_ESkO3R_q",
+      "streamer": "Kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
