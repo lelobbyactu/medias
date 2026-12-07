@@ -643,6 +643,23 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-07T12:18:37Z",
+   "tache": "production",
+   "rapport": "RAS production : file vide (0 candidat frais, stock 9 vidéos). Secours X (Apify, Xquik lent) : 1 clip GTA 6 retenu (barge carjacking, @GTA_SIX_FR, 297 k vues) puis écarté par le juge (4/10, doublon de la « péniche de voitures volées » refusée par Alix le 05/12). Évasion de Lucia à Capri (GTA_SIX_FR) non retenue : sujet Capri/cage déjà envoyé, vidéo déjà montée avec sous-titres et textes incrustés par un tiers. Hansi Flick sur GTA VI : source média presse, écarté. IShowSpeed (tournée en Asie, en mandarin, 1,5 M vues) déjà en file (c-20261207-1123) mais expire à 16:38 UTC, avant le créneau de 18 h Paris : non monté. Album Lobby inspi : issues GitHub introuvables (inspi.py fetch 14 et 21 en erreur), inutilisable. 0 vidéo envoyée sur Telegram. File : 1 en attente, 5 expirés, 6 écartés.",
+   "anomalie": "Apify Xquik très lent (4 à 7 min), 2e recherche (Twitch / Just Chatting) jamais terminée ; inspi.py fetch : issues introuvables.",
+   "questions": [
+    "IShowSpeed lance sa tournée en Asie et parle mandarin (1,5 M vues, https://x.com/FrenchRapUS/status/2129801304180736328) : déjà en file mais expire à 16:38 UTC, avant le créneau de 18 h Paris. Par défaut : non monté, pas de dérogation à la fraîcheur de 12 h. Faut-il l'envoyer quand même à Alix ?",
+    "GTA 6 barge carjacking (https://x.com/GTA_SIX_FR/status/2128804003525865781, 297 k vues) : jugé doublon de la « péniche de voitures volées » refusée le 05/12. Par défaut : écarté. Est-ce bien la même vidéo ?",
+    "L'album Lobby inspi n'est plus accessible (issues introuvables pour n=14 et n=21). Par défaut : ignoré pour le secours. Faut-il réparer l'accès aux issues ?"
+   ],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 1,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
