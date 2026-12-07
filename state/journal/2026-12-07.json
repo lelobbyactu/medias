@@ -448,6 +448,76 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-07T05:28:39Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte X vide ce passage : run Apify xquik/x-tweet-scraper bloqué en RUNNING (« Xquik is busy », 0 tweet), abandonné après deux runs (le second relancé avec since du jour). Collecte partielle.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 10 lus (+0 en file)\nFile : +0 ; RAS depuis 02:17 (Paris)\nÉcartés journalisés : 10\nDrama : aucun déclenchement.",
+   "anomalie": "Collecte X vide ce passage : run Apify xquik/x-tweet-scraper bloqué en RUNNING (« Xquik is busy », 0 tweet), abandonné après deux runs (le second relancé avec since du jour). Collecte partielle.",
+   "questions": [
+    "Peaxy (LoL, Espagnol, 1348 vues, 140/h) écarté à 4 : streamer non francophone, parole espagnole, contexte incertain. Choix par défaut : écarté. https://www.twitch.tv/peaxy/clip/HotPlausibleVampireCeilingCat-h2XS5jUNlyEJsLrL",
+    "Michou « dk » (GTA VI, 304 vues, 2/h) écarté à 3 : gros nom FR mais aucune traction. Choix par défaut : écarté (pas d'exception « connu »). https://www.twitch.tv/michou/clip/AmericanAbstemiousPlumSuperVinlin-4iB15TGxS5QHKl-j"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AthleticDependableTireRaccAttack-HmWuUrpCl2MuJfTN",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/HomelyCrunchyArtichokeMrDestructoid-Nbd1i8XoKYOvmrdw",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AverageAgitatedChinchillaTF2John-BPcPEdhYN0skS0uy",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakor_/clip/SingleMildCheddarArgieB8-mE2Z10aAVmPd0PSn",
+      "streamer": "sakor_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ModernPowerfulKittenDoggo-lXZo9A8Ft2KNOV8u",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AmericanAbstemiousPlumSuperVinlin-4iB15TGxS5QHKl-j",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/PunchyKathishFungusCmonBruh-mlzNJBnsYLmMB2dk",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aiekillu/clip/PeacefulRespectfulVultureHeyGuys-36DqHBEQZlgz6Ix0",
+      "streamer": "Aiekillu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/peaxy/clip/HotPlausibleVampireCeilingCat-h2XS5jUNlyEJsLrL",
+      "streamer": "Peaxy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pauleta_twitch/clip/TacitWanderingCobblerRaccAttack-qjx4QviYTf6K32UC",
+      "streamer": "Pauleta_Twitch",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
