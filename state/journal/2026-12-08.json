@@ -1,0 +1,37 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-07T17:21:44Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte X partielle, Apify saturé : run 6f5bnbXatTkljuFmb toujours RUNNING après ~7 min, 0 tweet lu (Xquik busy).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 3 lus (+0 en file ; 3 clips Twitch écartés)\nFile : RAS, aucun candidat au-dessus du seuil de 5\nÉcartés journalisés : 3\nPas de drama brûlant : aucun déclenchement d'urgence.",
+   "anomalie": "Collecte partielle : 0 tweet, run 6f5bnbXatTkljuFmb RUNNING (Xquik busy) après ~7 min",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AwkwardStylishSeahorsePeoplesChamp-2nn46GAoWlfRn97i",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/AntsyCalmScorpionTebowing-aFxnvZS-lGi_tlII",
+      "streamer": "Mickalow",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/harmonyglitch/clip/ArborealTriangularGalagoStrawBeary--F-s6vWL6zcizKKF",
+      "streamer": "harmonyglitch",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
