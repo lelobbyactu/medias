@@ -141,6 +141,136 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-07T21:24:54Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 11 tweets, run Apify encore RUNNING après 8 interrogations (Xquik occupé), tweets lus à la fin du délai.\nTweets lus : 10 (comptes distincts : 7, dont tendance : 0) ; 1 réponse ignorée.\nSources hors X : 20 lus (+0 en file) ; aucun Reddit.\nFile : +2 (dont 0 à sourcer ; meilleur : GTA 6 course de rue, IA qui fait finir l'adversaire dans le décor, score 5).\nÉcartés journalisés : 8 tweets + 20 clips Twitch.\nDrama déclenché : aucun.",
+   "anomalie": "Collecte partielle : 11 tweets, run Apify encore RUNNING après 8 interrogations (Xquik occupé)",
+   "questions": [
+    "Clash Booba / RNBOI (FrenchRapUS, 80 k vues, 1,3 k likes) écarté : hors streaming et sans vidéo, seulement des captures. Défaut : écarté. https://x.com/FrenchRapUS/status/2130030141619216568",
+    "Deux clips Twitch GTA VI et JC à 1,2 à 1,6 k vues (Areliann « ON RETOURNE AUX KEYS », byilhann « Ponaninink ») écartés pour titre vague et contexte impossible à lire. Défaut : écarté. https://www.twitch.tv/areliann/clip/SingleAliveRavenDansGame-IKtzPpsiXaZQyzgd"
+   ],
+   "stats": {
+    "tweets_lus": 10,
+    "comptes": 7,
+    "tweets_tendance": 0,
+    "sources_hors_x": 20,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/maximebiaggi/clip/BusyComfortablePassionfruitBloodTrail-W54neNhau7W4MA9j",
+      "streamer": "MaximeBiaggi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/LongPowerfulLatteChefFrank-zWF8K9aRUjrfCKui",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FantasticEagerCheddarTwitchRPG-vl2IkefTdOol84KN",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/FunLovelyDinosaurBabyRage-vlUOvsv9o0ERF5Ot",
+      "streamer": "Etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/IgnorantObservantChickenDeIlluminati-DUcq-bv1byXWIERA",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/TiredThoughtfulEyeballLitty-FcnunHChFyX-YFsc",
+      "streamer": "WankilStudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TastyGentleScallionTwitchRPG-XgfyNS4Bu9LWNsfY",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SmoothMoralLobsterMoreCowbell-o2VxRKbKXyXhb7M2",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BlightedPrettiestPoultryBrokeBack-2e8YbD5F8d9CVeH2",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/InventiveGleamingFiddleheadsOneHand-_EC05A9jYZLiW_ae",
+      "streamer": "byilhann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/ConsideratePoorCasettePeteZaroll-CdTnasthK2FJ2De9",
+      "streamer": "byilhann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/PolishedTriumphantDiamondSuperVinlin-lh-EjT7BqnbXKZHG",
+      "streamer": "Redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/BlazingSpookyCardChocolateRain-g4CjVtchDh9RS-NX",
+      "streamer": "TwincyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/GrotesqueEncouragingChickenMingLee-xgu52Q9LdT9HrmHc",
+      "streamer": "Jirayalecochon",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xo_trixy/clip/ImpossibleCuriousMacaroniCeilingCat-SYV_loRfjeYu_AYu",
+      "streamer": "xo_trixy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/areliann/clip/SingleAliveRavenDansGame-IKtzPpsiXaZQyzgd",
+      "streamer": "Areliann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/SeductiveSpoopyPotatoHoneyBadger--OhEr6WFsSMMoPd-",
+      "streamer": "hakaiwrld",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ShakingDeterminedPuffinOSfrog-nbUZA9siVUOZDnsD",
+      "streamer": "Tatiana_TV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/KindKnottySproutHeyGirl-oLAi7tXmBn_PM60c",
+      "streamer": "TwincyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itsremake_/clip/TriangularGoodDootDuDudu-ChUb7vpKSjD_iIgT",
+      "streamer": "itsremake_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/saintuc_eth/status/2129617362479394829",
+      "streamer": "saintuc_eth (non streamer)",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2130021101128319023",
+      "streamer": "Anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
