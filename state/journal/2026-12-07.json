@@ -433,6 +433,21 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-07T03:12:06Z",
+   "tache": "production",
+   "rapport": "1 vidéo envoyée sur Telegram.\n- « Sur GTA 6, il tire sur un crocodile et il se dégonfle » (Marcus Zeboulet) : 16:9, juge 6/10 (au seuil), origine file (clip Twitch brut, crédit twitch.tv/marcuszeboulet). 9:16 impossible (pas de place pour un cadre 4:3 hors webcam) -> make_reel.py. Sous-titres du live du streamer incrustés en bas de la source : bas de l'image recadré (1920x960) pour ne garder que les nôtres.\nRetouches : 0. Choix d'Alix : 0. Écartés : 0. Secours X/inspi non lancé : stock 6 + 1 = 7, au-dessus de 5.\nFile : 0 en attente, 6 expirés, 7 écartés ; 7 vidéos en stock.",
+   "anomalie": "",
+   "questions": [
+    "Clip GTA VI de Marcus Zeboulet (croco gonflable dégonflé), score 5 veille, juge 6/10, streamer peu connu, 76 h : https://www.twitch.tv/marcuszeboulet/clip/ResilientKnottyPuffinTBCheesePull-qDrGyCuunZgBC_ix . Envoyé par défaut (règle « on envoie, tu tries »). Les clips de petits streamers FR sur GTA VI sans nom connu t'intéressent-ils ?"
+   ],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
