@@ -34,6 +34,106 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T19:14:02Z",
+   "tache": "veille",
+   "rapport": "Collecte X impossible : quota mensuel Apify (plan gratuit, 5 $) épuisé, aucun tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 16 lus (+0 en file)\nFile : +0, RAS depuis 18:08 (Paris)\nÉcartés journalisés : 16\nDrama brûlant : aucun",
+   "anomalie": "Collecte X impossible : quota mensuel Apify (plan gratuit, 5 $) épuisé, aucun tweet lu.",
+   "questions": [
+    "Apify (plan gratuit) : les 5 $ mensuels sont épuisés, la collecte X est bloquée jusqu'au renouvellement du cycle. Passer au plan payant ? Défaut : rien, la veille repart seule au renouvellement. https://console.apify.com/billing/subscription",
+    "Clip NickEh30 « GG Granny » (GTA VI, 27 k vues, https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP) écarté : il expire le 8 déc. à 21 h 06 UTC, avant la prochaine production. Défaut : on ne le monte pas."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 16,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LuckyCloudyClintmullinsPrimeMe-6SKpGNTift4XSOSN",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/HonorableCuriousSushiTwitchRaid-OIYiIGymMTAdAbWI",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CourteousLivelyWolfTBTacoRight-DWvnNPGMHFRY_pCw",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/NurturingTriangularShrewBigBrother-9NNII8eFSAxzdVym",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/laink/clip/ThirstyCallousTurnipOhMyDog-7hxjIMw_tYaBAjyd",
+      "streamer": "Laink",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/worldofwarships/clip/ClearSlipperyAntelopeTooSpicy-VFZhdCQHmhOwZv-J",
+      "streamer": "WorldofWarships",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/worldofwarships/clip/AthleticConfidentSnoodRitzMitz-0WN6G3v8eVvlFHTL",
+      "streamer": "WorldofWarships",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/SmoothIntelligentQueleaRitzMitz-Hns10mLscjS1CDPh",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hawnie/clip/VastSingleHorseSwiftRage-Sme8UTmRYaoReh48",
+      "streamer": "Hawnie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rebeudeter/clip/CovertPreciousMosquitoSquadGoals-BLxxKYlTHzdm7z3t",
+      "streamer": "Rebeudeter",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/SparklyRealWatercressDansGame-a5-WFcCw7V4ON9qY",
+      "streamer": "Aloonea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/DepressedBetterHamburgerBibleThump-14PTlrZN-bypFlsi",
+      "streamer": "leothecrack",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/SmoggyFunnyWombatVoteYea-N5MUPNRiPaKQsCNa",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hawnie/clip/HedonisticAmericanBaguettePeteZarollTie-PWvOco13AL0HtX89",
+      "streamer": "Hawnie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stundzow/clip/CallousShortKalePeteZarollTie-o5sskZob4iABiFTb",
+      "streamer": "stundzow",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
