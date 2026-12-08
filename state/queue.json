@@ -205,43 +205,6 @@
    "closed_at_utc": "2026-12-06T03:22:06Z"
   },
   {
-   "id": "c-20261205-1722-locklear-kekyou-2026-11-28",
-   "added_at_utc": "2026-12-05T17:22:52Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Locklear : « KEKYou » en live (clip Twitch, 2 749 vues)",
-   "topic_key": "locklear-kekyou-2026-11-28",
-   "origin": "locklear",
-   "source_tweet": "https://www.twitch.tv/locklear/clip/CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d",
-   "primary_source": "https://www.twitch.tv/locklear/clip/CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d",
-   "source_time_utc": "2026-11-28T22:58:10Z",
-   "expires_at_utc": "2026-12-05T22:58:10Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/locklear/clip/CorrectStormyCrocodileDatSheffy-Yx5z9PX3SZ1B-S9d",
-   "media_repo_path": "",
-   "angle": "Locklear (2,4 M, liste blanche) : clip de 30 s à 2 749 vues et environ 17 vues/h ; score au seuil seulement, le moment reste à comprendre à l'image.",
-   "titles": [
-    "Locklear et son|*KEKYou* en live",
-    "Locklear lâche le|*KEKYou* qui part trop loin"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 2749,
-    "releve_utc": "2026-12-05T17:25:00Z"
-   },
-   "closed_at_utc": "2026-12-05T23:23:42Z"
-  },
-  {
    "id": "c-20261205-1918-fokus-duo-suspense",
    "added_at_utc": "2026-12-05T19:18:59Z",
    "found_by": "evenement",
@@ -570,6 +533,43 @@
     "commentaires": 12,
     "reprises": 138,
     "releve_utc": "2026-12-07T23:21:32Z"
+   }
+  },
+  {
+   "id": "c-20261208-0120-ishowspeed-table-tennis-balle-haut-2026",
+   "added_at_utc": "2026-12-08T01:20:35Z",
+   "found_by": "sources:reddit",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Un pro de tennis de table rattrape sans effort la balle lancée très haut par IShowSpeed",
+   "topic_key": "ishowspeed-table-tennis-balle-haut-2026-12-07",
+   "origin": "ishowspeed",
+   "source_tweet": "https://www.reddit.com/r/LivestreamFail/comments/1yf2jov/table_tennis_pro_effortlessly_controls_the_ball/",
+   "primary_source": "https://www.reddit.com/r/LivestreamFail/comments/1yf2jov/table_tennis_pro_effortlessly_controls_the_ball/",
+   "source_time_utc": "2026-12-07T12:58:52Z",
+   "expires_at_utc": "2026-12-14T12:58:52Z",
+   "fiabilite": "haute",
+   "score": 7,
+   "mentions": [
+    "reddit"
+   ],
+   "media_url": "https://v.redd.it/pxiqvqrpx46i1/HLSPlaylist.m3u8",
+   "media_repo_path": "",
+   "angle": "Moment drôle et compréhensible sans parole : IShowSpeed lance la balle très haut, le pro la contrôle sans effort. 2 713 votes et 142 commentaires sur r/LivestreamFail en moins de 12 h ; IShowSpeed est connu en France.",
+   "titles": [
+    "Un pro de ping-pong rattrape sans effort la balle lancée par IShowSpeed",
+    "Peu importe la hauteur : le pro de tennis de table contrôle la balle de IShowSpeed"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "likes": 2713,
+    "commentaires": 142,
+    "releve_utc": "2026-12-08T01:20:00Z"
    }
   }
  ]
