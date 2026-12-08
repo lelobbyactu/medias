@@ -2,62 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/riyadinhoo_/status/2127738190530298120",
-   "compte": "riyadinhoo_",
-   "sujet": "Noah Lunsi live 12h-00h en décembre",
-   "raison": "annonce de live, réactions modestes (82 likes)",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/riyadinhoo_/status/2127753471554437583",
-   "compte": "riyadinhoo_",
-   "sujet": "Noah Lunsi réagit au lapsus de Tasty Crousty",
-   "raison": "réaction faible (1 like, 0 réponse)",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/riyadinhoo_/status/2127751398804832381",
-   "compte": "riyadinhoo_",
-   "sujet": "TMAX volé au petit frère de La Flèche",
-   "raison": "faits divers, réaction faible",
-   "score": 2
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/youtube_replay1/status/2127734063062503557",
-   "compte": "youtube_replay1",
-   "sujet": "Bigyouss demande à La Flèche d'imiter sa réaction",
-   "raison": "réaction faible (6 likes)",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/DomingoTV/status/2127747415612575870",
-   "compte": "DomingoTV",
-   "sujet": "Domingo streamer depuis plus de 10 ans",
-   "raison": "sans contexte de clip, réaction faible (33 likes)",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/Dexerto/status/2127734684343783661",
-   "compte": "Dexerto",
-   "sujet": "Grandma Grinch coupe les guirlandes",
-   "raison": "faits divers (exclusion), pas un stream",
-   "score": 1
-  },
-  {
-   "vu_utc": "2026-12-01T13:17:39Z",
-   "url": "https://x.com/Rockstar_Mag/status/2127739753415995593",
-   "compte": "Rockstar_Mag",
-   "sujet": "Silent Hill en GTA 6 : événement",
-   "raison": "peu de réactions (16 likes, 1,5k vues)",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-01T15:16:36Z",
    "url": "https://x.com/JLTomyTV/status/2127757156326007095",
    "compte": "JLTomyTV",
@@ -5272,6 +5216,54 @@
    "sujet": "GTA VI, clip « KARMA »",
    "raison": "titre vague, 513 vues, 7/h : sous le seuil de stats",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/nickeh30/clip/FunBlightedDoveJebaited-kSAYGyjfkmMkXx-Y",
+   "compte": "nickeh30",
+   "sujet": "GTA VI, clip « luv » 17 s",
+   "raison": "petit clip (300 vues, 1/h), streamer américain, peu de traction",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/jltomy/clip/EnergeticMildKangarooOSkomodo-gwPUNkXI7__qU5HG",
+   "compte": "jltomy",
+   "sujet": "JLTomy subathon Miami, vlog",
+   "raison": "vlog sans réactions (303 vues, 2/h)",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/joueur_du_grenier/clip/UglyFurtiveBeanOhMyDog-wNO0AWseurvArTac",
+   "compte": "joueur_du_grenier",
+   "sujet": "Exécution par Pressea, clip 18 s",
+   "raison": "contexte illisible (titre seul), 328 vues",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/nickeh30/clip/VenomousExcitedMochaWoofer-2D5HdV7QLXlu5m-E",
+   "compte": "nickeh30",
+   "sujet": "Fortnite, chaise qui bugge",
+   "raison": "petit clip (318 vues), streamer américain, buzz faible",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/etoiles/clip/KindSpunkyArugulaPunchTrees-voBePX-k37ZlPwk6",
+   "compte": "etoiles",
+   "sujet": "GTA VI, « salut mec ça va ? »",
+   "raison": "sous le seuil de stats (308 vues, 3/h), parole sans contexte lisible",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-08T15:13:37Z",
+   "url": "https://www.twitch.tv/nisqyy/clip/DarlingSlickKimchiAMPTropPunch-BAXWlpUOcj1UfOSr",
+   "compte": "nisqyy",
+   "sujet": "ROB RUN, « taour »",
+   "raison": "sujet faible (518 vues, 3/h), jeu peu connu, pas d'actu",
+   "score": 3
   }
  ]
 }
