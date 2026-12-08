@@ -564,6 +564,23 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T07:22:53Z",
+   "tache": "production",
+   "rapport": "Anomalie : Apify bloqué (crédit gratuit de 5 $ épuisé, cycle jusqu'au 17 déc. inclus) : veille X et recherche X de secours à l'arrêt. Autre anomalie : av 19 casse faster-whisper (sous-titres) ; contourné avec « av<19 », à corriger dans scripts/subtitles.py.\n\n1 vidéo envoyée sur Telegram :\n- #112 « Kai Cenat dévoile les 15 films Marvel qu'il stream » : 16:9, juge 7/10, origine file (Reddit, clip Twitch brut), sous-titres traduits à la main. Ne peut sortir qu'à 12 h Paris : à valider avant 19 h Taipei. Même annonce que #110, renvoyée parce que #110 expire avant ce créneau.\n\nRetouches : 0. Choix d'Alix : 0. À sourcer : 0. Écartés de la file : 0.\nSecours (lancé quand la file était vide) : nouvelle recherche X impossible ; dans les résultats déjà collectés, rien à 6/10 (« arme la plus cheatée » GTA 6 non montée : surtout des menus). Album inspi : clip Twitch brut introuvable pour #14 (Gotaga) et #5 (Kameto) ; #21, #8 et #15 sans clip Twitch exploitable.\nFile : 0 en attente, 1 expiré, 2 écartés ; 8 vidéos en stock.",
+   "anomalie": "Apify bloqué (crédit gratuit de 5 $ épuisé, cycle jusqu'au 17 déc. inclus) : veille X et secours X à l'arrêt ; av 19 casse les sous-titres (contourné avec av<19, à corriger dans scripts/subtitles.py).",
+   "questions": [
+    "Apify est bloqué jusqu'au 17 déc. inclus (https://console.apify.com/billing/subscription) : passer au plan payant ou attendre ? Par défaut : on attend, avec Twitch, Reddit et tes envois.",
+    "J'ai renvoyé l'annonce Marvel de Kai Cenat (https://www.twitch.tv/kaicenat/clip/ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT) alors que #110 était encore à valider mais ne pouvait plus sortir : à refaire dans ce cas ? Par défaut : oui.",
+    "Gotaga (https://www.instagram.com/reel/DgH_asyAkvG/) et Kameto (https://www.instagram.com/reel/DgBWPxVRoT3/) de ton album : clip Twitch brut introuvable ; reprendre la vidéo du post avec crédit ? Par défaut : non (clips de plus de 2 semaines)."
+   ],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
