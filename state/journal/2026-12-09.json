@@ -1,0 +1,39 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-08T17:13:30Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify bloqué (quota mensuel du plan gratuit épuisé, 5 $) : collecte X impossible ce passage.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 3 lus (+0 en file)\nFile : +0 ; RAS depuis 16:08 (Paris)\nÉcartés journalisés : 3 clips de stream (Anyme023, JLTomy, Splinter)\nDrama déclenché : non",
+   "anomalie": "Apify bloqué (quota mensuel du plan gratuit épuisé, 5 $) : collecte X impossible ce passage.",
+   "questions": [
+    "Le quota Apify du plan gratuit est épuisé, donc la veille X ne tourne plus jusqu'au renouvellement du cycle. Faut-il passer le plan Apify payant pour la rétablir ? https://console.apify.com/billing/subscription : par défaut, rien, on attend le renouvellement."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DiligentScaryTruffleSSSsss-jcj_qQseObqdgXIr",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/DirtyKawaiiLampSuperVinlin-kWqxJ4VzgkliIGEk",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/splinter/clip/ImpossiblePoorJuiceBrokeBack-MkVmqSXytuCvQO0Z",
+      "streamer": "Splinter",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
