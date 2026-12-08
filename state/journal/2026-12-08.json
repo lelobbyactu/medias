@@ -714,6 +714,21 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T12:12:11Z",
+   "tache": "production",
+   "rapport": "Anomalie : Apify toujours bloqué (quota gratuit de 5 $ épuisé, cycle jusqu'au 17 déc. inclus) : recherche X de secours impossible.\n\nRAS production : aucune vidéo envoyée (file vide, aucun choix d'Alix, aucune retouche, aucun à sourcer). Secours inspi : les 5 vidéos restantes de l'album datent de plus de 2 semaines (ou de septembre) ; clip Twitch brut non retrouvé pour Kameto (#5) et Gotaga (#14), et #21, #8, #15 n'ont pas de source Twitch. À corriger : inspi.py locate ne cherche que sur 7 jours de clips Twitch, il ne peut donc rien retrouver pour un post plus ancien.\n\nÀ noter : 6 vidéos attendent ta validation sur Telegram et aucune n'est validée ; le prochain créneau est à 18 h Paris (1 h à Taipei). La plus pressée : « gang de motards » (0073), expire le 9 déc. à 17 h 49 Paris.\n\nÉtat de la file : 0 en attente, 0 pris, 1 expiré, 2 écartés ; 6 vidéos en stock.",
+   "anomalie": "Apify bloqué (quota gratuit de 5 $ épuisé, jusqu'au 17 déc. inclus) : recherche X de secours impossible.",
+   "questions": [
+    "Tant qu'Apify est bloqué, veux-tu que la production pioche elle aussi dans les clips Twitch et Reddit collectés (https://github.com/lelobbyactu/medias/blob/main/state/sources.json) quand la file est vide ? Par défaut : non, seule la veille alimente la file."
+   ],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
