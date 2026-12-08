@@ -2,46 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261205-1321-gta6-cellerica-andy-missions-supprimees",
-   "added_at_utc": "2026-12-05T13:21:50Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Rockstar : les missions secondaires de Cellerica avec Andy (GTA 6) ont failli être supprimées",
-   "topic_key": "gta6-cellerica-andy-missions-supprimees-2026-12-05",
-   "origin": "FrenchRapUS",
-   "source_tweet": "https://x.com/FrenchRapUS/status/2129189040247214392",
-   "primary_source": "https://x.com/FrenchRapUS/status/2129189040247214392",
-   "source_time_utc": "2026-12-05T12:20:00Z",
-   "expires_at_utc": "2026-12-06T00:20:00Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [
-    "FrenchRapUS"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Rockstar révèle que les missions secondaires de Cellerica avec Andy ont été sauvées de justesse à la fin du développement : le tweet fait 20 160 vues, 334 likes, 13 reposts et 10 réponses en moins d'une heure.",
-   "titles": [
-    "GTA 6 : Rockstar a failli *supprimer* les missions|d'Andy à Cellerica à la dernière minute",
-    "Ces missions de GTA 6 ont manqué|de *disparaître* avant la sortie"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Actu sans clip de stream : chercher un streamer FR qui joue la mission Cellerica avec Andy ou qui réagit à cette révélation. Mots-clés : « Cellerica », « Andy », « mission secondaire », « failli supprimer ». Remplacer origin par le streamer trouvé (crédit twitch.tv/<chaîne>). Sinon montage avec trailer / images officielles (crédit Rockstar), règle du 4 déc.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 20160,
-    "likes": 334,
-    "commentaires": 10,
-    "reprises": 13,
-    "releve_utc": "2026-12-05T13:20:00Z"
-   },
-   "closed_at_utc": "2026-12-06T01:22:00Z"
-  },
-  {
    "id": "c-20261205-1524-fortnite-infinite-saison-1-2026-12-05",
    "added_at_utc": "2026-12-05T15:24:14Z",
    "found_by": "veille",
