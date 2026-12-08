@@ -515,6 +515,55 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T07:13:47Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify bloqué (quota mensuel du plan Free atteint) : X non collecté ce passage.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus (+1 en file)\nFile : +1 (dont 0 à sourcer ; meilleur : Kai Cenat / Marvel, score 6)\nÉcartés journalisés : 5\nDrama déclenché : aucun",
+   "anomalie": "Apify bloqué (quota mensuel du plan Free atteint) : X non collecté ce passage.",
+   "questions": [
+    "Kai Cenat, autorisation Marvel pour regarder ses films sur Twitch : entré en file à score 6, parole en anglais et clip non visionné. Défaut : gardé, Alix tranche à la validation. https://www.reddit.com/r/LivestreamFail/comments/1yfl3i1/kai_cenat_gets_a_special_permission_from_marvel/"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1yfl3i1/kai_cenat_gets_a_special_permission_from_marvel/",
+      "streamer": "kaicenat",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/InterestingHandsomeSalmonShazBotstix-_X6gqBXHYuky4TLx",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenderSneakyButterPipeHype--YpTnmb4eIMClQzp",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TallSpeedyPistachioAliens-T8tctkXBDaNocHBe",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lilykonjo/clip/AlluringLazyNightingaleAMPEnergyCherry-Ats9KrqPGk-N0lnG",
+      "streamer": "lilykonjo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ostpolitik/clip/ObservantTastyGarlicNinjaGrumpy-9AuCz_9wB7reoDfN",
+      "streamer": "ostpolitik",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
