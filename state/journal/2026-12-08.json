@@ -468,6 +468,53 @@
     "a_sourcer_trouves": 1,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-08T05:27:31Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify saturé (« Xquik is busy »), 0 tweet lu après 2 runs (bqKjOybtoBnG2ExS5 puis relance 6B8FR4sT5N8UxFDtd), encore RUNNING à la fin de la session : collecte X partielle.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus (+0 en file)\nFile : +0, RAS depuis 02:15 (Paris)\nÉcartés journalisés : 6\nDrama brûlant : aucun déclenchement.",
+   "anomalie": "Apify saturé (« Xquik is busy »), 0 tweet lu après 2 runs, collecte X partielle",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ExcitedAgileStarSoonerLater-zYvGqVSlrMc98dpe",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/BoxyBovineSproutBabyRage-QybUnhAxTVL1c5zB",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/UgliestTubularAnteaterRitzMitz-E2aXUq2Q96BqdW3R",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BraveInspiringWheelRitzMitz-X0mHG6YqMPB1soo9",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/emi_mge7/clip/BadAnimatedAnteaterChocolateRain--J1WgWsdk7dZLGwQ",
+      "streamer": "emi_mge7",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/DependableGentleBottleNononoCat-sn5Bj8nVUX9UMJce",
+      "streamer": "Talmo",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
