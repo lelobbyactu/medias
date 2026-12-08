@@ -436,6 +436,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T02:54:54Z",
+   "tache": "inspirations",
+   "rapport": "Anomalie : crédit Apify presque épuisé (4,89 $ sur 5 $, cycle jusqu'au 17 déc. inclus) : veille X et secours X en risque.\nInspirations : 1 analysée, 0 mise en production, 0 raté.\n#32 · juge 6/10 · Alix 8/10 (Top) · clip-jv · reprise (aucun streamer) · NON mis en file : 480×604, sous le seuil de 720 px. Apify et yt-dlp donnent la même définition ; la copie YouTube (youtube.com/shorts/x0o0PUuTjkc), même image dans un cadre 16:9, est bloquée par l'anti-robot.\nAvertissements : très probablement GTA V moddé, pas GTA VI (hashtags d'origine trompeurs) ; titre anglais incrusté ; musique promo de 8lanco ; aucune police visible à l'image.\nPourquoi : accroche tuto et chute très satisfaisante, comprise sans le son (2,7 M de vues) ; pas d'actu ni de streamer.\nRecette : « Comment [problème de jeu] en X secondes » + action immédiate + cascade qui tient la promesse + plan final qui montre que ça a marché.\nhttps://www.instagram.com/reel/Dgn1v3WgDzv/",
+   "anomalie": "Crédit Apify presque épuisé : 4,89 $ sur 5 $, cycle jusqu'au 17 déc. inclus (veille X et secours X en risque).",
+   "questions": [
+    "Ton reel GTA https://www.instagram.com/reel/Dgn1v3WgDzv/ est en 480×604 (seuil 720 px) : on le passe quand même ? Par défaut : non mis en file.",
+    "Apify est à 4,89 $ sur 5 $ jusqu'au 17 déc. (https://console.apify.com/billing/subscription) : tu relèves la limite ou on se passe de X jusqu'au 18 ? Par défaut : rien n'est changé.",
+    "Sur https://www.instagram.com/reel/Dgn1v3WgDzv/ tu mets 8, le juge 6 (GTA V, pas d'actu) : une cascade GTA V très satisfaisante vaut-elle autant que du GTA VI ? Par défaut : grille inchangée."
+   ],
+   "stats": {
+    "analysees": 1,
+    "en_production": 0,
+    "rates": 0
+   }
   }
  ]
 }
