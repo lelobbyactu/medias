@@ -253,6 +253,87 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T23:13:48Z",
+   "tache": "veille",
+   "rapport": "ANOMALIE : Apify bloqué, quota mensuel du plan gratuit épuisé (5 $) : aucun run possible, 0 tweet collecté.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 12 lus (+1 en file)\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo LoL « l'anglais », score 5)\nÉcartés journalisés : 11\nDrama déclenché : non",
+   "anomalie": "ANOMALIE : Apify bloqué, quota mensuel du plan gratuit épuisé (5 $) : aucun run possible, 0 tweet collecté.",
+   "questions": [
+    "Apify bloqué jusqu'au renouvellement du cycle mensuel (plan gratuit, 5 $ consommés) : la veille X est à l'arrêt. Défaut : rien à faire, la veille reprend au prochain passage ; sinon upgrade du plan : https://console.apify.com/billing/subscription",
+    "Clip Domingo « l'anglais » (340 vues, 39 vues/h, ~9 h) entré en file à 5/10 pile, contenu non vérifié (titre vague). Défaut : gardé, la production le regarde. Lien : https://www.twitch.tv/domingo/clip/RenownedRelentlessCourgetteKlappa-CuhrcMCmf26pqPgJ"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "apify_indisponible": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/RenownedRelentlessCourgetteKlappa-CuhrcMCmf26pqPgJ",
+      "streamer": "domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AcceptableKathishQuailSuperVinlin-BFfhgosyIPb3NaG3",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/HonorableStupidOxAMPTropPunch-sFEdg_7FAb1Ms-Eb",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/PolishedAltruisticCrabsGingerPower-0RL1gGkJRQ4a3SC1",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ap_r0se/clip/RepleteCleverBaguetteVoteYea-QQJ-kU7oUAHBrJt4",
+      "streamer": "ap_r0se",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/CogentSilkySalsifyOSfrog-boDMNsJfbU6RCxC-",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lewislefou/clip/SlipperyObservantFalconPRChase-LEJw3DNd9JVNp2yQ",
+      "streamer": "lewislefou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dealjb/clip/YawningCallousOcelotEagleEye-mMDYW4pWXOgTk04e",
+      "streamer": "dealjb",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ArtisticFunnySheepGingerPower-tpt18531oJl_T37N",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/BrainyFineMoosePRChase-NitE_C4uHRrnnEK1",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/SuaveGiantBibimbapDancingBanana-h1CGWwBQTpSkX2Fz",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mystk/clip/TalentedLachrymoseVampireHassanChop-HJYf4M48_eqoHS97",
+      "streamer": "mystk",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
