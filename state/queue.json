@@ -2,47 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261205-1524-fortnite-infinite-saison-1-2026-12-05",
-   "added_at_utc": "2026-12-05T15:24:14Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fortnite Infinite : bande-annonce de la saison 1, nouvelle ère du jeu",
-   "topic_key": "fortnite-infinite-saison-1-2026-12-05",
-   "origin": "HYPEX",
-   "source_tweet": "https://x.com/ShadesFrance/status/2129225450232619512",
-   "primary_source": "https://x.com/ShadesFrance/status/2129225450232619512",
-   "source_time_utc": "2026-12-05T14:44:00Z",
-   "expires_at_utc": "2026-12-06T02:44:00Z",
-   "fiabilite": "trailer publié par un compte de fuites Fortnite connu, relayé par ShadesFrance",
-   "score": 6,
-   "mentions": [
-    "HYPEX (trailer)",
-    "ShadesFrance (relais)"
-   ],
-   "media_url": "https://video.twimg.com/amplify_video/2129194834426482688/vid/avc1/1920x1080/IA5KbUFlyMMvs3fu.mp4?tag=29",
-   "media_repo_path": "",
-   "angle": "Nouvelle ère de Fortnite : 5,6k vues et 87 likes en 30 min. Pas de clip de stream : montage sur le trailer officiel (110 s, à couper).",
-   "titles": [
-    "Fortnite change d'ère : la bande-annonce d'Infinite est là",
-    "Fortnite Infinite : ce qu'on voit dans le trailer de la saison 1"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 5629,
-    "likes": 87,
-    "commentaires": 1,
-    "reprises": 3,
-    "releve_utc": "2026-12-05T15:24:13Z"
-   },
-   "closed_at_utc": "2026-12-06T03:08:26Z"
-  },
-  {
    "id": "c-20261205-1524-gta6-drone-contre-la-montre-2026-12-05",
    "added_at_utc": "2026-12-05T15:24:14Z",
    "found_by": "veille",
