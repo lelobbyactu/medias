@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.67,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BEAUCOUP{\c&HFFFFFF&} D'ENTRE
+Dialogue: 0,0:00:00.67,0:00:01.26,Sub,,0,0,0,,{\pos(540,1428)}BEAUCOUP {\c&H3DFFF2&}D'ENTRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.26,0:00:01.63,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} SE DEMANDENT
+Dialogue: 0,0:00:01.63,0:00:01.85,Sub,,0,0,0,,{\pos(540,1428)}VOUS {\c&H3DFFF2&}SE{\c&HFFFFFF&} DEMANDENT
+Dialogue: 0,0:00:01.85,0:00:02.59,Sub,,0,0,0,,{\pos(540,1428)}VOUS SE {\c&H3DFFF2&}DEMANDENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.59,0:00:04.00,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SÛREMENT :{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.10,0:00:04.44,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}YO{\c&HFFFFFF&} KAI, ON VA
+Dialogue: 0,0:00:04.44,0:00:05.01,Sub,,0,0,0,,{\pos(540,1428)}YO {\c&H3DFFF2&}KAI,{\c&HFFFFFF&} ON VA
+Dialogue: 0,0:00:05.01,0:00:05.35,Sub,,0,0,0,,{\pos(540,1428)}YO KAI, {\c&H3DFFF2&}ON{\c&HFFFFFF&} VA
+Dialogue: 0,0:00:05.35,0:00:05.69,Sub,,0,0,0,,{\pos(540,1428)}YO KAI, ON {\c&H3DFFF2&}VA{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.69,0:00:06.71,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}REGARDER{\c&HFFFFFF&} ÇA OÙ ?
+Dialogue: 0,0:00:06.71,0:00:07.05,Sub,,0,0,0,,{\pos(540,1428)}REGARDER {\c&H3DFFF2&}ÇA{\c&HFFFFFF&} OÙ ?
+Dialogue: 0,0:00:07.05,0:00:07.92,Sub,,0,0,0,,{\pos(540,1428)}REGARDER ÇA {\c&H3DFFF2&}OÙ ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.92,0:00:08.15,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} REGARDE ÇA OÙ ?
+Dialogue: 0,0:00:08.15,0:00:08.75,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}REGARDE{\c&HFFFFFF&} ÇA OÙ ?
+Dialogue: 0,0:00:08.75,0:00:08.98,Sub,,0,0,0,,{\pos(540,1428)}ON REGARDE {\c&H3DFFF2&}ÇA{\c&HFFFFFF&} OÙ ?
+Dialogue: 0,0:00:08.98,0:00:09.96,Sub,,0,0,0,,{\pos(540,1428)}ON REGARDE ÇA {\c&H3DFFF2&}OÙ ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.32,0:00:10.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOUT{\c&HFFFFFF&} LE MONDE MET W
+Dialogue: 0,0:00:10.66,0:00:10.87,Sub,,0,0,0,,{\pos(540,1428)}TOUT {\c&H3DFFF2&}LE{\c&HFFFFFF&} MONDE MET W
+Dialogue: 0,0:00:10.87,0:00:11.28,Sub,,0,0,0,,{\pos(540,1428)}TOUT LE {\c&H3DFFF2&}MONDE{\c&HFFFFFF&} MET W
+Dialogue: 0,0:00:11.28,0:00:11.55,Sub,,0,0,0,,{\pos(540,1428)}TOUT LE MONDE {\c&H3DFFF2&}MET{\c&HFFFFFF&} W
+Dialogue: 0,0:00:11.55,0:00:11.69,Sub,,0,0,0,,{\pos(540,1428)}TOUT LE MONDE MET {\c&H3DFFF2&}W{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.69,0:00:12.90,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MARVEL !{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.02,0:00:13.38,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} VA REGARDER ÇA
+Dialogue: 0,0:00:13.38,0:00:13.74,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}VA{\c&HFFFFFF&} REGARDER ÇA
+Dialogue: 0,0:00:13.74,0:00:14.82,Sub,,0,0,0,,{\pos(540,1428)}ON VA {\c&H3DFFF2&}REGARDER{\c&HFFFFFF&} ÇA
+Dialogue: 0,0:00:14.82,0:00:15.18,Sub,,0,0,0,,{\pos(540,1428)}ON VA REGARDER {\c&H3DFFF2&}ÇA{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.18,0:00:15.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} YOUTUBE
+Dialogue: 0,0:00:15.66,0:00:16.62,Sub,,0,0,0,,{\pos(540,1428)}SUR {\c&H3DFFF2&}YOUTUBE{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.62,0:00:16.98,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} TWITCH.
+Dialogue: 0,0:00:16.98,0:00:18.54,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}TWITCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.50,0:00:20.83,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LÀ{\c&HFFFFFF&} OÙ VOUS SUIVEZ
+Dialogue: 0,0:00:20.83,0:00:21.17,Sub,,0,0,0,,{\pos(540,1428)}LÀ {\c&H3DFFF2&}OÙ{\c&HFFFFFF&} VOUS SUIVEZ
+Dialogue: 0,0:00:21.17,0:00:21.72,Sub,,0,0,0,,{\pos(540,1428)}LÀ OÙ {\c&H3DFFF2&}VOUS{\c&HFFFFFF&} SUIVEZ
+Dialogue: 0,0:00:21.72,0:00:22.50,Sub,,0,0,0,,{\pos(540,1428)}LÀ OÙ VOUS {\c&H3DFFF2&}SUIVEZ{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.50,0:00:23.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOUJOURS{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.50,0:00:23.95,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} STREAMS, FRÉROT.
+Dialogue: 0,0:00:23.95,0:00:24.95,Sub,,0,0,0,,{\pos(540,1428)}LES {\c&H3DFFF2&}STREAMS,{\c&HFFFFFF&} FRÉROT.
+Dialogue: 0,0:00:24.95,0:00:26.44,Sub,,0,0,0,,{\pos(540,1428)}LES STREAMS, {\c&H3DFFF2&}FRÉROT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.50,0:00:26.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} YOUTUBE
+Dialogue: 0,0:00:26.92,0:00:27.77,Sub,,0,0,0,,{\pos(540,1428)}SUR {\c&H3DFFF2&}YOUTUBE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.77,0:00:28.09,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} TWITCH.
+Dialogue: 0,0:00:28.09,0:00:29.35,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}TWITCH.{\c&HFFFFFF&}
