@@ -655,6 +655,65 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T11:13:32Z",
+   "tache": "veille",
+   "rapport": "Anomalie : veille X non faite, Apify bloqué (quota mensuel du plan gratuit épuisé, xquik/x-tweet-scraper).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0), X indisponible\nSources hors X : 8 lus (+0 en file)\nFile : +0, RAS depuis 10:08 (Paris)\nÉcartés journalisés : 8\nDrama brûlant : non déclenché",
+   "anomalie": "Veille X non faite : Apify bloqué (quota mensuel du plan gratuit épuisé, xquik/x-tweet-scraper) ; la fenêtre depuis 10:08 (Paris) n'a pas été collectée sur X.",
+   "questions": [
+    "Apify est à court de quota mensuel (plan gratuit, 5 $) : faut-il passer le plan payant pour que la veille X reprenne, ou attendre le renouvellement du cycle ? Sans X, seules les sources Twitch et Reddit alimentent la file."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SavoryObliviousAmazonTooSpicy-vb3OoQ2__Gh3vQZj",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/CloudyConsiderateClipsdadOMGScoots-J_-M-on7_AvdNPAC",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/GoldenExpensiveJayPanicVis-41V42rlHquQYJmta",
+      "streamer": "ZONGOLED0Z0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/CovertInnocentTardigradeDoggo-A3aK7MHZmOybl0j4",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/TrustworthyScrumptiousMacaroniLitty-hj0sNjicuJfyfkPY",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/ColorfulAdorableTildeSuperVinlin-yvTs8B8abGC_oCFy",
+      "streamer": "Yann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/RefinedWiseAdminPeoplesChamp-qXTGsUOdJFjnWSch",
+      "streamer": "Sir_Thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/GiantSnappyRingAllenHuhu-V5vqOMIHz69MWJ2m",
+      "streamer": "ZONGOLED0Z0",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
