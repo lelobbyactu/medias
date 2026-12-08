@@ -2,46 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-01T11:15:15Z",
-   "url": "https://x.com/JLTomyTV/status/2127712397632885208",
-   "compte": "JLTomyTV",
-   "sujet": "JL Tomy burger à Miami",
-   "raison": "sujet faible, peu de réactions (48 likes, 2,6 k vues)",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-01T11:15:15Z",
-   "url": "https://x.com/youtube_replay1/status/2127715695274451210",
-   "compte": "youtube_replay1",
-   "sujet": "tupperware La Flèche, Youss",
-   "raison": "pas un moment de stream, faible traction (2 likes)",
-   "score": 2
-  },
-  {
-   "vu_utc": "2026-12-01T11:15:15Z",
-   "url": "https://x.com/FrenchRapUS/status/2127721872725098745",
-   "compte": "FrenchRapUS",
-   "sujet": "test IA, répéter la lettre A",
-   "raison": "vidéo non identifiée, pas un moment de stream, faible traction",
-   "score": 1
-  },
-  {
-   "vu_utc": "2026-12-01T11:15:15Z",
-   "url": "https://x.com/Kulturlesite_/status/2127719984386420803",
-   "compte": "Kulturlesite_",
-   "sujet": "trailer La Cage saison 2 (Netflix)",
-   "raison": "trailer et série, exclu",
-   "score": 1
-  },
-  {
-   "vu_utc": "2026-12-01T11:15:15Z",
-   "url": "https://x.com/Platinside/status/2127711594000093625",
-   "compte": "Platinside",
-   "sujet": "meme THUMB IN THUMB OUT",
-   "raison": "meme hors stream",
-   "score": 1
-  },
-  {
    "vu_utc": "2026-12-01T13:17:39Z",
    "url": "https://x.com/riyadinhoo_/status/2127738190530298120",
    "compte": "riyadinhoo_",
@@ -5272,6 +5232,46 @@
    "sujet": "Yann GTA VI, la mouette et la chute",
    "raison": "streamer inconnu, traction faible (611 vues, 4/h)",
    "score": 3
+  },
+  {
+   "vu_utc": "2026-12-08T13:13:19Z",
+   "url": "https://www.twitch.tv/anaee/clip/TriangularTenuousButterflyLitty-gcUDdHoYK-lPPNc-",
+   "compte": "anaee (Twitch)",
+   "sujet": "GTA VI, clip « MDRRR » sans contexte",
+   "raison": "titre vague, 623 vues, 9/h : sous le seuil de stats, streamer hors liste blanche",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T13:13:19Z",
+   "url": "https://www.twitch.tv/michou/clip/FrozenIncredulousSkirretFreakinStinkin-XeKSQblbz-DvNAN5",
+   "compte": "michou (Twitch)",
+   "sujet": "Fortnite, Michou croit trouver le jeton",
+   "raison": "Michou connu mais 311 vues, 4/h : trop peu de réactions",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T13:13:19Z",
+   "url": "https://www.twitch.tv/anaee/clip/SplendidGoldenDinosaurPMSTwin-08zmmVn0VtbNsGJR",
+   "compte": "anaee (Twitch)",
+   "sujet": "GTA VI, « Mais Jason ????? »",
+   "raison": "contexte illisible, 1144 vues, 15/h : streamer hors liste blanche",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-08T13:13:19Z",
+   "url": "https://www.twitch.tv/anaee/clip/GiantScrumptiousCougarMingLee-cUcEp_uR6XTnuWus",
+   "compte": "anaee (Twitch)",
+   "sujet": "Lycans, clip « Tamaroush »",
+   "raison": "expiré (gameplay 7 j dépassés), 613 vues, 3/h",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-08T13:13:19Z",
+   "url": "https://www.twitch.tv/anaee/clip/StrangeTangentialPlumberTooSpicy-_-K9_f4glZP0xDL3",
+   "compte": "anaee (Twitch)",
+   "sujet": "GTA VI, clip « KARMA »",
+   "raison": "titre vague, 513 vues, 7/h : sous le seuil de stats",
+   "score": 4
   }
  ]
 }
