@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.20,0:00:04.65,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} QUOI CE B***** ?!
+Dialogue: 0,0:00:04.65,0:00:05.02,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}QUOI{\c&HFFFFFF&} CE B***** ?!
+Dialogue: 0,0:00:05.02,0:00:05.25,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI {\c&H3DFFF2&}CE{\c&HFFFFFF&} B***** ?!
+Dialogue: 0,0:00:05.25,0:00:05.78,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI CE {\c&H3DFFF2&}B*****{\c&HFFFFFF&} ?!
+Dialogue: 0,0:00:05.78,0:00:06.60,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI CE B***** {\c&H3DFFF2&}?!{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.70,0:00:23.91,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OH{\c&HFFFFFF&} MON DIEU !
+Dialogue: 0,0:00:23.91,0:00:24.20,Sub,,0,0,0,,{\pos(540,1428)}OH {\c&H3DFFF2&}MON{\c&HFFFFFF&} DIEU !
+Dialogue: 0,0:00:24.20,0:00:25.30,Sub,,0,0,0,,{\pos(540,1428)}OH MON {\c&H3DFFF2&}DIEU !{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.40,0:00:26.56,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} EST FOU, FRÉROT.
+Dialogue: 0,0:00:26.56,0:00:26.78,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}EST{\c&HFFFFFF&} FOU, FRÉROT.
+Dialogue: 0,0:00:26.78,0:00:27.06,Sub,,0,0,0,,{\pos(540,1428)}IL EST {\c&H3DFFF2&}FOU,{\c&HFFFFFF&} FRÉROT.
+Dialogue: 0,0:00:27.06,0:00:27.60,Sub,,0,0,0,,{\pos(540,1428)}IL EST FOU, {\c&H3DFFF2&}FRÉROT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.60,0:00:27.95,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} EST FOU.
+Dialogue: 0,0:00:27.95,0:00:28.42,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}EST{\c&HFFFFFF&} FOU.
+Dialogue: 0,0:00:28.42,0:00:29.00,Sub,,0,0,0,,{\pos(540,1428)}IL EST {\c&H3DFFF2&}FOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.00,0:00:29.28,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}T'ES{\c&HFFFFFF&} UN MALADE, FRÉROT !
+Dialogue: 0,0:00:29.28,0:00:29.45,Sub,,0,0,0,,{\pos(540,1428)}T'ES {\c&H3DFFF2&}UN{\c&HFFFFFF&} MALADE, FRÉROT !
+Dialogue: 0,0:00:29.45,0:00:29.90,Sub,,0,0,0,,{\pos(540,1428)}T'ES UN {\c&H3DFFF2&}MALADE,{\c&HFFFFFF&} FRÉROT !
+Dialogue: 0,0:00:29.90,0:00:31.00,Sub,,0,0,0,,{\pos(540,1428)}T'ES UN MALADE, {\c&H3DFFF2&}FRÉROT !{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.30,0:00:33.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} EST FOU, FRÉROT.
+Dialogue: 0,0:00:33.54,0:00:33.86,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}EST{\c&HFFFFFF&} FOU, FRÉROT.
+Dialogue: 0,0:00:33.86,0:00:34.26,Sub,,0,0,0,,{\pos(540,1428)}IL EST {\c&H3DFFF2&}FOU,{\c&HFFFFFF&} FRÉROT.
+Dialogue: 0,0:00:34.26,0:00:34.90,Sub,,0,0,0,,{\pos(540,1428)}IL EST FOU, {\c&H3DFFF2&}FRÉROT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.90,0:00:35.14,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} VAIS PAS MENTIR.
+Dialogue: 0,0:00:35.14,0:00:35.54,Sub,,0,0,0,,{\pos(540,1428)}JE {\c&H3DFFF2&}VAIS{\c&HFFFFFF&} PAS MENTIR.
+Dialogue: 0,0:00:35.54,0:00:35.86,Sub,,0,0,0,,{\pos(540,1428)}JE VAIS {\c&H3DFFF2&}PAS{\c&HFFFFFF&} MENTIR.
+Dialogue: 0,0:00:35.86,0:00:36.60,Sub,,0,0,0,,{\pos(540,1428)}JE VAIS PAS {\c&H3DFFF2&}MENTIR.{\c&HFFFFFF&}
