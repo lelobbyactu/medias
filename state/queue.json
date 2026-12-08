@@ -2,41 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261205-1918-fokus-duo-suspense",
-   "added_at_utc": "2026-12-05T19:18:59Z",
-   "found_by": "evenement",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Fokus : suspense sur un bloc duo, la grimpeuse finit par passer",
-   "topic_key": "fokus-duo-suspense",
-   "origin": "kaatsup",
-   "source_tweet": "https://www.twitch.tv/kaatsup/clip/EnticingAttractiveMarjoramHeyGuys-FQiuMi6mFdqoR9Iv",
-   "primary_source": "https://www.twitch.tv/kaatsup/clip/EnticingAttractiveMarjoramHeyGuys-FQiuMi6mFdqoR9Iv",
-   "source_time_utc": "2026-12-05T18:24:43Z",
-   "expires_at_utc": "2026-12-06T06:24:43Z",
-   "fiabilite": "🟡",
-   "score": 5,
-   "mentions": [],
-   "media_url": "https://www.twitch.tv/kaatsup/clip/EnticingAttractiveMarjoramHeyGuys-FQiuMi6mFdqoR9Iv",
-   "media_repo_path": "",
-   "angle": "réserve ; sous-titres Twitch incrustés",
-   "titles": [
-    "Personne n'y|*croyait* sur|ce bloc",
-    "Le bloc duo|sous *tension*"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 4,
-    "releve_utc": "2026-12-05T19:10:00Z"
-   },
-   "closed_at_utc": "2026-12-06T07:08:48Z"
-  },
-  {
    "id": "c-20261207-1123-ishowspeed-tournee-asie-shanghai-2026-12",
    "added_at_utc": "2026-12-07T11:23:40Z",
    "found_by": "sources:reddit",
