@@ -452,6 +452,22 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-08T03:28:14Z",
+   "tache": "production",
+   "rapport": "Anomalie : `lobby.py lot` n'affiche ni `a_sourcer` ni `pistes` : sur Kai Cenat, `take` a planté faute de vidéo (sourcée ensuite à la main, rien de perdu).\n\n3 vidéos envoyées sur Telegram (toutes en 16:9) :\n- #109 « IShowSpeed lance la balle au plafond, le pro s'en fiche » : juge 8/10, file. Valable jusqu'au 14/12.\n- #110 « Marvel laisse Kai Cenat diffuser 15 films en live » : juge 7,5/10, à sourcer (bande-annonce publiée par Kai Cenat, sous-titres traduits). À valider avant 15 h Taipei aujourd'hui.\n- #111 « La réponse de Gilbert Montagné retourne le cerveau d'Anyme » : juge 6,5/10, file (TikTok d'un relais, filigrane et bandeau retirés, fin coupée avant la blague sur sa femme). À valider avant 15 h Taipei aujourd'hui.\n\nAttention : #110 et #111 ne peuvent sortir qu'au créneau de 15 h Taipei (8 h Paris), donc une seule des deux sortira. Le créneau prend la meilleure note validée : #109 (8/10), validée avant 15 h, passerait devant.\n\nRetouches : aucune. Écarté : course de rue GTA 6 (juge 5,5/10 : 29 likes, action très brève, sans streamer).\nFile : 0 en attente, 2 expirés, 7 écartés. Stock : 8 vidéos à valider, pas de recherche de secours.",
+   "anomalie": "`lobby.py lot` n'affiche ni `a_sourcer` ni `pistes` : sur Kai Cenat, `take` a planté faute de vidéo (sourcée ensuite à la main, rien de perdu).",
+   "questions": [
+    "Course GTA 6 écartée de peu (juge 5,5/10, 29 likes) : tu veux quand même ce genre de gameplay à faible traction ? https://x.com/saintuc_eth/status/2129617362479394829 (par défaut : écarté).",
+    "Kai Cenat / Marvel : la bande-annonce est un partenariat officiel, proche d'une promo ; ce type de vidéo te va ? https://x.com/KaiCenat/status/2130050912152649980 (par défaut : envoyé)."
+   ],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "a_sourcer_trouves": 1,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
