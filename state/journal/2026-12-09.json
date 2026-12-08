@@ -134,6 +134,125 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-08T21:13:58Z",
+   "tache": "veille",
+   "rapport": "Anomalie : collecte X impossible, quota Apify du plan gratuit épuisé (5 $/mois) ; aucun tweet lu jusqu'au renouvellement du cycle.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 20 lus sur 27 nouveaux signalés (+0 en file)\nFile : +0 (RAS depuis 20:08 Paris) ; aucun clip assez fort, le meilleur (itachi, 5 227 vues) expire à l'instant\nÉcartés journalisés : 20\nDrama brûlant : aucun, pas d'urgence déclenchée",
+   "anomalie": "Collecte X impossible : quota Apify du plan gratuit épuisé (5 $/mois), run xquik/x-tweet-scraper refusé ; aucun tweet lu jusqu'au renouvellement du cycle.",
+   "questions": [
+    "X est aveugle jusqu'au renouvellement du cycle Apify (plan gratuit épuisé) : faut-il passer au plan payant (https://console.apify.com/billing/subscription) ? Par défaut : on reste sans X, la veille tourne sur Twitch et Reddit seuls."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 20,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BashfulFriendlyBananaLeeroyJenkins-_WXsuwZcdJKxtv6z",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/ExquisiteFitDuckRuleFive-Rc_MQMaCvL78T7w3",
+      "streamer": "bisouuuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/TacitDiligentGarbageMrDestructoid-0WwBVG0vivTlBvuc",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SilkyTransparentCattleImGlitch-PkuY4HMqEfZ15-aZ",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/DeliciousAffluentPoxDatBoi-4Yi9pXrK1Ri_YKo-",
+      "streamer": "Florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/AltruisticRacyFungusBabyRage-HfDZszbS9ExH--hs",
+      "streamer": "LittleBigWhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/PowerfulStylishRadicchioPoooound-ROPK6mcXn2BCxoNd",
+      "streamer": "LittleBigWhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dfg/clip/BadGiantCroquetteDoggo-ssWqKtjWeuqZ9U1J",
+      "streamer": "DFG",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/ShakingDrabSalamanderGivePLZ-wizt4_t1jiBdP6Sk",
+      "streamer": "bisouuuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/InexpensiveCorrectWolverineCoolCat-OhL82roEsaeiTXCH",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/SeductiveSarcasticPigeonGingerPower-vW6hfoHUvAkXEV-T",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/GorgeousSavageCamelNerfBlueBlaster-0hE2qD-khqlcwkZm",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/GracefulManlyCheesecakeDuDudu-q5CHWWAY_Mr44V2r",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/SmallEsteemedCoyoteRalpherZ-rCLb6t4xajuuxA-Q",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/FineDignifiedBaconStoneLightning-HLpaMkRUDH6mu5tS",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/TalentedTransparentMarrowKappa-eV2dcv_R0AnIpWQo",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/finnyzyy/clip/ToughElatedLobsterPanicVis-UFabTh8d1QD7sMg-",
+      "streamer": "finnyzyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/CulturedBigBaguettePJSalt-_PmMyjmi9rTlt7oI",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/CallousDistinctCrocodileKeyboardCat-vLeD1lncUbx0vdYq",
+      "streamer": "Ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kyex___/clip/WonderfulSmallWebRlyTho-7DBq3cvVJrPrYafG",
+      "streamer": "KyeX___",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
