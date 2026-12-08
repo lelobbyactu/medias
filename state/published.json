@@ -2931,13 +2931,28 @@
   },
   {
    "id": "0111-08_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Anyme fait un concept avec Gilbert Montagné, qui ne sait pas ce que sont les couleurs",
    "origin": "anyme023",
    "source_tweet": "https://x.com/LaTwitchance/status/2130021101128319023",
    "queue_id": "c-20261207-2124-anyme-gilbert-montagne-couleurs-2026-12",
-   "reserved_at_utc": "2026-12-08T03:22:39Z"
+   "reserved_at_utc": "2026-12-08T03:22:39Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2130021015883239424/vid/avc1/576x710/89QXRQsVIP82lf9K.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "anyme-gilbert-montagne-couleurs-2026-12-07",
+   "expires_at_utc": "2026-12-08T07:26:19Z",
+   "nature": "drama",
+   "proposed_at_utc": "2026-12-08T03:26:55Z",
+   "titre": "La réponse de|*Gilbert Montagné*|retourne le cerveau|d'Anyme",
+   "legende": "Anyme a posé LA question à Gilbert Montagné et il ne s'en remet pas 🤯 Toi, tu arrives à imaginer « voir rien » ?\n\nClip : twitch.tv/anyme023\n\n#anyme #gilbertmontagne #twitchfr #justchatting",
+   "titres_alt": [],
+   "judge_score": "6.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
