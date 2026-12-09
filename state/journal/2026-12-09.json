@@ -675,6 +675,23 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T12:19:06Z",
+   "tache": "production",
+   "rapport": "ANOMALIE : Apify bloqué (quota gratuit de 5 $ épuisé, runs refusés jusqu'au prochain cycle) : la recherche X de secours est impossible et la veille X est probablement aussi à l'arrêt.\n2 vidéos envoyées sur Telegram (file vide, stock 5, secours via l'album Lobby inspi, Apify indisponible) :\n- « Kameto croise un OVNI en pleine nuit dans GTA 6 » : cover 9:16 plein écran (reprise du reel de Kameto, 44 s), juge 8/10, origine inspi #5, crédit instagram.com/kametolol (clip Twitch brut introuvable). Nu pixelisé dans le jeu (source) à signaler à Alix.\n- « Une influenceuse avalée par un serpent dans GTA 6 » : format cadré sous titre (reprise xacceptiion, recadrée pour masquer son titre anglais, sous-titres FR traduits à la main), juge 6/10 (de justesse, streamer américain), origine inspi #8, crédit instagram.com/xacceptiion.\nÉcarté : inspi #21 (stunt GTA Online Gstitz, 276 essais) : filigrane « gstitz » mobile impossible à retirer proprement (post 0115 en fail). Non repris : #14 (Gotaga GTA 6) : montage tiers avec bandeau « CLIP : twitch.tv/gotaga » et sous-titres incrustés, clip Twitch brut introuvable ; #15 (sans source claire, légende sans rapport).\nRetouches : aucune. File : 0 en attente.",
+   "anomalie": "Apify bloqué : quota gratuit mensuel épuisé (recherche X de secours impossible)",
+   "questions": [
+    "Apify est à court de crédit (plan gratuit, 5 $) : la veille X et la recherche de secours sont bloquées jusqu'au reset du cycle ; passer à un plan payant ou réduire les requêtes ? Par défaut : on continue avec Twitch/Reddit et l'album inspi.",
+    "Kameto OVNI GTA 6 (instagram.com/reel/DgBWPxVRoT3/) contient du nu pixelisé dans le jeu : envoyé quand même avec le titre de l'option A ; à toi de trancher sur Telegram.",
+    "Gotaga GTA 6 « accepter/refuser » (instagram.com/reel/DgH_asyAkvG/, inspi #14) : seul un montage tiers (bandeau + sous-titres incrustés) est disponible, clip Twitch brut non retrouvé ; non monté par défaut. Tu le veux quand même avec masquage ?"
+   ],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 1,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
