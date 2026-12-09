@@ -2,6 +2,10 @@
 
 Posts d'autres comptes envoyés par Alix et gardés par l'analyse quotidienne. On en reprend la RECETTE (sujet, accroche, structure, format), jamais le contenu : chaque post du Lobby est refait avec nos sources, nos visuels et notre DA. Les plus récentes en haut ; 60 fiches max.
 
+## #5 · reel-clip · 8.0/10 · 09/12/2026
+Accroche mystère/easter egg avec un top streamer FR : nommer l'élément le plus surprenant (ex. « KAMETO | TOMBE SUR DES | *ALIENS* | DANS GTA 6 »). Structure : 1re seconde = scène la plus bizarre du gameplay, puis réaction facecam, puis la révélation. À utiliser dès qu'un top streamer FR découvre un secret ou un truc inexpliqué dans GTA 6 ; un nom + un élément visuel, pas une question vague.
+Source : https://www.instagram.com/reel/DgBWPxVRoT3/ · en file : `0114-09_12_2026-Clips`
+
 ## #31 · clip-just-chatting · 8.0/10 · 03/12/2026
 Créateur FR qui révèle en direct une proposition qu'il a refusée (argent + politique) : titre-question avec le nom visé, puis trois temps (la proposition, pourquoi il refuse, les autres créateurs) ; propos attribués, question en légende.
 Source : https://www.instagram.com/p/DgcL9Z6JWkJ/?img_index=3&bqrl=OHBkYmRqeWpxY2xq · en file : `c-20261203-0301-inspi-31`
