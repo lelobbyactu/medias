@@ -59,6 +59,100 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T19:14:24Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify (X) indisponible, limite mensuelle atteinte (Monthly usage hard limit exceeded) : 0 tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 15 lus (+0 en file)\nFile : +0, RAS (aucun candidat a 5/10 ou plus ; 5 clips Donatchott et clips Rocket League ecartes)\nEcartes journalises : 15\nAucun drama declenche.",
+   "anomalie": "Apify (X) indisponible : limite mensuelle atteinte (hard limit), veille X a l'arret, 0 tweet lu",
+   "questions": [
+    "Donatchott (5 clips Warzone, environ 1,5 k vues chacun, titres vagues, hors liste blanche) : ecartes a 4/10. Les ajouter a la liste blanche ? Defaut : non. https://www.twitch.tv/donatchottv"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 15,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ObeseBoldOcelotPartyTime-cqWnMugs-1-MFmzH",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/FrozenAbnegateCasetteYouDontSay-Rrm1Zhk3Ggqi8swq",
+      "streamer": "Etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/inoxtag/clip/YummySquareFiddleheadsCharlieBitMe-wsmD1exXmYalUYzP",
+      "streamer": "Inoxtag",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/FriendlyCallousBaguetteBIRB--ZToxGTlKG87Ss6N",
+      "streamer": "Joueur_du_Grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ArtisticSleepyPuffin4Head-_xsfX9ijamn1wYdS",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/AlertGoldenTriangleHeyGuys-naOBKHeasxCIUA_g",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/BlatantLachrymoseOpossumPlanking-yWjgHvuB9eK5DCTJ",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/PopularPeppyCobblerWOOP-e3SgqeFkKg8zvwsf",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/AthleticDoubtfulGorillaDancingBaby-gjb7mOsNxhW51TOb",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/donatchottv/clip/InventiveAuspiciousRabbitSmoocherZ-9ohDZxvOZB7nRmhr",
+      "streamer": "donatchottv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/BelovedBillowingPeachFunRun-hS2x03jBa4VY66As",
+      "streamer": "Mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pressea/clip/GiftedFrailCheetahUnSane-bjaF1zzYXsjl6oGD",
+      "streamer": "Pressea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/PhilanthropicDullBaconSpicyBoy-SZZDiT8sBrJJxgsD",
+      "streamer": "Kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/PrettiestCallousGazelleCurseLit-GsjAQ_aeQgxLUJYd",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hawnie/clip/SourFrailRadicchioANELE-ZLhnaW_KfNAHs0R0",
+      "streamer": "Hawnie",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
