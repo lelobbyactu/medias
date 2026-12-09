@@ -385,6 +385,22 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-09T03:19:12Z",
+   "tache": "production",
+   "rapport": "1 vidéo envoyée sur Telegram.\n- « Domingo affiche le niveau d'anglais de son équipe » : 16:9, juge 6,5/10, origine file, 48 s. 16:9 car le garde-fou a refusé le 9:16 (capture d'écran trop petite en bas). Traction faible : 474 vues, 38 vues/h.\nRetouches : aucune. Choix d'Alix : aucun. Clips écartés : aucun.\nPas de recherche de secours : la file a donné un candidat et le stock est à 6 (seuil : moins de 5).\nFile après passage : 0 en attente, 1 expiré, 2 écartés ; 0 post aujourd'hui.",
+   "anomalie": "",
+   "questions": [
+    "Les petits clips d'un gros streamer comme celui-ci (474 vues, 0,4x la norme de la chaîne) t'intéressent-ils ? https://www.twitch.tv/domingo/clip/RenownedRelentlessCourgetteKlappa-CuhrcMCmf26pqPgJ Choix par défaut : envoyé (juge 6,5/10).",
+    "Quand la file ne remplit pas le lot (1 candidat pour 3 places, stock à 6 pour une cible de 12), faut-il lancer la recherche de secours X ? https://github.com/lelobbyactu/medias/blob/main/docs/production.md Choix par défaut : non, seulement sous 5 vidéos en stock."
+   ],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
