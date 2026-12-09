@@ -401,6 +401,81 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-09T05:13:32Z",
+   "tache": "veille",
+   "rapport": "ANOMALIE : Apify bloqué (quota mensuel du plan gratuit épuisé), collecte X impossible ce passage.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 11 lus (+0 en file)\nFile : +0 (dont 0 à sourcer) ; RAS depuis 02:08 (Paris)\nÉcartés journalisés : 11 (3 clips Just Chatting de plus de 12 h, 8 sous le seuil de stats)\nDrama déclenché : non.",
+   "anomalie": "Apify bloqué : quota mensuel du plan gratuit épuisé, collecte X impossible ce passage.",
+   "questions": [
+    "Apify : le quota gratuit est épuisé, la veille X ne tourne plus jusqu'au renouvellement du cycle (https://console.apify.com/billing/subscription). Choix par défaut : attendre le renouvellement ; la veille continue sur Twitch et Reddit seuls."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 11,
+    "collecte_partielle": true,
+    "x_indisponible": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AffluentEnthusiasticCamelPartyTime-JeBzPaxxDOvPQLJl",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/FrailResoluteAppleDoubleRainbow-n-_Uvk8VbRDJA-Kq",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/InventiveTangibleEmuNerfBlueBlaster-rWbZn3Yr7Ohsmshv",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/VainAuspiciousFlyOSsloth-ogzBHez8j9fr_hJQ",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/NiceYummyEggOneHand-ESjpN47dg4f0l-YF",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AmorphousAnimatedDurianKeyboardCat-BAMOYs-ZBdDxG5Pd",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/1vbellaa/clip/TardyChillyBatDBstyle-gG7Rtyxt2plwgQNN",
+      "streamer": "1vbellaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AbrasiveAdventurousMeatloafDeIlluminati-7YroQDbPyAbDC_MY",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/HonorablePrettiestGullMingLee-OghwWbSx5alxRet7",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/1vbellaa/clip/WildPrettyPineappleDoggo-NcG6duwSm9ct2YdF",
+      "streamer": "1vbellaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/1vbellaa/clip/AmazingDarkChinchillaStrawBeary-9vOy-IciKjMxD8rg",
+      "streamer": "1vbellaa",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
