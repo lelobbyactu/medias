@@ -492,6 +492,35 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-09T07:13:24Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify indisponible, quota mensuel du plan gratuit épuisé (5 $) ; collecte X bloquée, aucun tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 2 lus (+0 en file)\nFile : +0, RAS depuis 06:08 (Paris)\nÉcartés journalisés : 2\nDrama brûlant : aucun déclenchement",
+   "anomalie": "Apify indisponible : quota mensuel du plan gratuit épuisé (5 $), collecte X bloquée, aucun tweet lu (xquik/x-tweet-scraper).",
+   "questions": [
+    "Apify : le plan gratuit a atteint son quota de 5 $ et bloque les runs ; la veille X est aveugle jusqu'au renouvellement du cycle (console.apify.com/billing). Faut-il passer au plan payant ? Défaut : rien changé, la veille reprend au prochain passage où Apify répond."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joyca/clip/HedonisticCooperativePorpoiseGingerPower-3EjkwRZZhmjJYzYB",
+      "streamer": "Joyca",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ClumsyTenderTaroMVGame-snGxEKgVVlRpuV54",
+      "streamer": "NickEh30",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
