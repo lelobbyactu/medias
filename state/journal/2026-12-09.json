@@ -521,6 +521,70 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T09:13:35Z",
+   "tache": "veille",
+   "rapport": "Apify indisponible : quota mensuel du plan Free dépassé, collecte X non réalisée ce passage. Reddit en erreur 403 côté collecte (reddit/LivestreamFail).\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 9 lus (+0 en file)\nFile : +0, RAS (aucun clip retenu : 9 clips Twitch jugés sur métadonnées, tous sous le seuil de stats ou contexte illisible)\nÉcartés journalisés : 9\nDrama : aucun déclenchement",
+   "anomalie": "Apify indisponible : quota mensuel du plan Free dépassé (5 $), collecte X non réalisée ce passage. Reddit en erreur 403 dans la collecte hors X.",
+   "questions": [
+    "Le quota Apify du plan Free est épuisé, la veille X est à l'arrêt jusqu'au renouvellement du cycle. Passer au plan payant (https://console.apify.com/billing/subscription) ? Défaut : attendre le renouvellement, sans rien changer."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/VastEntertainingShieldCoolStoryBob-UnTvXzSzUN5aW4HD",
+      "streamer": "Joueur_du_Grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/AltruisticWonderfulGoldfishStrawBeary-8lv6tv_dd4qNHHhm",
+      "streamer": "Ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/DreamySucculentWheelPJSugar-E4BikWuWU1hjMFbQ",
+      "streamer": "SkyrrozTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/HelpfulRoundWrenchLeeroyJenkins-hCSIEUQveTyKmsLP",
+      "streamer": "Mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/CleanFlaccidAntBatChest-15YDMO1EZF4oac7v",
+      "streamer": "Sir_Thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/ViscousEnthusiasticButterAliens-TWlM0L_DzIfhJKZU",
+      "streamer": "Sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zacknani/clip/ObliviousTriumphantBaguettePoooound-IQ--7SlQAr7og0Tm",
+      "streamer": "zacknani",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/AmazingEncouragingStarlingBudStar-_UHjOR4tooeoev8G",
+      "streamer": "Sir_Thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/CarefulBlitheOrangePJSugar-fFaCil08BsA5SHiu",
+      "streamer": "Stizo_",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
