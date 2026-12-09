@@ -1,0 +1,64 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-09T17:13:41Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify indisponible, limite d'usage mensuelle dépassée (xquik/x-tweet-scraper refusé : « Monthly usage hard limit exceeded ») : aucune veille X ce passage.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 8 lus (+0 en file ; Twitch seul, aucun Reddit)\nFile : RAS depuis 16:08 (Paris)\nÉcartés journalisés : 8\nDrama brûlant : non déclenché",
+   "anomalie": "Apify indisponible : limite d'usage mensuelle dépassée (xquik/x-tweet-scraper refusé) : aucune veille X ce passage.",
+   "questions": [
+    "Limite mensuelle Apify atteinte : faut-il relever le plafond d'usage ou attendre le renouvellement ? Par défaut : rien ; la veille X reste à l'arrêt, Twitch continue."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/MagnificentJazzyWasabiDxAbomb-meK1pKTawallsfgA",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/QuaintFrozenChickpeaRiPepperonis-wnLd4PrHUCxdb9yU",
+      "streamer": "Locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ScaryLuckyGoatSSSsss-UDpFiYinWBmwIbMr",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/FlirtyTrustworthyMosquitoDeIlluminati-q6MMofiBVw1tHsaq",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/HorribleArtsyMooseEleGiggle-L0W2dzXn_G1oMB-f",
+      "streamer": "Trinity",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/CarelessCourteousSpaghettiSoonerLater-qd7tBoE_wrTkaNsL",
+      "streamer": "Mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/beyaz/clip/TubularMushyBubbleteaOSfrog-GsozZlypfePlKK2p",
+      "streamer": "beyAz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/juliettearz/clip/UnsightlyBoxyAdminHassanChop-f49GzmuchnC5ZCE_",
+      "streamer": "JulietteArz",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
+  }
+ ]
+}
