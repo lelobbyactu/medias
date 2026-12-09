@@ -692,6 +692,70 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-09T13:13:39Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify bloqué (quota mensuel du plan gratuit atteint) : X non collecté, aucun tweet lu.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 9 lus (+0 en file)\nFile : +0, RAS depuis 14:13 (Paris)\nÉcartés journalisés : 9\nDrama brûlant : aucun, pas de déclenchement.",
+   "anomalie": "Apify bloqué (quota mensuel du plan gratuit atteint) : X non collecté, aucun tweet lu.",
+   "questions": [
+    "Apify est bloqué jusqu'au renouvellement du quota gratuit : faut-il passer sur un plan payant (https://console.apify.com/billing/subscription) ou attendre le reset ? Par défaut : attendre, la veille relancera à chaque passage."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WealthyObservantRadishRalpherZ-7duv2_xo1_X-d1ei",
+      "streamer": "Squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/WimpyThoughtfulSpindleKippa-SwOf1mgp-AguN6Ty",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SourBraveNewtNerfBlueBlaster-wAOsScT1pEOIfUgh",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FreezingColdCheddarVoteNay-PRGurrcbblELbOon",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sieurpc/clip/AnimatedAssiduousPassionfruitWholeWheat-h58xts_CY2cA8EkC",
+      "streamer": "SieurPC",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/DeadPeacefulCheetahHotPokket-tPopUTIsNu_mL13d",
+      "streamer": "Yann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/NastyLongTomatoMingLee-UQ2Z9pLi7Uu8d7Ju",
+      "streamer": "Mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/FurtiveResoluteIguanaTheRinger-FUoIkSkjIxRkCzav",
+      "streamer": "Sir_Thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/EmpathicCrunchyTildeRaccAttack-AE3Ja4f3g5_Cmix1",
+      "streamer": "AnaisMRN",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
