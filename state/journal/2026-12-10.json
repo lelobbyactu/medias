@@ -233,6 +233,126 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T23:15:13Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify refusé (« Monthly usage hard limit exceeded », limite mensuelle atteinte) : X non collecté, 0 tweet lu, veille hors X seulement.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 20 lus (+1 en file)\nFile : +1 (dont 0 à sourcer ; meilleur : Gom4rt, chute dans GTA VI, score 5)\nÉcartés journalisés : 19\nDrama brûlant : aucun, pas de déclenchement.",
+   "anomalie": "Apify refusé (« Monthly usage hard limit exceeded », limite mensuelle atteinte) : X non collecté, 0 tweet lu, veille hors X seulement.",
+   "questions": [
+    "Nisqyy « ROB RUN FINALLY » (114 vues/h, https://www.twitch.tv/nisqyy/clip/RichFreezingAntelopeTinyFace-cAcNZVNZncsdb277) et Domingo « rdv vendredi » (392 vues en 9 h, https://www.twitch.tv/domingo/clip/SpunkySleepyDragonfruitMrDestructoid-x4leqfmVfVHHY6dM) : titres seuls, contenu illisible sans visionnage, écartés. Défaut : écartés. Dis-moi si je les ajoute à la file.",
+    "Apify : limite mensuelle atteinte, donc la veille est aveugle à X tant qu'elle n'est pas relevée. Défaut : attendre le mois prochain, la veille continue hors X (Twitch et Reddit)."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 20,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AgileQuaintCasetteDoritosChip-2FQFw-zEC01e8s6v",
+      "streamer": "Squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/PerfectEphemeralNightingaleOhMyDog-to_8Om7lstK-G9uT",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableBelovedQuailYouWHY-Sv09XnWpy7iz7sC7",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gom4rt/clip/ThankfulBlindingDoveSSSsss-HVRNRWN-esSgLdX8",
+      "streamer": "Gom4rt",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SneakyUnusualNuggetsPartyTime-0KSJHhXzX0hiLvG6",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TolerantFlirtyMeatloafStrawBeary-aMssv0Vo_jC6Xsrf",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/enkeo_/clip/EndearingImpartialDolphinOSsloth-8Uqwx1IHzYn1JKr_",
+      "streamer": "Enkeo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/PoisedSpikyCarabeefAMPEnergy-Z5j5DkqvmTf9TWYR",
+      "streamer": "Sura",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SpunkySleepyDragonfruitMrDestructoid-x4leqfmVfVHHY6dM",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/PolishedSpoopyTriangleSquadGoals-C3EjVNCfhmuF_ajE",
+      "streamer": "Etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/BlatantRacyTaroPraiseIt-QZGsMzU77zyNJcni",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/DeterminedStylishRuffWholeWheat-oa-bkNHeLveIc5sM",
+      "streamer": "Locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/FriendlyDirtyGarbageAMPEnergy-Dkd8f8X2bL_uQjYe",
+      "streamer": "Sardoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/attachingboy/clip/FineElegantPelicanCoolStoryBob-1JS65Zuyg4Wt2jwB",
+      "streamer": "attachingboy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/RichFreezingAntelopeTinyFace-cAcNZVNZncsdb277",
+      "streamer": "Nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CredulousLitigiousSushiBuddhaBar-r0cZsA_a5ddzUY97",
+      "streamer": "Nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/laink/clip/ClumsyManlyGaurPraiseIt-0KoqQlsrhtasTonu",
+      "streamer": "Laink",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cocottee_/clip/GoodTardyKoalaNerfBlueBlaster-jIeJUtchjV3sY5Qk",
+      "streamer": "Cocottee_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/PlayfulCrowdedJalapenoOptimizePrime-zol_o_xeyubSR4cQ",
+      "streamer": "TwincyTV",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/SparklingHungryPidgeonTTours-i4GspGIQ4VCq8dxO",
+      "streamer": "youladecadd",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
