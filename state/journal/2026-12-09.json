@@ -334,6 +334,45 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T01:13:28Z",
+   "tache": "veille",
+   "rapport": "Apify indisponible : quota mensuel du plan Free atteint (5 $), collecte X non faite ce passage.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus (+0 en file)\nFile : +0, RAS ce passage\nÉcartés journalisés : 4\nDrama : aucun déclenchement",
+   "anomalie": "Apify indisponible : quota mensuel du plan Free atteint (5 $), collecte X non faite ce passage.",
+   "questions": [
+    "Collecte X à l'arrêt jusqu'au renouvellement du quota Apify (plan Free, 5 $/mois) : passer au plan payant ? https://console.apify.com/billing/subscription — défaut : attendre le renouvellement, sans relance."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/TransparentBraveBottlePeoplesChamp-YL3er80m39lnkXew",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/StrangeUglyPoxLeeroyJenkins-kRYRdCeEZOKg7KO3",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ShakingRefinedWaffleRlyTho-9yKPSkJLPF3VcxYt",
+      "streamer": "Mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/TriangularBigGrasshopperAMPEnergyCherry-5OXlbzSzR9GfwFDZ",
+      "streamer": "Sura",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
