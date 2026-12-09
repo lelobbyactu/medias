@@ -476,6 +476,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T07:09:42Z",
+   "tache": "production",
+   "rapport": "ANOMALIE : Apify bloqué (quota mensuel gratuit de 5 $ épuisé, runs refusés jusqu'à la réinitialisation du cycle) : recherche X de secours et récupération des médias Instagram impossibles.\nRAS production : 0 vidéo envoyée sur Telegram. File vide (0 candidat, 0 choix d'Alix, 0 retouche), stock 6 vidéos en validation (cible 12, a_produire 3). Secours X : échec (Apify). Secours inspi : 6 entrées « garde » sans queue_id (n°21, 5, 14, 8, 15, 28) mais impossibles à monter : posts Instagram vieux de 2 semaines, issues fermées (`inspi.py fetch` refuse), Instagram redirige le shell vers la connexion, aucun clip Twitch brut localisable sans la vidéo du reel (n°28 = lien de compte, pas un clip). Retouches : aucune. Écartés : aucun. État de la file : 0 en attente, 0 pris, 2 écartés, 1 expiré, aucun post aujourd'hui.",
+   "anomalie": "Apify bloqué : quota mensuel gratuit épuisé (recherche X et médias Instagram impossibles)",
+   "questions": [
+    "Apify (compte gratuit, 5 $/mois) est épuisé : la veille X et le secours de production sont aussi bloqués. Passer le compte en offre payante (https://console.apify.com/billing/subscription) ou attendre la réinitialisation du cycle ? Choix par défaut : rien monté, stock laissé à 6.",
+    "Inspi n°14 (Gotaga + GTA 6, note juge 8, avis Alix « Bien ») https://www.instagram.com/reel/DgH_asyAkvG/ : jamais mis en file (vidéo Instagram non téléchargeable sans Apify, issue fermée). Veux-tu le renvoyer via « Lobby inspi » une fois Apify rétabli ? Choix par défaut : laissé de côté."
+   ],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
