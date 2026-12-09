@@ -3002,13 +3002,30 @@
   },
   {
    "id": "0113-09_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Domingo lance un clip LoL « l'anglais » qui décolle (39 vues/h)",
    "origin": "domingo",
    "source_tweet": "https://www.twitch.tv/domingo/clip/RenownedRelentlessCourgetteKlappa-CuhrcMCmf26pqPgJ",
    "queue_id": "c-20261208-2313-domingo-lol-l-anglais-2026-12-08",
-   "reserved_at_utc": "2026-12-09T03:11:07Z"
+   "reserved_at_utc": "2026-12-09T03:11:07Z",
+   "clip": {
+    "url": "https://www.twitch.tv/domingo/clip/RenownedRelentlessCourgetteKlappa-CuhrcMCmf26pqPgJ",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "domingo-lol-l-anglais-2026-12-08",
+   "expires_at_utc": "2026-12-15T14:29:53Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-09T03:17:58Z",
+   "titre": "Domingo affiche|le niveau|d'*anglais* de|son équipe",
+   "legende": "Un meme en anglais dans la conversation de l'équipe, et c'est la fin. Domingo ne s'en remet pas 😭 Toi, ton niveau d'anglais, c'est combien sur 10 ?\n\nClip : twitch.tv/domingo\n\n#domingo #twitchfr #anglais #drole #stream",
+   "titres_alt": [
+    "Son équipe bugue|sur un meme en|*anglais* et|Domingo craque"
+   ],
+   "judge_score": "6.5/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
