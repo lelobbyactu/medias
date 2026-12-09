@@ -756,6 +756,101 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-09T15:13:56Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify indisponible (limite d'usage mensuelle dépassée) : X non collecté ce passage ; collecte hors X : Reddit en erreur HTTP 403.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 15 lus (+0 en file)\nFile : RAS (aucun candidat au-dessus du seuil : 15 clips Twitch, tous sous le seuil de traction)\nÉcartés journalisés : 15\nDrama brûlant : aucun déclenchement",
+   "anomalie": "Apify indisponible (limite d'usage mensuelle dépassée) : X non collecté ce passage ; collecte hors X : Reddit en erreur HTTP 403.",
+   "questions": [
+    "Apify : la limite d'usage mensuelle de l'acteur xquik/x-tweet-scraper est atteinte, donc la veille X est à l'arrêt jusqu'au renouvellement. Faut-il relever la limite ? Par défaut : attendre le renouvellement, la veille continue hors X (Twitch).",
+    "Reddit : la collecte renvoie HTTP 403 (r/LivestreamFail) depuis GitHub Actions. Faut-il revoir sources.py ? Par défaut : rien, Reddit est ignoré jusqu'à correction."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 15,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CleanSpikyHamsterBCWarrior-Py90hY10v6G39SL9",
+      "streamer": "Nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SpookyDifferentDiamondRalpherZ-gBEa3Tz7hIweYoYr",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/ObliviousAbstruseStarlingFUNgineer-kbmqDcRrHFikKEnq",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/AgileIcyMoonUncleNox-0IU2hk8BXuWS2aKX",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FitTransparentFoxJonCarnage-29yyby__5lkuJYdo",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AmorphousBlitheCucumberPanicBasket-yHFV5jp7yGQPp3TV",
+      "streamer": "JLTomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/PeppyMistyTurtleRitzMitz-8FZRGqQly6dHpjFH",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/NeighborlyPerfectSandpiperPermaSmug-12SuKYMHBtKRUxys",
+      "streamer": "Locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SarcasticLuckyEmuUWot-pNC8XrvMIA0wuKs0",
+      "streamer": "Michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/StrongVictoriousNeanderthalNotLikeThis-wX2es84dkqKm4lOG",
+      "streamer": "ZeratoR",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/PlausibleCreativeMilkLitFam-nTNVEuLOERfUN5M7",
+      "streamer": "Nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/MoralNiceMelonMoreCowbell-ZXj40uBZGAHE8494",
+      "streamer": "Hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/DreamyPricklyMallardKappa-7aW0JqD_dckjtD3Q",
+      "streamer": "Mickalow",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/DeliciousTardyScorpionCmonBruh-szlkJRSSnpajzh8z",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/EnticingBrightFloofFUNgineer-bKxZUAfow0mN4Eus",
+      "streamer": "MasterSnakou",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
