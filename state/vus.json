@@ -2,126 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/JLTomyTV/status/2128239558500159981",
-   "compte": "JLTomyTV",
-   "sujet": "JL Tomy 135 kg sous jetlag",
-   "raison": "titre seul, contexte flou ; réactions moyennes (111 likes)",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/c0rpse_babyy/status/2128237584786784683",
-   "compte": "c0rpse_babyy",
-   "sujet": "Gamer GF pour jouer à GTA 6",
-   "raison": "racolage, hors ligne",
-   "score": 0
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/gtasix_/status/2128237242187718685",
-   "compte": "gtasix_",
-   "sujet": "Musique Speedboat Sunset (Justice) pour GTA 6",
-   "raison": "musique à droits, pas un clip de stream",
-   "score": 2
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/diretodomiolo/status/2128253043959603692",
-   "compte": "diretodomiolo",
-   "sujet": "Rio « devient GTA VI » après la pluie",
-   "raison": "actu brésilienne, pas de streamer FR",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/iannzits/status/2128237794715730354",
-   "compte": "iannzits",
-   "sujet": "Trailer Angry Birds x Fortnite",
-   "raison": "trailer officiel, pas de clip de stream",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/LaTwitchance/status/2128242700566556679",
-   "compte": "LaTwitchance",
-   "sujet": "Giuseppe raconte son harcèlement au lycée",
-   "raison": "sujet sensible, réactions faibles (4 likes)",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/RubiusUpd/status/2128243713570926757",
-   "compte": "RubiusUpd",
-   "sujet": "Rubius finit GTA VI en 120 h",
-   "raison": "streamer hispanophone, pas de vidéo",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/FrenchRapUS/status/2128238081266659646",
-   "compte": "FrenchRapUS",
-   "sujet": "GTA 6 Online cross-plateforme (rumeur)",
-   "raison": "rumeur sans aucune vidéo (règle du 2 déc.)",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/Jorge_Most/status/2128248439444049924",
-   "compte": "Jorge_Most",
-   "sujet": "Teaser Octo-Arms Fortnite Infinite",
-   "raison": "déjà écarté (escalade de murs, fps-escalade)",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/riyadinhoo_/status/2128257725583020164",
-   "compte": "riyadinhoo_",
-   "sujet": "Noah Lunsi répond à Booba (interview RMC)",
-   "raison": "clip RMC = chaîne TV exclue ; sujet gardé en a_sourcer",
-   "score": 5
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://x.com/Actu2Twitch/status/2128261144246624687",
-   "compte": "Actu2Twitch",
-   "sujet": "JL Tomy, addition de 306 $",
-   "raison": "doublon d'un sujet déjà expiré (ignoré par add)",
-   "score": 6
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://www.twitch.tv/sura/clip/TriangularBigGrasshopperAMPEnergyCherry-5OXlbzSzR9GfwFDZ",
-   "compte": "sura",
-   "sujet": "Clip Twitch « La mémoire musculaire »",
-   "raison": "contexte illisible (titre seul), streamer inconnu, 544 vues",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://www.twitch.tv/laink/clip/ToughArborealJaguarFutureMan-KpILmchc2C0JTiih",
-   "compte": "laink",
-   "sujet": "GTA VI « dernière mission » (Laink)",
-   "raison": "843 vues seulement, streamer inconnu du grand public",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://www.twitch.tv/mastersnakou/clip/ArtisticFrigidDurianPupper-0SLnNPb7IvONqVTw",
-   "compte": "mastersnakou",
-   "sujet": "Jason en arrêt maladie (GTA 6)",
-   "raison": "502 vues, 4 vues/h, traction faible",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-02T23:18:17Z",
-   "url": "https://www.twitch.tv/mastersnakou/clip/AuspiciousFaithfulLampFailFish-CsxsYFVL6UHHUdYv",
-   "compte": "mastersnakou",
-   "sujet": "« Oh le minou »",
-   "raison": "502 vues, contexte illisible (titre seul)",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-03T01:16:26Z",
    "url": "https://x.com/JLTomyTV/status/2128267903531429918",
    "compte": "JLTomyTV",
@@ -5128,6 +5008,38 @@
    "sujet": "youladecadd, « haz » (JC)",
    "raison": "contenu illisible, traction faible (507 vues)",
    "score": 2
+  },
+  {
+   "vu_utc": "2026-12-10T01:13:22Z",
+   "url": "https://www.twitch.tv/ovsannaaa/clip/HomelySolidEggplantArsonNoSexy-i18BbZeD1QnNmrMI",
+   "compte": "ovsannaaa",
+   "sujet": "clip Just Chatting sans contexte (titre « ovsie »)",
+   "raison": "contexte illisible, streamer inconnu, traction moyenne",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-10T01:13:22Z",
+   "url": "https://www.twitch.tv/kaatsup/clip/OnerousBigJalapenoKappaWealth-LIMbPLcyhRbmDMlU",
+   "compte": "kaatsup",
+   "sujet": "chute violente de Kalina",
+   "raison": "peu de réactions (317 vues, 3 vues/h), trop vieux pour un drama",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-10T01:13:22Z",
+   "url": "https://www.twitch.tv/mastu/clip/ToughPiliableGazelleHoneyBadger-e6LNLki6d4svKqtA",
+   "compte": "mastu",
+   "sujet": "clip « pouff » sans contexte",
+   "raison": "contexte illisible, traction faible (409 vues)",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-10T01:13:22Z",
+   "url": "https://www.twitch.tv/luuxia/clip/GiantRoundHerdKlappa-A39YuRG-LAhj34c8",
+   "compte": "luuxia",
+   "sujet": "clip WoW « Déso chef »",
+   "raison": "niche WoW, peu de traction (505 vues, 4 vues/h)",
+   "score": 3
   }
  ]
 }
