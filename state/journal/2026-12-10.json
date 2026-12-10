@@ -469,6 +469,22 @@
     ],
     "tendances": []
    }
+  },
+  {
+   "utc": "2026-12-10T07:10:38Z",
+   "tache": "production",
+   "rapport": "ANOMALIE : Apify toujours bloqué (« Monthly usage hard limit exceeded ») : recherche X de secours impossible, veille X à l'arrêt depuis le 9 déc.\nRAS production : 0 vidéo envoyée sur Telegram. File vide (0 candidat, 0 choix d'Alix, 0 retouche), stock 4 vidéos (4 en validation, cible 12, a_produire 3). Secours X : échec (Apify). Secours inspi : 4 entrées « garde » sans queue_id (n°21, 15, 14, 28), toutes déjà tentées sans succès aux passages précédents (#14 Gotaga : clip Twitch brut introuvable même sur 400 h ; #21 et #15 : aucun streamer identifiable, reel Instagram non téléchargeable ; #28 : lien de compte, pas de vidéo). Retouches : aucune. Écartés : aucun. État de la file : 0 en attente, 0 pris, 1 écarté, aucun post aujourd'hui.",
+   "anomalie": "Apify toujours bloqué (« Monthly usage hard limit exceeded ») : recherche X de secours impossible, veille X à l'arrêt depuis le 9 déc.",
+   "questions": [
+    "La production est à sec (file vide, stock 4) tant que le quota Apify n'est pas rétabli : relever la limite mensuelle Apify ou envoyer de nouveaux clips (lien Twitch/X direct) via « Lobby inspi » ? Par défaut : RAS jusqu'au retour d'Apify.",
+    "Inspi #14 (Gotaga, choix accepter/refuser GTA 6, https://www.instagram.com/reel/DgH_asyAkvG/) : clip Twitch brut introuvable et reel non téléchargeable d'ici ; peux-tu envoyer le fichier vidéo ou le lien du clip Twitch ? Par défaut : non monté."
+   ],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 0,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
