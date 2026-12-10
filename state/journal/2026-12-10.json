@@ -485,6 +485,40 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-10T07:13:35Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify indisponible (limite d'usage mensuelle atteinte sur xquik/x-tweet-scraper) : collecte X absente cette passe.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0) : collecte X non effectuée.\nSources hors X : 3 lus (+0 en file).\nFile : RAS (+0) ; aucun candidat au seuil 5.\nÉcartés journalisés : 3.\nDrama : aucun déclenchement.",
+   "anomalie": "Apify indisponible : limite d'usage mensuelle atteinte sur xquik/x-tweet-scraper (« Monthly usage hard limit exceeded ») ; collecte X absente cette passe.",
+   "questions": [
+    "Quota Apify épuisé : la veille X est à l'arrêt jusqu'au renouvellement ou une hausse de limite. Faut-il relever la limite mensuelle, ou basculer sur une autre source X ? Par défaut : rien changé, la veille reprend au prochain passage."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RelentlessLuckyWrenShazBotstix-UAPb_p6fwn_MBXAT",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ResilientMotionlessKleePupper-dDOi28fopTPgojnM",
+      "streamer": "Gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/DrabSpicyCormorantShazBotstix-PWa5lSvZUJnlbGXL",
+      "streamer": "JLTomy",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
