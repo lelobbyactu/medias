@@ -2,46 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261207-1123-ishowspeed-tournee-asie-shanghai-2026-12",
-   "added_at_utc": "2026-12-07T11:23:40Z",
-   "found_by": "sources:reddit",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "IShowSpeed lance sa tournée en Asie, en mandarin",
-   "topic_key": "ishowspeed-tournee-asie-shanghai-2026-12-07",
-   "origin": "IShowSpeed",
-   "source_tweet": "https://www.reddit.com/r/LivestreamFail/comments/1yez09g/ishowspeed_had_a_full_conversation_in_chinese/",
-   "primary_source": "https://www.reddit.com/r/LivestreamFail/comments/1yeu5pd/ishowspeed_starts_off_his_asia_tour_part_ii_in/",
-   "source_time_utc": "2026-12-07T09:30:15Z",
-   "expires_at_utc": "2026-12-07T21:30:15Z",
-   "fiabilite": "🟡",
-   "score": 7,
-   "mentions": [
-    "reddit r/LivestreamFail",
-    "reddit:r/LivestreamFail"
-   ],
-   "media_url": "https://v.redd.it/eutmj6rmw36i1/HLSPlaylist.m3u8",
-   "media_repo_path": "",
-   "angle": "IShowSpeed, connu en France, enchaîne une conversation complète en chinois avec un fan : 8 120 votes et 663 commentaires sur r/LivestreamFail, le contraste avec son image fait réagir.",
-   "titles": [
-    "IShowSpeed discute *en chinois* avec un fan | pendant toute une conversation",
-    "Quand IShowSpeed se met au *mandarin* en plein live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "Sujet expiré qui rebuzze : tournée en Asie, en mandarin (ancien topic_key). Sous-titres français obligatoires (streamer non francophone, gros buzz). Clip d'origine Twitch ou YouTube à chercher pour le crédit ; à défaut, crédit IShowSpeed.",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "likes": 8120,
-    "commentaires": 663,
-    "releve_utc": "2026-12-07T19:20:00Z"
-   },
-   "rouvert_utc": "2026-12-07T19:22:48Z",
-   "closed_at_utc": "2026-12-07T23:21:33Z"
-  },
-  {
    "id": "c-20261207-2124-gta6-course-rue-ia-adversaire-decor-2026",
    "added_at_utc": "2026-12-07T21:24:39Z",
    "found_by": "veille",
