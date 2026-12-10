@@ -420,6 +420,55 @@
     "a_sourcer_trouves": 0,
     "a_sourcer_abandonnes": 0
    }
+  },
+  {
+   "utc": "2026-12-10T05:13:32Z",
+   "tache": "veille",
+   "rapport": "Anomalie : Apify indisponible (limite d'usage mensuelle atteinte, « Monthly usage hard limit exceeded ») : collecte X non lancée ce passage. Reddit en erreur HTTP 403 sur la collecte hors X.\nTweets lus : 0 (comptes distincts : 0, dont tendance : 0), X non collecté.\nSources hors X : 6 lus (+0 en file), tous sous le seuil.\nFile : RAS depuis 02:08 (Paris).\nÉcartés journalisés : 6.\nDrama : aucun déclenchement.",
+   "anomalie": "Apify indisponible (limite d'usage mensuelle atteinte, collecte X non lancée) ; Reddit en erreur HTTP 403 (collecte hors X)",
+   "questions": [
+    "Veille X coupée par la limite Apify mensuelle : faut-il relever la limite ? Défaut : rien changé, la veille tourne sur Twitch et Reddit seuls jusqu'au renouvellement."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SleepyCreativeBeefEleGiggle-6jyY9uT9ebrLM1Ef",
+      "streamer": "Domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a",
+      "streamer": "Anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FaithfulModernPlumageEagleEye-upWABmArXWX4ewZ_",
+      "streamer": "NickEh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/PricklyConfidentClintDxAbomb-n7aQEa9Hpv5IUTYG",
+      "streamer": "Kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BillowingAmazonianMochaOMGScoots-v9PKxRj45Mau65RZ",
+      "streamer": "Kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pauleta_twitch/clip/RoundExpensiveBaboonUWot-PvYY328Bowa_vBOf",
+      "streamer": "Pauleta_Twitch",
+      "retenu": false
+     }
+    ],
+    "tendances": []
+   }
   }
  ]
 }
