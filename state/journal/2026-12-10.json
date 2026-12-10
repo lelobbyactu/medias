@@ -404,6 +404,22 @@
     "en_production": 0,
     "rates": 0
    }
+  },
+  {
+   "utc": "2026-12-10T03:10:32Z",
+   "tache": "production",
+   "rapport": "ANOMALIE : Apify bloqué (« Monthly usage hard limit exceeded ») : recherche de secours X impossible, la veille X l'est sans doute aussi.\nRAS production : 0 vidéo envoyée sur Telegram. Seul candidat de la file (Gom4rt, chute à moto GTA VI, file) écarté par le juge : 4,5/10, streameuse inconnue, 4,5 k vues, sujet proche d'un refus d'Alix du 07/12. Secours : X impossible (Apify) ; inspi #14 (Gotaga, choix accepter/refuser GTA 6) : clip Twitch brut introuvable (aucun clip dans la fenêtre, même élargie à 400 h) ; #21 et #15 sans streamer identifiable, #28 sans vidéo. Retouches : aucune. Stock : 4 vidéos (6 en validation), file vide (0 en attente, 2 écartés).",
+   "anomalie": "Apify bloqué : limite mensuelle d'usage atteinte (recherche X de secours impossible)",
+   "questions": [
+    "Le quota mensuel Apify est atteint : la veille X et la recherche de secours ne marchent plus jusqu'à la remise à zéro ou une hausse de la limite. Par défaut : rien changé, on continue avec Twitch/Reddit.",
+    "Inspi #14 (https://www.instagram.com/reel/DgH_asyAkvG/, Gotaga accepte/refuse sur GTA 6) : clip Twitch brut introuvable. Faut-il le monter en reprise de la vidéo du post (crédit one.clipper.gta) ? Par défaut : non monté."
+   ],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 1,
+    "a_sourcer_trouves": 0,
+    "a_sourcer_abandonnes": 0
+   }
   }
  ]
 }
