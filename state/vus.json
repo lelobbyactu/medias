@@ -2,62 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/JLTomyTV/status/2128267903531429918",
-   "compte": "JLTomyTV",
-   "sujet": "JLTomy à Miami : Amaury dans la piscine",
-   "raison": "vlog sans enjeu lisible, 139 likes seulement",
-   "score": 5
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/Portal_Insider/status/2128268501940850750",
-   "compte": "Portal_Insider",
-   "sujet": "Alanzoka pleure après la fin de GTA VI",
-   "raison": "streamer qui parle en portugais, clip sans parole non vérifiable (question à Alix)",
-   "score": 6
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/alanzokaupdates/status/2128277606843957716",
-   "compte": "alanzokaupdates",
-   "sujet": "Alanzoka : live de 6 h 23 sur GTA VI",
-   "raison": "même sujet qu'Alanzoka, streamer non francophone",
-   "score": 5
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/ayeejuju/status/2128278569415852385",
-   "compte": "ayeejuju",
-   "sujet": "PNJ de GTA 6 regardent NickEh30 annoncer son dernier stream",
-   "raison": "même streamer que la fin de GTA 6 déjà écartée, montage d'un autre compte",
-   "score": 5
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/userisstack/status/2128274857263780224",
-   "compte": "userisstack",
-   "sujet": "Maison de joueurs Fortnite (Fifty)",
-   "raison": "sujet d'intérêt faible, pas un moment de stream",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/luxlo_xo/status/2128275126651060689",
-   "compte": "luxlo_xo",
-   "sujet": "Cosplay de Vickie (GTA 6)",
-   "raison": "cosplay, pas un moment de stream",
-   "score": 2
-  },
-  {
-   "vu_utc": "2026-12-03T01:16:26Z",
-   "url": "https://x.com/LaTwitchance/status/2128274200678781124",
-   "compte": "LaTwitchance",
-   "sujet": "Walid Sax et le coiffeur",
-   "raison": "anecdote de Just Chatting peu relayée (88 likes), pas de clip identifié",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-03T05:15:53Z",
    "url": "https://www.twitch.tv/jltomy/clip/SpicyHandsomeCatHeyGuys-SeIUvW_GgrrraLQh",
    "compte": "jltomy",
@@ -5039,6 +4983,54 @@
    "compte": "luuxia",
    "sujet": "clip WoW « Déso chef »",
    "raison": "niche WoW, peu de traction (505 vues, 4 vues/h)",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/domingo/clip/SleepyCreativeBeefEleGiggle-6jyY9uT9ebrLM1Ef",
+   "compte": "domingo",
+   "sujet": "Domingo, Linda des JDR (JC)",
+   "raison": "sujet faible, 303 vues, clip de 5 jours",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/anyme023/clip/DependableCoweringMosquitoMau5-B3xDto_xS_Mlfh3a",
+   "compte": "anyme023",
+   "sujet": "Anyme023 clip sans titre (JC)",
+   "raison": "contexte illisible, 320 vues",
+   "score": 2
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/nickeh30/clip/FaithfulModernPlumageEagleEye-upWABmArXWX4ewZ_",
+   "compte": "nickeh30",
+   "sujet": "NickEh30 GTA VI hmmmmm",
+   "raison": "accroche faible, 357 vues, streamer US peu connu FR",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/kaatsup/clip/PricklyConfidentClintDxAbomb-n7aQEa9Hpv5IUTYG",
+   "compte": "kaatsup",
+   "sujet": "Kaatsup parcours vitesse",
+   "raison": "sans réaction, 300 vues",
+   "score": 2
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/kamet0/clip/BillowingAmazonianMochaOMGScoots-v9PKxRj45Mau65RZ",
+   "compte": "kamet0",
+   "sujet": "Kamet0 clip domingo (JC)",
+   "raison": "sous le seuil de stats, 301 vues",
+   "score": 3
+  },
+  {
+   "vu_utc": "2026-12-10T05:13:25Z",
+   "url": "https://www.twitch.tv/pauleta_twitch/clip/RoundExpensiveBaboonUWot-PvYY328Bowa_vBOf",
+   "compte": "pauleta_twitch",
+   "sujet": "Pauleta svce JC",
+   "raison": "titre illisible, streamer inconnu, 525 vues",
    "score": 3
   }
  ]
