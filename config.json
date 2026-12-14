@@ -2,7 +2,7 @@
  "_doc": "Réglages du Lobby : seule source pour les comptes veillés, seuils, horaires, plafonds. Lue par scripts/lobby.py. Pour ajouter un compte : l'ajouter dans un groupe de query_groups (512 caractères max par requête, ~14 comptes).",
  "cap_per_day": 7,
  "lot_max": 3,
- "stock_cible": 12,
+ "stock_cible": 4,
  "tiktok_pause_until": "2026-11-25",
  "urgent_delay_min": 20,
  "zernio_accounts": {
@@ -12,8 +12,6 @@
  "min_gap_min": 45,
  "max_same_streamer_row": 2,
  "slots": [
-  "08h",
-  "12h",
   "18h",
   "21h"
  ],
@@ -27,7 +25,7 @@
  },
  "alix_min_side_px": 720,
  "queue_min_score": 5,
- "judge_threshold": 7,
+ "judge_threshold": 6,
  "apify_max_items": 300,
  "apify_timeout_s": 480,
  "query_groups": [

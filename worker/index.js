@@ -179,8 +179,8 @@ export default {
     const h = Number(new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", hourCycle: "h23", timeZone: "Europe/Paris" })
       .format(new Date(event.scheduledTime)).slice(0, 2));
     // créneaux + un passage une heure après, pour confirmer les posts urgents et rattraper une publication interrompue
-    const controle = [9, 13, 19, 22].includes(h);   // contrôle seulement : jamais un 2e post
-    if (controle || [8, 12, 18, 21].includes(h)) {
+    const controle = [19, 22].includes(h);   // contrôle seulement : jamais un 2e post
+    if (controle || [18, 21].includes(h)) {   // 2 créneaux depuis le 14 déc. 2026 (audit, décision d'Alix)
       const err = await dispatch(env, "publish.yml", { mode: controle ? "confirmer" : "publier" });
       if (err) {
         const owner = await env.KV.get("owner");

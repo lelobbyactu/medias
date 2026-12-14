@@ -23,6 +23,12 @@ Dans les deux cas : **uniquement nos sous-titres** (sous-titres incrustés d'un 
 - **Crédit** : si on voit et entend clairement le créateur parler (ex. La Menace), on le crédite lui, même sans avoir retrouvé son clip d'origine (pas le relais). (règle d'Alix, 3 déc. 2026)
 - **Clips déjà montés par d'autres** : enlever tout ajout de montage non indispensable (noms de coups, touches de manette, textes incrustés). TikTok a retiré du « Pour toi » le clip des coups de Lucia (« pas assez original ») ; on évite de reprendre des montages tout faits. (règle d'Alix, 3 déc. 2026)
 
+### Règles d'Alix du 14 déc. 2026 (audit des stats, priment sur ce qui précède en cas d'écart)
+- **Démarrer sur l'action** : couper les 1 à 3 premières secondes de mise en contexte (`--start`) pour que l'image 1 montre l'action ou la phrase choc. Chez nous, la moitié du public part avant 3 s sur un clip ordinaire.
+- **Durée cible 15 à 35 s** (couper après la réaction, `--end`). Jusqu'à 50 s seulement pour un moment d'événement ou un clip qui garde la tension jusqu'au bout.
+- **Titre de 5 à 7 mots**, lisible en 1 seconde (toujours 2 à 4 lignes, un seul surligneur).
+- **Nom recherchable** : le nom de l'événement, du streamer ou du jeu figure dans le titre ou la 1re phrase de la légende, et en hashtag (ex. #fokus, #laink, #zevent). Les vues venues de la recherche ont porté les meilleurs posts TikTok.
+
 ## 7ter. Reprise d'un post choisi par Alix (`reprise: true`)
 Pas de clip Twitch brut : la source est la vidéo du post (déjà recadrée si besoin ; `take` la télécharge).
 - Toujours `make_reel.py` (jamais `make_reel_916.py`) : `python3 scripts/make_reel.py --video /tmp/clip.mp4 --post <nom> --title "…" [--start S --end E]`. Vertical → plein écran avec titre ; sinon cadre sous le titre. Format noté 16:9 → **Instagram + TikTok** (règle du 2 déc. 2026) (une vidéo reprise est le cas « non original » que TikTok pénalise).

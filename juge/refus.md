@@ -1,4 +1,5 @@
-# Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
+# Refus d'Alix (le juge lit les 15 premières entrées avant chaque notation)
+Quand Alix donne une raison, la noter après « · raison : » ; sinon, une cause déduite peut être ajoutée avec « (supposée) ».
 
 - 07/12 · **Clip** · titre « Il *change de tenue* et la police l'oublie sur GTA 6 » · GTA 6 : braquage de banque puis changement de tenue pour retirer les étoiles · juge 6.5/10
 - 07/12 · **Clip** · titre « Éjecté de sa moto, il *vole* par-dessus la grille sur GTA 6 » · GTA 6 : un joueur éjecté de sa moto en course vole par-dessus la grille · juge 7.5/10
