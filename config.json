@@ -29,6 +29,7 @@
  "queue_min_score": 5,
  "judge_threshold": 7,
  "apify_max_items": 300,
+ "apify_timeout_s": 480,
  "query_groups": [
   [
    "LaTwitchance",

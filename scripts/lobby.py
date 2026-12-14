@@ -176,7 +176,14 @@ def cmd_queries(a):
     q = load(Q, {"candidates": []})
     ouverts = [{"topic_key": e["topic_key"], "topic": e["topic"], "status": e["status"]} for e in q.get("candidates", [])
                if e["status"] == "en_attente" or (t - parse(e["added_at_utc"])).total_seconds() < 48 * 3600]
+    to = c.get("apify_timeout_s", 480)
     out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs,
+         "callOptions": {"timeout": to},
+         "consigne_apify": (f"call-actor xquik/x-tweet-scraper avec callOptions.timeout={to} (OBLIGATOIRE : sans lui le run "
+                            "n'a pas de limite et reste facturé ~1 h quand Xquik bloque). Attendre l'état final "
+                            "(SUCCEEDED ou TIMED-OUT), puis lire le dataset : à TIMED-OUT, les tweets déjà trouvés y sont. "
+                            "Si le run tourne encore quand tu abandonnes : abort-actor-run avant de partir. Jamais de relance "
+                            "dans la même veille."),
          "sujets_deja_en_file": ouverts[-60:]})
 
 def cmd_sources(a):

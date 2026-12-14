@@ -29,7 +29,7 @@ Ce fichier sert à la revue hebdo : sources à ajouter, juge à recalibrer.
 1. `python3 scripts/inspi.py list` → liens à traiter (10 max, les plus anciens d'abord ; `note_alix` et `note_alix_sur_10`). Rien → « RAS inspirations » et fin.
 2. Pour chaque lien : `python3 scripts/inspi.py fetch <n>` → planche (6 images), légende, stats, `compte`, chemin `video` (meilleure définition jusqu'à 1080p).
    - `need_media` sur **Instagram** : Apify `apify/instagram-scraper` (call-actor, input `{"directUrls":["<url>"],"resultsType":"posts","resultsLimit":1}`, waitSecs 45), puis relancer `fetch <n> --media <videoUrl, sinon images ou displayUrl> --caption "<caption>" --stats '{"likes":…,"comments":…,"views":…,"auteur":"…"}'`.
-   - **X** : Apify `xquik/x-tweet-scraper` (`searchTerms: ["conversation_id:<id>"]`, maxItems 1), puis `--media`.
+   - **X** : Apify `xquik/x-tweet-scraper` (`searchTerms: ["conversation_id:<id>"]`, maxItems 1, `callOptions.timeout` 300), puis `--media`.
    - Toujours rien : verdict `ecarte`, format `illisible`, à signaler.
 3. Lire UNE planche par lien (Read) + la légende. Pas de transcription.
 4. **Juge** : un seul sous-agent au contexte vierge (Agent, general-purpose) pour tout le lot : planches, légendes, stats, notes d'Alix, cette grille et la règle « choix d'Alix ». Pour chaque post : score /10, **pourquoi** (1-2 lignes), **recette** (2-3 lignes), format, `streamer` (login Twitch ou « aucun », d'après légende, pseudo à l'écran ou visage), `zone` du jeu ou de la webcam dans le reel (fractions `x,y,w,h` ; défaut `0,0.5,1,0.5`), zone à garder pour une reprise (sans bandes noires ni texte de titre, sans filigrane ni bandeau tiers) et tout point sensible.
