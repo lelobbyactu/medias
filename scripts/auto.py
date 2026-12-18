@@ -440,7 +440,8 @@ def retouche_libre(x):
         except Exception: meta = {}
     video = f"{LOT}/{nom}_src.mp4"; os.makedirs(LOT, exist_ok=True)
     L.fetch_media(clip["url"], video, clip.get("offset", 0), clip.get("dur"))
-    r = G.demander([f"Demande de retouche d'Alix : « {x.get('demande')} »\nMontage actuel : {json.dumps(meta, ensure_ascii=False)}\nTitre actuel : {x.get('titre')}\n"
+    qui = "du juge Claude (V2 : le premier montage était raté mais rattrapable)" if x.get("demande_par") == "juge" else "d'Alix"
+    r = G.demander([f"Demande de retouche {qui} : « {x.get('demande')} »\nMontage actuel : {json.dumps(meta, ensure_ascii=False)}\nTitre actuel : {x.get('titre')}\n"
                     "Traduis la demande en réglages. JSON : {\"format\": \"9:16|16:9\", \"start\": s, \"end\": s, \"titre\": \"<titre actuel ou nouveau>\", "
                     "\"no_cam\": false, \"dezoom_cam\": false, \"dezoom_jeu\": false, \"sans_sous_titres\": false, \"impossible\": \"<raison ou vide>\"}"], "lite")
     if r.get("impossible"): raise RuntimeError(r["impossible"])
@@ -456,7 +457,7 @@ def retouche_libre(x):
             p = L.pload(); y = next(i for i in p["posts"] if i["id"] == nom); y["titre"] = d["titre"]; L.save(L.P, p)
         L.transact(t, f"journal: titre retouché {nom}")
     lobby("renvoyer", nom)
-    return f"🔧 retouche {nom} : {fmt}"
+    return f"🔧 {'V2 du juge' if x.get('demande_par') == 'juge' else 'retouche'} {nom} : {fmt}"
 
 def production(hot=None):
     os.makedirs(LOT, exist_ok=True); lignes = []

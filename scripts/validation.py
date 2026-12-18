@@ -156,6 +156,7 @@ def legende_message(x):
     if (L.est_evt(x) or x.get("immediat")) and not x.get("urgent"): tete = f"⚡ #{num(x)} · part dès que tu cliques « Poster »"
     reseaux = " + ".join("Instagram" if p == "instagram" else "TikTok" for p in plat_list(x))
     notes = f"Juge : {x['judge_score']}"
+    if x.get("version", 1) >= 2: tete = f"🔁 V2 · {tete}"
     if x.get("choix_alix"):
         tete = f"⭐ TON CHOIX · {tete}"
         if x.get("note_alix") is not None: notes = f"Ta note : {x['note_alix']:g}/10 · {notes}"

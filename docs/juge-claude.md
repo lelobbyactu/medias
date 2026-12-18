@@ -14,12 +14,19 @@ que la note d'un juge ne prédit pas les vues). Les **choix d'Alix** et les **ur
      sous-titres d'un tiers visibles, image illisible ou cadrage raté, sujet qu'Alix a déjà refusé (même type, même streamer) ;
    - **DA** : titre 5-7 mots, 2-4 lignes, un seul `*mot*` surligné qui porte l'info, nom recherchable ; légende avec 1re phrase
      catchy, question finale, ligne de crédit, 5 hashtags max dont le streamer ou l'événement.
-4. Verdict :
+4. Verdict (règle d'Alix, 18 déc. : le juge vérifie que le montage est cohérent, respecte la DA, est bien fait, en bonne
+   qualité et a un intérêt ; il ne prédit pas le buzz). La DA par l'exemple : `references_publies` (les 12 derniers posts
+   publiés, validés avec Alix : regarder 2-3 planches) et `references_refus`.
    - bon tel quel → `python3 scripts/lobby.py juger <post> ok --raison "<1 ligne>"` ;
-   - bon sujet mais titre ou légende à corriger → `juger <post> ok --titre "<titre corrigé>" --legende "<légende corrigée>" --raison "…"`
+   - bon montage mais titre ou légende à corriger → `juger <post> ok --titre "<titre corrigé>" --legende "<légende corrigée>" --raison "…"`
      (même format : lignes séparées par `|`, un seul `*mot*` ; le titre de Gemini devient un titre alternatif) ;
-   - éliminatoire → `juger <post> non --raison "<raison précise>"` (le post est écarté, il ne part pas sur Telegram).
-   Dans le doute entre ok et non : **ok** (Alix tranche sur Telegram).
+   - **montage raté mais rattrapable → V2** : `juger <post> v2 --consignes "<quoi changer>" --raison "…"` (+ `--titre` / `--legende`
+     si besoin). La prochaine production (11:07, 15:07, 20:07 Taipei) remonte la vidéo avec ces consignes et l'envoie sur Telegram
+     marquée 🔁 V2, sans repasser au juge (une seule V2 par post). Leviers possibles, à nommer précisément dans les consignes :
+     début / fin du clip (en secondes), format 9:16 ou 16:9, sans webcam, dézoom webcam, dézoom jeu, sans sous-titres, titre ;
+   - aucune chance que ça s'améliore (sujet nul, exclusion, image inutilisable) → `juger <post> non --raison "<raison précise>"`
+     (le post est supprimé du circuit, il ne part jamais sur Telegram).
+   Dans le doute entre ok et non : **ok** (Alix tranche sur Telegram). Entre v2 et non : v2 si un des leviers ci-dessus règle le problème.
 5. Rapport court : une ligne par post (verdict, titre final, raison).
 
 Coût visé : quelques milliers de tokens par vidéo (une image + du texte), jamais de téléchargement ni de montage.

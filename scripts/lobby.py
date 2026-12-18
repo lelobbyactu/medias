@@ -408,7 +408,8 @@ def cmd_proposer(a):
 
 def cmd_juger(a):
     """Juge Claude (18 déc. 2026) : entre la production automatique (Gemini) et Alix. Sans argument : les posts à juger.
-    Avec un post : ok → part sur Telegram (a_valider) ; non → écarté avec la raison (jamais pour un choix d'Alix)."""
+    Avec un post : ok → part sur Telegram (a_valider) ; v2 → remonté par la prochaine production avec les consignes du juge,
+    puis part sur Telegram sans repasser au juge (une seule V2) ; non → écarté avec la raison (jamais pour un choix d'Alix)."""
     if not a.post:
         p = pload()
         return out({"a_juger": [{"post": x["id"], "titre": x.get("titre"), "titres_alt": x.get("titres_alt", []), "legende": x.get("legende"),
@@ -417,16 +418,28 @@ def cmd_juger(a):
                                   "gemini": x.get("gemini", {}), "expire_paris": parse(x["expires_at_utc"]).astimezone(PARIS).strftime("%d/%m %H:%M") if x.get("expires_at_utc") else None,
                                   "planche": f"{RAW}/posts/{x['id']}/{x['id']}_planche.jpg", "cover": f"{RAW}/posts/{x['id']}/{x['id']}_cover.jpg",
                                   "video": f"{RAW}/posts/{x['id']}/{x['id']}.mp4"}
-                                 for x in p["posts"] if x.get("status") == "a_juger"]})
-    if a.verdict not in ("ok", "non"): raise SystemExit("verdict : ok ou non")
+                                 for x in p["posts"] if x.get("status") == "a_juger"],
+                    # la DA d'Alix par l'exemple : ses derniers posts publiés (validés ensemble) et ses derniers refus
+                    "references_publies": [{"titre": x.get("titre"), "legende": x.get("legende"), "format": x.get("format"),
+                                            "planche": f"{RAW}/posts/{x['id']}/{x['id']}_planche.jpg"}
+                                           for x in [i for i in p["posts"] if i.get("status") == "publie"][-12:]],
+                    "references_refus": [{"titre": x.get("titre"), "raison": x.get("note") or x.get("refus") or ""}
+                                         for x in [i for i in p["posts"] if i.get("status") == "refuse"][-8:]]})
+    if a.verdict not in ("ok", "v2", "non"): raise SystemExit("verdict : ok, v2 ou non")
+    if a.verdict == "v2" and not a.consignes: raise SystemExit("v2 : --consignes obligatoire (quoi changer dans le montage)")
     def apply():
         p = pload(); x = next(i for i in p["posts"] if i["id"] == a.post)
         if x["status"] != "a_juger": raise SystemExit(f"{a.post} est {x['status']}")
+        if a.verdict == "v2" and x.get("version", 1) >= 2: raise SystemExit(f"{a.post} est déjà une V2 : ok ou non")
         x["juge_claude"] = {"verdict": a.verdict, "raison": a.raison or "", "note": a.note or "", "utc": iso(now())}
-        if a.verdict == "ok":
-            x["status"] = "a_valider"
+        if a.verdict in ("ok", "v2"):
             if a.titre: x["titres_alt"] = [s for s in [x["titre"]] + x.get("titres_alt", []) if s != a.titre][:2]; x["titre"] = a.titre
             if a.legende: x["legende"] = a.legende
+        if a.verdict == "v2":
+            x["juge_claude"]["consignes"] = a.consignes
+            x.update({"status": "retouche", "demande": a.consignes, "demande_par": "juge", "version": 2})
+        elif a.verdict == "ok":
+            x["status"] = "a_valider"
             if a.note: x["judge_score"] = a.note
         else:
             x["status"] = "ecarte_juge"; x["note"] = a.raison or ""
@@ -457,7 +470,7 @@ def cmd_renvoyer(a):
         p = pload(); x = next(i for i in p["posts"] if i["id"] == a.post)
         if x["status"] != "retouche": raise SystemExit(f"{a.post} est {x['status']}")
         x.update({"status": "a_valider", "format": meta.get("format", x.get("format"))})
-        for k in ("telegram_msg", "envoi_utc", "demande"): x.pop(k, None)
+        for k in ("telegram_msg", "envoi_utc", "demande", "demande_par"): x.pop(k, None)
         save(P, p)
     transact(apply, f"validation: {a.post} retouché"); out({"ok": a.post})
 
@@ -656,7 +669,7 @@ if __name__ == "__main__":
     sp.add_parser("lot")
     s = sp.add_parser("proposer"); s.add_argument("post"); s.add_argument("fiche"); s.add_argument("--urgent", action="store_true"); s.add_argument("--a-juger", action="store_true")
     s = sp.add_parser("juger"); s.add_argument("post", nargs="?"); s.add_argument("verdict", nargs="?")
-    for k in ("raison", "note", "titre", "legende"): s.add_argument(f"--{k}")
+    for k in ("raison", "note", "titre", "legende", "consignes"): s.add_argument(f"--{k}")
     s = sp.add_parser("add"); s.add_argument("file", nargs="?")
     s = sp.add_parser("vus"); s.add_argument("file", nargs="?")
     s = sp.add_parser("journal"); s.add_argument("file")
