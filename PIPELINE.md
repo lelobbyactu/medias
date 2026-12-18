@@ -22,6 +22,8 @@ Un clip vidéo qu'Alix envoie par « Lobby inspi », téléchargeable et d'assez
 - Sorties de commandes silencieuses (`-q`, `| tail`), ne jamais afficher un fichier JSON entier.
 
 ## Les tâches
+**Depuis le 18 déc. 2026 (décision d'Alix) : veille et production tournent SANS CLAUDE** (GitHub Actions + Gemini gratuit, `scripts/auto.py`, workflows `veille.yml` et `production.yml`, activés par la variable `AUTO_ACTIF=oui`). Claude ne garde que le **juge** entre la production et Telegram (`docs/juge-claude.md`) et le bilan. Le tableau ci-dessous décrit l'ancien fonctionnement, gardé tant que la bascule n'est pas faite.
+
 | Tâche | Rôle | Lit |
 |---|---|---|
 | **Veille** (Haiku, toutes les 2 h) | `lobby.py queries` → Apify (X), toujours avec `callOptions.timeout` = `apify_timeout_s` (480 s) et `abort-actor-run` si le run tourne encore quand on abandonne, sans relance ; `lobby.py sources` (Twitch, Reddit) → tri des clips ; `lobby.py add` ; drama brûlant → déclenche « Publication immédiate » | ce fichier + `docs/clips.md` §4 + `docs/sources.md` |

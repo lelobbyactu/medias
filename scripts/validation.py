@@ -457,9 +457,9 @@ def publier(essai=False, confirmer=False, cible=None):
             update(x["id"], {"status": "echec", "note": "; ".join(ko)[:200] or "absent chez Zernio"}, f"journal: échec {x['id']}")
             say(f"⚠️ #{num(x)} : publication en échec. {' ; '.join(ko)}")
     # 2. expirations
-    for x in [x for x in L.pload()["posts"] if x["status"] in ("a_valider", "valide", "retouche")]:
+    for x in [x for x in L.pload()["posts"] if x["status"] in ("a_juger", "a_valider", "valide", "retouche")]:
         if L.parse(x["expires_at_utc"]) < t and not essai:
-            update(x["id"], {"status": "expire"}, f"validation: {x['id']} expiré", ("a_valider", "valide", "retouche"))
+            update(x["id"], {"status": "expire"}, f"validation: {x['id']} expiré", ("a_juger", "a_valider", "valide", "retouche"))
             clear_buttons(x); say(f"⌛ #{num(x)} expiré ({'validé mais pas de créneau libre' if x['status'] == 'valide' else 'pas de réponse'}).")
     # 3. un post par créneau
     if confirmer: return print("passage de contrôle : rien à publier")

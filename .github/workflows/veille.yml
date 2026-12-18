@@ -1,0 +1,57 @@
+# Le Lobby — VEILLE sans Claude (18 déc. 2026, décision d'Alix) : remplace sources.yml + la tâche Claude « Veille ».
+# Toutes les 30 min : collecte Twitch + Reddit (scripts/sources.py), puis X via Apify toutes les 2 h (pas la nuit en France),
+# tri par Gemini Flash Lite (scripts/auto.py veille) → file d'attente. Un drama brûlant lance le workflow production en urgence.
+# Secrets : TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, APIFY_TOKEN, GEMINI_API_KEY (projet Google « Lobby Actu »).
+name: veille
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_x:
+        description: "Interroger X maintenant (coûte du crédit Apify)"
+        type: boolean
+        default: false
+      force_reddit:
+        description: "Forcer le passage Reddit"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: veille, cancel-in-progress: false }
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/posts/
+          sparse-checkout-cone-mode: false
+      - name: Collecte Twitch + Reddit
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 scripts/sources.py run ${{ inputs.force_reddit && '--force' || '' }}
+      - name: Commit de la collecte
+        run: |
+          git config user.name "lelobby-bot"; git config user.email "lelobbyactu@gmail.com"
+          git add state/sources.json state/sources_cache.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "sources: collecte"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+      - name: Tri (Gemini) et file d'attente
+        if: ${{ vars.AUTO_ACTIF == 'oui' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/auto.py veille ${{ inputs.force_x && '--force-x' || '' }}

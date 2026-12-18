@@ -1,0 +1,49 @@
+# Le Lobby — PRODUCTION sans Claude (18 déc. 2026, décision d'Alix) : remplace la tâche Claude « Production » et « Drama urgent ».
+# 3 sessions par jour (11 h 07, 15 h 07 et 20 h 07 heure de Taipei) : retouches demandées, puis le lot de `lobby.py lot`
+# (Gemini regarde chaque vidéo : passage, format, titres, note) → montage → sous-titres relus → garde-fou →
+# juge Claude (statut a_juger) ou Telegram. Lancé aussi par la veille pour un drama brûlant (hot = id du sujet).
+# Secrets : GEMINI_API_KEY, APIFY_TOKEN.
+name: production
+on:
+  schedule:
+    - cron: "7 3,7,12 * * *"
+  workflow_dispatch:
+    inputs:
+      hot:
+        description: "Id du sujet (drama brûlant) à monter en urgence ; vide = session normale"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency: { group: production, cancel-in-progress: false }
+jobs:
+  produire:
+    if: ${{ vars.AUTO_ACTIF == 'oui' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/posts/
+          sparse-checkout-cone-mode: false
+      - name: Outils de montage
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -U "yt-dlp[default]" opencv-python-headless numpy faster-whisper playwright
+          test -x /usr/bin/google-chrome || python3 -m playwright install --with-deps chromium
+      - name: Modèle de transcription (cache)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3-turbo
+      - name: Production
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: |
+          if [ -n "${{ inputs.hot }}" ]; then python3 scripts/auto.py production --hot "${{ inputs.hot }}"
+          else python3 scripts/auto.py production; fi

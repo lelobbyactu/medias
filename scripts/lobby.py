@@ -27,9 +27,9 @@ Q, P, M, C = (f"{ROOT}/state/queue.json", f"{ROOT}/state/published.json",
 PARIS = ZoneInfo("Europe/Paris")
 NOPUSH = bool(os.environ.get("LOBBY_NOPUSH"))
 CLOSED = ("publie", "expire", "ecarte")
-# statuts d'un post du journal : en_cours (montage) → a_valider (envoyé à Alix) → valide → publication → publie
+# statuts d'un post du journal : en_cours (montage) → [a_juger (juge Claude, 18 déc. 2026)] → a_valider (envoyé à Alix) → valide → publication → publie
 # (ou programme : drama urgent daté par Zernio) ; fins possibles : refuse, expire, echec
-PRIS = ("en_cours", "retouche", "a_valider", "valide", "publication", "programme", "publie", "refuse", "expire")  # sujet déjà traité
+PRIS = ("en_cours", "a_juger", "retouche", "a_valider", "valide", "publication", "programme", "publie", "refuse", "expire")  # sujet déjà traité
 PARTI = ("publication", "programme", "publie")   # compte dans le plafond du jour et l'espacement
 
 
@@ -37,7 +37,7 @@ PARTI = ("publication", "programme", "publie")   # compte dans le plafond du jou
 # production, avant tous les autres, quelle que soit la note du juge ; Alix tranche sur Telegram (jamais de départ auto).
 RAW = "https://raw.githubusercontent.com/lelobbyactu/medias/main"
 ALIX_DIR = "posts/_alix"   # vidéos sources des reels choisis (hors du clone léger : `take` les reprend par leur URL)
-ACTIF = ("en_cours", "retouche", "a_valider", "valide", "publication", "programme", "publie")
+ACTIF = ("en_cours", "a_juger", "retouche", "a_valider", "valide", "publication", "programme", "publie")
 
 def note_choix(x):
     """Ordre entre les choix d'Alix : sa note /10, sinon 10 (elle l'a choisi sans le noter)."""
@@ -344,7 +344,7 @@ def cmd_lot(a):
     transact(apply, "queue: ménage (production)")
     q, p = qload(), pload(); t = now(); maxi = c.get("lot_max", 4)
     # stock = vidéos montées pas encore parties (à valider, validées, en retouche), hors urgences : on ne monte que le manque
-    stock = [x for x in p["posts"] if x.get("status") in ("a_valider", "valide", "retouche") and not x.get("urgent")
+    stock = [x for x in p["posts"] if x.get("status") in ("a_juger", "a_valider", "valide", "retouche") and not x.get("urgent")
              and parse(x.get("expires_at_utc")) and parse(x["expires_at_utc"]) > t]
     reste = min(maxi - len(produits_session(p["posts"], t)), c.get("stock_cible", 5) - len(stock))
     slot = next_slot(t, c["slots"])
@@ -398,13 +398,40 @@ def cmd_proposer(a):
         if e and e.get("clip"): x["clip"] = e["clip"]
         if e: x["topic_key"] = e["topic_key"]; x["expires_at_utc"] = e["expires_at_utc"]; x["nature"] = e.get("nature", "")
         x.setdefault("expires_at_utc", iso(t + dt.timedelta(hours=12)))
-        x.update({"status": "a_valider", "proposed_at_utc": iso(t), "titre": d["titre"], "legende": d["legende"],
+        x.update({"status": "a_juger" if (a.a_juger and not alix and not a.urgent) else "a_valider", "proposed_at_utc": iso(t), "titre": d["titre"], "legende": d["legende"],
                   "titres_alt": [s for s in d.get("titres_alt", []) if s and s != d["titre"]][:2],
                   "judge_score": str(d["judge"]), "format": meta["format"], "garde_fou": verdict or "SECOURS"})
         if a.urgent: x["urgent"] = True; x["hot_reason"] = "drama"
         q["candidates"] = [i for i in q["candidates"] if i["id"] != x.get("queue_id")]
         save(P, p); save(Q, q)
-    transact(apply, f"validation: {a.post} à valider"); out({"ok": a.post, "statut": "a_valider"})
+    transact(apply, f"validation: {a.post} {'au juge' if a.a_juger else 'à valider'}"); out({"ok": a.post, "statut": "a_juger" if a.a_juger else "a_valider"})
+
+def cmd_juger(a):
+    """Juge Claude (18 déc. 2026) : entre la production automatique (Gemini) et Alix. Sans argument : les posts à juger.
+    Avec un post : ok → part sur Telegram (a_valider) ; non → écarté avec la raison (jamais pour un choix d'Alix)."""
+    if not a.post:
+        p = pload()
+        return out({"a_juger": [{"post": x["id"], "titre": x.get("titre"), "titres_alt": x.get("titres_alt", []), "legende": x.get("legende"),
+                                  "note_gemini": x.get("judge_score"), "format": x.get("format"), "garde_fou": x.get("garde_fou"),
+                                  "sujet": x.get("topic"), "streamer": x.get("origin"), "source": x.get("source_tweet"), "nature": x.get("nature"),
+                                  "gemini": x.get("gemini", {}), "expire_paris": parse(x["expires_at_utc"]).astimezone(PARIS).strftime("%d/%m %H:%M") if x.get("expires_at_utc") else None,
+                                  "planche": f"{RAW}/posts/{x['id']}/{x['id']}_planche.jpg", "cover": f"{RAW}/posts/{x['id']}/{x['id']}_cover.jpg",
+                                  "video": f"{RAW}/posts/{x['id']}/{x['id']}.mp4"}
+                                 for x in p["posts"] if x.get("status") == "a_juger"]})
+    if a.verdict not in ("ok", "non"): raise SystemExit("verdict : ok ou non")
+    def apply():
+        p = pload(); x = next(i for i in p["posts"] if i["id"] == a.post)
+        if x["status"] != "a_juger": raise SystemExit(f"{a.post} est {x['status']}")
+        x["juge_claude"] = {"verdict": a.verdict, "raison": a.raison or "", "note": a.note or "", "utc": iso(now())}
+        if a.verdict == "ok":
+            x["status"] = "a_valider"
+            if a.titre: x["titres_alt"] = [s for s in [x["titre"]] + x.get("titres_alt", []) if s != a.titre][:2]; x["titre"] = a.titre
+            if a.legende: x["legende"] = a.legende
+            if a.note: x["judge_score"] = a.note
+        else:
+            x["status"] = "ecarte_juge"; x["note"] = a.raison or ""
+        save(P, p)
+    transact(apply, f"juge: {a.post} {a.verdict}"); out({"ok": a.post, "verdict": a.verdict})
 
 def fetch_media(mu, dest, offset=0, dur=None):
     """Retélécharge la vidéo source d'un montage (retouche demandée depuis Telegram)."""
@@ -627,7 +654,9 @@ if __name__ == "__main__":
     s = sp.add_parser("sources"); s.add_argument("-n", type=int, default=20)
     s = sp.add_parser("slot"); s.add_argument("--hot", action="store_true")
     sp.add_parser("lot")
-    s = sp.add_parser("proposer"); s.add_argument("post"); s.add_argument("fiche"); s.add_argument("--urgent", action="store_true")
+    s = sp.add_parser("proposer"); s.add_argument("post"); s.add_argument("fiche"); s.add_argument("--urgent", action="store_true"); s.add_argument("--a-juger", action="store_true")
+    s = sp.add_parser("juger"); s.add_argument("post", nargs="?"); s.add_argument("verdict", nargs="?")
+    for k in ("raison", "note", "titre", "legende"): s.add_argument(f"--{k}")
     s = sp.add_parser("add"); s.add_argument("file", nargs="?")
     s = sp.add_parser("vus"); s.add_argument("file", nargs="?")
     s = sp.add_parser("journal"); s.add_argument("file")
