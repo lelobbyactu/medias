@@ -26,7 +26,7 @@
  "alix_min_side_px": 720,
  "queue_min_score": 5,
  "judge_threshold": 6,
- "apify_max_items": 50,
+ "apify_max_items": 60,
  "apify_timeout_s": 480,
  "query_groups": [
   [
@@ -293,7 +293,7 @@
    }
   },
   "reddit": {
-   "_doc": "Via Apify (automation-lab/reddit-scraper, ~0,00115 $/post), Reddit ayant fermé son API et ses RSS en 2026. Secret GitHub APIFY_TOKEN requis.",
+   "_doc": "Via Apify (automation-lab/reddit-scraper, ~0,00115 $/post), Reddit ayant fermé son API et ses RSS en 2026. Secret GitHub APIFY_TOKEN requis. Désactivé le 19 déc. 2026 (Alix) : 2 posts sur 65 en venaient, budget gardé pour X.",
    "every_hours": 6,
    "subs": [
     {
@@ -303,7 +303,8 @@
     }
    ],
    "max_age_h": 12,
-   "max_charge_usd": 0.05
+   "max_charge_usd": 0.05,
+   "on": false
   }
  },
  "x_trends": {

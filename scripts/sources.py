@@ -190,6 +190,7 @@ class Collector:
         tok = os.environ.get("APIFY_TOKEN")
         if not tok: return "ignoré : secret APIFY_TOKEN absent"
         c = s.cfg["reddit"]; rc = s.cache.setdefault("reddit", {})
+        if not c.get("on", True): return "désactivé (config reddit.on = false, décision d'Alix du 19 déc. 2026)"
         last = parse(rc.get("last_run_utc"))
         if last and (now() - last).total_seconds() < c["every_hours"] * 3600 - 600 and not s.force:
             return f"pas encore (dernier passage {rc['last_run_utc']})"
