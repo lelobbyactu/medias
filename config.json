@@ -315,5 +315,16 @@
    "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecraft OR \"Call of Duty\" OR Warzone) filter:native_video -lang:fr",
    "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_faves:5000"
   ]
+ },
+ "auto": {
+  "_doc": "Veille et production sans Claude (scripts/auto.py, 18 déc. 2026). Activées par la variable GitHub AUTO_ACTIF=oui. x : X via Apify toutes les intervalle_h heures, jamais entre pause_paris[0] h et pause_paris[1] h (heure de Paris), pour rester dans les 5 $ gratuits. juge_claude : les vidéos passent par la tâche Claude « Juge » avant Telegram (sauf choix d'Alix et urgences).",
+  "x": {
+   "intervalle_h": 2,
+   "pause_paris": [
+    2,
+    7
+   ]
+  },
+  "juge_claude": true
  }
 }

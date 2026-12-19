@@ -156,6 +156,7 @@ def legende_message(x):
     if (L.est_evt(x) or x.get("immediat")) and not x.get("urgent"): tete = f"⚡ #{num(x)} · part dès que tu cliques « Poster »"
     reseaux = " + ".join("Instagram" if p == "instagram" else "TikTok" for p in plat_list(x))
     notes = f"Juge : {x['judge_score']}"
+    if x.get("version", 1) >= 2: tete = f"🔁 V2 · {tete}"
     if x.get("choix_alix"):
         tete = f"⭐ TON CHOIX · {tete}"
         if x.get("note_alix") is not None: notes = f"Ta note : {x['note_alix']:g}/10 · {notes}"
@@ -457,9 +458,9 @@ def publier(essai=False, confirmer=False, cible=None):
             update(x["id"], {"status": "echec", "note": "; ".join(ko)[:200] or "absent chez Zernio"}, f"journal: échec {x['id']}")
             say(f"⚠️ #{num(x)} : publication en échec. {' ; '.join(ko)}")
     # 2. expirations
-    for x in [x for x in L.pload()["posts"] if x["status"] in ("a_valider", "valide", "retouche")]:
+    for x in [x for x in L.pload()["posts"] if x["status"] in ("a_juger", "a_valider", "valide", "retouche")]:
         if L.parse(x["expires_at_utc"]) < t and not essai:
-            update(x["id"], {"status": "expire"}, f"validation: {x['id']} expiré", ("a_valider", "valide", "retouche"))
+            update(x["id"], {"status": "expire"}, f"validation: {x['id']} expiré", ("a_juger", "a_valider", "valide", "retouche"))
             clear_buttons(x); say(f"⌛ #{num(x)} expiré ({'validé mais pas de créneau libre' if x['status'] == 'valide' else 'pas de réponse'}).")
     # 3. un post par créneau
     if confirmer: return print("passage de contrôle : rien à publier")
