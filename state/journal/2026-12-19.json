@@ -468,6 +468,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T13:47:04Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 13 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun signal fort ou clip dépassant le seuil de stats minimal n'a été détecté dans cette session de veille hors X. Faut-il abaisser temporairement le seuil de vues par heure pour les créateurs de la liste blanche ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 13,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TriangularSnappyHippoKappaWealth-zKN6KXpK4IgMeZk8",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FineSweetGooseSSSsss-QZzoZnITFxdL9v91",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/QuaintSillyCamelPMSTwin-ZTb30BMkwJL3-bpH",
+      "streamer": "jltomy",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch récents (JLTomy, Chowh1, Itachi)",
+      "tweets": 0,
+      "reactions": 13,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes sur les clips analysés"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14270,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
