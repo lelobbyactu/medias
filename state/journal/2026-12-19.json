@@ -349,6 +349,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T12:04:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou sur GTA 6 découvre les mécaniques de groupe, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BoxyVastSashimiNomNom-LPqcE8QlhK2VpjI8",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1yobnuu/destiny_figures_out_why_ethan_klein_really_ended/",
+      "streamer": "r/LivestreamFail",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yannex/clip/CrackyWildLarkRlyTho-1x4GXY2J5_Kxnc8Q",
+      "streamer": "yannex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hapso/clip/AgileInspiringSquidAllenHuhu-brQVDHkAyQ5ClVbw",
+      "streamer": "hapso",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyQuaintCasetteDancingBaby-CD4cdw2CgIYM1ToA",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou sur GTA 6 (Sherpas et Pompe)",
+      "tweets": 0,
+      "reactions": 635,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12927,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
