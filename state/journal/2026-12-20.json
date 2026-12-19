@@ -1,0 +1,64 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-19T16:06:56Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 5 (comptes distincts : 3, dont tendance : 0)\nSources hors X : 11 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [
+    "Aucun sujet n'atteint le score minimal de 5 ou ne présente un signal de buzz suffisant dans les sources de cette session. Faut-il élargir la recherche sur de nouveaux créateurs non suivis ?"
+   ],
+   "stats": {
+    "tweets_lus": 5,
+    "comptes": 3,
+    "tweets_tendance": 0,
+    "sources_hors_x": 11,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/riyadinhoo_/status/2134298357610742191",
+      "streamer": "riyadinhoo_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2134298022741778489",
+      "streamer": "riyadinhoo_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2134296016195039270",
+      "streamer": "riyadinhoo_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2134304245830885767",
+      "streamer": "Pirat_Nation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Sheep_Esports/status/2134295190210834569",
+      "streamer": "Sheep_Esports",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch hors X (Kamet0, Anyme, etc.)",
+      "tweets": 11,
+      "reactions": 616,
+      "meilleur_tweet": "",
+      "resultat": "écarté : titres vagues et stats sous les seuils de buzz requis pour les clips individuels"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15098,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
