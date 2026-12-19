@@ -26,7 +26,7 @@
  "alix_min_side_px": 720,
  "queue_min_score": 5,
  "judge_threshold": 6,
- "apify_max_items": 300,
+ "apify_max_items": 60,
  "apify_timeout_s": 480,
  "query_groups": [
   [
@@ -293,7 +293,7 @@
    }
   },
   "reddit": {
-   "_doc": "Via Apify (automation-lab/reddit-scraper, ~0,00115 $/post), Reddit ayant fermé son API et ses RSS en 2026. Secret GitHub APIFY_TOKEN requis.",
+   "_doc": "Via Apify (automation-lab/reddit-scraper, ~0,00115 $/post), Reddit ayant fermé son API et ses RSS en 2026. Secret GitHub APIFY_TOKEN requis. Désactivé le 19 déc. 2026 (Alix) : 2 posts sur 65 en venaient, budget gardé pour X.",
    "every_hours": 6,
    "subs": [
     {
@@ -303,7 +303,8 @@
     }
    ],
    "max_age_h": 12,
-   "max_charge_usd": 0.05
+   "max_charge_usd": 0.05,
+   "on": false
   }
  },
  "x_trends": {
@@ -319,12 +320,14 @@
  "auto": {
   "_doc": "Veille et production sans Claude (scripts/auto.py, 18 déc. 2026). Activées par la variable GitHub AUTO_ACTIF=oui. x : X via Apify toutes les intervalle_h heures, jamais entre pause_paris[0] h et pause_paris[1] h (heure de Paris), pour rester dans les 5 $ gratuits. juge_claude : les vidéos passent par la tâche Claude « Juge » avant Telegram (sauf choix d'Alix et urgences).",
   "x": {
-   "intervalle_h": 2,
+   "intervalle_h": 4,
    "pause_paris": [
     2,
     7
    ]
   },
   "juge_claude": true
- }
+ },
+ "apify_x_actor": "apidojo~tweet-scraper",
+ "apify_x_prix_tweet": 0.0004
 }
