@@ -302,6 +302,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T11:34:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou sur GTA 6 découvre les mécaniques de groupe, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BoxyVastSashimiNomNom-LPqcE8QlhK2VpjI8",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.reddit.com/r/LivestreamFail/comments/1yobnuu/destiny_figures_out_why_ethan_klein_really_ended/",
+      "streamer": "r/LivestreamFail",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyQuaintCasetteDancingBaby-CD4cdw2CgIYM1ToA",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou sur GTA 6",
+      "tweets": 2,
+      "reactions": 624,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12259,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
