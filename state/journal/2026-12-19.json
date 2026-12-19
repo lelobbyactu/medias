@@ -517,6 +517,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T14:34:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun signal ni tendance notable n'a atteint le seuil requis de score 5 sur les sources disponibles aujourd'hui. Faut-il élargir la recherche ou forcer une relance de veille ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CooperativeNaivePhoneHassanChop-Q01O9LRpE7j8WjDj",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/UnsightlyKawaiiOctopusMrDestructoid-ELwF3RW3NFcVws75",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/PiliableThankfulBillCopyThis-DgsUNqafUSPThRac",
+      "streamer": "twiks",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/GoodBlindingFerretRlyTho-RlMuvfLECUd3ZAsT",
+      "streamer": "moman",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch récents",
+      "tweets": 0,
+      "reactions": 4,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes sur l'ensemble des clips de la collecte"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12345,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
