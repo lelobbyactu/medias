@@ -26,7 +26,7 @@
  "alix_min_side_px": 720,
  "queue_min_score": 5,
  "judge_threshold": 6,
- "apify_max_items": 300,
+ "apify_max_items": 50,
  "apify_timeout_s": 480,
  "query_groups": [
   [
@@ -319,12 +319,14 @@
  "auto": {
   "_doc": "Veille et production sans Claude (scripts/auto.py, 18 déc. 2026). Activées par la variable GitHub AUTO_ACTIF=oui. x : X via Apify toutes les intervalle_h heures, jamais entre pause_paris[0] h et pause_paris[1] h (heure de Paris), pour rester dans les 5 $ gratuits. juge_claude : les vidéos passent par la tâche Claude « Juge » avant Telegram (sauf choix d'Alix et urgences).",
   "x": {
-   "intervalle_h": 2,
+   "intervalle_h": 4,
    "pause_paris": [
     2,
     7
    ]
   },
   "juge_claude": true
- }
+ },
+ "apify_x_actor": "apidojo~tweet-scraper",
+ "apify_x_prix_tweet": 0.0004
 }

@@ -59,11 +59,15 @@ def apify(method, path, body=None, timeout=120):
     with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read() or b"{}")
 
 def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
-    """Lance xquik/x-tweet-scraper avec une limite de temps (règle d'Alix du 14 déc. 2026), arrête le run s'il traîne,
-    puis lit le dataset (à TIMED-OUT, les tweets déjà trouvés y sont)."""
-    qs = urllib.parse.urlencode({"timeout": timeout_s, "maxItems": max_items})
-    run = apify("POST", f"/acts/xquik~x-tweet-scraper/runs?{qs}",
-                {"queryType": query_type, "maxItems": max_items, "searchTerms": search_terms})["data"]
+    """Recherche X via Apify (acteur de config.json `apify_x_actor`, apidojo~tweet-scraper depuis le 19 déc. 2026 : xquik
+    répondait 503 « busy » à chaque requête). Limite de temps et plafond de dépense par run (règle d'Alix du 14 déc. 2026),
+    arrêt du run s'il traîne, puis lecture du dataset."""
+    c = L.cfg(); acteur = c.get("apify_x_actor", "apidojo~tweet-scraper")
+    plafond = round(max_items * c.get("apify_x_prix_tweet", 0.0004) * 1.2 + 0.01, 3)
+    qs = urllib.parse.urlencode({"timeout": timeout_s, "maxItems": max_items, "maxTotalChargeUsd": plafond})
+    if acteur.startswith("xquik"): body = {"queryType": query_type, "maxItems": max_items, "searchTerms": search_terms}
+    else: body = {"searchTerms": search_terms, "sort": "Top" if query_type == "Top" else "Latest", "maxItems": max_items}
+    run = apify("POST", f"/acts/{acteur}/runs?{qs}", body)["data"]
     fin = time.time() + timeout_s + 60; st = run["status"]
     while st in ("READY", "RUNNING") and time.time() < fin:
         run = apify("GET", f"/actor-runs/{run['id']}?waitForFinish=60", timeout=90)["data"]; st = run["status"]
@@ -84,7 +88,9 @@ def _variantes(m):
 def meilleure_video(tweet):
     """MP4 le plus grand ≤ 1920 px parmi les variantes vidéo du tweet (jamais une URL inventée)."""
     best, best_px = None, -1
-    for m in tweet.get("media") or []:
+    medias = [m for m in (tweet.get("media") or []) if isinstance(m, dict)]
+    medias += ((tweet.get("extendedEntities") or {}).get("media") or [])
+    for m in medias:
         if not isinstance(m, dict): continue
         for v in _variantes(m):
             if not isinstance(v, dict): continue
