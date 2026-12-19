@@ -1,0 +1,52 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-19T06:53:50Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 40 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme enlève son pantalon en direct devant Léa, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 40,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FurryDignifiedBeanCclamChamp-cAfTy8PSrjeh8b1i",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/buster",
+      "streamer": "buster",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FitCheerfulKleeDxCat-ssXct13ja-tp2Rxk",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Anyme en live Just Chatting",
+      "tweets": 0,
+      "reactions": 28369,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20331,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
