@@ -173,6 +173,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T09:17:14Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip récent ne dépasse le seuil de score 5 avec une fraîcheur de moins de 12h (pour les actus/général) ou 7 jours (pour le gameplay). Faut-il abaisser temporairement les exigences sur les vues par heure pour les gros streamers de la liste blanche ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AnimatedIronicNarwhalWutFace-aIrXHtO59Yi478rI",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObservantRelievedWrenchHumbleLife-_Ypm1SUGy2FAJvat",
+      "streamer": "chowh1",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch du week-end et de la semaine",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : clips hors délai de fraîcheur ou sous les seuils de stats"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12893,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
