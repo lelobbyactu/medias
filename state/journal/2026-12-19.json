@@ -258,6 +258,50 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T11:08:46Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 8 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Aucun tweet ni clip pertinent ne dépasse le seuil de score de 5 pour cette session. Devons-nous élargir la recherche sur une autre plage horaire ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnergeticFunSandstormPeoplesChamp-MCFhxo7Rgii3E9RY",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BashfulDreamyGazelleEleGiggle-qel71x7DI4u4BZE0",
+      "streamer": "gotaga",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch récents sans traction ou trop anciens",
+      "tweets": 8,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : clips sous les seuils de stats ou sans moment marquant identifiable"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13047,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
