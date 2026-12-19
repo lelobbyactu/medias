@@ -222,6 +222,42 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T10:09:15Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip ni sujet n'atteint le seuil de score de 5 lors de cette session. Faut-il élargir les recherches sur des créateurs non listés pour les vlogs de fin d'année ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnergeticFunSandstormPeoplesChamp-MCFhxo7Rgii3E9RY",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/PreciousBraveAdminPMSTwin-kM79VFkuShotVXui",
+      "streamer": "etostark__",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 11613,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
