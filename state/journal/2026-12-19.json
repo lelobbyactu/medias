@@ -47,6 +47,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T07:27:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun tweet ni élément significatif n'a dépassé le seuil d'entrée de score 5 pour cette session de veille. Faut-il abaisser temporairement le seuil si l'activité globale est faible ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WonderfulLazyEyeballNononoCat-Mym2dNEBD6nQPkP8",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/YawningNeighborlyDolphinKreygasm-WGk2F7Vt5H2r3w9K",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/VenomousOddTriangleRaccAttack-2pCqju1Y5KMawf3E",
+      "streamer": "sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 11985,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
