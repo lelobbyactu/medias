@@ -88,6 +88,22 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T07:50:18Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\nFile : {\"en_attente\": 0, \"pris\": 0, \"publie\": 0, \"expire\": 1, \"ecarte\": 0}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 0,
+     "tokens": 0,
+     "modeles": {}
+    }
+   }
   }
  ]
 }
