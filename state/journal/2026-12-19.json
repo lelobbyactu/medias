@@ -406,6 +406,50 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-19T12:47:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Sources hors X : 8 lus (+0 en file). Aucun clip ne dépasse le seuil de score de 5 requis pour entrer en file d'attente (tous sous la barre avec des métriques faibles). Est-ce qu'on abaisse temporairement le seuil sur les petits clips de la liste blanche ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GlamorousColdVampireAllenHuhu-4Iks8AkPqX51_fxI",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/akiiral2/clip/BillowingUglyPidgeonJebaited-dD8d4gIA5-t-sy1q",
+      "streamer": "akiiral2",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch VALORANT et Fortnite divers",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : clips sous le seuil de stats (moins de 800 vues et taux horaire très faible), pas de buzz notable sur X ou Reddit."
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13134,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
