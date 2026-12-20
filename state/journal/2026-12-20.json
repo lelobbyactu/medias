@@ -198,6 +198,48 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-20T12:57:03Z",
+   "tache": "veille",
+   "rapport": "Collecte partielle : 17 tweets, run TIMED-OUT\nTweets lus : 10 (comptes distincts : 7, dont tendance : 0)\nSources hors X : 40 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "Collecte partielle : 17 tweets, run TIMED-OUT",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 10,
+    "comptes": 7,
+    "tweets_tendance": 0,
+    "sources_hors_x": 40,
+    "collecte_partielle": true,
+    "clips_vus": [
+     {
+      "url": "https://x.com/GotagaTV/status/2134600950707044801",
+      "streamer": "GotagaTV",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/FortniteFraActu/status/2134589631266205970",
+      "streamer": "FortniteFraActu",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Rencontre des acteurs de GTA 6",
+      "tweets": 1,
+      "reactions": 1500,
+      "meilleur_tweet": "",
+      "resultat": "en file a_sourcer"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 23439,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
