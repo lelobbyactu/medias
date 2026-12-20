@@ -58,15 +58,52 @@ def apify(method, path, body=None, timeout=120):
                                  headers={"Content-Type": "application/json", "Authorization": f"Bearer {os.environ['APIFY_TOKEN'].strip()}"})
     with urllib.request.urlopen(req, timeout=timeout) as r: return json.loads(r.read() or b"{}")
 
+SCWEET_SINCE = re.compile(r"\s*since:(\d{4}-\d{2}-\d{2})(?:_(\d{2}:\d{2}:\d{2})_UTC)?")
+
+def _scweet_vers_tweet(it):
+    """Ligne altimis~scweet → forme apidojo (celle que lit compact_tweet). Pas d'URL MP4 chez scweet : la vidéo garde
+    l'URL du tweet (`pageUrl`), que `lobby.py take` télécharge avec yt-dlp."""
+    t = it.get("tweet") or {}; u = it.get("user") or {}
+    url = it.get("tweet_url") or t.get("tweet_url") or ""
+    rid = str(t.get("rest_id") or str(it.get("id") or "").replace("tweet-", "") or "")
+    medias = []
+    for m in t.get("media") or []:
+        if not isinstance(m, dict): continue
+        page = m.get("expanded_url") or url
+        medias.append({"type": m.get("type"), "url": m.get("media_url"), "expandedUrl": page,
+                       "pageUrl": page.split("/video/")[0] if m.get("type") in ("video", "animated_gif") else None,
+                       "width": m.get("width"), "height": m.get("height")})
+    vues = it.get("view_count") or t.get("view_count")
+    return {"id": rid, "url": url, "createdAt": it.get("created_at") or t.get("created_at"), "text": it.get("text") or t.get("text") or "",
+            "isReply": bool(it.get("is_reply") or t.get("in_reply_to_status_id")), "lang": it.get("lang"),
+            "likeCount": it.get("favorite_count"), "replyCount": it.get("reply_count"), "retweetCount": it.get("retweet_count"),
+            "quoteCount": it.get("quote_count"), "viewCount": int(vues) if str(vues or "").isdigit() else vues,
+            "author": {"userName": it.get("handle") or u.get("handle") or "", "followers": u.get("followers_count")}, "media": medias}
+
 def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
-    """Recherche X via Apify (acteur de config.json `apify_x_actor`, apidojo~tweet-scraper depuis le 19 déc. 2026 : xquik
-    répondait 503 « busy » à chaque requête). Limite de temps et plafond de dépense par run (règle d'Alix du 14 déc. 2026),
-    arrêt du run s'il traîne, puis lecture du dataset."""
-    c = L.cfg(); acteur = c.get("apify_x_actor", "apidojo~tweet-scraper")
-    plafond = round(max_items * c.get("apify_x_prix_tweet", 0.0004) * 1.2 + 0.01, 3)
-    qs = urllib.parse.urlencode({"timeout": timeout_s, "maxItems": max_items, "maxTotalChargeUsd": plafond})
-    if acteur.startswith("xquik"): body = {"queryType": query_type, "maxItems": max_items, "searchTerms": search_terms}
-    else: body = {"searchTerms": search_terms, "sort": "Top" if query_type == "Top" else "Latest", "maxItems": max_items}
+    """Recherche X via Apify (acteur de config.json `apify_x_actor`). Historique : xquik répondait 503 « busy » (19 déc. 2026) ;
+    apidojo~tweet-scraper ne rend que des lignes vides `noResults` sur le plan gratuit après le 1er run (testé le 20 déc.) ;
+    altimis~scweet marche (OR de from:, mots-clés, min_faves, testé le 20 déc.) : 0,006 $ par run + 0,0003 $ par tweet,
+    au moins 100 tweets demandés par run, donc plafond de dépense par run (règle d'Alix du 14 déc. 2026)."""
+    c = L.cfg(); acteur = c.get("apify_x_actor", "altimis~scweet")
+    if acteur.startswith("altimis"):
+        since = None; termes = []
+        for q in search_terms:   # scweet prend la date à part (le format since:…_UTC de X est mal relu)
+            m = SCWEET_SINCE.search(q)
+            if m:
+                d = f"{m.group(1)}T{m.group(2) or '00:00:00'}Z"; since = min(since, d) if since else d
+                q = SCWEET_SINCE.sub("", q).strip()
+            termes.append(q)
+        body = {"scrape": "tweets", "search_terms": termes, "max_items": max(100, max_items),
+                "search_sort": "Top" if query_type == "Top" else "Latest"}
+        if since: body["since"] = since
+        plafond = max(0.036, round(c.get("apify_x_depart_run", 0.006) + max_items * c.get("apify_x_prix_tweet", 0.0003) * 1.2, 3))
+        qs = urllib.parse.urlencode({"timeout": timeout_s, "maxTotalChargeUsd": plafond})
+    else:
+        plafond = round(max_items * c.get("apify_x_prix_tweet", 0.0004) * 1.2 + 0.01, 3)
+        qs = urllib.parse.urlencode({"timeout": timeout_s, "maxItems": max_items, "maxTotalChargeUsd": plafond})
+        if acteur.startswith("xquik"): body = {"queryType": query_type, "maxItems": max_items, "searchTerms": search_terms}
+        else: body = {"searchTerms": search_terms, "sort": "Top" if query_type == "Top" else "Latest", "maxItems": max_items}
     run = apify("POST", f"/acts/{acteur}/runs?{qs}", body)["data"]
     fin = time.time() + timeout_s + 60; st = run["status"]
     while st in ("READY", "RUNNING") and time.time() < fin:
@@ -74,8 +111,10 @@ def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
     if st in ("READY", "RUNNING"):
         try: apify("POST", f"/actor-runs/{run['id']}/abort")
         except Exception: pass
-    items = apify("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&limit={max_items}", timeout=120)
+    items = apify("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&limit={max(100, max_items)}", timeout=120)
     if isinstance(items, dict): items = items.get("items", [])
+    if acteur.startswith("altimis"): items = [_scweet_vers_tweet(i) for i in items if isinstance(i, dict)]
+    else: items = [i for i in items if isinstance(i, dict) and not i.get("noResults")]
     return items, st
 
 def _variantes(m):
@@ -102,6 +141,8 @@ def meilleure_video(tweet):
             if max(w, h) > 1920: continue
             px = w * h or (v.get("bitrate") or 0) / 1e4
             if px > best_px: best, best_px = u, px
+    if not best:   # acteur sans URL MP4 (scweet) : page du tweet vidéo, téléchargée par yt-dlp dans `lobby.py take`
+        best = next((m["pageUrl"] for m in medias if isinstance(m, dict) and m.get("pageUrl")), None)
     return best
 
 def compact_tweet(t, suivis):
