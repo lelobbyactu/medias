@@ -1,0 +1,57 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-20T17:41:28Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 35 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu lâche une chute spectaculaire en live, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 35,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ZealousExpensiveFloofThunBeast-6-lQ4R2jwokxSSkI",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RealOilyGrouseTF2John-g0Zj0KGeB5rR7UhQ",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/HardPopularFalconAMPTropPunch-EiSAF96nlZLDKYsw",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RelievedComfortableNarwhalTBCheesePull-20aBemrIEjU_iFfe",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mastu - Chutes et moments en live",
+      "tweets": 0,
+      "reactions": 1423,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19435,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
