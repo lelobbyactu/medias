@@ -52,6 +52,92 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-20T21:30:33Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 85 (comptes distincts : 38, dont tendance : 13)\nSources hors X : 40 lus\nFile : +6 (dont 1 à sourcer ; meilleur : IShowSpeed intervient contre un cas de harcèlement en plein live au Japon, 8)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on valide le tweet de FrenchRapUS sur l'IA et le dev indé comme sujet d'actu à monter sans clip de stream pur ?"
+   ],
+   "stats": {
+    "tweets_lus": 85,
+    "comptes": 38,
+    "tweets_tendance": 13,
+    "sources_hors_x": 40,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://x.com/FrenchRapUS/status/2134757464801194299",
+      "streamer": "FrenchRapUS",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JVCom/status/2134744396398501899",
+      "streamer": "JVCom",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/PlayStationFR/status/2134720435787018642",
+      "streamer": "PlayStationFR",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2134723404804587633",
+      "streamer": "IShowSpeed",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2134741376205984177",
+      "streamer": "FrenchRapUS",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2134757513207664992",
+      "streamer": "JLTomyTV",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/youtube_replay1/status/2134746245822324876",
+      "streamer": "youtube_replay1",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/francetvsport/status/2134720274469695653",
+      "streamer": "Kulturlesite_",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RelievedComfortableNarwhalTBCheesePull-20aBemrIEjU_iFfe",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA 6 - Cast et explorations",
+      "tweets": 12,
+      "reactions": 2500,
+      "meilleur_tweet": "https://x.com/GTAVI_Countdown/status/2134753831561167176",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "#JLMiami",
+      "tweets": 8,
+      "reactions": 800,
+      "meilleur_tweet": "https://x.com/JLTomyTV/status/2134757513207664992",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 45300,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
