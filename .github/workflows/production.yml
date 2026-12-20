@@ -31,7 +31,7 @@ jobs:
       - name: Outils de montage
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q -U "yt-dlp[default]" opencv-python-headless numpy faster-whisper playwright
+          pip install -q -U "yt-dlp[default]" opencv-python-headless numpy pillow faster-whisper playwright
           test -x /usr/bin/google-chrome || python3 -m playwright install --with-deps chromium
       - name: Modèle de transcription (cache)
         uses: actions/cache@v4

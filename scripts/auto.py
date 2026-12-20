@@ -74,7 +74,10 @@ def _scweet_vers_tweet(it):
                        "pageUrl": page.split("/video/")[0] if m.get("type") in ("video", "animated_gif") else None,
                        "width": m.get("width"), "height": m.get("height")})
     vues = it.get("view_count") or t.get("view_count")
-    return {"id": rid, "url": url, "createdAt": it.get("created_at") or t.get("created_at"), "text": it.get("text") or t.get("text") or "",
+    cree = it.get("created_at") or t.get("created_at")
+    try: cree = L.iso(L.parse(cree)) if cree else cree   # « Sun Dec 20 01:16:57 +0000 2026 » → ISO
+    except ValueError: pass
+    return {"id": rid, "url": url, "createdAt": cree, "text": it.get("text") or t.get("text") or "",
             "isReply": bool(it.get("is_reply") or t.get("in_reply_to_status_id")), "lang": it.get("lang"),
             "likeCount": it.get("favorite_count"), "replyCount": it.get("reply_count"), "retweetCount": it.get("retweet_count"),
             "quoteCount": it.get("quote_count"), "viewCount": int(vues) if str(vues or "").isdigit() else vues,

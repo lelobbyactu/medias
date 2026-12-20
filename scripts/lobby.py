@@ -49,7 +49,9 @@ def now(): return dt.datetime.now(dt.timezone.utc)
 def iso(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 def parse(s):
     if not s: return None
-    d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    try: d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except ValueError:   # format X « Sun Dec 20 01:16:57 +0000 2026 » (acteur scweet, 20 déc. 2026)
+        d = dt.datetime.strptime(s, "%a %b %d %H:%M:%S %z %Y")
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
 def load(path, default=None):
     try:
