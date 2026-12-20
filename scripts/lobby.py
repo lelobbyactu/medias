@@ -487,7 +487,7 @@ def cmd_take(a):
         tw = {"found": False, "reason": "pas d'heure source"}
         native_twitch = bool(re.search(r"clips\.twitch\.tv/|twitch\.tv/[^/]+/clip/", mu))
         if src: sh(f"cp '{src}' /tmp/clip.mp4")
-        elif native_twitch or re.search(r"youtube\.com|youtu\.be|streamable\.com|kick\.com", mu):
+        elif native_twitch or re.search(r"youtube\.com|youtu\.be|streamable\.com|kick\.com|(?:x|twitter)\.com/[^/]+/status/\d+", mu):
             # clip trouvé directement à la source (veille Twitch / Reddit) : version d'origine en qualité max
             sh("pip install -q --break-system-packages -U yt-dlp >/dev/null 2>&1 || true", check=False)
             sh(f"rm -f /tmp/clip_dl.*; yt-dlp -q -f 'bv*[height<=1080]+ba/b[height<=1080]/b' --merge-output-format mp4 -o '/tmp/clip_dl.%(ext)s' '{mu}'")
