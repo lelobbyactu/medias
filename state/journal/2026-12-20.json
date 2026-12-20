@@ -111,6 +111,75 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-20T00:48:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 40 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Mastu lâche un énorme screamer sur Rob Run en live, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 40,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/CooperativeDepressedClipsmomFreakinStinkin-z6rzppC58-RLly92",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/RefinedHorribleCatHoneyBadger-rXbWedi28IAWxExE",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SlipperyImpartialNoodleGivePLZ-V4OUDEWAcubKsyX4",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/seganooff/clip/BadJoyousBurritoPunchTrees-EQwP4tVZqg0I_GOm",
+      "streamer": "seganooff",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/MiniatureBumblingVelociraptorFeelsBadMan-ZpaneAEMJh7B_QYH",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/InterestingHumbleManateeKeyboardCat-X2mE6zP8XKWMO-Lm",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mastu sur Rob Run",
+      "tweets": 1,
+      "reactions": 1273,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Squeezie sur VALORANT",
+      "tweets": 1,
+      "reactions": 695,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20878,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
