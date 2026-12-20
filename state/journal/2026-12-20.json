@@ -180,6 +180,24 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-20T03:57:15Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n⚠️ Michou sur GTA 6 découvre les mécaniques de groupe : montage en échec (make_reel.py : ner/work/medias/medias/scripts/make_reel.py\", line 203, in <module>\n    main()\n    ~~~~^^\n  File \"/home/r)\n❌ Mastu lâche un énorme screamer sur Rob Run en live : 5.0/10, Note de 5/10 sous le seuil minimal de 6/10 : faible demande (500 vues) et sous-titres tiers déjà incrustés dans le clip.\n❌ Squeezie arrache la victoire sur VALORANT : 5.0/10, Traction trop faible (moins de 700 vues en 10h) sur un match esport off-season sans enjeu majeur pour le grand public, en dessous du seuil de 6/10.\nFile : {\"en_attente\": 1, \"pris\": 0, \"publie\": 0, \"expire\": 1, \"ecarte\": 2}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 3,
+     "tokens": 40004,
+     "modeles": {
+      "gemini-flash-latest": 3
+     }
+    }
+   }
   }
  ]
 }
