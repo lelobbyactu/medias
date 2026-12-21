@@ -974,6 +974,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T12:06:17Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n❌ Michou sur GTA 6 découvre les mécaniques de groupe : 4.0/10, Simple entrée d'invité en plateau sans action marquante ni chute comique, avec un moment vieux de 38h sans traction.\n✅ Kotei détruit Billy en *freestyle* · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 0, \"pris\": 0, \"publie\": 0, \"expire\": 4, \"ecarte\": 6}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 3,
+     "tokens": 30530,
+     "modeles": {
+      "gemini-flash-latest": 2,
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
