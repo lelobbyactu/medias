@@ -865,6 +865,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T11:31:28Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou sur GTA 6 découvre les mécaniques de groupe avec D7, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jezu_lol/clip/FineRespectfulStapleWTRuck-yfP0eIzYUlzUl1-c",
+      "streamer": "jezu_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/costacheu/clip/MistyInquisitiveLocustCopyThis-5U5LAb2DOXclClER",
+      "streamer": "costacheu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/galino/clip/UnsightlySmellyBeefTwitchRaid-1UAP_oHLC62-ePV9",
+      "streamer": "galino",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou GTA 6",
+      "tweets": 0,
+      "reactions": 2,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13177,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
