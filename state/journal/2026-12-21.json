@@ -743,6 +743,52 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T10:01:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip éligible avec le seuil de 5 n'a été trouvé lors de cette session de veille. Faut-il élargir la recherche à d'autres créateurs ? Par défaut, on conserve les critères actuels."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TangibleBoxyCoffeeShazBotstix-c-A56c-jOPfxoc49",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/HonorableInnocentDogChefFrank-6C-pKzBavKaEoUUC",
+      "streamer": "jeanmassiet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/RichEmpathicNarwhalDAESuppy-UQFxpm3PSf3aXP48",
+      "streamer": "zetfartv",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12800,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
