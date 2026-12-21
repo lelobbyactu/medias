@@ -522,6 +522,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T20:31:34Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 15 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Jiraya pète un plomb contre LaPoste en direct, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 15,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/DarlingHungryRavenKippa-EvKAAJQobAY9LP3I",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SpeedyConcernedHumanOptimizePrime-Q4lUZQ5QGCsbogE8",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/ElatedViscousHerbsSaltBae-IKVcxhHfftWSRW9r",
+      "streamer": "jirayalecochon",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Jiraya vs LaPoste",
+      "tweets": 1,
+      "reactions": 1504,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15367,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
