@@ -648,6 +648,65 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T09:01:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/SmilingNeighborlyScallionLitty-nRBRTjsEJ9u6GpOt",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/BetterVivaciousDuckOhMyDog-93rAccz-JhSjbuYt",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shoxiejesuss/clip/DifferentGleamingPlumWTRuck-BUUeAsbEtcHhAP8R",
+      "streamer": "shoxiejesuss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/maatm/clip/AmusedMagnificentMilkRlyTho-uHrFE0nkDTxFUHcs",
+      "streamer": "maatm",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/NaiveAmazingPangolin4Head-1qp7WlRuZg2_tCGO",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/UnusualWisePepperOSkomodo-r8jzHAPRw8ppdVJg",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/imsofresh/clip/CoyAmericanCoffeeDeIlluminati-4gZxotGntoFSzj-u",
+      "streamer": "imsofresh",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13527,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
