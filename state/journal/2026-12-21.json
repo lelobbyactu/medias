@@ -993,6 +993,78 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T12:31:29Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : RAS\nÉcartés journalisés : 8",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/clemquicourt/clip/GlutenFreeRamshackleLocustPeanutButterJellyTime-IUcPEPnpaH5WjflW",
+      "streamer": "clemquicourt",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ConcernedBeautifulDolphinRuleFive-RsAubkHYrT_2GxKL",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TsundereYummyPigeonMVGame-fz4W8W_yokiMUacZ",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hugoauperchoir/clip/NurturingObliviousTarsierFloof-Yina0xFy7P08XPZ8",
+      "streamer": "hugoauperchoir",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/guts915/clip/RoughLitigiousEagleOpieOP-BTR-Q73bVVyhlSJz",
+      "streamer": "guts915",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ThankfulCuriousCoffeeDatBoi-Hb65TAyH8gc4MIAQ",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/UglyConsiderateHyenaArgieB8-fvsC5sXfLjfkGzcC",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lucas57tv/clip/KindBenevolentDotterelYouDontSay-S0vLzViYCt6lppqv",
+      "streamer": "lucas57tv",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch de la veille sans traction suffisante",
+      "tweets": 0,
+      "reactions": 8,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats trop faibles ou absence de moment marquant"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14048,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
