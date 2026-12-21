@@ -823,6 +823,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T23:01:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Samuel Étienne réagit à la phrase culte La ferme est tienne en direct, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/CleanLongClipsdadYee-CG_63viWUh-uz4U-",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/owlfr_/clip/KitschyObliqueTapirPrimeMe-l9219cZPnLK5JCfZ",
+      "streamer": "owlfr_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sundae/clip/DarlingSilkyBurritoTBTacoLeft-TYYsDNnOsyNeW1pU",
+      "streamer": "sundae",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/DelightfulSeductiveNikudonTwitchRaid-Kqrf342vPChCqolh",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Samuel Étienne - La ferme est tienne",
+      "tweets": 1,
+      "reactions": 320,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14216,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
