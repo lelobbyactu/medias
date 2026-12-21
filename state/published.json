@@ -3121,7 +3121,7 @@
   },
   {
    "id": "0120-21_12_2026-Clips",
-   "status": "a_juger",
+   "status": "a_valider",
    "type": "reel",
    "topic": "JL Tomy et son équipe en direct de Miami (#JLMiami)",
    "origin": "JLTomyTV",
@@ -3158,6 +3158,12 @@
     },
     "avertissement": "Overlay HOLY et subgoal incrustés en bas à droite sur le flux Twitch.",
     "raison_169": ""
+   },
+   "juge_claude": {
+    "verdict": "ok",
+    "raison": "Moment #JLMiami en cours, DA respectée (titre 6 mots, 1 mot surligné, noms recherchables), overlays du stream seulement, pas de filigrane tiers ; clip court (9 s) et intérêt moyen : Alix tranche",
+    "note": "",
+    "utc": "2026-12-21T03:42:33Z"
    }
   }
  ]
