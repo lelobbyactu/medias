@@ -488,6 +488,40 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T20:04:34Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 18 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 18,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/DarlingHungryRavenKippa-EvKAAJQobAY9LP3I",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/RelentlessTubularHareRaccAttack-_IuVGCqgMwA-K4gV",
+      "streamer": "mawkzy_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15755,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
