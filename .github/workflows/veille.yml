@@ -3,9 +3,8 @@
 # tri par Gemini Flash Lite (scripts/auto.py veille) → file d'attente. Un drama brûlant lance le workflow production en urgence.
 # Secrets : TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, APIFY_TOKEN, GEMINI_API_KEY (projet Google « Lobby Actu »).
 name: veille
+# Horloge : lancé toutes les 30 min par le Worker Cloudflare (worker/index.js, PLANNING), plus fiable que le cron GitHub.
 on:
-  schedule:
-    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       force_x:
