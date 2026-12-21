@@ -3170,7 +3170,7 @@
   },
   {
    "id": "0121-21_12_2026-Clips",
-   "status": "a_juger",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Kamet0 réagit au freestyle improvisé de Kotei en live",
    "origin": "kamet0",
@@ -3186,11 +3186,11 @@
    "expires_at_utc": "2026-12-26T20:50:12Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-21T12:06:13Z",
-   "titre": "Kotei détruit Billy en *freestyle*",
-   "legende": "Kotei a sorti ses meilleures rimes face à Billy en plein live chez Kameto. Qui a le meilleur flow d'après toi ?\n\nClip : twitch.tv/kamet0\n\n#kameto #kotei #billy #rebeudeter #twitchfr",
+   "titre": "Kotei détruit|Billy en *freestyle*",
+   "legende": "Kotei a sorti ses meilleures rimes face à Billy en plein live chez Kameto. Qui a le meilleur flow d'après toi ?\n\nClip : twitch.tv/kamet0\n\n#kameto #kotei #billy #rap #twitchfr",
    "titres_alt": [
-    "Kameto explose devant le *freestyle* de Kotei",
-    "Billy se fait éteindre en *freestyle*"
+    "Kotei détruit Billy en *freestyle*",
+    "Kameto explose devant le *freestyle* de Kotei"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -3207,6 +3207,12 @@
     },
     "avertissement": "",
     "raison_169": ""
+   },
+   "juge_claude": {
+    "verdict": "ok",
+    "raison": "Trio FR connu, jeu de rimes qui démarre direct ; titre remis en 2 lignes, #rebeudeter retiré (absent du clip). Pas de planche 16:9 : jugé sur la cover.",
+    "note": "",
+    "utc": "2026-12-21T12:43:30Z"
    }
   }
  ]
