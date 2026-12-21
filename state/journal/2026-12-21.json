@@ -1286,6 +1286,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T15:31:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 10 lus\nFile : +0 (dont 0 à sourcer ; meilleur : MisterMV relance GTA 6 en live et découvre la suite sur le jeu, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LachrymoseRelatedSnoodSSSsss-9kn3pPbkQLJ_HDDg",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TallCrowdedLeopardTBCheesePull-JtnYh_n5wkScW6Cu",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/CaringRelatedCoffeeKlappa-XoSXpuEDvvZ3zqkI",
+      "streamer": "mistermv",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Retours et clips GTA 6 sur Twitch",
+      "tweets": 0,
+      "reactions": 5000,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14106,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
