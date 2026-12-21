@@ -1196,6 +1196,57 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T14:31:33Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau tweet ni clip éligible avec les seuils actuels dans la collecte. Doit-on abaisser exceptionnellement le seuil pour certains clips récents ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/aztral/clip/ConfidentExcitedFlamingoWTRuck-hvvaTPTd618AQ4ZL",
+      "streamer": "aztral",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/ZealousSecretivePeachAsianGlow-EEvd2sgNA9vkS4iv",
+      "streamer": "hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/IronicFineDurianM4xHeh-oop0DhpXnFxoQ8Ef",
+      "streamer": "hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/SlickSleepyDinosaurBatChest-MdM0fWe1NOdsvIxJ",
+      "streamer": "ragevl_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/titoune/clip/EphemeralAttractiveCheesePJSugar-AQuHtVQZ75BKxnQe",
+      "streamer": "titoune",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12918,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
