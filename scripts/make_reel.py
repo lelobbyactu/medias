@@ -191,6 +191,14 @@ def main():
     (out_dir / f"{a.post}_montage.json").write_text(json.dumps({"format": "16:9", "bande": bande, "start": start, "end": start + length}), encoding="utf-8")
     t_cover = min(2.0, length / 3)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t_cover:.2f}", "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(cover)], check=True)
+    # planche pour le juge Claude (docs/juge-claude.md) : 4 images du montage final, côte à côte
+    planche = out_dir / f"{a.post}_planche.jpg"
+    pas = max(length / 4, 0.5)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{min(1.0, length / 8):.2f}", "-i", str(mp4),
+                    "-vf", f"fps=1/{pas:.2f},scale=360:-2,tile=4x1:padding=8:color=white", "-frames:v", "1", "-q:v", "4", str(planche)],
+                   check=False)
+    if planche.exists():
+        rep["planche_169"] = str(planche)
     od, _, od_dur = probe(mp4)
     has_audio = bool(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_name", "-of", "csv=p=0", str(mp4)],
                                     capture_output=True, text=True).stdout.strip())

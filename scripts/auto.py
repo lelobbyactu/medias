@@ -371,7 +371,7 @@ def relire_sous_titres(nom, d, video, rep, fmt, channel, extra=()):
 def garde_fou(nom, rep):
     if rep.get("qr"): return "SPONSOR"
     pl = f"{ROOT}/posts/{nom}/{nom}_planche.jpg"
-    if not os.path.exists(pl): return "OK"
+    if not os.path.exists(pl) or rep.get("planche_169"): return "OK"   # planche 16:9 : pour le juge Claude seulement
     r = G.demander([lire("docs/juge.md", "## 6bis"), G.image_part(pl),
                     'Relis cette planche (4 images du montage 9:16 en haut, la source en bas). JSON : {"verdict": "OK|SPONSOR|NON", "raison": "..."}'], "lite")
     v = str(r.get("verdict", "NON")).upper()
