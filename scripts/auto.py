@@ -186,7 +186,10 @@ def veille(force_x=False):
     xc = c.get("auto", {}).get("x", {})
     last_x = L.parse(m.get("last_x_utc")); h = paris(t).hour
     nuit = xc.get("pause_paris", [2, 7]); dans_nuit = nuit[0] <= h < nuit[1]
-    x_du = force_x or (not dans_nuit and (not last_x or (t - last_x).total_seconds() >= xc.get("intervalle_h", 2) * 3600 - 600))
+    if xc.get("heures_paris"):    # heures fixes (règle d'Alix, 21 déc. 2026) ; garde de 3 h contre un 2e passage dans la même heure
+        x_du = force_x or (h in xc["heures_paris"] and (not last_x or (t - last_x).total_seconds() >= 3 * 3600))
+    else:
+        x_du = force_x or (not dans_nuit and (not last_x or (t - last_x).total_seconds() >= xc.get("intervalle_h", 2) * 3600 - 600))
     tweets, brut = [], {}
     suivis = {u.lower() for g in c["query_groups"] for u in g}
     q = lobby("queries")
