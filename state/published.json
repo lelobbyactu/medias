@@ -3121,13 +3121,31 @@
   },
   {
    "id": "0120-21_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "JL Tomy et son équipe en direct de Miami (#JLMiami)",
    "origin": "JLTomyTV",
    "source_tweet": "https://x.com/JLTomyTV/status/2134757513207664992",
    "queue_id": "c-20261220-2130-jltomy-jlmiami-2026-12-20",
-   "reserved_at_utc": "2026-12-21T01:51:56Z"
+   "reserved_at_utc": "2026-12-21T01:51:56Z",
+   "clip": {
+    "url": "https://www.twitch.tv/jltomy/clip/SpinelessPatientOwlKappaPride-L1sZPpipZqfGyJF8",
+    "offset": 27.5,
+    "dur": 11.4
+   },
+   "topic_key": "jltomy-jlmiami-2026-12-20",
+   "expires_at_utc": "2026-12-27T21:07:07Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-21T01:52:34Z",
+   "titre": "Samia appelle Nono | *bébé* en plein live",
+   "legende": "Samia a lâché le mot interdit devant toute la table à Miami. C'était grillé d'après toi ?\n\nClip : twitch.tv/jltomy\n\n#jlmiami #jltomy #twitchfr #irl #stream",
+   "titres_alt": [
+    "Samia *grillée* : | elle appelle Nono bébé",
+    "JL Miami : | Samia appelle Nono *bébé*"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
