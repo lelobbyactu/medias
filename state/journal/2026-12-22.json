@@ -621,6 +621,98 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T21:31:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 12 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Wamax sabote un date en direct sur Twitch, 6)\nÉcartés journalisés : 11",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/MushyDignifiedFriseeOMGScoots-s8KzCkkxOtwMshBA",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/waolol1/clip/SweetCrispySwallowCharlietheUnicorn-YSE9gRr-z0RhNXgA",
+      "streamer": "waolol1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/ImportantAwkwardClipsmomShazBotstix-Q-_7GNQxFvzYrgDt",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/SmoggyPoisedMochaPRChase-gEli0nzZgzZQuqHX",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/ImpartialAmazonianEggplantWow-kp-M4InRO27cjnDd",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/SucculentAdventurousMelonDerp-fIJftPuapg94gSmp",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/EnchantingClumsyToothStinkyCheese-CmkjiWVPCCUZVLhS",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/blaize/clip/HotOpenDogeLitty-lDTz7F8s2MHK6mbc",
+      "streamer": "blaize",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/FurryNimbleMeatloafCoolCat-Iypq6Ua9pjCIVOcc",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/BrainyEnchantingPorpoiseDatBoi-HdyjCjCAVjriWwr3",
+      "streamer": "mehdoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/PunchySavageHerdCeilingCat-qS4YHEKGeCShvOwn",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
+      "streamer": "youladecadd",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Wamax sabote un date sur Twitch",
+      "tweets": 0,
+      "reactions": 2601,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15361,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
