@@ -11,7 +11,7 @@ const PLANNING = [
   ["lelobbyactu/sport", "bot.yml", null, null],
   ["lelobbyactu/sport", "sourcing.yml", [10, 40], null],
   ["lelobbyactu/sport", "juge.yml", [20, 50], null],
-  ["lelobbyactu/sport", "production.yml", [0], [6, 12, 17]],   // 7 h, 13 h, 18 h Paris (hiver) ; juge Claude à :50
+  ["lelobbyactu/sport", "production.yml", [0], [3, 7, 12]],   // 11 h, 15 h, 20 h Taipei = heures de la prod Actu (règle d'Alix, 21 déc.) ; juge Claude SPORT à :50
 ];
 
 async function sha256(s) {
