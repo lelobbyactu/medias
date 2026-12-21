@@ -569,6 +569,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T21:01:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 12 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/CrackyEagerMinkPMSTwin-zaI3U0LNdpbKbIAA",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/ElatedViscousHerbsSaltBae-IKVcxhHfftWSRW9r",
+      "streamer": "jirayalecochon",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/FurryNimbleMeatloafCoolCat-Iypq6Ua9pjCIVOcc",
+      "streamer": "mawkzy_",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch divers sans actualité forte ni stats massives",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : scores sous le seuil de 5 ou sujets déjà traités"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14648,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
