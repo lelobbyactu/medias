@@ -300,6 +300,24 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T03:09:51Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n❌ NickEh30 braque une voiture en hurlant sur Fortnite : 3.0/10, Clip anglophone sans actualité en France (plus de 5 jours), aucune traction FR et streamer étranger qui n'intéresse pas notre audience cible.\n❌ AntoineDaniel découvre un moment marquant sur GTA 6 en direct : 4.0/10, Présence de sous-titres incrustés tiers (interdit par la règle d'Alix) et moment de gameplay banal sans traction sur les réseaux.\nFile : {\"en_attente\": 4, \"pris\": 0, \"publie\": 0, \"expire\": 1, \"ecarte\": 6}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 2,
+    "gemini": {
+     "appels": 2,
+     "tokens": 22863,
+     "modeles": {
+      "gemini-3.8-flash": 2
+     }
+    }
+   }
   }
  ]
 }
