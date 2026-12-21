@@ -1106,6 +1106,62 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T13:32:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip ou sujet ne dépasse le seuil de score de 5 lors de cette session de veille. Faut-il élargir la recherche ou relancer manuellement une recherche ciblée sur X pour les tendances du jour ? Par défaut, la file d'attente reste inchangée."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/FurtiveSassyPistachioPJSugar-NpYJs7lGqGMRqq88",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/VictoriousRelievedTofuTBCheesePull-NJgj6HZSRlQJ9SxX",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pandorelol/clip/RoughCarelessBulgogiRalpherZ-cimPmggHzDgCnApX",
+      "streamer": "pandorelol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/PopularPreciousPoxOhMyDog-tarIGRnsJjpAbr6f",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/AcceptablePeppyCarabeefBrokeBack-0-PiReNc7kmhX6Ox",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/WiseGoldenEelSquadGoals-fejEQKcKr6QX7ymz",
+      "streamer": "furl3x",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13282,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
