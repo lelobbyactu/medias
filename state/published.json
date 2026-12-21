@@ -3145,7 +3145,20 @@
    ],
    "judge_score": "6/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "En plein repas à Miami, Samia sert les assiettes et lâche un 'bébé' en s'adressant à Nono, provoquant immédiatement les taquineries de la table.",
+    "raison": "Moment amusant d'un événement en cours (JL Miami) atteignant le seuil de 6/10 pour qu'Alix tranche.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 1,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "Overlay HOLY et subgoal incrustés en bas à droite sur le flux Twitch.",
+    "raison_169": ""
+   }
   }
  ]
 }
