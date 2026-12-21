@@ -602,6 +602,52 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T08:31:35Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau tweet ni signal fort sur X ou les sources hors X pour cette session de veille. On relance une collecte plus tard ? (Choix par défaut : attente de la prochaine collecte)"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BeautifulBillowingBurritoPeoplesChamp-JG65g3_rcDegK7yq",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shoxiejesuss/clip/DifferentGleamingPlumWTRuck-BUUeAsbEtcHhAP8R",
+      "streamer": "shoxiejesuss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/maatm/clip/AmusedMagnificentMilkRlyTho-uHrFE0nkDTxFUHcs",
+      "streamer": "maatm",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/ScaryCrowdedLarkM4xHeh-2tjLn_xiD5wWpR8O",
+      "streamer": "sir_thomas_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12787,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
