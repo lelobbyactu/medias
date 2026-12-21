@@ -105,6 +105,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T17:04:34Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 12 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun candidat ne dépasse le seuil minimal de score (5) ou ne respecte les critères de fraîcheur pour cette session de veille. Faut-il abaisser temporairement le seuil ou lancer une recherche ciblée sur X ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/ThoughtfulKindBobaDatSheffy-MW5jNcwgp7zgA_AW",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RichAuspiciousFennelYee-ia6nGyTBRMuka2hj",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BusyDaintyLaptopBibleThump-F5z_tFI5jpCjL4UJ",
+      "streamer": "nickeh30",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14355,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
