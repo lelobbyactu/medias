@@ -917,6 +917,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T12:01:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 réagit au freestyle improvisé de Kotei en live, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ConcernedBeautifulDolphinRuleFive-RsAubkHYrT_2GxKL",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/clemquicourt/clip/GlutenFreeRamshackleLocustPeanutButterJellyTime-IUcPEPnpaH5WjflW",
+      "streamer": "clemquicourt",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hugoauperchoir/clip/NurturingObliviousTarsierFloof-Yina0xFy7P08XPZ8",
+      "streamer": "hugoauperchoir",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TsundereYummyPigeonMVGame-fz4W8W_yokiMUacZ",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Freestyle de Kotei chez Kameto",
+      "tweets": 1,
+      "reactions": 327,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13790,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
