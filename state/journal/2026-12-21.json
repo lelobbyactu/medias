@@ -394,6 +394,40 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-21T05:31:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/GrotesqueSullenEchidnaKeepo-5JDs5jJtan6IKHHJ",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/TalentedDeafSpindlePMSTwin-H-WQ769kigcOacw0",
+      "streamer": "mawkzy_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12125,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
