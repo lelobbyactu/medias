@@ -210,6 +210,67 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T18:01:43Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip Twitch récent ne dépasse le seuil de score de 5 avec de bonnes stats de vues par heure. Faut-il abaisser temporairement le seuil de stats pour cette vacation ? Choix par défaut : non, on attend de meilleurs clips."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/OriginalCleanSangCoolStoryBob-taRA2xPAZS-Biz2H",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/MuddyAmericanMochaFUNgineer-10lpEtQhS2_1dMfy",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SourCrunchyManateeLitty-qkE5c4dW4H-bYrzZ",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dhalen/clip/ImpossiblePhilanthropicCroquettePoooound-rs9MWmMuh8bh_Xry",
+      "streamer": "dhalen",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cruelladk/clip/BlightedCorrectScallionFUNgineer-935GuTtfOuQn55fg",
+      "streamer": "cruelladk",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/SmellyFineSageThunBeast-thTvkAH1Jp25BP0U",
+      "streamer": "lawisse_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13573,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
