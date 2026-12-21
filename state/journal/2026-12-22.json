@@ -146,6 +146,70 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T17:31:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 12 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip récolté ne dépasse le score de 5 requis ou ne respecte les critères stricts de fraîcheur et de stats. Faut-il abaisser temporairement le seuil de vues pour les streamers de la liste blanche lors des périodes calmes ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RichAuspiciousFennelYee-ia6nGyTBRMuka2hj",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/OriginalCleanSangCoolStoryBob-taRA2xPAZS-Biz2H",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SourCrunchyManateeLitty-qkE5c4dW4H-bYrzZ",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/DoubtfulImpartialPrariedogFailFish-f9GsmOrZsI48Rktj",
+      "streamer": "avamind",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/TastyElatedSaladCoolStoryBro-eaEPOZxeW-ntEQ4m",
+      "streamer": "mastersnakou",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips de la veille sur Twitch (Chowh1, AVAMind, etc.)",
+      "tweets": 0,
+      "reactions": 913,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes ou clips trop anciens par rapport au seuil de fraîcheur"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14764,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
