@@ -3170,13 +3170,31 @@
   },
   {
    "id": "0121-21_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Kamet0 réagit au freestyle improvisé de Kotei en live",
    "origin": "kamet0",
    "source_tweet": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
    "queue_id": "c-20261221-0731-kamet0-kotei-freestyle-2026-12-19",
-   "reserved_at_utc": "2026-12-21T12:05:28Z"
+   "reserved_at_utc": "2026-12-21T12:05:28Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "kamet0-kotei-freestyle-2026-12-19",
+   "expires_at_utc": "2026-12-26T20:50:12Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-21T12:06:13Z",
+   "titre": "Kotei détruit Billy en *freestyle*",
+   "legende": "Kotei a sorti ses meilleures rimes face à Billy en plein live chez Kameto. Qui a le meilleur flow d'après toi ?\n\nClip : twitch.tv/kamet0\n\n#kameto #kotei #billy #rebeudeter #twitchfr",
+   "titres_alt": [
+    "Kameto explose devant le *freestyle* de Kotei",
+    "Billy se fait éteindre en *freestyle*"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
