@@ -56,6 +56,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T16:32:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/ThoughtfulKindBobaDatSheffy-MW5jNcwgp7zgA_AW",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/EphemeralHotChamoisTwitchRPG-Dfl_3bU2IOMziNGg",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BusyDaintyLaptopBibleThump-F5z_tFI5jpCjL4UJ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/LovelySpicyCoffeeDxCat-KtCKVKAIGFkGZm8O",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/InterestingHungryRedpandaM4xHeh-6BGVyr49R7mhQcUu",
+      "streamer": "shaiiko",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12867,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
