@@ -2,44 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261219-0653-anyme-enleve-pantalon-lea-2026-12-12",
-   "added_at_utc": "2026-12-19T06:53:46Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Anyme enlève son pantalon en direct devant Léa",
-   "topic_key": "anyme-enleve-pantalon-lea-2026-12-12",
-   "origin": "anyme023",
-   "source_tweet": "https://www.twitch.tv/anyme023/clip/FitCheerfulKleeDxCat-ssXct13ja-tp2Rxk",
-   "primary_source": "https://www.twitch.tv/anyme023/clip/FitCheerfulKleeDxCat-ssXct13ja-tp2Rxk",
-   "source_time_utc": "2026-12-12T20:28:16Z",
-   "expires_at_utc": "2026-12-13T08:28:16Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "anyme023",
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/anyme023/clip/FitCheerfulKleeDxCat-ssXct13ja-tp2Rxk",
-   "media_repo_path": "",
-   "angle": "Gros buzz en Just Chatting avec plus de 28 000 vues pour ce clip d'Anyme.",
-   "titles": [
-    "Il enlève son pantalon en plein live",
-    "Anyme lâche un acte lunaire devant Léa"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 28369,
-    "releve_utc": "2026-12-19T06:47:39Z"
-   },
-   "closed_at_utc": "2026-12-19T07:27:42Z"
-  },
-  {
    "id": "c-20261219-1134-michou-gta6-sherpas-pompe",
    "added_at_utc": "2026-12-19T11:34:37Z",
    "found_by": "sources:twitch_clip",
@@ -461,6 +423,42 @@
     "dur": null
    },
    "closed_at_utc": "2026-12-21T03:09:49Z"
+  },
+  {
+   "id": "c-20261221-0731-kamet0-kotei-freestyle-2026-12-19",
+   "added_at_utc": "2026-12-21T07:31:27Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 réagit au freestyle improvisé de Kotei en live",
+   "topic_key": "kamet0-kotei-freestyle-2026-12-19",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+   "source_time_utc": "2026-12-19T20:50:12Z",
+   "expires_at_utc": "2026-12-26T20:50:12Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+   "media_repo_path": "",
+   "angle": "Kamet0 éclate de rire devant le freestyle lunaire de Kotei sur son stream",
+   "titles": [
+    "Quand Kotei lâche un freestyle en live et surprend tout le monde",
+    "Le freestyle improvisé de Kotei qui régale le tchat de Kameto"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 304,
+    "releve_utc": "2026-12-21T07:31:22Z"
+   }
   }
  ]
 }
