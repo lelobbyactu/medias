@@ -707,6 +707,42 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T09:31:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Faut-il intégrer des clips de Mynthos malgré l'absence de liste blanche si les vues dépassent 5000 ? Par défaut, non car le score et les stats restent faibles."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/NaiveAmazingPangolin4Head-1qp7WlRuZg2_tCGO",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
+      "streamer": "samueletienne",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13020,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
