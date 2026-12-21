@@ -550,6 +550,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T08:01:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 réagit au freestyle improvisé de Kotei en live, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/JoyousJoyousAniseOneHand-GjazFVLJEkc7zx83",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BeautifulBillowingBurritoPeoplesChamp-JG65g3_rcDegK7yq",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/ScaryCrowdedLarkM4xHeh-2tjLn_xiD5wWpR8O",
+      "streamer": "sir_thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Kamet0 / Kotei freestyle",
+      "tweets": 1,
+      "reactions": 305,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13006,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
