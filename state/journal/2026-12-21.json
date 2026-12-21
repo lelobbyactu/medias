@@ -840,6 +840,31 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T11:01:35Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip ni tweet n'atteint le seuil minimal de stats ou de fraîcheur pour aujourd'hui (21 décembre 2026). On maintient la file actuelle."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12645,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
