@@ -185,6 +185,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T01:59:16Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n❌ Michou sur GTA 6 découvre les mécaniques de groupe : 4.0/10, Le clip a plus de 62 h sans traction notable (316 vues) et l'action met trop de temps à se dénouer pour un moment sans enjeu dramatique.\n✅ Samia appelle Nono   *bébé* en plein live · 16:9 · 6/10 · file · au juge Claude\n❌ Mastu fait une chute lunaire en live : 5.0/10, Note de 5/10 sous le seuil d'envoi de 6 : faible traction, chute filmée de très loin et sous-titres tiers déjà incrustés.\n❌ NickEh30 braque une voiture en hurlant sur Fortnite : 4.0/10, Clip anglophone vieux de plus de 5 jours sur un gameplay Fortnite ordinaire sans aucune traction ni demande en France.\nFile : {\"en_attente\": 4, \"pris\": 0, \"publie\": 0, \"expire\": 1, \"ecarte\": 5}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 5,
+     "tokens": 51212,
+     "modeles": {
+      "gemini-flash-latest": 4,
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
