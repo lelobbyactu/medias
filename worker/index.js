@@ -3,6 +3,17 @@
 const REPO = "lelobbyactu/medias";
 const RAISONS = ["Sujet", "Titre", "Clip", "Montage", "Déjà vu"];
 
+// Horloge des deux comptes : [dépôt, workflow, minutes (null = toutes les 10 min), heures UTC (null = toutes), entrées].
+// Les workflows lancés ici n'ont plus de `schedule` GitHub (pas de doublon, donc pas de double quota Gemini).
+const PLANNING = [
+  ["lelobbyactu/medias", "veille.yml", [0, 30], null],
+  ["lelobbyactu/medias", "production.yml", [0], [3, 7, 12], { planifie: "oui" }],   // 11 h, 15 h, 20 h Taipei ; juge Claude à :41
+  ["lelobbyactu/sport", "bot.yml", null, null],
+  ["lelobbyactu/sport", "sourcing.yml", [10, 40], null],
+  ["lelobbyactu/sport", "juge.yml", [20, 50], null],
+  ["lelobbyactu/sport", "production.yml", [0], [6, 12, 17]],   // 7 h, 13 h, 18 h Paris (hiver) ; juge Claude à :50
+];
+
 async function sha256(s) {
   const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
   return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
@@ -15,8 +26,8 @@ async function tg(env, method, body) {
   return r.json();
 }
 
-function github(env, path, init = {}) {
-  return fetch(`https://api.github.com/repos/${REPO}/${path}`, {
+function github(env, path, init = {}, repo = REPO) {
+  return fetch(`https://api.github.com/repos/${repo}/${path}`, {
     ...init,
     headers: {
       Authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, "User-Agent": "lelobby-worker",
@@ -25,10 +36,10 @@ function github(env, path, init = {}) {
   });
 }
 
-async function dispatch(env, workflow, inputs) {
+async function dispatch(env, workflow, inputs, repo = REPO) {
   const r = await github(env, `actions/workflows/${workflow}/dispatches`, {
     method: "POST", body: JSON.stringify({ ref: "main", inputs }),
-  });
+  }, repo);
   return r.status === 204 ? null : `GitHub a répondu ${r.status}`;
 }
 
@@ -174,18 +185,34 @@ export default {
     return new Response("ok");
   },
 
-  // Cron toutes les heures : publication aux créneaux (heure de Paris, changement d'heure géré)
+  // Horloge du Lobby (21 déc. 2026) : les crons de GitHub Actions sont trop peu fiables (depuis le 19 déc., un
+  // passage toutes les ~4 h au lieu de toutes les 10-30 min). Le Worker passe toutes les 10 min et lance lui-même
+  // les workflows des deux comptes selon PLANNING (heures UTC), plus la publication Actu aux créneaux de Paris.
   async scheduled(event, env) {
+    const t = new Date(event.scheduledTime);
+    const m = Math.floor(t.getUTCMinutes() / 10) * 10, hu = t.getUTCHours();
+    const lancer = async (repo, wf, inputs) => {
+      const err = await dispatch(env, wf, inputs, repo);
+      if (!err) return;
+      console.log("dispatch", repo, wf, err);
+      const cle = `alerte:${repo}:${wf}`;   // une alerte Telegram par workflow toutes les 6 h au plus
+      if (await env.KV.get(cle)) return;
+      await env.KV.put(cle, "1", { expirationTtl: 6 * 3600 });
+      const owner = await env.KV.get("owner");
+      if (owner) await tg(env, "sendMessage", { chat_id: owner, text: `⚠️ Horloge : ${repo} ${wf} non lancé (${err}).` });
+    };
+    for (const [repo, wf, minutes, heures, inputs] of PLANNING) {
+      if (minutes && !minutes.includes(m)) continue;
+      if (heures && !heures.includes(hu)) continue;
+      await lancer(repo, wf, inputs || {});
+    }
+    if (m !== 0) return;
     const h = Number(new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", hourCycle: "h23", timeZone: "Europe/Paris" })
-      .format(new Date(event.scheduledTime)).slice(0, 2));
+      .format(t).slice(0, 2));
     // créneaux + un passage une heure après, pour confirmer les posts urgents et rattraper une publication interrompue
     const controle = [19, 22].includes(h);   // contrôle seulement : jamais un 2e post
     if (controle || [18, 21].includes(h)) {   // 2 créneaux depuis le 14 déc. 2026 (audit, décision d'Alix)
-      const err = await dispatch(env, "publish.yml", { mode: controle ? "confirmer" : "publier" });
-      if (err) {
-        const owner = await env.KV.get("owner");
-        if (owner) await tg(env, "sendMessage", { chat_id: owner, text: `⚠️ Créneau ${h} h : publication non lancée (${err}).` });
-      }
+      await lancer(REPO, "publish.yml", { mode: controle ? "confirmer" : "publier" });
     }
   },
 };

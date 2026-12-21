@@ -4,11 +4,14 @@
 # juge Claude (statut a_juger) ou Telegram. Lancé aussi par la veille pour un drama brûlant (hot = id du sujet).
 # Secrets : GEMINI_API_KEY, APIFY_TOKEN.
 name: production
+# Horloge : lancé à 3 h, 7 h et 12 h UTC par le Worker Cloudflare (worker/index.js, PLANNING) avec planifie=oui.
 on:
-  schedule:
-    - cron: "7 3,7,12 * * *"
   workflow_dispatch:
     inputs:
+      planifie:
+        description: "oui = passage planifié (respecte l'interrupteur AUTO_ACTIF) ; vide = lancement à la main"
+        required: false
+        default: ""
       hot:
         description: "Id du sujet (drama brûlant) à monter en urgence ; vide = session normale"
         required: false
@@ -18,7 +21,7 @@ permissions:
 concurrency: { group: production, cancel-in-progress: false }
 jobs:
   produire:
-    if: ${{ vars.AUTO_ACTIF == 'oui' || github.event_name == 'workflow_dispatch' }}
+    if: ${{ vars.AUTO_ACTIF == 'oui' || inputs.planifie != 'oui' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

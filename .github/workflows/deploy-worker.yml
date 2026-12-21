@@ -66,7 +66,7 @@ jobs:
           workers_dev = true
           kv_namespaces = [ { binding = "KV", id = "$kv" } ]
           [triggers]
-          crons = ["0 * * * *"]
+          crons = ["*/10 * * * *"]
           TOML
       - name: Déployer
         run: |
