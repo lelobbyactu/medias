@@ -379,6 +379,115 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T19:32:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 14 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Mawkzy enchaîne une action incroyable sur Rocket League, 6)\nÉcartés journalisés : 12",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/florence/clip/WildUnsightlySeahorseSSSsss-xneNtsn2bZh6Z87x",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/CaringInspiringDolphinOhMyDog--8YZEOu4fVrCCNn9",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dofla/clip/RudeDepressedLapwingEagleEye-GBwAuCUnFthELZg_",
+      "streamer": "dofla",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dofla/clip/PhilanthropicPolishedVelociraptorSwiftRage-mh3SvKFKPPErrPGe",
+      "streamer": "dofla",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/RepleteFastUdonDogFace-PXyJMX_oQ14USmZ-",
+      "streamer": "qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/buzzftn/clip/WrongLivelyVelociraptorGivePLZ-OuA7wn_6a99s7Jz8",
+      "streamer": "buzzftn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/EvilAliveWasabiBleedPurple-m8BtcMkmVrULsIAm",
+      "streamer": "khadim",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/RudeMushyKathyUncleNox-4Q_8c5jCVL2eSsYk",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/raffale_/clip/EncouragingTenderLemurSpicyBoy-lrv5h5Tt5BZO93QV",
+      "streamer": "raffale_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lydia__am/clip/BoldPoliteDadBudBlast-5w3bvbZEY7oog-Qb",
+      "streamer": "lydia__am",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chef_zhab/clip/FrailPlacidPotPhilosoraptor-3mok7GQrHMFCxogO",
+      "streamer": "chef_zhab",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/laink/clip/KindAnnoyingGaurBabyRage-Hq6x2-aQcsZD-EqQ",
+      "streamer": "laink",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/RelentlessTubularHareRaccAttack-_IuVGCqgMwA-K4gV",
+      "streamer": "mawkzy_",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/BlightedPreciousOctopusImGlitch-68sA1aRp0Zhh-lQ7",
+      "streamer": "le_corbz",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mawkzy Rocket League",
+      "tweets": 1,
+      "reactions": 9278,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Le_corbz nouveau rap",
+      "tweets": 1,
+      "reactions": 8272,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16103,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
