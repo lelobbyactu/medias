@@ -271,6 +271,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T18:31:19Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/dhalen/clip/ImpossiblePhilanthropicCroquettePoooound-rs9MWmMuh8bh_Xry",
+      "streamer": "dhalen",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/CharmingUnsightlyRadishPraiseIt-WOO-z52o7vvp59_s",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/souinsane/clip/ToughCoyDotterelPhilosoraptor-I-r_7J0kwzcp1czf",
+      "streamer": "souinsane",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/BetterSmellyGiraffeTooSpicy-5glZCr4CPfeLkmsr",
+      "streamer": "chesscomfr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/SmellyFineSageThunBeast-thTvkAH1Jp25BP0U",
+      "streamer": "lawisse_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/RoughNurturingSquirrelNononoCat-22u0_hzDuyAywgNl",
+      "streamer": "mastersnakou",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13245,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
