@@ -204,6 +204,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T02:31:37Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 23 lus\nFile : +1 (dont 0 à sourcer ; meilleur : NickEh30 braque une voiture en hurlant sur Fortnite, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on garde les clips de NickEh30 malgré le fait qu'il soit un streamer américain, sachant que le clip ne contient presque pas de paroles et fait de gros scores ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 23,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/YawningBovineDurianFreakinStinkin-zZRG5q_vhiOZ7wr1",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BoxyPlainAntelopeTBTacoRight-6ugs0rBARgPbNDXU",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FurryConsiderateMinkNononoCat-IZkn5Eav5mF7L2nu",
+      "streamer": "nickeh30",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Fortnite et GTA 6 de la semaine",
+      "tweets": 12,
+      "reactions": 500,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17397,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
