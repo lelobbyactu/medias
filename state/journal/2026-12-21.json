@@ -138,6 +138,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-21T00:41:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 40 lus\nFile : +1 (dont 0 à sourcer ; meilleur : NickEh30 braque une voiture en hurlant sur Fortnite, 5)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 40,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TentativeSquareHerringDAESuppy-VJU6bpOSOh3uTtl_",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/CallousCarefulOryxFloof-pdoYkJxYD-usTrDl",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FurryConsiderateMinkNononoCat-IZkn5Eav5mF7L2nu",
+      "streamer": "nickeh30",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Fortnite et streamers divers",
+      "tweets": 0,
+      "reactions": 5998,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20869,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
