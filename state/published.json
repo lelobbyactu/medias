@@ -3194,7 +3194,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Kotei et Billy s'affrontent en battle d'improvisation sur The Rhyme Game pendant que Kameto assiste au carnage et explose de rire.",
+    "raison": "Gros trio adoré du public français (Kameto, Kotei, Billy) sur un jeu de rimes très divertissant qui démarre directement sur la phase de rap.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
