@@ -1577,6 +1577,24 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T07:04:07Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n❌ Joueur du Grenier galère sur un jeu en direct : 4.0/10, Moment de stream ordinaire vieux de plus de 75 h sans aucune traction ni demande d'actualité en France.\nFile : {\"en_attente\": 1, \"pris\": 0, \"publie\": 0, \"expire\": 8, \"ecarte\": 6}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 1,
+     "tokens": 13334,
+     "modeles": {
+      "gemini-flash-latest": 1
+     }
+    }
+   }
   }
  ]
 }
