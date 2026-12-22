@@ -151,7 +151,7 @@ def x_avec_secours(terme, max_items, query_type="Latest", reste=1.0):
     return [], False, depense, essais
 
 def x_passage(q, c):
-    """Un run par recherche, à la suite : comptes suivis d'abord, puis mots-clés, tant que la dépense estimée reste sous
+    """Un run par recherche, à la suite, dans l'ordre de `lobby.py queries`, tant que la dépense estimée reste sous
     `budget_passage_usd` et la durée sous `duree_max_s`. Renvoie (tweets, erreurs, numéros des recherches lues) : une
     recherche non lue garde sa période et la reprend au passage suivant."""
     xc = c.get("auto", {}).get("x", {}); budget = xc.get("budget_passage_usd", 0.036); fin = time.time() + xc.get("duree_max_s", 600)

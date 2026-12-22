@@ -181,9 +181,14 @@ def cmd_queries(a):
     if xt.get("on"):
         qs += [f"{q}{'' if 'min_faves:' in q else ' min_faves:' + str(xt.get('min_faves', 500))} since:{depuis(nb_comptes + j)} -filter:retweets"
                for j, q in enumerate(xt.get("queries", []))]
-    # comptes suivis d'abord (fiables et peu chers), puis les mots-clés, en commençant par un autre à chaque passage
-    cles = list(range(nb_comptes, len(qs))); k = int(m.get("x_passages", 0)) % len(cles) if cles else 0
-    recherches = [{"n": n, "comptes": n < nb_comptes, "terme": qs[n]} for n in [*range(nb_comptes), *cles[k:], *cles[:k]]]
+    # La recherche lue il y a le plus longtemps d'abord (jamais lue en premier) : le budget coupe le passage avant la fin, et
+    # un ordre fixe laissait toujours les mêmes de côté (22 déc. 2026). Deux recherches de comptes, puis une par mots-clés.
+    def anciennes(ns): return sorted(ns, key=lambda n: lus.get(str(n), ""))
+    comptes, cles = anciennes(range(nb_comptes)), anciennes(range(nb_comptes, len(qs)))
+    ordre = []
+    while comptes or cles:
+        ordre += comptes[:2] + cles[:1]; comptes, cles = comptes[2:], cles[1:]
+    recherches = [{"n": n, "comptes": n < nb_comptes, "terme": qs[n]} for n in ordre]
     q = load(Q, {"candidates": []})
     ouverts = [{"topic_key": e["topic_key"], "topic": e["topic"], "status": e["status"]} for e in q.get("candidates", [])
                if e["status"] == "en_attente" or (t - parse(e["added_at_utc"])).total_seconds() < 48 * 3600]
