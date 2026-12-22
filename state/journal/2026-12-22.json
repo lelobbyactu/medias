@@ -908,6 +908,85 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T00:01:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : RAS\nÉcartés journalisés : 9",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau tweet ni clip éligible de moins de 7 jours n'a été remonté par la veille X ou les sources Twitch pour alimenter la file ce matin. Faut-il élargir les requêtes de secours ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/DepressedLuckyRabbitOSfrog-70RJTwXBr8kQOz9W",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zwave/clip/SpotlessConcernedDurianAliens-R4Joy5yPi84HrQPA",
+      "streamer": "zwave",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/CovertExuberantMoonRitzMitz-VoGXYR8U44h-R2rv",
+      "streamer": "benzaie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/ObedientRelentlessMushroomWutFace-FITPcPoBLoS4Iyxm",
+      "streamer": "benzaie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/LongAstuteWombatYouWHY-aJpN5e0EeQA1DgNY",
+      "streamer": "mickalow",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/enkeo_/clip/BadAlluringPastaShadyLulu-4FJT9NAECXEAr_WC",
+      "streamer": "enkeo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/enkeo_/clip/ReliableSincereMuleChefFrank-ERSDe7-kqMNE8Pit",
+      "streamer": "enkeo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mrbboy45/clip/MuddySourOstrichAllenHuhu-FcL-CY8ewdw8KkPz",
+      "streamer": "mrbboy45",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/SoftEnthusiasticGarbageCharlieBitMe-mUh1aia5U9cNXleg",
+      "streamer": "kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch hors X récents",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : clips trop anciens (plus de 7 jours pour le gaming) ou sous les seuils de traction requis."
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14495,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
