@@ -1833,6 +1833,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T10:01:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Domingo vit un moment extrêmement gênant en direct, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/TameExuberantFennelPMSTwin-TiHoK1Z9scKVAUrg",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/RefinedUnusualLorisThisIsSparta-fCjeUIeaLOu7YPai",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/thegreatreview/clip/TamePatientKumquatNotATK-hNU-4Eo0wIMwThig",
+      "streamer": "thegreatreview",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/asunasanchi/clip/IntelligentSneakyMarrowImGlitch-w1bDzH5bMOS4fMd4",
+      "streamer": "asunasanchi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ShyWiseGoblinItsBoshyTime-EParshnIDfAo2w_X",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Domingo honte en direct",
+      "tweets": 1,
+      "reactions": 334,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13565,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
