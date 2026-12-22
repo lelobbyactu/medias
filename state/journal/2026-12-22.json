@@ -1548,6 +1548,35 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T07:01:16Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Joueur du Grenier galère sur un jeu en direct, 5)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12088,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
