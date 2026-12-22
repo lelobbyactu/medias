@@ -1183,6 +1183,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T23:31:33Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +0 (dont 0 à sourcer ; meilleur : MasterSnakou glisse d'une façon lunaire sur GTA 6 en direct, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/BombasticSleepyJuice4Head-L0qbo2r5MzKzJ6p-",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CogentOnerousRingCurseLit-dV-_0Y96IGplzGTN",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MagnificentWealthyPistachioOSsloth-G2OXzOyyRv3JrNsT",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AmusedBillowingDaikonBudStar-MQBLkSs6qBmZ5NJN",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips de gameplay GTA 6 et moments insolites des streamers",
+      "tweets": 0,
+      "reactions": 514,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14417,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
