@@ -856,6 +856,226 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T22:07:22Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 106 (comptes distincts : 33, dont tendance : 5)\nSources hors X : 2 lus\nFile : +3 (dont 1 à sourcer ; meilleur : Nintendo dévoile la bande-annonce officielle du film live-action The Legend of Zelda, 8)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on valide le trailer officiel du film Zelda directement comme clip source pour le format d'actu sans clip de stream ?"
+   ],
+   "stats": {
+    "tweets_lus": 106,
+    "comptes": 33,
+    "tweets_tendance": 5,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 21,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 28,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": false,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "ERREUR",
+        "message": "IncompleteRead(38 bytes read)"
+       },
+       {
+        "acteur": "altimis~scweet",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "The service is at its capacity for a moment. Please retry in a few minutes."
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 11,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 28,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik was busy, so 1 target failed. Busy answers are never charged. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why f"
+       },
+       {
+        "acteur": "altimis~scweet",
+        "tweets": 5,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 8,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 28,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": false,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "The run reached its time limit. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why for each input."
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0291,
+    "clips_vus": [
+     {
+      "url": "https://x.com/Fortnite/status/2135495679162335481",
+      "streamer": "Fortnite",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Minecraft/status/2135440065707024628",
+      "streamer": "Minecraft",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/PlayStation/status/2135435209340317790",
+      "streamer": "PlayStation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Sheep_Esports/status/2135493334340636843",
+      "streamer": "Sheep_Esports",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/NintendoAmerica/status/2135377437403807814",
+      "streamer": "NintendoAmerica",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2135485187760795795",
+      "streamer": "FrenchRapUS",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/GTAVI_Countdown/status/2135428750724739329",
+      "streamer": "GTAVI_Countdown",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2135455425139007826",
+      "streamer": "FrenchRapUS",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "The Legend of Zelda Live-Action Movie Trailer",
+      "tweets": 15,
+      "reactions": 35000,
+      "meilleur_tweet": "https://x.com/NintendoAmerica/status/2135377437403807814",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Travis Scott x Lucia (GTA 6) Music Video",
+      "tweets": 8,
+      "reactions": 5000,
+      "meilleur_tweet": "https://x.com/FrenchRapUS/status/2135485187760795795",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Hamza La Douane à l'Élysée",
+      "tweets": 12,
+      "reactions": 4000,
+      "meilleur_tweet": "https://x.com/FrenchRapUS/status/2135455425139007826",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 43078,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
