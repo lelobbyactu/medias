@@ -987,6 +987,70 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T00:31:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip collecté n'atteint le seuil de score de 5 avec une traction suffisante ce coup-ci. Doit-on abaisser exceptionnellement le plancher pour certains replays de streameurs en période creuse ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/DepressedLuckyRabbitOSfrog-70RJTwXBr8kQOz9W",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zwave/clip/SpotlessConcernedDurianAliens-R4Joy5yPi84HrQPA",
+      "streamer": "zwave",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/TenuousEmpathicSpaghettiNinjaGrumpy-OpTNQEPxtR4Kg6vy",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MuddyResilientNeanderthalFUNgineer-LQWGi4cf2vl7SKBd",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AbnegateResoluteAsteriskSwiftRage-kghDvFVWUZUBfgyw",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/InspiringElegantMouseRuleFive-tgbprGTiUBLFd__L",
+      "streamer": "mistermv",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch de la veille (VALORANT, GTA 6, Rocket League)",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : scores de traction insuffisants et absence de moment fort validé sur la période."
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14270,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
