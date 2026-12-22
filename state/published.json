@@ -3227,13 +3227,31 @@
   },
   {
    "id": "0122-22_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Domingo vit un moment gênant en direct",
    "origin": "domingo",
    "source_tweet": "https://www.twitch.tv/domingo/clip/ShyWiseGoblinItsBoshyTime-EParshnIDfAo2w_X",
    "queue_id": "c-20261222-0931-domingo-honte-direct-2026-12-21",
-   "reserved_at_utc": "2026-12-22T12:17:34Z"
+   "reserved_at_utc": "2026-12-22T12:17:34Z",
+   "clip": {
+    "url": "https://www.twitch.tv/domingo/clip/ShyWiseGoblinItsBoshyTime-EParshnIDfAo2w_X",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "domingo-honte-direct-2026-12-21",
+   "expires_at_utc": "2026-12-28T19:48:51Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-22T12:19:25Z",
+   "titre": "Domingo galère sur un | *calcul* de CP",
+   "legende": "7x6 ? Domingo n'est plus trop sûr de lui sur ce coup-là. C'est quoi ton pire moment de solitude en live ?\n\nClip : twitch.tv/domingo\n\n#domingo #twitchfr #maths #fail #humour",
+   "titres_alt": [
+    "Domingo se tape la | *honte* en calcul",
+    "Domingo perd ses | *moyens* en direct"
+   ],
+   "judge_score": "9/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
