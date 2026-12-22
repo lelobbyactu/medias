@@ -2148,6 +2148,88 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T13:01:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 10 lus\nFile : RAS\nÉcartés journalisés : 10",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/GorgeousHungryGarlicDuDudu-W9QWPTRtexZWuOt7",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/DarkZanyPheasantPoooound-80TaIroNXRyd2y2j",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RudeVenomousPangolinPeteZaroll-agVAAF1am4WpqiSO",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/GiantPatientManateeSquadGoals-jMZ2b0IqCJ20D-rr",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AuspiciousTransparentMonkeySeemsGood-8M4FzvxFhrp0gV6K",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/AgileProductiveSproutCurseLit-JF0rywkxDpA2NWV4",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/GlutenFreeHeadstrongCrabsRiPepperonis-I75bHjnsENMM2vdW",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BeautifulPoisedGrousePrimeMe-fRWFduka3BezNCif",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/CaringClumsyRabbitNerfRedBlaster-1OIN5IapkU-4fL2q",
+      "streamer": "talmo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/LaconicJollyOstrichBrainSlug-OXcty93JjUj2iFMm",
+      "streamer": "xababtv",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch hors X récents",
+      "tweets": 10,
+      "reactions": 4500,
+      "meilleur_tweet": "",
+      "resultat": "écarté : scores et stats sous le seuil d'exigence du Lobby"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14833,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
