@@ -1182,6 +1182,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T02:02:25Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip ou tweet valide n'a été trouvé lors de cette session de veille. Faut-il lancer une recherche ciblée de secours sur X ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/doigby/clip/CreativeRoundGoshawkPoooound-kFnD1My0vxUeq4mV",
+      "streamer": "doigby",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kylio0o/clip/BumblingSaltyMonitorCorgiDerp-jRl5wKVMKwv0l0R9",
+      "streamer": "kylio0o",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itslexah/clip/LivelyBombasticRabbitSSSsss-hVao1Mf3cC6WDr-K",
+      "streamer": "itslexah",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12606,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
