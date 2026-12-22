@@ -370,12 +370,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 9278,
     "releve_utc": "2026-12-21T19:31:27Z"
-   }
+   },
+   "closed_at_utc": "2026-12-22T14:04:50Z"
   },
   {
    "id": "c-20261221-1932-le-corbz-nouveau-rap-live-2026-12-15",
@@ -653,6 +654,87 @@
     "dur": null
    },
    "closed_at_utc": "2026-12-22T12:19:56Z"
+  },
+  {
+   "id": "c-20261222-1404-gta6-joueur-japonais-distance-extreme-20",
+   "added_at_utc": "2026-12-22T14:04:50Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Un joueur japonais réalise un headshot à distance extrême sur GTA 6",
+   "topic_key": "gta6-joueur-japonais-distance-extreme-2026-12-21",
+   "origin": "iGreedZz",
+   "source_tweet": "https://x.com/gta6hubfr/status/2135071121829396970",
+   "primary_source": "https://x.com/gta6hubfr/status/2135071121829396970",
+   "source_time_utc": "2026-12-21T17:53:17Z",
+   "expires_at_utc": "2026-12-28T17:53:17Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "LaTwitchance",
+    "iGreedZz"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2135045119078232064/vid/avc1/720x1278/NBCbOdALiHL07WMz.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Près de 4 000 likes et 2M de vues sur X pour ce tir de précision lunaire dans GTA 6",
+   "titles": [
+    "Il élimine un gang à une distance impossible sur GTA 6",
+    "Le tir de sniper le plus dingue vu sur GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2028592,
+    "likes": 3940,
+    "commentaires": 137,
+    "reprises": 365,
+    "abonnes": 16718,
+    "releve_utc": "2026-12-22T14:01:32Z"
+   }
+  },
+  {
+   "id": "c-20261222-1404-gatouz-argent-regret-pere-2026-12-21",
+   "added_at_utc": "2026-12-22T14:04:50Z",
+   "found_by": "veille",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Gatouz se confie sur sa richesse et avoue qu'il donnerait tout pour revoir son père",
+   "topic_key": "gatouz-argent-regret-pere-2026-12-21",
+   "origin": "vxdaxtu",
+   "source_tweet": "https://x.com/LaTwitchance/status/2135144005046612184",
+   "primary_source": "https://x.com/LaTwitchance/status/2135144005046612184",
+   "source_time_utc": "2026-12-21T22:42:54Z",
+   "expires_at_utc": "2026-12-23T10:42:54Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "vxdaxtu"
+   ],
+   "media_url": "https://video.twimg.com/amplify_video/2135143864067362816/vid/avc1/576x1024/VURxddQFNDfjiTlV.mp4?tag=29",
+   "media_repo_path": "",
+   "angle": "Plus de 1 200 likes et 1M de vues pour cette séquence émotion forte de Gatouz",
+   "titles": [
+    "« Je donnerais tout pour revoir mon père » : Gatouz ému en live",
+    "Gatouz cash sur sa fortune et ses regrets"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1036495,
+    "likes": 1220,
+    "commentaires": 57,
+    "reprises": 140,
+    "abonnes": 101592,
+    "releve_utc": "2026-12-22T14:01:32Z"
+   }
   }
  ]
 }
