@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.42,0:00:01.74,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}7{\c&HFFFFFF&} X 6
+Dialogue: 0,0:00:01.74,0:00:02.08,Sub,,0,0,0,,{\pos(540,940)}7 {\c&H3DFFF2&}X{\c&HFFFFFF&} 6
+Dialogue: 0,0:00:02.08,0:00:02.98,Sub,,0,0,0,,{\pos(540,940)}7 X {\c&H3DFFF2&}6{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.40,0:00:04.84,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} 7
+Dialogue: 0,0:00:04.84,0:00:05.58,Sub,,0,0,0,,{\pos(540,940)}C'EST {\c&H3DFFF2&}7{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.74,0:00:07.20,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PARDON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.20,0:00:07.38,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON,{\c&HFFFFFF&} NON, PARDON,
+Dialogue: 0,0:00:07.38,0:00:07.42,Sub,,0,0,0,,{\pos(540,940)}NON, {\c&H3DFFF2&}NON,{\c&HFFFFFF&} PARDON,
+Dialogue: 0,0:00:07.42,0:00:07.68,Sub,,0,0,0,,{\pos(540,940)}NON, NON, {\c&H3DFFF2&}PARDON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.68,0:00:08.12,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PARDON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.12,0:00:08.44,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}J'AI{\c&HFFFFFF&} TOUJOURS EU
+Dialogue: 0,0:00:08.44,0:00:08.56,Sub,,0,0,0,,{\pos(540,940)}J'AI {\c&H3DFFF2&}TOUJOURS{\c&HFFFFFF&} EU
+Dialogue: 0,0:00:08.56,0:00:08.68,Sub,,0,0,0,,{\pos(540,940)}J'AI TOUJOURS {\c&H3DFFF2&}EU{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.68,0:00:08.78,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} PROBLÈME MENTAL
+Dialogue: 0,0:00:08.78,0:00:08.98,Sub,,0,0,0,,{\pos(540,940)}UN {\c&H3DFFF2&}PROBLÈME{\c&HFFFFFF&} MENTAL
+Dialogue: 0,0:00:08.98,0:00:09.22,Sub,,0,0,0,,{\pos(540,940)}UN PROBLÈME {\c&H3DFFF2&}MENTAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.22,0:00:09.38,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AVEC{\c&HFFFFFF&} 7 X 6
+Dialogue: 0,0:00:09.38,0:00:09.52,Sub,,0,0,0,,{\pos(540,940)}AVEC {\c&H3DFFF2&}7{\c&HFFFFFF&} X 6
+Dialogue: 0,0:00:09.52,0:00:09.64,Sub,,0,0,0,,{\pos(540,940)}AVEC 7 {\c&H3DFFF2&}X{\c&HFFFFFF&} 6
+Dialogue: 0,0:00:09.64,0:00:10.48,Sub,,0,0,0,,{\pos(540,940)}AVEC 7 X {\c&H3DFFF2&}6{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.72,0:00:11.12,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON,{\c&HFFFFFF&} PARDON.
+Dialogue: 0,0:00:11.12,0:00:11.92,Sub,,0,0,0,,{\pos(540,940)}NON, {\c&H3DFFF2&}PARDON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.12,0:00:12.42,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}L'OCÉAN{\c&HFFFFFF&} ROYAUME
+Dialogue: 0,0:00:12.42,0:00:12.70,Sub,,0,0,0,,{\pos(540,940)}L'OCÉAN {\c&H3DFFF2&}ROYAUME{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.70,0:00:12.80,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} KOUCH SE TROUVAIT
+Dialogue: 0,0:00:12.80,0:00:13.06,Sub,,0,0,0,,{\pos(540,940)}DE {\c&H3DFFF2&}KOUCH{\c&HFFFFFF&} SE TROUVAIT
+Dialogue: 0,0:00:13.06,0:00:13.22,Sub,,0,0,0,,{\pos(540,940)}DE KOUCH {\c&H3DFFF2&}SE{\c&HFFFFFF&} TROUVAIT
+Dialogue: 0,0:00:13.22,0:00:13.42,Sub,,0,0,0,,{\pos(540,940)}DE KOUCH SE {\c&H3DFFF2&}TROUVAIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.42,0:00:13.54,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AU{\c&HFFFFFF&} SUD DE L'EGYPTE
+Dialogue: 0,0:00:13.54,0:00:13.66,Sub,,0,0,0,,{\pos(540,940)}AU {\c&H3DFFF2&}SUD{\c&HFFFFFF&} DE L'EGYPTE
+Dialogue: 0,0:00:13.66,0:00:13.76,Sub,,0,0,0,,{\pos(540,940)}AU SUD {\c&H3DFFF2&}DE{\c&HFFFFFF&} L'EGYPTE
+Dialogue: 0,0:00:13.76,0:00:14.78,Sub,,0,0,0,,{\pos(540,940)}AU SUD DE {\c&H3DFFF2&}L'EGYPTE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.78,0:00:14.94,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON,{\c&HFFFFFF&} MAIS PARDON,
+Dialogue: 0,0:00:14.94,0:00:15.00,Sub,,0,0,0,,{\pos(540,940)}NON, {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} PARDON,
+Dialogue: 0,0:00:15.00,0:00:15.34,Sub,,0,0,0,,{\pos(540,940)}NON, MAIS {\c&H3DFFF2&}PARDON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.34,0:00:16.18,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PARDON{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.24,0:00:17.64,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON,{\c&HFFFFFF&} NON, PARDON,
+Dialogue: 0,0:00:17.64,0:00:17.82,Sub,,0,0,0,,{\pos(540,940)}NON, {\c&H3DFFF2&}NON,{\c&HFFFFFF&} PARDON,
+Dialogue: 0,0:00:17.82,0:00:18.08,Sub,,0,0,0,,{\pos(540,940)}NON, NON, {\c&H3DFFF2&}PARDON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.08,0:00:18.38,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PARDON,{\c&HFFFFFF&} PARDON NON,
+Dialogue: 0,0:00:18.38,0:00:18.60,Sub,,0,0,0,,{\pos(540,940)}PARDON, {\c&H3DFFF2&}PARDON{\c&HFFFFFF&} NON,
+Dialogue: 0,0:00:18.60,0:00:18.88,Sub,,0,0,0,,{\pos(540,940)}PARDON, PARDON {\c&H3DFFF2&}NON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.88,0:00:18.88,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} LÀ
+Dialogue: 0,0:00:18.88,0:00:19.64,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}LÀ{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.10,0:00:20.50,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON,{\c&HFFFFFF&} MAIS LÀ,
+Dialogue: 0,0:00:20.50,0:00:20.58,Sub,,0,0,0,,{\pos(540,940)}NON, {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} LÀ,
+Dialogue: 0,0:00:20.58,0:00:20.78,Sub,,0,0,0,,{\pos(540,940)}NON, MAIS {\c&H3DFFF2&}LÀ,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.78,0:00:20.92,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUR{\c&HFFFFFF&} CETTE TABLE, NON,
+Dialogue: 0,0:00:20.92,0:00:21.10,Sub,,0,0,0,,{\pos(540,940)}SUR {\c&H3DFFF2&}CETTE{\c&HFFFFFF&} TABLE, NON,
+Dialogue: 0,0:00:21.10,0:00:21.50,Sub,,0,0,0,,{\pos(540,940)}SUR CETTE {\c&H3DFFF2&}TABLE,{\c&HFFFFFF&} NON,
+Dialogue: 0,0:00:21.50,0:00:21.66,Sub,,0,0,0,,{\pos(540,940)}SUR CETTE TABLE, {\c&H3DFFF2&}NON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.66,0:00:21.76,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} PARDON
+Dialogue: 0,0:00:21.76,0:00:22.00,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}PARDON{\c&HFFFFFF&}
