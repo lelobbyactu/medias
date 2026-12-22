@@ -54,6 +54,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T16:33:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip éligible avec un score supérieur au seuil de 5 n'a été trouvé dans la collecte actuelle. Devons-nous élargir la recherche sur de nouvelles fenêtres de tir ? Par défaut, la file reste en l'état."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FurryKitschyPuddingPlanking-yfqfCR-svFT899IT",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/InspiringFaithfulWalrusDBstyle-TVpc0w6ZhJWE8VEf",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GoldenArborealYakSSSsss-A14kQ1r-Qn9E-Prc",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/PlainPowerfulLegAsianGlow-hf8CHwbw51SsXOTl",
+      "streamer": "altair",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch récents divers sans traction majeure",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes et clips trop anciens"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14140,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
