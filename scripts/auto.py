@@ -85,12 +85,14 @@ def _scweet_vers_tweet(it):
 
 X_MESSAGE = {"texte": ""}   # message de l'acteur quand le dernier run X n'a rien rendu
 
-def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
-    """Recherche X via Apify (acteur de config.json `apify_x_actor`). Historique : xquik répondait 503 « busy » (19 déc. 2026) ;
-    apidojo~tweet-scraper ne rend que des lignes vides `noResults` sur le plan gratuit après le 1er run (testé le 20 déc.) ;
-    altimis~scweet marche (OR de from:, mots-clés, min_faves, testé le 20 déc.) : 0,006 $ par run + 0,0003 $ par tweet,
-    au moins 100 tweets demandés par run, donc plafond de dépense par run (règle d'Alix du 14 déc. 2026)."""
-    c = L.cfg(); acteur = c.get("apify_x_actor", "altimis~scweet")
+def x_recherche(search_terms, max_items, timeout_s, query_type="Latest", acteur=None):
+    """Un run Apify de recherche X avec un acteur de config.json (`apify_x_acteurs`). Constats du 22 déc. 2026 :
+    xquik (0,15 $ les 1000 tweets) lit bien les recherches par comptes (from:), mais répond presque toujours « busy » (503)
+    aux recherches par mots-clés, sans les facturer ; altimis~scweet (0,006 $ par run + 0,30 $ les 1000) lit les deux quand
+    il a de la place, essai gratuit de 3000 tweets au total. Écartés : apidojo (vide sur le plan gratuit), winterlock
+    (ignore les OR), feedminer, clearcaption, apitai et scrape.badger (0 tweet ou lecture partielle).
+    Plafond de dépense et durée maximale sur chaque run (règle d'Alix du 14 déc. 2026)."""
+    c = L.cfg(); acteur = acteur or next(iter(x_acteurs(c))); tarif = x_acteurs(c)[acteur]
     if acteur.startswith("altimis"):
         since = None; termes = []
         for q in search_terms:   # scweet prend la date à part (le format since:…_UTC de X est mal relu)
@@ -102,10 +104,10 @@ def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
         body = {"scrape": "tweets", "search_terms": termes, "max_items": max(100, max_items),
                 "search_sort": "Top" if query_type == "Top" else "Latest"}
         if since: body["since"] = since
-        plafond = max(0.036, round(c.get("apify_x_depart_run", 0.006) + max_items * c.get("apify_x_prix_tweet", 0.0003) * 1.2, 3))
+        plafond = max(0.036, round(tarif["depart_run"] + max_items * tarif["prix_tweet"] * 1.2, 3))
         qs = urllib.parse.urlencode({"timeout": timeout_s, "maxTotalChargeUsd": plafond})
     else:
-        plafond = round(max_items * c.get("apify_x_prix_tweet", 0.0004) * 1.2 + 0.01, 3)
+        plafond = round(max_items * tarif["prix_tweet"] * 1.2 + 0.01, 3)
         qs = urllib.parse.urlencode({"timeout": timeout_s, "maxItems": max_items, "maxTotalChargeUsd": plafond})
         if acteur.startswith("xquik"): body = {"queryType": query_type, "maxItems": max_items, "searchTerms": search_terms}
         else: body = {"searchTerms": search_terms, "sort": "Top" if query_type == "Top" else "Latest", "maxItems": max_items}
@@ -118,34 +120,56 @@ def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
         except Exception: pass
     items = apify("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&limit={max(100, max_items)}", timeout=120)
     if isinstance(items, dict): items = items.get("items", [])
-    X_MESSAGE["texte"] = "" if items else (run.get("statusMessage") or "")   # scweet finit « SUCCEEDED » même quand il refuse le run
+    X_MESSAGE["texte"] = "" if items else (run.get("statusMessage") or "")   # les acteurs finissent « SUCCEEDED » même quand ils refusent
     if acteur.startswith("altimis"): items = [_scweet_vers_tweet(i) for i in items if isinstance(i, dict)]
     else: items = [i for i in items if isinstance(i, dict) and not i.get("noResults")]
     return items, st
 
-def x_passage(q, c):
-    """Un run par recherche, à la suite. Un run groupé perd presque toutes les recherches (testé le 22 déc. 2026 : les 9 ensemble
-    = 18 tweets, tous de la 1re ; la 3e seule = 19 tweets). Les recherches prioritaires d'abord, puis la rotation, tant que la
-    dépense estimée du passage reste sous `budget_passage_usd`. Renvoie (tweets, erreurs)."""
-    termes = q.get("searchTermsParRun") or q["searchTerms"]
-    budget = c.get("auto", {}).get("x", {}).get("budget_passage_usd", 0.036)
-    depart, prix = c.get("apify_x_depart_run", 0.006), c.get("apify_x_prix_tweet", 0.0003)
-    vus, erreurs, depense = {}, [], 0.0
-    JOURNAL["stats"]["x_requetes"] = []
-    for i, terme in enumerate(termes):
-        if depense + depart > budget: break
-        if i: time.sleep(5)   # plan gratuit : un seul run à la fois
-        try:
-            items, st = x_recherche([terme], q["maxItems"], 150)
+def x_acteurs(c):
+    """Acteurs X dans l'ordre d'essai : {nom: {prix_tweet, depart_run, timeout_s}}."""
+    return c["apify_x_acteurs"]
+
+X_REFUS = re.compile(r"busy|failed|capacity|one_run|one run|cooldown|retry|try again|unavailable|did not finish|limit", re.I)
+
+def x_lue(items, st):
+    """La recherche a-t-elle vraiment été lue ? 0 tweet sans message de refus = période calme, donc lue."""
+    return bool(items) or (st == "SUCCEEDED" and not X_REFUS.search(X_MESSAGE["texte"]))
+
+def x_avec_secours(terme, max_items, query_type="Latest", reste=1.0):
+    """Essaie les acteurs dans l'ordre, jusqu'à une vraie lecture. Renvoie (tweets, lue, dépense estimée, essais)."""
+    depense, essais = 0.0, []
+    for acteur, tarif in x_acteurs(L.cfg()).items():
+        # le secours coûte plus cher : seulement s'il reste de quoi payer son départ et une vingtaine de tweets
+        if essais and depense + tarif["depart_run"] + 20 * tarif["prix_tweet"] > reste: break
+        try: items, st = x_recherche([terme], max_items, tarif["timeout_s"], query_type, acteur)
         except Exception as e:
-            erreurs.append(f"Apify indisponible : {e}"[:200]); depense += depart; continue
-        depense += depart + prix * len(items)
-        JOURNAL["stats"]["x_requetes"].append({"recherche": terme[:60], "tweets": len(items), "statut": st, "message": X_MESSAGE["texte"][:160]})
-        if st != "SUCCEEDED": erreurs.append(f"run {st} ({len(items)} tweets)")
+            essais.append({"acteur": acteur, "tweets": 0, "statut": "ERREUR", "message": str(e)[:160]}); continue
+        lue = x_lue(items, st)
+        if lue: depense += tarif["depart_run"] + tarif["prix_tweet"] * len(items)   # un refus n'est pas facturé (vérifié le 22 déc.)
+        essais.append({"acteur": acteur, "tweets": len(items), "statut": st, "message": X_MESSAGE["texte"][:160]})
+        if lue: return items, True, depense, essais
+    return [], False, depense, essais
+
+def x_passage(q, c):
+    """Un run par recherche, à la suite : comptes suivis d'abord, puis mots-clés, tant que la dépense estimée reste sous
+    `budget_passage_usd` et la durée sous `duree_max_s`. Renvoie (tweets, erreurs, numéros des recherches lues) : une
+    recherche non lue garde sa période et la reprend au passage suivant."""
+    xc = c.get("auto", {}).get("x", {}); budget = xc.get("budget_passage_usd", 0.036); fin = time.time() + xc.get("duree_max_s", 600)
+    vus, erreurs, lues, depense = {}, [], [], 0.0
+    JOURNAL["stats"]["x_requetes"] = []
+    for i, r in enumerate(q["recherches"]):
+        if depense >= budget or time.time() > fin: break
+        if i: time.sleep(5)
+        items, lue, cout, essais = x_avec_secours(r["terme"], q["maxItems"], reste=budget - depense)
+        depense += cout
+        JOURNAL["stats"]["x_requetes"].append({"n": r["n"], "recherche": r["terme"][:60], "lue": lue, "essais": essais})
+        if lue: lues.append(r["n"])
+        elif r["comptes"]: erreurs.append(f"X : recherche {r['n']} non lue ({essais[-1]['message'] or essais[-1]['statut']})"[:200])
         for it in items:
             if it.get("id"): vus[str(it["id"])] = it
-    if not vus: erreurs.insert(0, f"X : 0 tweet rendu ({X_MESSAGE['texte'] or 'sans message'})")
-    return list(vus.values()), erreurs
+    JOURNAL["stats"]["x_depense_estimee_usd"] = round(depense, 4)
+    if not lues: erreurs.insert(0, "X : aucune recherche lue")
+    return list(vus.values()), erreurs, lues
 
 def _variantes(m):
     for k in ("videoVariants", "video_variants", "variants"):
@@ -217,21 +241,22 @@ def veille(force_x=False):
         x_du = force_x or (h in xc["heures_paris"] and (not last_x or (t - last_x).total_seconds() >= 3 * 3600))
     else:
         x_du = force_x or (not dans_nuit and (not last_x or (t - last_x).total_seconds() >= xc.get("intervalle_h", 2) * 3600 - 600))
-    tweets, brut = [], {}
+    tweets, brut, lues = [], {}, []
     suivis = {u.lower() for g in c["query_groups"] for u in g}
     q = lobby("queries")
     if x_du and os.environ.get("APIFY_TOKEN"):
         try:
-            items, erreurs = x_passage(q, c)
+            items, erreurs, lues = x_passage(q, c)
             if erreurs: S["collecte_partielle"] = True; JOURNAL["anomalie"] = " ; ".join(erreurs)[:300]
             for it in items:
                 if it.get("isReply") or not it.get("id"): continue
                 brut[str(it["id"])] = it; tweets.append(compact_tweet(it, suivis))
         except Exception as e:
             JOURNAL["anomalie"] = f"Apify indisponible : {e}"[:300]
-        if brut:   # passage vide ou en panne : on ne note rien, le passage suivant reprend toute la période
+        if lues:   # chaque recherche a sa propre date de lecture ; passage en panne : rien n'est noté, le suivant reprend tout
             def note_x():
-                mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); mm["x_passages"] = int(mm.get("x_passages", 0)) + 1; L.save(L.M, mm)
+                mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); mm["x_passages"] = int(mm.get("x_passages", 0)) + 1
+                mm.setdefault("x_lus", {}).update({str(n): L.iso(t) for n in lues}); L.save(L.M, mm)
             L.transact(note_x, "veille: passage X", "state/meta.json")
     S["tweets_lus"] = len(tweets); S["comptes"] = len({x["compte"] for x in tweets})
     S["tweets_tendance"] = sum(1 for x in tweets if not x["suivi"])
@@ -420,7 +445,7 @@ def chercher_source(e):
     mots = G.demander([f"Sujet : {e.get('topic')}\nPistes : {pistes}\nDonne 2 à 5 mots-clés de recherche X (noms propres, jeu) pour retrouver la vidéo. "
                        'JSON : {"requete": "mot1 mot2 …"}'], "lite").get("requete", "")
     if not mots: return ""
-    items, _ = x_recherche([f"{mots} filter:native_video"], 20, 300, "Top")
+    items = x_avec_secours(f"{mots} filter:native_video", 20, "Top")[0]
     items = sorted((i for i in items if meilleure_video(i)), key=lambda i: -(i.get("likeCount") or 0))
     return meilleure_video(items[0]) if items else ""
 
