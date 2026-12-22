@@ -169,17 +169,28 @@ def proche(it, e):
 # ---------- commandes ----------
 def cmd_queries(a):
     c = cfg(); m = load(M, {}); t = now()
-    last = parse(m.get("last_veille_utc"))
-    start = max(t - dt.timedelta(hours=6), (last - dt.timedelta(minutes=5)) if last else t - dt.timedelta(hours=2, minutes=15))
+    # depuis le dernier passage X, pas la dernière veille : la veille tourne toutes les 30 min (Twitch) mais X seulement
+    # 4 fois par jour ; avec last_veille_utc, chaque passage X ne lisait que 35 min de tweets (bug du 22 déc. 2026).
+    # 13 h max : couvre la pause X de 3 h à 15 h (Paris).
+    last = parse(m.get("last_x_utc") or m.get("last_veille_utc"))
+    start = max(t - dt.timedelta(hours=13), (last - dt.timedelta(minutes=5)) if last else t - dt.timedelta(hours=2, minutes=15))
     since = start.strftime("%Y-%m-%d_%H:%M:%S_UTC")
+    large = (t - dt.timedelta(hours=13)).strftime("%Y-%m-%d_%H:%M:%S_UTC")   # recherches en rotation : pas lues à chaque passage
+    xr = c.get("auto", {}).get("x", {}).get("requetes", {}); prio = xr.get("toujours", []); rot = xr.get("rotation", [])
     qs = [f"({' OR '.join('from:' + x for x in g)}) since:{since} -filter:retweets" for g in c["query_groups"]]
     xt = c.get("x_trends", {})
     if xt.get("on"): qs += [f"{q} min_faves:{xt.get('min_faves', 500)} since:{since} -filter:retweets" for q in xt.get("queries", [])]
+    ordre = [i for i in prio if i < len(qs)]
+    if rot:
+        k = int(m.get("x_passages", 0))
+        ordre += [i for i in (rot[(k + j) % len(rot)] for j in range(len(rot))) if i < len(qs) and i not in prio]
+        ordre = list(dict.fromkeys(ordre))
+    par_run = [qs[i] if i in prio else qs[i].replace(f"since:{since}", f"since:{large}") for i in ordre]
     q = load(Q, {"candidates": []})
     ouverts = [{"topic_key": e["topic_key"], "topic": e["topic"], "status": e["status"]} for e in q.get("candidates", [])
                if e["status"] == "en_attente" or (t - parse(e["added_at_utc"])).total_seconds() < 48 * 3600]
     to = c.get("apify_timeout_s", 480)
-    out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs,
+    out({"debut_utc": since, "maxItems": c.get("apify_max_items", 300), "searchTerms": qs, "searchTermsParRun": par_run,
          "callOptions": {"timeout": to},
          "consigne_apify": (f"call-actor xquik/x-tweet-scraper avec callOptions.timeout={to} (OBLIGATOIRE : sans lui le run "
                             "n'a pas de limite et reste facturé ~1 h quand Xquik bloque). Attendre l'état final "

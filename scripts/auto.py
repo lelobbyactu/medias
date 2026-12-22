@@ -83,6 +83,8 @@ def _scweet_vers_tweet(it):
             "quoteCount": it.get("quote_count"), "viewCount": int(vues) if str(vues or "").isdigit() else vues,
             "author": {"userName": it.get("handle") or u.get("handle") or "", "followers": u.get("followers_count")}, "media": medias}
 
+X_MESSAGE = {"texte": ""}   # message de l'acteur quand le dernier run X n'a rien rendu
+
 def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
     """Recherche X via Apify (acteur de config.json `apify_x_actor`). Historique : xquik répondait 503 « busy » (19 déc. 2026) ;
     apidojo~tweet-scraper ne rend que des lignes vides `noResults` sur le plan gratuit après le 1er run (testé le 20 déc.) ;
@@ -116,9 +118,34 @@ def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
         except Exception: pass
     items = apify("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&limit={max(100, max_items)}", timeout=120)
     if isinstance(items, dict): items = items.get("items", [])
+    X_MESSAGE["texte"] = "" if items else (run.get("statusMessage") or "")   # scweet finit « SUCCEEDED » même quand il refuse le run
     if acteur.startswith("altimis"): items = [_scweet_vers_tweet(i) for i in items if isinstance(i, dict)]
     else: items = [i for i in items if isinstance(i, dict) and not i.get("noResults")]
     return items, st
+
+def x_passage(q, c):
+    """Un run par recherche, à la suite. Un run groupé perd presque toutes les recherches (testé le 22 déc. 2026 : les 9 ensemble
+    = 18 tweets, tous de la 1re ; la 3e seule = 19 tweets). Les recherches prioritaires d'abord, puis la rotation, tant que la
+    dépense estimée du passage reste sous `budget_passage_usd`. Renvoie (tweets, erreurs)."""
+    termes = q.get("searchTermsParRun") or q["searchTerms"]
+    budget = c.get("auto", {}).get("x", {}).get("budget_passage_usd", 0.036)
+    depart, prix = c.get("apify_x_depart_run", 0.006), c.get("apify_x_prix_tweet", 0.0003)
+    vus, erreurs, depense = {}, [], 0.0
+    JOURNAL["stats"]["x_requetes"] = []
+    for i, terme in enumerate(termes):
+        if depense + depart > budget: break
+        if i: time.sleep(5)   # plan gratuit : un seul run à la fois
+        try:
+            items, st = x_recherche([terme], q["maxItems"], 150)
+        except Exception as e:
+            erreurs.append(f"Apify indisponible : {e}"[:200]); depense += depart; continue
+        depense += depart + prix * len(items)
+        JOURNAL["stats"]["x_requetes"].append({"recherche": terme[:60], "tweets": len(items), "statut": st, "message": X_MESSAGE["texte"][:160]})
+        if st != "SUCCEEDED": erreurs.append(f"run {st} ({len(items)} tweets)")
+        for it in items:
+            if it.get("id"): vus[str(it["id"])] = it
+    if not vus: erreurs.insert(0, f"X : 0 tweet rendu ({X_MESSAGE['texte'] or 'sans message'})")
+    return list(vus.values()), erreurs
 
 def _variantes(m):
     for k in ("videoVariants", "video_variants", "variants"):
@@ -195,16 +222,17 @@ def veille(force_x=False):
     q = lobby("queries")
     if x_du and os.environ.get("APIFY_TOKEN"):
         try:
-            items, st = x_recherche(q["searchTerms"], q["maxItems"], c.get("apify_timeout_s", 480))
-            if st not in ("SUCCEEDED",): S["collecte_partielle"] = True; JOURNAL["anomalie"] = f"Collecte partielle : {len(items)} tweets, run {st}"
+            items, erreurs = x_passage(q, c)
+            if erreurs: S["collecte_partielle"] = True; JOURNAL["anomalie"] = " ; ".join(erreurs)[:300]
             for it in items:
                 if it.get("isReply") or not it.get("id"): continue
                 brut[str(it["id"])] = it; tweets.append(compact_tweet(it, suivis))
         except Exception as e:
             JOURNAL["anomalie"] = f"Apify indisponible : {e}"[:300]
-        def note_x():
-            mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); L.save(L.M, mm)
-        L.transact(note_x, "veille: passage X", "state/meta.json")
+        if brut:   # passage vide ou en panne : on ne note rien, le passage suivant reprend toute la période
+            def note_x():
+                mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); mm["x_passages"] = int(mm.get("x_passages", 0)) + 1; L.save(L.M, mm)
+            L.transact(note_x, "veille: passage X", "state/meta.json")
     S["tweets_lus"] = len(tweets); S["comptes"] = len({x["compte"] for x in tweets})
     S["tweets_tendance"] = sum(1 for x in tweets if not x["suivi"])
     # 2. Twitch + Reddit (collectés par sources.py juste avant, dans le même workflow)
