@@ -49,7 +49,7 @@ Le Lobby publie des **clips vidéo de stream** : jeu vidéo, Just Chatting, év�
 - **Just Chatting** : est-ce que ça fait réagir, mesurable aux commentaires, citations et partages ? Sujets qui font cliquer : argent, clash, embrouille, storytelling, débat, vie perso ou privée du créateur (**pas d'exclusion** : si le sujet fait des stats et que le créateur est connu, on l'envoie, Alix trie).
 - **Gaming** : le drôle se juge mal, donc on **suit les signaux** : sur Twitch, en priorité `clippeurs_meme_moment` (≥ 2 = moment marquant, plusieurs spectateurs l'ont clippé) et `vs_norme_chaine` (≥ 3 = bien au-dessus des clips habituels de la chaîne), puis repris sur X ou Reddit ; ensuite vues du clip Twitch et vues par heure, likes, commentaires et partages par rapport aux abonnés du compte, votes Reddit. Un clip gaming sans traction nette ne passe pas.
 - **Créateur connu en France**, en priorité la liste blanche (doc projet `claude/liste-blanche-streamers.md`) ; streamer étranger seulement s'il est connu en France (IShowSpeed, Kai Cenat, xQc, MrBeast…) ou si le moment se comprend sans parole.
-- **Fraîcheur** : drama = **24 h maximum** après le moment (règle d'Alix, 21 déc. 2026), actu ou événement = **12 h maximum** ; gameplay = **7 jours** (décision du 30 nov.). Champ `nature` : `drama`, `evenement` ou `gameplay` (`config.json` → `ttl_hours`).
+- **Fraîcheur** : drama, actu ou événement = **36 h maximum** après le moment (règle d'Alix, 22 déc. 2026) ; gameplay = **7 jours** (décision du 30 nov.). Champ `nature` : `drama`, `evenement` ou `gameplay` (`config.json` → `ttl_hours`).
 - Jamais publié (vérifier `state/published.json` : clip, origine, sujet). Exclusions et accusations : ci-dessous.
 
 ### Étape 2 — Le format (on cherche, on ne jette pas)
