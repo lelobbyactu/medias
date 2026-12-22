@@ -1076,6 +1076,52 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T22:31:22Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau tweet ni signal fort sur les sources Twitch/Reddit dans cette collecte : faut-il élargir la recherche manuelle sur X pour alimenter la file d'attente ? Par défaut : on attend la prochaine collecte automatique."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/owlfr_/clip/HungryDaintyPuppyGingerPower-dZP7JjH-czPUaVHJ",
+      "streamer": "owlfr_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/OddTransparentStapleHassaanChop-8Jk3sZPDZwp0JU0H",
+      "streamer": "voltariux",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/DepressedAlertCroissantOMGScoots-3goKogoKdsZDMxDS",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AffluentBlitheDonutTriHard-TbTeF4rTD8bpMOSQ",
+      "streamer": "kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13535,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
