@@ -1978,6 +1978,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T11:31:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/CrunchyVibrantMuleSMOrc-_eF4T5-juFXiduDX",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/MagnificentCleanRabbitSwiftRage-40XUjMvtrRcaK2yR",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/BovineAffluentDugongANELE-0A2C4HkxXjA9mLq3",
+      "streamer": "hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaee/clip/ResourcefulBumblingPassionfruitTakeNRG-r1G6fLSevhxTR_QW",
+      "streamer": "anaee",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips de Michou sur GTA 6",
+      "tweets": 0,
+      "reactions": 325,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats trop faibles et fraîcheur dépassée"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13377,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
