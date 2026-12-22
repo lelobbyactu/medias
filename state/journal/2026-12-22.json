@@ -2307,6 +2307,140 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T14:04:55Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 215 (comptes distincts : 37, dont tendance : 0)\nSources hors X : 10 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Un joueur japonais réalise un headshot à distance extrême sur GTA 6, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on garde le clip de Michou malgré son petit score initial de vues sachant qu'il dépasse le seuil grâce à la liste blanche ? Fait par défaut : oui."
+   ],
+   "stats": {
+    "tweets_lus": 215,
+    "comptes": 37,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 33,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 37,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.04,
+    "clips_vus": [
+     {
+      "url": "https://x.com/FrenchRapUS/status/2135337051944075396",
+      "streamer": "FrenchRapUS",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/FrenchRapUS/status/2135295512702320894",
+      "streamer": "FrenchRapUS",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/gta6hubfr/status/2135071121829396970",
+      "streamer": "iGreedZz",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2135144005046612184",
+      "streamer": "vxdaxtu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA 6 - Retours et bugs des PNJ",
+      "tweets": 12,
+      "reactions": 5000,
+      "meilleur_tweet": "https://x.com/LaTwitchance/status/2135151477509472651",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "JL Tomy contrôlé à Miami (#JLMiami)",
+      "tweets": 15,
+      "reactions": 3500,
+      "meilleur_tweet": "https://x.com/Actu2Twitch/status/2135155455357784396",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 73036,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
