@@ -2060,6 +2060,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T12:19:58Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n✅ Domingo galère sur un   *calcul* de CP · 9:16 · 9/10 · file · au juge Claude\n❌ Gotaga sur Fortnite : 3.0/10, Le clip est un simple écran d'attente statique sans aucun moment de jeu, drama ou interaction, ce qui ne respecte pas la ligne éditoriale.\nFile : {\"en_attente\": 1, \"pris\": 0, \"publie\": 0, \"expire\": 8, \"ecarte\": 7}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 4,
+     "tokens": 26621,
+     "modeles": {
+      "gemini-3-flash-preview": 2,
+      "gemini-flash-lite-latest": 2
+     }
+    }
+   }
   }
  ]
 }
