@@ -332,32 +332,20 @@
     15
    ],
    "budget_passage_usd": 0.036,
-   "requetes": {
-    "_doc": "Recherches X lancées une par une (22 déc. 2026). Numéros = query_groups (0 à 5) puis x_trends.queries (6 à 8). toujours : à chaque passage ; rotation : une ou deux par passage selon le budget.",
-    "toujours": [
-     0,
-     6,
-     8
-    ],
-    "rotation": [
-     1,
-     2,
-     7,
-     1,
-     2,
-     3,
-     1,
-     2,
-     4,
-     1,
-     2,
-     5
-    ]
-   }
+   "duree_max_s": 600
   },
   "juge_claude": true
  },
- "apify_x_actor": "altimis~scweet",
- "apify_x_prix_tweet": 0.0003,
- "apify_x_depart_run": 0.006
+ "apify_x_acteurs": {
+  "xquik~x-tweet-scraper": {
+   "prix_tweet": 0.00015,
+   "depart_run": 0.0005,
+   "timeout_s": 75
+  },
+  "altimis~scweet": {
+   "prix_tweet": 0.0003,
+   "depart_run": 0.006,
+   "timeout_s": 120
+  }
+ }
 }
