@@ -377,6 +377,62 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T18:31:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip récent ne dépasse le seuil de score de 5 avec une traction suffisante sur la session actuelle. Doit-on abaisser exceptionnellement le seuil sur certains clips GTA 6 en réserve ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/ConsiderateArtsyPrariedogSmoocherZ-y_No_c3W7AT9F_lG",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FrozenOptimisticMonkeyHeyGuys-h4UqHEQDIq_KVPZB",
+      "streamer": "jltomy",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou découvre un distributeur sur GTA 6",
+      "tweets": 1,
+      "reactions": 2087,
+      "meilleur_tweet": "",
+      "resultat": "écarté : le clip date du 17 décembre (dépassé par la règle des 7 jours glissants ou manque d'actualité forte pour un simple distributeur)"
+     },
+     {
+      "sujet": "Chute d'un streamer sur Special Events",
+      "tweets": 1,
+      "reactions": 1449,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone / inconnu du public français sans notoriété établie"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14433,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
