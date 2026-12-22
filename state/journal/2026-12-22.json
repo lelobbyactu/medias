@@ -1595,6 +1595,45 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T07:31:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau sujet ni clip éligible avec les sources actuelles. Faut-il élargir la recherche ou relancer une collecte ciblée sur X ? Choix par défaut : on maintient les critères stricts en attente de nouveaux signaux."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zafeel/clip/BombasticThirstyShieldTwitchRPG-_oKDyAvbxWymgOUZ",
+      "streamer": "zafeel",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips de stream et actus Twitch / Gaming",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : scores et stats insuffisants"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12119,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
