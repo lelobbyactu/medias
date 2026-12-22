@@ -152,6 +152,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T17:31:28Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Itachi se fait saccager son live en direct après l'annonce de subs, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AbnegateShortBeanDendiFace-jT95kvPJVhK0Ai9E",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/AthleticDoubtfulDurianBCouch-yrymK2FC4wXpO-2S",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MoldySpikyDinosaurBibleThump--Q9lqqbWCUuD7gbv",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/CulturedSillyMosquitoSSSsss-HyCcfyWg3rUehY8L",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch du jour",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14407,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
