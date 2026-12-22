@@ -330,7 +330,30 @@
    "pause_paris": [
     4,
     15
-   ]
+   ],
+   "budget_passage_usd": 0.036,
+   "requetes": {
+    "_doc": "Recherches X lancées une par une (22 déc. 2026). Numéros = query_groups (0 à 5) puis x_trends.queries (6 à 8). toujours : à chaque passage ; rotation : une ou deux par passage selon le budget.",
+    "toujours": [
+     0,
+     6,
+     8
+    ],
+    "rotation": [
+     1,
+     2,
+     7,
+     1,
+     2,
+     3,
+     1,
+     2,
+     4,
+     1,
+     2,
+     5
+    ]
+   }
   },
   "juge_claude": true
  },
