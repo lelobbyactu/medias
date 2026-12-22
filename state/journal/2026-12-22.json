@@ -2230,6 +2230,83 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T13:32:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu fait une chute en direct, 6)\nÉcartés journalisés : 8",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AuspiciousTransparentMonkeySeemsGood-8M4FzvxFhrp0gV6K",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/AgileProductiveSproutCurseLit-JF0rywkxDpA2NWV4",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/GlutenFreeHeadstrongCrabsRiPepperonis-I75bHjnsENMM2vdW",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BeautifulPoisedGrousePrimeMe-fRWFduka3BezNCif",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/CaringClumsyRabbitNerfRedBlaster-1OIN5IapkU-4fL2q",
+      "streamer": "talmo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/TacitResilientGoshawkHeyGuys-obpBdgh2lBZipmwY",
+      "streamer": "hctuan",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hyp_tv/clip/FunBadDiscAliens-4aWV-zJ1OXLauBxs",
+      "streamer": "hyp_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/punkill/clip/KitschyWittyWheelThisIsSparta-KL_4vlMeg3J4X73A",
+      "streamer": "punkill",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/BlightedNastyDiscNerfBlueBlaster-iTqMN4hDziD6WW-Q",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Chute de Mastu en live",
+      "tweets": 1,
+      "reactions": 858,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14643,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
