@@ -1750,6 +1750,45 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T09:01:17Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Etoiles réagit à un moment en direct, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/BombasticInquisitiveStorkNomNom-r2JyTxiEIHi4QGzB",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SweetCleanTeaShadyLulu-cLhKd8vrl4yYmIvF",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/StupidAssiduousShieldDBstyle-gMQtzy4Uu4xL2_ps",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12812,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
