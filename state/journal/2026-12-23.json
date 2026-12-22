@@ -762,6 +762,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T21:01:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 14 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo réagit à son passage télé et se fait chambrer en live, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/RamshackleBitterHerringAMPEnergy-RVxVIJM3DDcI_vl2",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ColdFamousGerbilNotATK-mUfwdKFdrCxf7aOi",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Domingo - Mogged by M6",
+      "tweets": 1,
+      "reactions": 309,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15811,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
