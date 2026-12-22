@@ -169,8 +169,11 @@ def proche(it, e):
 # ---------- commandes ----------
 def cmd_queries(a):
     c = cfg(); m = load(M, {}); t = now()
-    last = parse(m.get("last_veille_utc"))
-    start = max(t - dt.timedelta(hours=6), (last - dt.timedelta(minutes=5)) if last else t - dt.timedelta(hours=2, minutes=15))
+    # depuis le dernier passage X, pas la dernière veille : la veille tourne toutes les 30 min (Twitch) mais X seulement
+    # 4 fois par jour ; avec last_veille_utc, chaque passage X ne lisait que 35 min de tweets (bug du 22 déc. 2026).
+    # 13 h max : couvre la pause X de 3 h à 15 h (Paris).
+    last = parse(m.get("last_x_utc") or m.get("last_veille_utc"))
+    start = max(t - dt.timedelta(hours=13), (last - dt.timedelta(minutes=5)) if last else t - dt.timedelta(hours=2, minutes=15))
     since = start.strftime("%Y-%m-%d_%H:%M:%S_UTC")
     qs = [f"({' OR '.join('from:' + x for x in g)}) since:{since} -filter:retweets" for g in c["query_groups"]]
     xt = c.get("x_trends", {})

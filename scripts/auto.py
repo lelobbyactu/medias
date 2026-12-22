@@ -83,6 +83,8 @@ def _scweet_vers_tweet(it):
             "quoteCount": it.get("quote_count"), "viewCount": int(vues) if str(vues or "").isdigit() else vues,
             "author": {"userName": it.get("handle") or u.get("handle") or "", "followers": u.get("followers_count")}, "media": medias}
 
+X_MESSAGE = {"texte": ""}   # message de l'acteur quand le dernier run X n'a rien rendu
+
 def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
     """Recherche X via Apify (acteur de config.json `apify_x_actor`). Historique : xquik répondait 503 « busy » (19 déc. 2026) ;
     apidojo~tweet-scraper ne rend que des lignes vides `noResults` sur le plan gratuit après le 1er run (testé le 20 déc.) ;
@@ -116,6 +118,7 @@ def x_recherche(search_terms, max_items, timeout_s, query_type="Latest"):
         except Exception: pass
     items = apify("GET", f"/datasets/{run['defaultDatasetId']}/items?clean=true&limit={max(100, max_items)}", timeout=120)
     if isinstance(items, dict): items = items.get("items", [])
+    X_MESSAGE["texte"] = "" if items else (run.get("statusMessage") or "")   # scweet finit « SUCCEEDED » même quand il refuse le run
     if acteur.startswith("altimis"): items = [_scweet_vers_tweet(i) for i in items if isinstance(i, dict)]
     else: items = [i for i in items if isinstance(i, dict) and not i.get("noResults")]
     return items, st
@@ -197,14 +200,16 @@ def veille(force_x=False):
         try:
             items, st = x_recherche(q["searchTerms"], q["maxItems"], c.get("apify_timeout_s", 480))
             if st not in ("SUCCEEDED",): S["collecte_partielle"] = True; JOURNAL["anomalie"] = f"Collecte partielle : {len(items)} tweets, run {st}"
+            elif not items: JOURNAL["anomalie"] = f"X : 0 tweet rendu ({X_MESSAGE['texte'] or 'sans message'})"[:300]
             for it in items:
                 if it.get("isReply") or not it.get("id"): continue
                 brut[str(it["id"])] = it; tweets.append(compact_tweet(it, suivis))
         except Exception as e:
             JOURNAL["anomalie"] = f"Apify indisponible : {e}"[:300]
-        def note_x():
-            mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); L.save(L.M, mm)
-        L.transact(note_x, "veille: passage X", "state/meta.json")
+        if brut:   # passage vide ou en panne : on ne note rien, le passage suivant reprend toute la période
+            def note_x():
+                mm = L.load(L.M, {}); mm["last_x_utc"] = L.iso(t); L.save(L.M, mm)
+            L.transact(note_x, "veille: passage X", "state/meta.json")
     S["tweets_lus"] = len(tweets); S["comptes"] = len({x["compte"] for x in tweets})
     S["tweets_tendance"] = sum(1 for x in tweets if not x["suivi"])
     # 2. Twitch + Reddit (collectés par sources.py juste avant, dans le même workflow)
