@@ -1338,6 +1338,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T04:01:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga et la grande finale de la TPC EMEA Cup, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObeseImpossibleClintTwitchRPG-MAPc-2zLTwOZ_Tfv",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/InspiringCarelessEggplantImGlitch-vhsFbAnINH4byIaY",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/viggy_night/clip/AdventurousStrangeStarlingFeelsBadMan-uCSmmuMgLxZsW1VP",
+      "streamer": "viggy_night",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/viggy_night/clip/HappyHumbleCarrotDatBoi-nSYlc-e6UAD8t4aK",
+      "streamer": "viggy_night",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BlueProtectiveGaragePunchTrees-SQv0pn_G75rZdp4m",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "TPC EMEA Cup Gotaga",
+      "tweets": 1,
+      "reactions": 301,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13293,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
