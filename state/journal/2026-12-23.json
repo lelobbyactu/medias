@@ -433,6 +433,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T19:01:54Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Un streamer chute lourdement en direct, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/IntelligentAthleticLEDAMPTropPunch-PxaWeoU-aOFpWwAB",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/RespectfulThirstySandstormDoritosChip-tsCewykJkWy9Uhl7",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/HedonisticKitschyTriangleBuddhaBar-v6Zc982iTm_FWY0h",
+      "streamer": "sardoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/FaithfulCarelessWasabiPanicBasket-_i1RUkTqkZAdrq9q",
+      "streamer": "twiks",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hctuan/clip/KawaiiEntertainingNightingaleResidentSleeper-QqVfuNimr5hEHJpR",
+      "streamer": "hctuan",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Chute de streameur (Hctuan)",
+      "tweets": 0,
+      "reactions": 1485,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13925,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
