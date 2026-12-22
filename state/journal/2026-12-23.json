@@ -204,6 +204,179 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T18:06:18Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 157 (comptes distincts : 36, dont tendance : 3)\nSources hors X : 12 lus\nFile : +3 (dont 1 à sourcer ; meilleur : Nintendo dévoile la première bande-annonce officielle du film live-action The Legend of Zelda, prévu pour avril 2027, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on valide l'annonce du film Zelda avec les trailers officiels de Nintendo bien que ce soit du cinéma et non du stream pur ? Choix par défaut : oui, pris comme événement majeur validé par la règle du 4 déc."
+   ],
+   "stats": {
+    "tweets_lus": 157,
+    "comptes": 36,
+    "tweets_tendance": 3,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 56,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik was busy, so 1 target failed. Busy answers are never charged. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why f"
+       },
+       {
+        "acteur": "altimis~scweet",
+        "tweets": 7,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 5,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 31,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": false,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik was busy, so 1 target failed. Busy answers are never charged. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why f"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 25,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0372,
+    "clips_vus": [
+     {
+      "url": "https://x.com/ShadesFrance/status/2135434179730931932",
+      "streamer": "ShadesFrance",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2135417068224954706",
+      "streamer": "LaTwitchance",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/NintendoFrance/status/2135378015097934071",
+      "streamer": "NintendoFrance",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Kulturlesite_/status/2135375366927892675",
+      "streamer": "Kulturlesite_",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/ShiinaBR/status/2135395870803632434",
+      "streamer": "ShiinaBR",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Film The Legend of Zelda",
+      "tweets": 25,
+      "reactions": 15000,
+      "meilleur_tweet": "https://x.com/NintendoFrance/status/2135378015097934071",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "IShowSpeed avec BTS",
+      "tweets": 8,
+      "reactions": 6000,
+      "meilleur_tweet": "https://x.com/Kulturlesite_/status/2135375366927892675",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Fortnite et agents IA Skydive",
+      "tweets": 4,
+      "reactions": 4100,
+      "meilleur_tweet": "https://x.com/ShiinaBR/status/2135395870803632434",
+      "resultat": "en file a_sourcer"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 58595,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
