@@ -665,6 +665,103 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T20:33:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 13 lus\nFile : RAS\nÉcartés journalisés : 13",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 13,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/EnthusiasticAlluringPeachHassaanChop-uv-XB1C7Xco-e0rH",
+      "streamer": "etostark__",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/ReliableImportantArtichokeBrokeBack-p4df3xgmd_MnsXqO",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BreakableAggressiveFungusPanicVis-_sp7Zfzat2h16OhK",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/PrettiestIronicMeerkatNotATK-PtIyD5-UE38fZnO6",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/TemperedColdbloodedManateeRaccAttack-jsGqGhPEJGRHCGp5",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/PricklyCrypticHumanCmonBruh-IBPcCwgSlqjFqhOo",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/HelpfulIronicHerringFloof-Ur8dy6ERHwpCdCH2",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/GiftedZealousQueleaResidentSleeper-a_AISyHYZoPqCOpR",
+      "streamer": "hakaiwrld",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/splinter/clip/TubularResilientWitchVoHiYo-d39baUsHJP-p2kEc",
+      "streamer": "splinter",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/UnsightlyRichLEDDoritosChip-xczukryw_VYab9B9",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/KathishCrepuscularChickpeaPRChase-pUFC44H9H-9inXvS",
+      "streamer": "kandicabri",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/scok/clip/BravePoisedKimchiFloof-F7Rj0NNlXd_j2fgs",
+      "streamer": "scok",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/enkeo_/clip/TransparentBlightedCarabeefMVGame-KVYAaIO_H1arMZYV",
+      "streamer": "enkeo_",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch de la période récente",
+      "tweets": 13,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : aucun clip ne dépasse le seuil minimal de stats ou de fraîcheur requis"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16263,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
