@@ -1634,6 +1634,63 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T08:01:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga sur Fortnite, 5)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zafeel/clip/BombasticThirstyShieldTwitchRPG-_oKDyAvbxWymgOUZ",
+      "streamer": "zafeel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/CulturedViscousVampireANELE-_yKtfL7liX3uUuLN",
+      "streamer": "alderiate",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/MoldyFlaccidPlumberNomNom-pnlzcmWPn0yptg7q",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ExuberantSilkyGuanacoTBTacoRight-ffPZ-n1yt7lkfolZ",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Gotaga sur Fortnite",
+      "tweets": 0,
+      "reactions": 315,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13417,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
