@@ -2441,6 +2441,53 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T14:32:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou découvre une mécanique de groupe sur GTA 6 en direct, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FurtiveGoodCormorantShazBotstix-yysX0fB2YcwhCFCT",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BashfulAdventurousParrotStrawBeary-kGpB2RjtN3gOVDpd",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HealthyLongGoblinBigBrother-0Dnp63X3iVUmRpab",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou sur GTA 6",
+      "tweets": 1,
+      "reactions": 3022,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14204,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
