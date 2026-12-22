@@ -1,0 +1,59 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-22T16:01:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 10 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip récent ne dépasse le seuil de score ou la fraîcheur requise dans la collecte actuelle. Devons-nous élargir la recherche manuelle sur X ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TiredPreciousChipmunkSeemsGood-8_PDJsMOY2yMytu5",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FurryKitschyPuddingPlanking-yfqfCR-svFT899IT",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TrappedSinglePicklesOneHand-P6Mik2UzE1nztANK",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/CautiousAnimatedCurryEleGiggle-FAlqEMn-HJA_E6vS",
+      "streamer": "skyrroztv",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch hors X (Locklear, JL Tomy, etc.)",
+      "tweets": 0,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : délai de fraîcheur dépassé ou stats insuffisantes"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14580,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
