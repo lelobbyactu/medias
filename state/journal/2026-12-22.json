@@ -1118,6 +1118,70 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T01:31:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip ne dépasse le score de 5 requis pour la file d'attente lors de cette collecte. Devons-nous élargir la recherche ou attendre de nouveaux temps forts ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SolidPeppyBananaWutFace-ElqV3NyRvFKBGZzI",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/doigby/clip/CreativeRoundGoshawkPoooound-kFnD1My0vxUeq4mV",
+      "streamer": "doigby",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LuckyAntsyMushroomPipeHype-oX_DYVMzDv-2fjOf",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kylio0o/clip/BumblingSaltyMonitorCorgiDerp-jRl5wKVMKwv0l0R9",
+      "streamer": "kylio0o",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itslexah/clip/LivelyBombasticRabbitSSSsss-hVao1Mf3cC6WDr-K",
+      "streamer": "itslexah",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zafeel/clip/SmilingGoldenTroutPraiseIt-a3Jrv7xJmdqOZX3l",
+      "streamer": "zafeel",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch récents sur GTA 6 et Just Chatting",
+      "tweets": 0,
+      "reactions": 6,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes ou contenu publicitaire"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13610,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
