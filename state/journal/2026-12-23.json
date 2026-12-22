@@ -1122,6 +1122,67 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T23:01:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip des sources hors X ne dépasse le seuil de stats requis ou ne présente un intérêt suffisant pour Le Lobby cette nuit. Fallait-il en repêcher un malgré tout ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/owlfr_/clip/HungryDaintyPuppyGingerPower-dZP7JjH-czPUaVHJ",
+      "streamer": "owlfr_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/OddTransparentStapleHassaanChop-8Jk3sZPDZwp0JU0H",
+      "streamer": "voltariux",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CogentOnerousRingCurseLit-dV-_0Y96IGplzGTN",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/DepressedAlertCroissantOMGScoots-3goKogoKdsZDMxDS",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AffluentBlitheDonutTriHard-TbTeF4rTD8bpMOSQ",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/HandsomeTangentialKuduTheTarFu-sVNjdeCnUq8rLCT6",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AmusedBillowingDaikonBudStar-MQBLkSs6qBmZ5NJN",
+      "streamer": "mastersnakou",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14371,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
