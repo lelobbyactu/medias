@@ -3251,7 +3251,20 @@
    ],
    "judge_score": "9/10",
    "format": "9:16",
-   "garde_fou": "OK"
+   "garde_fou": "OK",
+   "gemini": {
+    "comprehension": "Domingo bloque sur un calcul mental très simple (7x6) et se trompe en direct, avant de s'enfoncer sur une question de géographie.",
+    "raison": "Top streamer dans un moment de fail authentique et drôle, format court et efficace.",
+    "grille": {
+     "demande": 2,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
