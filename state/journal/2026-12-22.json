@@ -1051,6 +1051,73 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T01:02:37Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/TenuousEmpathicSpaghettiNinjaGrumpy-OpTNQEPxtR4Kg6vy",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SolidPeppyBananaWutFace-ElqV3NyRvFKBGZzI",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MuddyResilientNeanderthalFUNgineer-LQWGi4cf2vl7SKBd",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AbnegateResoluteAsteriskSwiftRage-kghDvFVWUZUBfgyw",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/InspiringElegantMouseRuleFive-tgbprGTiUBLFd__L",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LuckyAntsyMushroomPipeHype-oX_DYVMzDv-2fjOf",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zafeel/clip/SmilingGoldenTroutPraiseIt-a3Jrv7xJmdqOZX3l",
+      "streamer": "zafeel",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch hors X du jour",
+      "tweets": 0,
+      "reactions": 7,
+      "meilleur_tweet": "",
+      "resultat": "écarté : stats insuffisantes ou pas de moment marquant"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13819,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
