@@ -1500,6 +1500,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T06:01:28Z",
+   "tache": "veille",
+   "rapport": "RAS : rien de neuf (X pas ce passage).",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 0,
+    "collecte_partielle": false,
+    "gemini": {
+     "appels": 0,
+     "tokens": 0,
+     "modeles": {}
+    }
+   }
   }
  ]
 }
