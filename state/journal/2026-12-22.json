@@ -1286,6 +1286,24 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T03:05:28Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n❌ Wamax sabote un date en direct sur Twitch : 4.0/10, Moment vieux de plus de 77h sans réelle traction, streamer hors liste blanche et demande quasi nulle pour ce créneau.\nFile : {\"en_attente\": 1, \"pris\": 0, \"publie\": 0, \"expire\": 7, \"ecarte\": 7}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 1,
+     "tokens": 13128,
+     "modeles": {
+      "gemini-flash-latest": 1
+     }
+    }
+   }
   }
  ]
 }
