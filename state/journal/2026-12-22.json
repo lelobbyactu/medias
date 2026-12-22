@@ -2079,6 +2079,75 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T12:31:31Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [
+    "Faut-il abaisser le seuil de vues/h pour les petits clips de la liste blanche comme Gotaga ? Choix par défaut : non, maintien strict du score minimal à 5."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/GorgeousHungryGarlicDuDudu-W9QWPTRtexZWuOt7",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/DarkZanyPheasantPoooound-80TaIroNXRyd2y2j",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/GiantPatientManateeSquadGoals-jMZ2b0IqCJ20D-rr",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/SuccessfulBusyPoxCoolStoryBob-BQkIrFPipCI7SkfA",
+      "streamer": "xababtv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mywtheking/clip/NeighborlyHyperOrcaHassanChop-1wNqqw6Rh3TpVgvt",
+      "streamer": "mywtheking",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/LaconicJollyOstrichBrainSlug-OXcty93JjUj2iFMm",
+      "streamer": "xababtv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RudeVenomousPangolinPeteZaroll-agVAAF1am4WpqiSO",
+      "streamer": "annlins",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch du jour (Gotaga, MisterMV, etc.)",
+      "tweets": 0,
+      "reactions": 7,
+      "meilleur_tweet": "",
+      "resultat": "écarté : scores et métriques insuffisants (vues/h trop bas, pas de signal de buzz notable)"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13980,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
