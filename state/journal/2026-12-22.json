@@ -2035,6 +2035,31 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T12:01:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [
+    "Aucun tweet ni clip significatif au-dessus du seuil de score 5 n'a été détecté lors de cette collecte. On maintient la file d'attente actuelle par défaut ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 12695,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
