@@ -490,6 +490,117 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T19:31:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 14 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou découvre les subtilités du kit d'hygiène sur GTA 6 en direct, 6)\nÉcartés journalisés : 12",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on garde les clips de streameuses moins connues mais avec une bonne progression de vues par heure comme Tatiana_TV ? Fait par défaut : oui si les vues dépassent le seuil."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 14,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/IntelligentAthleticLEDAMPTropPunch-PxaWeoU-aOFpWwAB",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/NeighborlyTiredFerretFeelsBadMan-cSRQecGee38HhuBx",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/RespectfulThirstySandstormDoritosChip-tsCewykJkWy9Uhl7",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/HedonisticKitschyTriangleBuddhaBar-v6Zc982iTm_FWY0h",
+      "streamer": "sardoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ApatheticAthleticDoveNomNom-nUPy616oT6yYES3C",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CreativeRelatedAlfalfaRickroll-l4oojMrTFRmJyWHW",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dfg/clip/HealthyHelpfulBibimbapRalpherZ-OcCn_hqEBEiBngG3",
+      "streamer": "dfg",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/UninterestedLazyShieldKappaClaus-GVdgwSqY14mkd7rX",
+      "streamer": "shaiiko",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/CovertOnerousCroissantBrokeBack-IvHwukp1Ev9WHTlT",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sebjdg/clip/ScaryEasyBunnyCeilingCat-QgZKVxxU9q-AGA4J",
+      "streamer": "sebjdg",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/raffale_/clip/OddTacitWolfResidentSleeper-ddvv01uAiRHzYrTl",
+      "streamer": "raffale_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/DoubtfulPricklyCarabeefTBTacoRight-yz8GEBI7xX1Hs6pX",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
+      "streamer": "michou",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Michou sur GTA 6",
+      "tweets": 1,
+      "reactions": 303,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Tatiana_TV live",
+      "tweets": 2,
+      "reactions": 636,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16973,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
