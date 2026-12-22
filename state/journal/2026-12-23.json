@@ -601,6 +601,70 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-22T20:01:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 18 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Tatiana_TV pète un câble en plein stream en demandant qui appeler, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 18,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/NeighborlyTiredFerretFeelsBadMan-cSRQecGee38HhuBx",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ApatheticAthleticDoveNomNom-nUPy616oT6yYES3C",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BreakableAggressiveFungusPanicVis-_sp7Zfzat2h16OhK",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Tatiana_TV pète un câble en direct",
+      "tweets": 1,
+      "reactions": 652,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Joueur du Grenier à l'aéroport",
+      "tweets": 1,
+      "reactions": 301,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17197,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
