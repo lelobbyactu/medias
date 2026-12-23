@@ -1850,6 +1850,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T04:32:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe en direct de Miami pour le subathon (#JLMiami), 6)\nNon ajoutés à la file : jltomy-direct-equipe-jlmiami-miami-subathon-2026-12-22 : déjà expire\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TacitGoldenFloofPeanutButterJellyTime--nSEvxXW6TtkdhKz",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/ExuberantDependableWolverinePartyTime-F8M3WKUmOIPc6PoD",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/MoldyBenevolentAlmondSoonerLater-WpdzWVYyzdraMYrG",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "te jure, il est à un fond. Je suis désolé de t'avoir réveillé, patron. Désolé, patron. Non, non, non. Tu m'as régalé, on l'a massé. On a fait 62 000, t'as vu ? C'est encore encore, je crois. Je crois "
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TacitGoldenFloofPeanutButterJellyTime--nSEvxXW6TtkdhKz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fucking bitch no move move move yes thank you hahaha run dog"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/MoldyBenevolentAlmondSoonerLater-WpdzWVYyzdraMYrG",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "you're like one HP, nigga. You're 0. c'est vraiment baiser ou pas ? 2v1, shield bleu. Tu sais, quand tu sais que t'as humilié..."
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/ExuberantDependableWolverinePartyTime-F8M3WKUmOIPc6PoD",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "lieu du choc des gens. Fillumeur légère, tu me titilles !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "jltomy-direct-equipe-jlmiami-miami-subathon-2026-12-22 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15681,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
