@@ -894,6 +894,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T20:03:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu découvre et teste son nouveau casque en direct, 6)\nAjoutés à un sujet déjà en file : c-20261223-0403-mastu-bug-camera-ia-live-2026-12-18\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HyperBovineAirGuitarTheRinger-gKTd9YhhZ999sGsv",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AmericanMistyPterodactylYee-4-Z2-EogN7m4i5zA",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/GenerousRefinedStingrayPipeHype-L64GR_2f7eYxDxDh",
+      "streamer": "shaiiko",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/OnerousChillyCattleAliens-1h5m3IdF8oP55lFq",
+      "streamer": "shaiiko",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/TriangularSourChickenCopyThis-m9QTMIeAmBEjg2jq",
+      "streamer": "xababtv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AmorphousDeadChickpeaNerfBlueBlaster-WsWoFcikX7ISj-FP",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AmorphousDeadChickpeaNerfBlueBlaster-WsWoFcikX7ISj-FP",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "C'est cool, ça fait plaisir Merci te le laisse Non, j'entends pas très bien Le casque il l'isole trop bien Pour le moment je te le confie Je te laisse dans la chambre au pire Comme ça tu l'oublies pas"
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/OnerousChillyCattleAliens-1h5m3IdF8oP55lFq",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/shaiiko/clip/GenerousRefinedStingrayPipeHype-L64GR_2f7eYxDxDh",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "yeah let me see"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HyperBovineAirGuitarTheRinger-gKTd9YhhZ999sGsv",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AmericanMistyPterodactylYee-4-Z2-EogN7m4i5zA",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "besoin car. Oh, jeez, gars. Je vais heal. besoin d'une est de box. est train de un est en train de faire un ne pas... Oh, non. Pourquoi est-ce que nous faisons que un valiant effort."
+     },
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/TriangularSourChickenCopyThis-m9QTMIeAmBEjg2jq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est la traque, c'est la plus rapide du jeu. Une longue route. Terminé le jeu à 100%. C'était tellement long. C'était tellement long. Allez, first try par contre le dernier. traque c'est la plus rapi"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0403-mastu-bug-camera-ia-live-2026-12-18"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16770,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
