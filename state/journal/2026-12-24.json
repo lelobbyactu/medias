@@ -807,6 +807,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T19:33:52Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip éligible ne dépasse le seuil de score lors de cette veille. On maintient la file actuelle ? Choix par défaut : oui."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/HilariousRepleteKumquatOpieOP-GdG-jB9IQuT5iwG5",
+      "streamer": "jirayalecochon",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/BrainyRudeMeatloafWholeWheat-njF3oE3oVRb6ONiu",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/GoldenObliquePterodactylCoolCat-g-_uD0pp5hndpXtw",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/HealthyModernHippoTwitchRPG-q6ppX-BxKzL9_Woh",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "de Vico que tu veux que je te dise sur Vico ? il s'est fait drop par Axe Malibuka le frérot il est en revenge arc parce qu'il est dégoûté il va jouer avec Focus et Chapp ça va être un très bon tri aus"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/HealthyModernHippoTwitchRPG-q6ppX-BxKzL9_Woh",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "cut. Merci."
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/GoldenObliquePterodactylCoolCat-g-_uD0pp5hndpXtw",
+      "note": 3,
+      "rire_s": 1.5,
+      "parole": "gré donne écoute qu'il a à dire ouais ouais c'est forcément de l'argent par contre oui je sais comme toi vous allez bien monsieur c'est vrai célibataire ou non et vous est déjà me donne en fait ah mer"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/BrainyRudeMeatloafWholeWheat-njF3oE3oVRb6ONiu",
+      "note": 3,
+      "rire_s": 5.8,
+      "parole": "va la garder ! Boulot, boulot ! Allez, salut !"
+     },
+     {
+      "url": "https://www.twitch.tv/jirayalecochon/clip/HilariousRepleteKumquatOpieOP-GdG-jB9IQuT5iwG5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Si le grammage n'est pas bon On va payer la différence Je crois que le truc au dessus c'est 3 ,50 Tu dis moi tu vas payer une centaine d'euros supplémentaires Il me demande de payer 416 euros Oui je c"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16578,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
