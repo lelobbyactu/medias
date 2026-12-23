@@ -82,6 +82,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T17:04:37Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip Twitch récent ne dépasse le seuil de score minimum requis avec les critères stricts. Souhaitez-vous élargir la recherche à d'autres créateurs non listés ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/IronicCalmGorillaGingerPower-SKKOMQEj6MU6VU_6",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/PreciousBlueBillFloof-5gLXrB24xDn5zJtR",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/CheerfulSavageSharkPermaSmug-JLGI1kIQ9MPJqUru",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/HardBenevolentCrabBigBrother-UmtfmVI10gWeKjxH",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/ApatheticSweetGoblinSoonerLater-YoDDK5CVCVoTANDb",
+      "streamer": "redemption",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/IronicCalmGorillaGingerPower-SKKOMQEj6MU6VU_6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ça change un peu pas de souci toufik ouais c'est pas fini la route tout top 1 enfin top 1 c'est peut-être un peu ambitieux mais remis eu"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/PreciousBlueBillFloof-5gLXrB24xDn5zJtR",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Combien ? 3513. pourquoi tu me gâpes là ? Ah pardon, excuse. Pourquoi t'es encore en train de le buff ? Ouais, je suis à 3787. Attends, laisse-moi vivre. est à 2340."
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non mais du jamais vu ce qu'il propose merde on a que le 8 Ah si c'est 3 chiffres ça va être 0 ,8 ,2 Arrête Arrête j'ai dit au pif et je suis rentré Mais c'est exceptionnel ce qui vient de se passer N"
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/HardBenevolentCrabBigBrother-UmtfmVI10gWeKjxH",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "duel de regards poissimpa mais oh je les enchaîne les gars c'est un par un un par un les tic tic oh mais qu'est ce qui m'arrive là quoi vraiment j'ai même pas un bien vu de mon teammate non mais poiss"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/CheerfulSavageSharkPermaSmug-JLGI1kIQ9MPJqUru",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Faire l'épisode des termes. Oui, c'est cool, ouais, c'est vrai. Ça s'est organisé combien de m'arrache. Et je crois que c'est vous sur le string qui m'aviez donné l'idée. Moi, j'avais aucune idée de f"
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/ApatheticSweetGoblinSoonerLater-YoDDK5CVCVoTANDb",
+      "note": 3,
+      "rire_s": 1.9,
+      "parole": "Oh j'ai Morphing ! En vrai Morphing ! Alors Morphing, c'est incroyable pour Scoot ! C'est un des meilleurs moves pour Scoot ! C'est génial, tu peux voir toutes les attaques de l'adversaire d'un coup. "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16855,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
