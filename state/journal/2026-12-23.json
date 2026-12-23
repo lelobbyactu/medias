@@ -1405,6 +1405,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T01:31:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip éligible avec un score supérieur au seuil de 5 n'a été trouvé lors de cette collecte. On maintient la file actuelle."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HedonisticVibrantPineappleSuperVinlin-vK23TAF3y0NdeNW-",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SuaveTangiblePorcupineHeyGirl-RluYGXk1eGqIUkTy",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mohleking/clip/DarkObservantStaplePeoplesChamp-wiMNR_LxBmNxHGNy",
+      "streamer": "mohleking",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13194,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
