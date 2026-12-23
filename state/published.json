@@ -3562,13 +3562,31 @@
   },
   {
    "id": "0129-23_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "IShowSpeed fait sensation en ouvrant le concert de BTS à Singapour devant des milliers de personnes",
    "origin": "Kulturlesite_",
    "source_tweet": "https://x.com/Kulturlesite_/status/2135375366927892675",
    "queue_id": "c-20261222-1806-ishowspeed-concert-bts-singapour-2026-12",
-   "reserved_at_utc": "2026-12-23T12:36:51Z"
+   "reserved_at_utc": "2026-12-23T12:36:51Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2135375134080782336/vid/avc1/1080x1440/AIE9630LCBoARswn.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "ishowspeed-concert-bts-singapour-2026-12-22",
+   "expires_at_utc": "2026-12-24T02:02:15Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-23T12:37:37Z",
+   "titre": "IShowSpeed ouvre le *concert* | de BTS",
+   "legende": "IShowSpeed continue ses apparitions lunaires en assurant l'ouverture d'un concert de BTS à Singapour. Tu t'attendais à le voir là ?\n\nClip : x.com/Kulturlesite_\n#ishowspeed #bts #singapour #concert #evenement",
+   "titres_alt": [
+    "Le *show* lunaire de | IShowSpeed pour BTS",
+    "IShowSpeed choque les *fans* | de BTS"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
