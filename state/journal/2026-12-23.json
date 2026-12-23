@@ -3050,6 +3050,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T13:34:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy s'emballe et se tape un fou rire en direct sur Just Chatting, 6)\nNon ajoutés à la file : jltomy-fou-rire-direct-2026-12-18 : déjà expire\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/LachrymoseColdbloodedAlligatorDerp-Mxtzn4UjNjXrLZLc",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fitzadri/clip/SucculentCovertCrabsNotLikeThis-dNrflJeGYVIChn5D",
+      "streamer": "fitzadri",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/farodgames/clip/ScaryModernKuduSmoocherZ-OULPvPFI40UZA83T",
+      "streamer": "farodgames",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/QuaintSillyCamelPMSTwin-ZTb30BMkwJL3-bpH",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CooperativeAwkwardGoldfishUWot-U2ypaOPw5MIgQUII",
+      "streamer": "gotaga",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/FurrySmokyGarageCharlieBitMe-Y9sxBOcpZi1hVhHY",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CooperativeAwkwardGoldfishUWot-U2ypaOPw5MIgQUII",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "d'atterniss, c'est pas possible. Bah gros, attends, le jeu il est dur, il y en a partout. les gars, c'est déjà cliqué en haut à droite sur le truc des amis. Ah oui, il faut juste cliquer sur le truc e"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/QuaintSillyCamelPMSTwin-ZTb30BMkwJL3-bpH",
+      "note": 6,
+      "rire_s": 5.8,
+      "parole": "Tu ne peux pas être le mal sans avoir envie suis vrai la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la la"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/FurrySmokyGarageCharlieBitMe-Y9sxBOcpZi1hVhHY",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "de gagner, tchats. Faut pas que ce soit noir. On est reparti, tchats. Il reste encore 4000 balles, les gars. On n'a pas tout perdu. Je suis pas un taré. J'ai en profité pour acheter des plaques à ce c"
+     },
+     {
+      "url": "https://www.twitch.tv/fitzadri/clip/SucculentCovertCrabsNotLikeThis-dNrflJeGYVIChn5D",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Yes, regardez les gars, c'est ça que je vous dis les mecs, en fait ça le truc avec Dragon Ball Il y a un choc de génération malade Regardez le commentaire lui, je sais que c'est un petit lui, il est j"
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/LachrymoseColdbloodedAlligatorDerp-Mxtzn4UjNjXrLZLc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "nash a droit à la cloche déjà la dash dans le mur T'as fait un mur devant la cloche espèce de portugais qu'est-ce que je ligue hein J'ai dit L parce qu'il a une voix aiguë mais c'est un petit garçon J"
+     },
+     {
+      "url": "https://www.twitch.tv/farodgames/clip/ScaryModernKuduSmoocherZ-OULPvPFI40UZA83T",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "on a Daisy en tenue de plage pour faire du beach volley on a Ludwig Bernard-Henri Lévy finalement avec sa coupe de cheveux je sais pas ce qu'il fout là on a un panneau"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "jltomy-fou-rire-direct-2026-12-18 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17025,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
