@@ -2,52 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261219-1134-michou-gta6-sherpas-pompe",
-   "added_at_utc": "2026-12-19T11:34:37Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Michou sur GTA 6 découvre les mécaniques de groupe",
-   "topic_key": "michou-gta6-sherpas-pompe",
-   "origin": "michou",
-   "source_tweet": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
-   "primary_source": "https://www.twitch.tv/michou/clip/SneakyQuaintCasetteDancingBaby-CD4cdw2CgIYM1ToA",
-   "source_time_utc": "2026-12-19T21:57:39Z",
-   "expires_at_utc": "2026-12-26T21:57:39Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "michou",
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
-   "media_repo_path": "",
-   "angle": "Michou en live sur GTA 6 avec D7, moment fort repéré par plusieurs clips de sa communauté.",
-   "titles": [
-    "Quand Michou découvre les mécaniques de groupe sur GTA 6",
-    "GTA 6 : Michou et D7 en plein délire sur le jeu"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 4.0/10 : Simple entrée d'invité en plateau sans action marquante ni chute comique, avec un moment vieux de 38h sans traction.",
-   "stats": {
-    "vues": 316,
-    "releve_utc": "2026-12-21T11:31:19Z"
-   },
-   "taken_at_utc": "2026-12-21T12:01:38Z",
-   "clip": {
-    "url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
-    "offset": 0,
-    "dur": null
-   },
-   "post_id": "0119-20_12_2026-Clips",
-   "rouvert_utc": "2026-12-21T11:31:25Z",
-   "closed_at_utc": "2026-12-21T12:02:46Z"
-  },
-  {
    "id": "c-20261220-2130-mastu-pire-chute-live-2026-12-20",
    "added_at_utc": "2026-12-20T21:30:30Z",
    "found_by": "sources:twitch_clip",
@@ -1252,6 +1206,42 @@
    "stats": {
     "vues": 664,
     "releve_utc": "2026-12-23T10:34:05Z"
+   }
+  },
+  {
+   "id": "c-20261223-1204-kamet0-resilience-phrase-lunaire-2026-12",
+   "added_at_utc": "2026-12-23T12:04:04Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 lâche une phrase lunaire sur la résilience en direct",
+   "topic_key": "kamet0-resilience-phrase-lunaire-2026-12-22",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
+   "source_time_utc": "2026-12-22T20:03:21Z",
+   "expires_at_utc": "2026-12-29T20:03:21Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
+   "media_repo_path": "",
+   "angle": "Kamet0 délire en direct sur la résilience avec son chat.",
+   "titles": [
+    "Quand Kamet0 pète un câble sur la résilience en plein live",
+    "La définition lunaire de la résilience selon Kamet0"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 89,
+    "releve_utc": "2026-12-23T12:04:01Z"
    }
   }
  ]
