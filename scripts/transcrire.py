@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Le Lobby : ce qui est DIT dans les nouveaux clips Twitch, pour que le tri de la veille ne juge plus sur le seul titre
+"""Le Lobby : ce qui est DIT (et les RIRES) dans les nouveaux clips Twitch, pour que le tri de la veille ne juge plus sur le seul titre
 (accord d'Alix, 23 déc. 2026). Sans IA payante ni quota Gemini : même outil que nos sous-titres (faster-whisper, CPU).
 
   transcrire.py liste   -> choisit les clips à écouter → /tmp/lot/a_ecouter.json (et `nombre=N` pour GitHub Actions)
-  transcrire.py run     -> télécharge et transcrit → /tmp/lot/parole.json {id de l'élément: texte}, lu par auto.py veille
+  transcrire.py run     -> télécharge et transcrit → /tmp/lot/parole.json {id: {"parole": texte, "rire": {…}}}, lu par auto.py veille
 
 Réglages : config.json → sources.twitch.transcription. Un clip en échec est ignoré : le tri a lieu quand même.
 """
@@ -33,7 +33,7 @@ def liste():
     if os.environ.get("GITHUB_OUTPUT"): print(f"nombre={len(choix)}", file=open(os.environ["GITHUB_OUTPUT"], "a"))
 
 def run():
-    import subtitles
+    import rires, subtitles
     from faster_whisper import WhisperModel
     r = reglages(); fin = time.time() + r.get("duree_max_s", 420); textes = {}; modele = None
     for n, c in enumerate(json.load(open(LISTE))):
@@ -42,7 +42,10 @@ def run():
         try:
             subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "360/480/worst", "-o", p, c["url"]], check=True, timeout=60)
             modele = modele or WhisperModel(subtitles.MODEL, device="cpu", compute_type="int8")
-            textes[c["id"]] = " ".join(w[2] for w in subtitles.transcribe(p, 0, 60, modele))[:r.get("max_caracteres", 900)]
+            x = {"parole": " ".join(w[2] for w in subtitles.transcribe(p, 0, 60, modele))[:r.get("max_caracteres", 900)]}
+            try: x["rire"] = rires.rires(p)
+            except Exception as e: print(f"rires non mesurés : {type(e).__name__} {str(e)[:150]}")
+            textes[c["id"]] = x
         except Exception as e: print(f"{c['url']} : {type(e).__name__} {str(e)[:150]}")
         finally:
             if os.path.exists(p): os.remove(p)
