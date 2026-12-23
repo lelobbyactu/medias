@@ -3403,13 +3403,31 @@
   },
   {
    "id": "0126-23_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Nintendo dévoile la première bande-annonce officielle du film live-action The Legend of Zelda, prévu pour avril 2027",
    "origin": "NintendoFrance",
    "source_tweet": "https://x.com/NintendoFrance/status/2135378015097934071",
    "queue_id": "c-20261222-1806-zelda-film-live-action-trailer-2026-12-2",
-   "reserved_at_utc": "2026-12-23T07:14:10Z"
+   "reserved_at_utc": "2026-12-23T07:14:10Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2135377852455387136/vid/avc1/1920x1080/0G1s8CkxPQYW6pYk.mp4?tag=16",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "zelda-film-live-action-trailer-2026-12-22",
+   "expires_at_utc": "2026-12-24T02:12:46Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-23T07:14:41Z",
+   "titre": "Le film *Zelda* dévoile|son premier trailer",
+   "legende": "Le tout premier trailer du film live-action The Legend of Zelda vient de tomber ! Tu valides le visuel de Link ?\n\nClip : x.com/NintendoFrance\n\n#zelda #legendofzelda #nintendo #cinema #jeuxvideo",
+   "titres_alt": [
+    "Nintendo *dévoile* le tout|premier trailer de Zelda",
+    "Le film live-action *Zelda*|se montre enfin"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
