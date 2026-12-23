@@ -50,3 +50,11 @@ jobs:
         run: |
           if [ -n "${{ inputs.hot }}" ]; then python3 scripts/auto.py production --hot "${{ inputs.hot }}"
           else python3 scripts/auto.py production; fi
+      # Un push fait par GitHub Actions ne déclenche pas telegram.yml : sans cette étape, les V2 du juge, les choix d'Alix et
+      # les urgences montés ici n'arrivaient sur Telegram qu'au créneau de publication suivant (23 déc. 2026).
+      - name: Envoi Telegram de ce qui ne passe pas par le juge
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python3 scripts/validation.py envoyer
