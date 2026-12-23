@@ -1623,6 +1623,52 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T03:04:02Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 10 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu pète un câble en direct sur un jeu après une situation catastrophique, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 10,
+    "collecte_partielle": false,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ToughKawaiiClipzTooSpicy-STvyMqz5-EvhpFcW",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/TenaciousRelentlessDaikonPJSalt-AbS_FWvJIKuUHXi3",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MagnificentGoodPheasantArsonNoSexy-9ZsFUpXgnivEPYi2",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PowerfulBloodyHamburgerTF2John-ftKx67Z0GbLMrjOs",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17475,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
