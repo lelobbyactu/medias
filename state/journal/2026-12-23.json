@@ -2362,6 +2362,109 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T09:33:35Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou décroche le platine de GTA 6 après un marathon de 30h en direct, 9)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_ecoutes": 8,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PlacidAmorphousClintBlargNaut-SSd_omVHA4rm8PbH",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PreciousStylishDurianWTRuck-jSAT5IUp99_2T1ZO",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/PowerfulFlaccidStingrayHeyGirl-ww4TZL3_5xD1JFCU",
+      "streamer": "jeanmassiet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/krl_stream/clip/EsteemedArtisticAardvarkSwiftRage--FQYOwBFip2gRqVR",
+      "streamer": "krl_stream",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
+      "note": 9,
+      "rire_s": 1.0,
+      "parole": "Ouais de merde, c'est exceptionnel Après 129 heures et 50 minutes de live Il est là Qu'est-ce qu'il est beau, bordel de merde Qu'est-ce qu'il est beau Oh là là, et moi j'en peux plus les mecs J'en peu"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
+      "note": 9,
+      "rire_s": 1.9,
+      "parole": "Non pas chargé chargé Les gars C'est la première fois qu'on va le voir 100% J'ai 100% le jeu Il est là Je vois même plus vois même plus les trophées Je vois même plus les trophées Comment je vois mon "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
+      "note": 9,
+      "rire_s": 0.0,
+      "parole": "banque gars là ça va aller vite 1 on va arriver à mille ports il va y avoir le trophée en or du 100% qui va s'afficher le trophée du platine qui va s'afficher juste en même temps après une sacrée nuit"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PreciousStylishDurianWTRuck-jSAT5IUp99_2T1ZO",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "put the pot the simon là-bas ! Non mais c'est bon, quand tu prends des Italiens, ils ne prend le rien les mecs ! Tu prends des Italiens, les mecs ils ne prend le rien sur le Faut pas les couper ça ? M"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF",
+      "note": 9,
+      "rire_s": 6.3,
+      "parole": "pas bien là les gars, on pas bien là les gars, mon casque, arrête de me faire des tiennes, putain mon casque il a fusionné avec la chaise à prétendeur, voilà, voilà, les gars merci aussi à Ouïe, qui a"
+     },
+     {
+      "url": "https://www.twitch.tv/jeanmassiet/clip/PowerfulFlaccidStingrayHeyGirl-ww4TZL3_5xD1JFCU",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "un pourri, on voit que c'est un pourri et au moins le deal il est honnête moi ce qui me fait peur c'est Kennedy le monde est fan, le gars a un charisme de fou, méfiez-vous du charisme, c'était un peu "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PlacidAmorphousClintBlargNaut-SSd_omVHA4rm8PbH",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Je ne serai jamais roi. Et toi, tu ne reverras jamais la lumière. Adieu. Ta mère ne t'a jamais dit de ne pas jouer avec la nourriture ? Que me vaut cette vie ? Je viens de t'annoncer que le roi Mufasa"
+     },
+     {
+      "url": "https://www.twitch.tv/krl_stream/clip/EsteemedArtisticAardvarkSwiftRage--FQYOwBFip2gRqVR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Comment c'est possible de tuer trois mecs au FAMAS ici? Comment c'est possible? Quel joueur gravity? Quel joueur? Comment c'est possible? On peut avoir un replay si tu fais la prod? Et les gars? Comme"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17534,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
