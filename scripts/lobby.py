@@ -93,8 +93,15 @@ def transact(fn, msg, paths="state queue"):
         if commit_push(msg, paths): return res
     raise RuntimeError("push impossible après 4 essais")
 def push_paths(msg, paths):
+    # config.json : le montage n'y ajoute que la webcam des chaînes (tiktok_layouts). On reporte cela sur la version du
+    # dépôt : pousser la copie du runner annulait les réglages changés pendant la production (23 déc. 2026).
+    webcams = load(C, {}).get("tiktok_layouts") if "config.json" in paths.split() else None
     for _ in range(4):
         sync()
+        if "config.json" in paths.split() and not NOPUSH:
+            sh("git checkout -q origin/main -- config.json")
+            c = load(C, {})
+            if webcams and webcams != c.get("tiktok_layouts"): c["tiktok_layouts"] = {**c.get("tiktok_layouts", {}), **webcams}; save(C, c)
         if commit_push(msg, paths): return True
     raise RuntimeError("push impossible après 4 essais")
 
