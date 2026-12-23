@@ -1202,11 +1202,48 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1524,
     "releve_utc": "2026-12-23T10:03:23Z"
+   },
+   "closed_at_utc": "2026-12-23T10:35:10Z"
+  },
+  {
+   "id": "c-20261223-1035-michou-delimitee-dort-explique-gta-micho",
+   "added_at_utc": "2026-12-23T10:35:10Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Michou explique qu'il dort par terre dans une zone délimitée pour platiner GTA 6",
+   "topic_key": "michou-delimitee-dort-explique-gta-michou-2026-12-17",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+   "primary_source": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+   "source_time_utc": "2026-12-17T21:25:29Z",
+   "expires_at_utc": "2026-12-24T21:25:29Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+   "media_repo_path": "",
+   "angle": "Michou se met en mode hardcore sur GTA 6 et annonce dormir directement sur le sol de sa pièce pendant son marathon.",
+   "titles": [
+    "Quand Michou est obligé de dormir par terre pour platiner GTA 6",
+    "Michou fait un marathon hardcore sur GTA 6 et dort par terre"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 664,
+    "releve_utc": "2026-12-23T10:34:05Z"
    }
   }
  ]
