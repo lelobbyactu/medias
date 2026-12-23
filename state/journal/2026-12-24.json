@@ -1,0 +1,46 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-23T16:06:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Locklear subit une situation chaotique en direct sur GTA 6, 5)\nAjoutés à un sujet déjà en file : c-20261223-0702-pinkgeektv-gta6-repasse-violent-bug-2026\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 0,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/moman/clip/HonestFitTurtleTwitchRaid-TwYEdOXWx7b1_nbb",
+      "streamer": "moman",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/DirtyUnusualSnoodRalpherZ-VF-sfJ6o35qWg-Ai",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [],
+    "file_fusions": [
+     "c-20261223-0702-pinkgeektv-gta6-repasse-violent-bug-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14830,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
