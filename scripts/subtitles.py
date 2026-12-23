@@ -52,7 +52,7 @@ def censor(word):
     return word
 
 
-def transcribe(video, start, length):
+def transcribe(video, start, length, modele=None):
     import numpy as np
     try:
         from faster_whisper import WhisperModel
@@ -65,7 +65,7 @@ def transcribe(video, start, length):
     audio = np.frombuffer(raw, np.float32)
     if audio.size < 16000:
         return []
-    m = WhisperModel(MODEL, device="cpu", compute_type="int8")
+    m = modele or WhisperModel(MODEL, device="cpu", compute_type="int8")
     segs, _ = m.transcribe(audio, language="fr", word_timestamps=True, vad_filter=True, beam_size=5,
                            condition_on_previous_text=False, temperature=0.0)
     words = []

@@ -266,6 +266,7 @@
     "VALORANT"
    ],
    "clip_frais": {"_doc": "Clips de moins de age_max_h d'un streamer suivi, pris avant le seuil de 300 vues si le moment ressort déjà (23 déc. 2026) : assez de vues par heure, ou plusieurs clippeurs. on=false pour couper.", "on": true, "age_max_h": 24, "min_views": 80, "min_views_per_h": 40, "min_clippeurs": 2},
+   "transcription": {"_doc": "Écoute des nouveaux clips Twitch avant le tri de la veille (scripts/transcrire.py, 23 déc. 2026, gratuit). on=false pour couper.", "on": true, "max_clips": 10, "duree_max_s": 420, "max_caracteres": 900},
    "clip_min_views_tracked": 300,
    "clip_min_views_discovery": 1000,
    "clip_max_age_h": 168,
