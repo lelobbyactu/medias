@@ -3280,13 +3280,31 @@
   },
   {
    "id": "0123-23_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Anthony Mackie recadre en direct l'ancien YouTubeur Minecraft TommyInnit à cause de son fils",
    "origin": "yonann",
    "source_tweet": "https://x.com/yonann/status/2135440602804387923",
    "queue_id": "c-20261223-0203-anthony-mackie-tommyinnit-interview-brit",
-   "reserved_at_utc": "2026-12-23T04:01:27Z"
+   "reserved_at_utc": "2026-12-23T04:01:27Z",
+   "clip": {
+    "url": "https://x.com/yonann/status/2135440602804387923",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "anthony-mackie-tommyinnit-interview-british-accent-2026-12-22",
+   "expires_at_utc": "2026-12-24T06:21:28Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-23T04:01:58Z",
+   "titre": "Anthony Mackie embrouille | *TommyInnit* en interview",
+   "legende": "Anthony Mackie s'en est pris en direct au YouTuber TommyInnit parce que ses vidéos Minecraft ont donné un accent britannique à son fils. Tu aurais réagi pareil ?\n\nClip : x.com/yonann\n\n#anthonymackie #tommyinnit #minecraft #interview #actu",
+   "titres_alt": [
+    "Anthony Mackie accuse | *TommyInnit* d'avoir corrompu son fils",
+    "TommyInnit se fait | *recadrer* par Anthony Mackie"
+   ],
+   "judge_score": "9/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
