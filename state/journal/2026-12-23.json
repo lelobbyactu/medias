@@ -1446,6 +1446,154 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T02:03:42Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 119 (comptes distincts : 86, dont tendance : 94)\nSources hors X : 2 lus\nFile : +4 (dont 0 à sourcer ; meilleur : JL Tomy explose le record de subs sur le Twitch français avec plus de 70 000 abonnés, 9)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Faut-il valider en priorité les vlogs de Mastu en extérieur (streamhack ski) malgré l'absence de setup de stream classique ? Choix par défaut : pris sur stats correctes."
+   ],
+   "stats": {
+    "tweets_lus": 119,
+    "comptes": 86,
+    "tweets_tendance": 94,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 24,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 2,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "The run reached its time limit. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why for each input."
+       },
+       {
+        "acteur": "altimis~scweet",
+        "tweets": 100,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0409,
+    "clips_vus": [
+     {
+      "url": "https://x.com/Kulturlesite_/status/2135554808438227118",
+      "streamer": "Kulturlesite_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2135551846047511024",
+      "streamer": "LaTwitchance",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2135537592154140712",
+      "streamer": "riyadinhoo_",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2135530668729999830",
+      "streamer": "LaTwitchance",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/riyadinhoo_/status/2135521622761054234",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Kulturlesite_/status/2135501698223186341",
+      "streamer": "Kulturlesite_",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/yonann/status/2135440602804387923",
+      "streamer": "yonann",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Fortnite/status/2135420464612913441",
+      "streamer": "ShiinaBR",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/LaTwitchance/status/2135546258727030943",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "JL Tomy record subs Twitch 70k",
+      "tweets": 3,
+      "reactions": 1000,
+      "meilleur_tweet": "https://x.com/riyadinhoo_/status/2135521622761054234",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Travis Scott clip GTA 6 Lucia",
+      "tweets": 15,
+      "reactions": 25000,
+      "meilleur_tweet": "https://x.com/Kulturlesite_/status/2135501698223186341",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Anthony Mackie et TommyInnit",
+      "tweets": 4,
+      "reactions": 150000,
+      "meilleur_tweet": "https://x.com/yonann/status/2135440602804387923",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Fortnite x Smiling Friends",
+      "tweets": 8,
+      "reactions": 40000,
+      "meilleur_tweet": "https://x.com/Fortnite/status/2135420464612913441",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 45802,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
