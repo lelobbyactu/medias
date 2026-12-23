@@ -22,6 +22,8 @@ Un clip vidéo qu'Alix envoie par « Lobby inspi », téléchargeable et d'assez
 - Sorties de commandes silencieuses (`-q`, `| tail`), ne jamais afficher un fichier JSON entier.
 
 ## Les tâches
+**Contrôle des livraisons (23 déc. 2026)** : 3 fois par jour, une tâche Claude vérifie que les vidéos Actu et SPORT sont arrivées sur Telegram et répare sinon (`scripts/controle.py`, `docs/controle.md`).
+
 **Depuis le 18 déc. 2026 (décision d'Alix) : veille et production tournent SANS CLAUDE** (GitHub Actions + Gemini gratuit, `scripts/auto.py`, workflows `veille.yml` et `production.yml`, activés par la variable `AUTO_ACTIF=oui`). Claude ne garde que le **juge** entre la production et Telegram (`docs/juge-claude.md`) et le bilan. Le tableau ci-dessous décrit l'ancien fonctionnement, gardé tant que la bascule n'est pas faite.
 
 | Tâche | Rôle | Lit |
