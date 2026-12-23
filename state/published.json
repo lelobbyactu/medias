@@ -3501,7 +3501,20 @@
    ],
    "judge_score": "10/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Après un marathon de près de 130h de live, Michou ouvre le menu de ses trophées et découvre qu'il a enfin obtenu le trophée platine à 100% sur GTA 6, avant d'exploser de joie et de crier sa délivrance.",
+    "raison": "Gros streamer de la liste blanche réalisant un exploit majeur sur GTA 6 en direct, avec une explosion de joie immédiate dès la coupe.",
+    "grille": {
+     "demande": 3,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": "garde-fou NON"
+   }
   }
  ]
 }
