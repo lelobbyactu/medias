@@ -83,43 +83,6 @@
    "closed_at_utc": "2026-12-22T14:04:50Z"
   },
   {
-   "id": "c-20261221-2031-jiraya-laposte-pete-plomb-2026-12-17",
-   "added_at_utc": "2026-12-21T20:31:31Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Jiraya pète un plomb contre LaPoste en direct",
-   "topic_key": "jiraya-laposte-pete-plomb-2026-12-17",
-   "origin": "jirayalecochon",
-   "source_tweet": "https://www.twitch.tv/jirayalecochon/clip/ElatedViscousHerbsSaltBae-IKVcxhHfftWSRW9r",
-   "primary_source": "https://www.twitch.tv/jirayalecochon/clip/ElatedViscousHerbsSaltBae-IKVcxhHfftWSRW9r",
-   "source_time_utc": "2026-12-17T16:56:20Z",
-   "expires_at_utc": "2026-12-18T16:56:20Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "jirayalecochon"
-   ],
-   "media_url": "https://www.twitch.tv/jirayalecochon/clip/ElatedViscousHerbsSaltBae-IKVcxhHfftWSRW9r",
-   "media_repo_path": "",
-   "angle": "Jiraya s'emporte violemment contre LaPoste en plein live, un moment de Just Chatting très réactif (1504 vues).",
-   "titles": [
-    "Jiraya pète complètement un plomb contre LaPoste en plein live",
-    "Quand Jiraya craque en direct à cause de LaPoste"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1504,
-    "releve_utc": "2026-12-21T20:31:29Z"
-   },
-   "closed_at_utc": "2026-12-21T21:01:27Z"
-  },
-  {
    "id": "c-20261221-2131-wamax-sabote-date-twitch-2026-12-18",
    "added_at_utc": "2026-12-21T21:31:27Z",
    "found_by": "sources:twitch_clip",
@@ -1609,11 +1572,84 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 980,
     "releve_utc": "2026-12-23T20:35:50Z"
+   },
+   "closed_at_utc": "2026-12-23T21:05:19Z"
+  },
+  {
+   "id": "c-20261223-2105-wissksrr-pete-cable-direct-2026-12-17",
+   "added_at_utc": "2026-12-23T21:05:19Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Wissksrr explose de rire et pète un câble en direct sur un sujet en Just Chatting",
+   "topic_key": "wissksrr-pete-cable-direct-2026-12-17",
+   "origin": "wissksrr",
+   "source_tweet": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
+   "primary_source": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
+   "source_time_utc": "2026-12-17T22:56:04Z",
+   "expires_at_utc": "2026-12-19T10:56:04Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "wissksrr"
+   ],
+   "media_url": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
+   "media_repo_path": "",
+   "angle": "Un fou rire communicatif et une réaction lunaire qui fait réagir le chat.",
+   "titles": [
+    "Wissksrr pète un câble en plein live sur un sujet absurde",
+    "Quand Wissksrr réalise ce qu'il se passe en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2503,
+    "releve_utc": "2026-12-23T21:05:14Z"
+   }
+  },
+  {
+   "id": "c-20261223-2105-michou-gta6-progression-bloquee-2026-12",
+   "added_at_utc": "2026-12-23T21:05:19Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Michou réalise qu'il n'a pas pris 1% sur GTA 6 malgré sa session intensive",
+   "topic_key": "michou-gta6-progression-bloquee-2026-12-18",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/GlutenFreeAffluentSwanCoolStoryBob-7HkXNEf0YRZFT1jz",
+   "primary_source": "https://www.twitch.tv/michou/clip/GlutenFreeAffluentSwanCoolStoryBob-7HkXNEf0YRZFT1jz",
+   "source_time_utc": "2026-12-18T15:06:13Z",
+   "expires_at_utc": "2026-12-25T15:06:13Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/GlutenFreeAffluentSwanCoolStoryBob-7HkXNEf0YRZFT1jz",
+   "media_repo_path": "",
+   "angle": "Michou découvre en direct qu'après des heures de farm sur GTA 6 sa progression n'a pas bougé d'un pourcent.",
+   "titles": [
+    "Michou charbonne pendant des heures sur GTA 6 pour 0% de progression",
+    "La descente aux enfers de Michou sur GTA 6 en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1317,
+    "releve_utc": "2026-12-23T21:05:14Z"
    }
   }
  ]
