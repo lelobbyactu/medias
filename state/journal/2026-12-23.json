@@ -2465,6 +2465,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T10:07:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie réalise une action clutch sur Valorant, 7)\nAjoutés à un sujet déjà en file : c-20261223-0001-squeezie-valorant-action-folle-2026-12-1\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlaccidGleamingGarbagePogChamp-NFRRlNXmZltAtA9c",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ModernConsideratePangolinFailFish-sE6Kl6AcQBzYg8Cb",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/InnocentConfidentWolverineSquadGoals-Hru5vmk3QwV6a63m",
+      "streamer": "oraxe",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/EnticingBlightedGrouseArgieB8-g6lkXHkta7Hro0z2",
+      "streamer": "zlayge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WonderfulLazyEyeballNononoCat-Mym2dNEBD6nQPkP8",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WonderfulLazyEyeballNononoCat-Mym2dNEBD6nQPkP8",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Mais il y a le wall attention Buster C'est ton moment oh oh oh oui capitaine bonsoir allez pas grave il avait le boulot déjà il a fait plus que son taf il y a l'ulti derrière Kozy il est tellement bie"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "crame finitôt pour le ballon d'or. Tu me racontes, les amis, nous sommes encore ballon d'or. Ballon d'or, une sixième année consécutive. Six ou sept ? Je ne sais plus. Six ? Merci, frère. Je ne sais p"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlaccidGleamingGarbagePogChamp-NFRRlNXmZltAtA9c",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Écoutez, merci beaucoup à toutes et à tous d'être là pour mon anniversaire. Vous êtes des bons. La intro. Ouais, mais je vous laisse bien manger le gâteau sans moi. Je reviendrai dans 3 heures pour le"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ModernConsideratePangolinFailFish-sE6Kl6AcQBzYg8Cb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tout l'armarie, deux enfants, des chiens. Un mari ? Mais forcément qu'il ira bosser. Ou forcément qu'il ira balader les chiens. Toi t'attendras dans les buissons, t'es dans les bûches comme ça. Armand"
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/InnocentConfidentWolverineSquadGoals-Hru5vmk3QwV6a63m",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "parti parti, c'est parti parti, c'est parti parti parti parti"
+     },
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/EnticingBlightedGrouseArgieB8-g6lkXHkta7Hro0z2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Là où elle est assez grande il me semble, mais bon je ne l'ai pas assez joué donc peu dérangeant, un peu les vrais mobs, ah ouais ? Bah vous voyez j'ai été stun, bah gg, c'est mon premier rip de la li"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0001-squeezie-valorant-action-folle-2026-12-1"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16783,
+     "modeles": {
+      "gemini-3.1-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
