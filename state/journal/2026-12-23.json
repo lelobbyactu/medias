@@ -1760,6 +1760,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T04:02:02Z",
+   "tache": "production",
+   "rapport": "Nintendo dévoile la première bande-annonce officielle du fil : The read operation timed out\n1 vidéo(s) envoyée(s)\n⚠️ JL Tomy explose le record de subs sur le Twitch français ave : The read operation timed out\n⚠️ Travis Scott annonce un clip de Burn This Shit Down avec Luc : The read operation timed out\n❌ Mastu agacé par le streamhack IRL en plein chill au ski : 6.0/10, Présence rédhibitoire d'un texte tiers incrusté au centre de l'image et d'un filigrane TikTok, cumulée à une très faible traction (813 vues, 1 like).\n⚠️ Nintendo dévoile la première bande-annonce officielle du fil : The read operation timed out\n✅ Anthony Mackie embrouille   *TommyInnit* en interview · 16:9 · 9/10 · file · au juge Claude\nFile : {\"en_attente\": 15, \"pris\": 0, \"publie\": 0, \"expire\": 11, \"ecarte\": 5}",
+   "anomalie": "Nintendo dévoile la première bande-annonce officielle du fil : The read operation timed out",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 2,
+     "tokens": 25738,
+     "modeles": {
+      "gemini-3.7-flash": 1,
+      "gemini-3.6-flash": 1
+     }
+    }
+   }
   }
  ]
 }
