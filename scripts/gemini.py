@@ -15,7 +15,7 @@ _EPUISES = set()
 STATS = {"appels": 0, "tokens": 0, "modeles": {}}
 
 
-def _http(method, url, body=None, timeout=600):
+def _http(method, url, body=None, timeout=240):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None, method=method,
                                  headers={"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()})
     try:
@@ -23,6 +23,7 @@ def _http(method, url, body=None, timeout=600):
     except urllib.error.HTTPError as e:
         try: return e.code, json.loads(e.read() or b"{}")
         except Exception: return e.code, {}
+    except OSError as e: return 0, {"error": {"message": f"pas de réponse ({e})"}}   # délai dépassé, connexion coupée
 
 
 def modeles(famille):
@@ -80,6 +81,7 @@ def demander(parts, famille="lite", systeme=None, temperature=0.3, essais_par_mo
             msg = str(j.get("error", {}).get("message", ""))[:200]; derniere = f"{m} {code} : {msg}"
             if code == 429 and ("day" in msg.lower() or "per_day" in msg.lower() or "PerDay" in msg):
                 _EPUISES.add(m); break                       # quota du jour épuisé : modèle suivant
+            if code == 0: _EPUISES.add(m); break             # modèle muet : modèle suivant, et on ne l'attend plus de tout le passage
             if code in (429, 500, 503): time.sleep(20 * (essai + 1)); continue
             if code == 404: _EPUISES.add(m); break           # modèle inconnu pour cette clé
             raise RuntimeError(f"Gemini {derniere}")

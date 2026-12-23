@@ -297,7 +297,7 @@ def veille(force_x=False):
         JOURNAL["anomalie"] = f"Gemini indisponible : {e}"[:300]
         return journal("veille", JOURNAL["anomalie"])
     # 4. traduction en entrées de file (URL et chiffres repris de la source, jamais de Gemini)
-    add, hot = [], []
+    add = []; en_file = {x.get("topic_key"): x for x in L.qload()["candidates"]}
     for cd in r.get("candidats", []):
         ref = str(cd.get("ref", "")); tw = brut.get(ref); si = items_src.get(ref)
         if not (tw or si) or (cd.get("score") or 0) < c.get("queue_min_score", 5): continue
@@ -323,11 +323,19 @@ def veille(force_x=False):
               "origin": cd.get("origin") or (si or {}).get("channel") or "", "score": cd.get("score"), "mentions": mentions or [cd.get("origin")],
               "fiabilite": cd.get("fiabilite", "🟡"), "angle": cd.get("angle", ""), "titles": cd.get("titles", [])[:2],
               "a_sourcer": a_sourcer, "pistes": cd.get("pistes", "") if a_sourcer else "", "rouvrir": bool(cd.get("rouvrir")), **e}
-        if not it["topic_key"]:   # clé oubliée par Gemini : sans elle, lobby.py refuse l'élément
+        # clé oubliée par Gemini (lobby.py refuserait l'élément), ou clé d'un AUTRE clip Twitch, fait à plus de 6 h d'écart (il serait fondu dedans)
+        autre = en_file.get(it["topic_key"])
+        if not it["topic_key"] or (si and si["kind"] == "twitch_clip" and autre and "twitch.tv" in (autre.get("source_tweet") or "")
+                and autre["source_tweet"] != e["source_url"]
+                and abs((L.parse(autre["source_time_utc"]) - L.parse(e["source_time_utc"])).total_seconds()) > 6 * 3600):
             it["topic_key"] = "-".join([re.sub(r"[^a-z0-9]+", "", it["origin"].lower()), *sorted(L._mots(it["topic"]))[:5], e["source_time_utc"][:10]])
         if cd.get("hot_reason") == "drama" and not a_sourcer: it["hot_reason"] = "drama"
         add.append(it)
     res = lobby("add", ecrire(f"{LOT}/add.json", add))
+    if items_src and col.get("derniere_utc"):   # collecte triée : le passage suivant ne reprend que les éléments plus récents
+        def note_sources():
+            mm = L.load(L.M, {}); mm["sources_lues_utc"] = col["derniere_utc"]; L.save(L.M, mm)
+        L.transact(note_sources, "veille: sources lues", "state/meta.json")
     vus = []
     for v in r.get("vus", []):
         ref = str(v.get("ref", "")); tw = brut.get(ref); si = items_src.get(ref)
@@ -345,6 +353,7 @@ def veille(force_x=False):
     juges.update({str(x): cd.get("score") for cd in r.get("candidats", []) for x in cd.get("refs_autres", [])})
     S["ecoute"] = [{"url": items_src[i].get("url"), "note": juges.get(i), "rire_s": (x.get("rire") or {}).get("secondes"),
                     "parole": x["parole"][:200]} for i, x in parole.items() if i in items_src]
+    S["file_fusions"] = res.get("fusionnes", [])
     S["file_refuses"] = [f"{k} : {pourquoi}" for k, pourquoi in res.get("ignores", [])]
     JOURNAL["questions"] = [str(x) for x in r.get("questions", [])][:5]
     best = max(add, key=lambda a: a["score"], default=None)
@@ -353,6 +362,7 @@ def veille(force_x=False):
         f"Tweets lus : {S['tweets_lus']} (comptes distincts : {S['comptes']}, dont tendance : {S['tweets_tendance']})" if x_du else "X : pas ce passage",
         f"Sources hors X : {S['sources_hors_x']} lus",
         f"File : +{len(res.get('ajoutes', []))} (dont {sum(1 for a in add if a['a_sourcer'])} à sourcer ; meilleur : {best['topic']}, {best['score']})" if best else "File : RAS",
+        "Ajoutés à un sujet déjà en file : " + ", ".join(S["file_fusions"]) if S["file_fusions"] else "",
         "Non ajoutés à la file : " + " ; ".join(S["file_refuses"]) if S["file_refuses"] else "",
         f"Écartés journalisés : {len(vus)}"] if l)
     hot = res.get("hot") or []
