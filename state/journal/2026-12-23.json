@@ -3380,6 +3380,47 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-23T15:02:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme023 panique complètement en réalisant qu'il est en multijoueur, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Comment on démarre ? Oh merde, je suis en multijoueur. Oh putain, le con. Oh, l'erreur. Attends, comment on démarre déjà ? Ça, c'est frein à main. Oh merde. Merde. Les gars, je ne sais plus jouer. Ça "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14625,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
