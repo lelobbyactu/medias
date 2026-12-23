@@ -3328,7 +3328,7 @@
   },
   {
    "id": "0124-23_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Travis Scott annonce un clip de Burn This Shit Down avec Lucia de GTA 6",
    "origin": "FrenchRapUS",
@@ -3344,11 +3344,11 @@
    "expires_at_utc": "2026-12-24T09:18:38Z",
    "nature": "evenement",
    "proposed_at_utc": "2026-12-23T06:24:04Z",
-   "titre": "Travis Scott invite Lucia de *GTA 6* !",
+   "titre": "Travis Scott recrute|*Lucia* de GTA 6",
    "legende": "Travis Scott a dévoilé le teaser de son futur clip avec l'actrice officielle de Lucia dans GTA 6. Tu valides ce crossover ?\n\nClip : x.com/FrenchRapUS\n\n#gta6 #gtavi #travisscott #gta #jeuxvideo",
    "titres_alt": [
-    "L'actrice de *Lucia* joue avec Travis Scott",
-    "Travis Scott officialise son clip *GTA 6*"
+    "Travis Scott invite Lucia de *GTA 6* !",
+    "L'actrice de *Lucia* joue avec Travis Scott"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -3365,7 +3365,17 @@
     },
     "avertissement": "Logo filigrane 'FR' du compte tiers présent en haut à droite du clip d'origine.",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Bon sujet GTA 6, mais filigrane FR du relais visible en haut à droite et titre sur une seule ligne",
+    "note": "",
+    "utc": "2026-12-23T07:43:48Z",
+    "consignes": "Format 9:16, sans webcam (recadrage 4:3 centré) pour sortir du cadre le filigrane « FR » en haut à droite. Sans sous-titres. Garder début 1 s et fin 19 s. Titre : Travis Scott recrute|*Lucia* de GTA 6"
+   },
+   "demande": "Format 9:16, sans webcam (recadrage 4:3 centré) pour sortir du cadre le filigrane « FR » en haut à droite. Sans sous-titres. Garder début 1 s et fin 19 s. Titre : Travis Scott recrute|*Lucia* de GTA 6",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0125-23_12_2026-Clips",
