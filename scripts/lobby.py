@@ -205,7 +205,8 @@ def cmd_queries(a):
 def cmd_sources(a):
     sys.path.insert(0, f"{ROOT}/scripts"); import sources as S
     m = load(M, {}); last = parse(m.get("last_veille_utc"))
-    since = (last - dt.timedelta(minutes=5)) if last else now() - dt.timedelta(hours=2, minutes=15)
+    lues = parse(m.get("sources_lues_utc"))   # dernière collecte déjà triée (notée par auto.py) : aucun élément jugé deux fois, aucun perdu
+    since = lues + dt.timedelta(seconds=1) if lues else (last - dt.timedelta(minutes=5)) if last else now() - dt.timedelta(hours=2, minutes=15)
     data = load(f"{ROOT}/state/sources.json", {"items": []})
     res = S.brief(data["items"], since, a.n)
     upd = parse(data.get("updated_utc"))
