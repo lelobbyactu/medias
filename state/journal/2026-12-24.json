@@ -2004,6 +2004,83 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T23:33:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Squeezie lâche une action folle sur Valorant en direct, 6)\nAjoutés à un sujet déjà en file : c-20261223-0001-squeezie-valorant-action-folle-2026-12-1, c-20261220-2130-mastu-pire-chute-live-2026-12-20\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableGoodPandaStrawBeary-XOKALWIk4U8AuIj8",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/NimbleCarelessOcelotRaccAttack-AIIHsoHtBaRYqscC",
+      "streamer": "benzaie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/EnticingInspiringSpaghettiDxCat-5ZL54LJXG4wh8sbB",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/TrappedPowerfulNikudonMikeHogu--A6pY6XZravQ21kg",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableGoodPandaStrawBeary-XOKALWIk4U8AuIj8",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Genre là, durant ce bâton, j'ai quasiment jamais regardé Tiktok je fais caca frère, même moi vu, c'était en pente On voyait pas à quel point ça a freiné de devant Franchement, t'as des vrais réflexes,"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/TrappedPowerfulNikudonMikeHogu--A6pY6XZravQ21kg",
+      "note": 6,
+      "rire_s": 7.8,
+      "parole": "cracher avec le coulis de framboise en espérant que ça vous plaise c'est hyper beau bonne dégustation à vous deux elle est émue vous avez essayé voulais pas en parler dès le premier date parce que c'e"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/EnticingInspiringSpaghettiDxCat-5ZL54LJXG4wh8sbB",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "normal, normal, le site n'est pas clear, on ne sait pas, on ne pas, on ne peut pas savoir. Ils vont jouer à deux la hauteur, ils vont jouer à deux la hauteur, tranquille, on va jouer ensemble le site,"
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/NimbleCarelessOcelotRaccAttack-AIIHsoHtBaRYqscC",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "La version Kling 4 .5 se trouve c'est moins bien tiens à dire ressemble plus à la mise en scène Doomsday Mais pourquoi c'est en POV t'ai jamais demandé ça Pourquoi il est derrière aussi Ça va pas du t"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0001-squeezie-valorant-action-folle-2026-12-1",
+     "c-20261220-2130-mastu-pire-chute-live-2026-12-20"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16592,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
