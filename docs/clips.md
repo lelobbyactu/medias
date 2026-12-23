@@ -43,6 +43,11 @@ Le Lobby publie des **clips vidéo de stream** : jeu vidéo, Just Chatting, év�
 - **Score 5 pile au seuil, gameplay GTA 6 qui buzze sans streamer** (ex. braquage du joueur japonais) : gardé en file. (règle d'Alix, 4 déc. 2026)
 - **Liste blanche** : streamer qu'Alix ne connaît pas (ex. Big Youss, donatchottv) → pas ajouté ; ses clips passent seulement sur leurs stats. (règle d'Alix, 4 déc. 2026)
 
+### Comptes témoins (demande d'Alix, 23 déc. 2026)
+- **@ViewerOfficiel et @DailyMomentTW** sont des médias de clips Twitch FR dont Alix veut reproduire le sourcing. Un clip chez eux = une reprise par un compte FR. Leurs tweets font très peu de vues (50 à 500) alors que les mêmes clips marchent sur leur Instagram : **ne jamais écarter un sujet pour les vues de LEUR tweet**, juger le moment lui-même et ses stats ailleurs (Twitch, @LaTwitchance, @TopDeTwitch).
+- Leur vidéo porte leur logo et leur bandeau : chercher la version brute (clip Twitch ou tweet d'origine), jamais la leur (`a_sourcer: true` avec le streamer et le moment dans `pistes`). Jamais de crédit pour eux.
+- Leurs actus cinéma, football ou rap sans streamer restent soumises aux exclusions habituelles.
+
 ### Étape 1 — Le sujet est-il pertinent ? (sinon on jette)
 - **Actu** (sortie, annonce, record, grosse MAJ) : est-ce que ça intéresse beaucoup de monde dans notre public (14-30 ans, JV mainstream, créateurs FR) ? Il faudra un clip de stream qui en parle ou le montre (réaction d'un streamer, moment en live) : l'étape 2 le cherche.
 - **Drama** : la personne concernée est-elle connue en France, et le post fait-il réagir (commentaires, citations, reprises par plusieurs comptes) ?
