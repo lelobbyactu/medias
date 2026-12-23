@@ -2181,6 +2181,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T07:32:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : AntoineDaniel s'emballe sur GTA 6 en voyant une voiture foncer vers le péage, 6)\nAjoutés à un sujet déjà en file : c-20261223-0502-antoinedaniel-coasser-gta6-2026-12-22\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/AntsyRefinedAyeayeBleedPurple-f7IBflNgs5ztUA79",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/MoralRacyDragonflyYouWHY-TNN5B814wzkLyKoj",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/VenomousBelovedBillMVGame-VCPRqCzzo8CWpWu4",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/MoralRacyDragonflyYouWHY-TNN5B814wzkLyKoj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "14h nous ça sera aux alentours de 17h 17h Donc 14h essayez de me parer chez Zaf Je vous le dis Les gars j'ai trouvé des tiktok je pense qu'on va prendre des fourrir quand tu les envoies plaisir Et 17h"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/VenomousBelovedBillMVGame-VCPRqCzzo8CWpWu4",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Il va te prendre le péage mais vénère !"
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/AntsyRefinedAyeayeBleedPurple-f7IBflNgs5ztUA79",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "vais un à non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non."
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0502-antoinedaniel-coasser-gta6-2026-12-22"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14855,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
