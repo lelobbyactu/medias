@@ -1,3 +1,6 @@
+# Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
+
+- 23/12 · **Sujet** · titre « Fortnite annonce une *collab* complètement lunaire » · Fortnite officialise sa collaboration explosive avec Smiling Friends · juge 6/10
 # Refus d'Alix (le juge lit les 15 premières entrées avant chaque notation)
 Quand Alix donne une raison, la noter après « · raison : » ; sinon, une cause déduite peut être ajoutée avec « (supposée) ».
 
