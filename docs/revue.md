@@ -14,7 +14,7 @@ Une fois par semaine, sur les posts des 7 derniers jours (stats Zernio relevées
 4. **Rétention à 3 s** (TikTok : `retentionCurve["3"]`) et temps de visionnage moyen.
 5. **Note du juge face aux vues** : médiane des vues des notes ≥ 8 contre ≤ 6,5 ; corrélation de rang si plus de 10 posts.
 6. Refus d'Alix, « RATÉ » et leurs causes (`juge/refus.md`, `juge/rates.md`).
-7. Créneau (18 h / 21 h / direct d'événement) et nature (gameplay / drama / événement) : vues médianes de chaque groupe.
+7. Créneau (12 h 30 / 18 h / 21 h / direct d'événement) et nature (gameplay / drama / événement) : vues médianes de chaque groupe.
 
 ## Sorties
 - Mettre à jour `juge/stats.md` (repères, ce qui a marché, ce qui n'a pas marché, créneaux).

@@ -311,7 +311,7 @@ def cmd_slot(a):
     transact(apply, "queue: ménage (créneau)")
     q, p = qload(), pload(); n, last = today_stats(p["posts"]); t = now()
     h = t.astimezone(PARIS).hour + t.astimezone(PARIS).minute / 60
-    slot = min(c["slots"], key=lambda s: abs(int(s[:2]) - h))
+    slot = min(c["slots"], key=lambda s: abs(sum(x / y for x, y in zip(slot_hm(s), (1, 60))) - h))
     res.update({"heure_paris": t.astimezone(PARIS).strftime("%H:%M"), "creneau": slot, "posts_aujourdhui": n})
     stop = None
     if not res["reseau_ok"]: stop = "réseau bloqué (video.twimg.com)"
@@ -330,12 +330,17 @@ def cmd_slot(a):
     res["en_attente_total"] = len(cands)
     out(res)
 
+def slot_hm(s):
+    """« 18h » -> (18, 0) ; « 12h30 » -> (12, 30)."""
+    h, m = s.split("h")
+    return int(h), int(m or 0)
+
 def next_slot(t, slots):
     """Prochain créneau de publication (heure de Paris) après t."""
     loc = t.astimezone(PARIS)
     for d in (0, 1):
-        for s in sorted(slots):
-            x = (loc + dt.timedelta(days=d)).replace(hour=int(s[:2]), minute=0, second=0, microsecond=0)
+        for h, m in sorted(map(slot_hm, slots)):
+            x = (loc + dt.timedelta(days=d)).replace(hour=h, minute=m, second=0, microsecond=0)
             if x > loc: return x.astimezone(dt.timezone.utc)
 
 def est_evt(x):
