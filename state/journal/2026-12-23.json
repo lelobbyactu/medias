@@ -3421,6 +3421,82 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T15:33:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Gotaga et son équipe paniquent et s'embrouillent totalement en pleine action, 7)\nNon ajoutés à la file : gotaga-panique-action-catastrophique-2026-12-22 : déjà ecarte\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/AntsyRacyBatDatSheffy-NFES-qyDowHU7Gj8",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/PlumpBigCodNinjaGrumpy-nGDQtdEsGHMwsu2G",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/UglyLuckyRaccoonAliens-4DzHa85IZTJOesZw",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BetterFurryLemurRickroll-8-r2wSA8h4WpLjlL",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BetterFurryLemurRickroll-8-r2wSA8h4WpLjlL",
+      "note": 7,
+      "rire_s": 1.0,
+      "parole": "Qu'est-ce qu'il manque ? Un noc ! Deux, deux, deux, deux nocs ! Venez nous aider ! On en a trois, on en est trois ! C'est quoi ça ? Ah ! Ah moi en haut ! Attends, attends, on brûle nous ! Ah mais ça v"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/AntsyRacyBatDatSheffy-NFES-qyDowHU7Gj8",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "malheureusement qu'ils font qu'ils font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne font qu'ils ne "
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/PlumpBigCodNinjaGrumpy-nGDQtdEsGHMwsu2G",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "T-shirt de l'équipe de France Merci, merci, merci Numéro 14 My number Attends, j'ai mal Ils sont bien"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/UglyLuckyRaccoonAliens-4DzHa85IZTJOesZw",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "il y a des trucs pour décaler la livraison t'es obligé de de si tu veux changer l'endroit t'es obligé de payer je vais voir si ça marche Twitch clip that la clip est-ce que même il y a un truc quand t"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "gotaga-panique-action-catastrophique-2026-12-22 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15995,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
