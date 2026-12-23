@@ -83,43 +83,6 @@
    "closed_at_utc": "2026-12-22T14:04:50Z"
   },
   {
-   "id": "c-20261221-1932-le-corbz-nouveau-rap-live-2026-12-15",
-   "added_at_utc": "2026-12-21T19:32:40Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Le_corbz balance un extrait de son nouveau rap en live",
-   "topic_key": "le-corbz-nouveau-rap-live-2026-12-15",
-   "origin": "le_corbz",
-   "source_tweet": "https://www.twitch.tv/le_corbz/clip/BlightedPreciousOctopusImGlitch-68sA1aRp0Zhh-lQ7",
-   "primary_source": "https://www.twitch.tv/le_corbz/clip/BlightedPreciousOctopusImGlitch-68sA1aRp0Zhh-lQ7",
-   "source_time_utc": "2026-12-15T22:10:18Z",
-   "expires_at_utc": "2026-12-16T22:10:18Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "le_corbz"
-   ],
-   "media_url": "https://www.twitch.tv/le_corbz/clip/BlightedPreciousOctopusImGlitch-68sA1aRp0Zhh-lQ7",
-   "media_repo_path": "",
-   "angle": "Plus de 8200 vues pour la découverte du nouveau morceau en live.",
-   "titles": [
-    "Il dévoile son nouveau morceau en plein live",
-    "La réaction du chat en direct sur le nouveau son"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 8272,
-    "releve_utc": "2026-12-21T19:31:27Z"
-   },
-   "closed_at_utc": "2026-12-21T20:04:30Z"
-  },
-  {
    "id": "c-20261221-2031-jiraya-laposte-pete-plomb-2026-12-17",
    "added_at_utc": "2026-12-21T20:31:31Z",
    "found_by": "sources:twitch_clip",
@@ -1193,12 +1156,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 692,
     "releve_utc": "2026-12-23T13:03:46Z"
-   }
+   },
+   "closed_at_utc": "2026-12-23T20:36:16Z"
   },
   {
    "id": "c-20261223-1334-gotaga-recadre-equipe-pseudo-2026-12-22",
@@ -1614,6 +1578,42 @@
    "stats": {
     "vues": 130,
     "releve_utc": "2026-12-23T19:04:46Z"
+   }
+  },
+  {
+   "id": "c-20261223-2036-terracid-verite-op-enrichissement-person",
+   "added_at_utc": "2026-12-23T20:36:16Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Terracid balance cash sur les placements de produits des créateurs et l'enrichissement personnel",
+   "topic_key": "terracid-verite-op-enrichissement-personnel-2026-12-17",
+   "origin": "terracid",
+   "source_tweet": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
+   "primary_source": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
+   "source_time_utc": "2026-12-17T15:11:40Z",
+   "expires_at_utc": "2026-12-19T03:11:40Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "terracid"
+   ],
+   "media_url": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
+   "media_repo_path": "",
+   "angle": "Terracid démonte sans filtre le discours des placements de produits et l'enrichissement personnel des créateurs.",
+   "titles": [
+    "Terracid balance la vérité sur l'argent des placements de produits",
+    "Arrêtez de mentir sur les OP"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 980,
+    "releve_utc": "2026-12-23T20:35:50Z"
    }
   }
  ]
