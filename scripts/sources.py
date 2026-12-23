@@ -52,6 +52,19 @@ def http(url, data=None, headers=None, timeout=30, method=None):
 def jget(url, **kw): return json.loads(http(url, **kw))
 
 
+def clippeurs(cl, lst):
+    """Nombre de spectateurs différents qui ont clippé le même moment (clips créés à moins de 3 min d'écart). Les clips de
+    bots de chaîne (WzBot) ne comptent pas."""
+    t0 = parse(cl["created_at"])
+    return len({y.get("creator_id") or y["id"] for y in lst if not (y.get("title") or "").startswith("WzBot")
+                and abs((parse(y["created_at"]) - t0).total_seconds()) <= 180})
+
+def clips_frais(lst, r):
+    """Clips du jour qui ressortent déjà : un minimum de vues, puis assez de vues par heure OU plusieurs clippeurs."""
+    return [cl for cl in lst if cl["view_count"] >= r["min_views"]
+            and (cl["view_count"] / max(age_h(cl["created_at"]), 1) >= r["min_views_per_h"] or clippeurs(cl, lst) >= r["min_clippeurs"])]
+
+
 class Collector:
     def __init__(s, cfg, cache):
         s.cfg, s.cache, s.items, s.report = cfg, cache, [], {}
@@ -111,7 +124,18 @@ class Collector:
                 for cl in helix("clips", broadcaster_id=v["id"], started_at=since, first=20)["data"]:
                     if cl["view_count"] >= c["clip_min_views_tracked"]: clips[cl["id"]] = (cl, True)
             except urllib.error.HTTPError: pass
-        # 3bis) tendances Twitch FR : clips des plus gros lives FR du moment, suivis ou non (30 nov. 2026)
+        # 3 bis) clips frais des streamers suivis (23 déc. 2026) : l'appel ci-dessus rend les 20 clips les plus vus sur 7 jours,
+        # donc un clip du jour n'y entre qu'après 1 à 3 jours. Second appel limité aux dernières 24 h, avec un seuil de vitesse.
+        fr_c, frais = c.get("clip_frais", {}), {}
+        if fr_c.get("on"):
+            t24 = iso(now() - dt.timedelta(hours=fr_c["age_max_h"]))
+            for l, v in ids.items():
+                try: lst = helix("clips", broadcaster_id=v["id"], started_at=t24, first=50)["data"]
+                except urllib.error.HTTPError: continue
+                for cl in lst: cl["_clippeurs"] = clippeurs(cl, lst)
+                for cl in clips_frais(lst, fr_c):
+                    clips.setdefault(cl["id"], (cl, True)); frais[cl["id"]] = cl["_clippeurs"]
+        # 3 ter) tendances Twitch FR : clips des plus gros lives FR du moment, suivis ou non (30 nov. 2026)
         tr = c.get("trending_fr", {})
         if tr.get("on", True):
             top = [st for st in fr if st["user_id"] not in by_id][: tr.get("top_lives", 40)]
@@ -144,6 +168,7 @@ class Collector:
         for cl, tracked in clips.values():
             if not (dmin <= cl.get("duration", 0) <= dmax): continue
             multi, rel, nclips = sig.get(cl["id"], (1, 1.0, 1))
+            multi = max(multi, frais.get(cl["id"], 1))
             views = cl["view_count"]; vel = views / max(age_h(cl["created_at"]), 0.25)
             s.add({"id": f"twitch-clip-{cl['id']}", "kind": "twitch_clip", "created_utc": cl["created_at"],
                    "title": cl["title"], "url": cl["url"], "media_url": cl["url"],
@@ -317,7 +342,7 @@ def brief(items, since=None, n=20):
     rows = []
     for i in sel[:n]:
         m = i.get("metrics", {})
-        keep = {k: m[k] for k in ("views", "views_per_h", "viewers", "score", "comments", "duration_s", "game", "streamer", "suivi", "players", "peak_24h", "flair", "link") if m.get(k) not in (None, "")}
+        keep = {k: m[k] for k in ("views", "views_per_h", "viewers", "score", "comments", "duration_s", "game", "streamer", "suivi", "clippeurs_meme_moment", "vs_norme_chaine", "players", "peak_24h", "flair", "link") if m.get(k) not in (None, "")}
         rows.append({"id": i["id"], "kind": i["kind"], "hint": i.get("hint"), "title": i["title"][:160], "channel": i.get("channel"),
                      "created_utc": i.get("created_utc"), "url": i.get("url"), "media_url": i.get("media_url") or None, **keep})
     return {"total_nouveaux": len(sel), "items": rows}
