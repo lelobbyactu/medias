@@ -1779,6 +1779,77 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T04:03:43Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Mastu réagit à un bug de caméra généré par IA en direct, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/TacitGoldenFloofPeanutButterJellyTime--nSEvxXW6TtkdhKz",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/BetterVibrantKoalaAllenHuhu-zvA253PLEl10k-_K",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/ExuberantDependableWolverinePartyTime-F8M3WKUmOIPc6PoD",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/CheerfulMildApePeteZaroll-jxXcytNTwKGxAjM_",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SoftLittleRatHeyGuys-o7xTYzzafy_t4R92",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mastu - Bug de caméra IA",
+      "tweets": 1,
+      "reactions": 14485,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "JL Tomy - Subathon Miami cap 100k",
+      "tweets": 1,
+      "reactions": 3829,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16641,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
