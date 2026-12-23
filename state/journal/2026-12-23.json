@@ -2854,6 +2854,82 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T12:34:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou explique qu'il va employer des Sherpas pour jouer à sa place sur GTA 6 pendant qu'il dort, 7)\nAjoutés à un sujet déjà en file : c-20261223-1035-michou-delimitee-dort-explique-gta-micho\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/BreakableRudeStapleDuDudu-2zy3PnYFD2gIfoa5",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnchantingPuzzledSpaghettiThisIsSparta-gl2k0fjdtdzCkTG4",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shoxiejesuss/clip/ComfortableMistyYakinikuThisIsSparta-PsXR5fpHf6nEW6OI",
+      "streamer": "shoxiejesuss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/DependableCoyCucumberPunchTrees-2vkxYF3K1MeOJ8Ln",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnchantingPuzzledSpaghettiThisIsSparta-gl2k0fjdtdzCkTG4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je ne comprends pas pourquoi le compteur de sub, il n'affiche pas les 64 subs. Je ne comprends pas. Juste, il te rushbait. Lui, il me rushbait. Attends, je vais regarder son historique de message. Je "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/DependableCoyCucumberPunchTrees-2vkxYF3K1MeOJ8Ln",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "allongé par terre comme je sais pas frérot, je serais perdu allongé par terre devant la supérette mais un truc est sûr c'est que je vais avoir besoin de vous les gars enfin non, je dis n'importe quoi "
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/BreakableRudeStapleDuDudu-2zy3PnYFD2gIfoa5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "en vrai ça se joue hein mort ! mon dieu Encore en zone en zone la la que je fais en zone ? En zone ça peut se tuer ils sont loups de la zone"
+     },
+     {
+      "url": "https://www.twitch.tv/shoxiejesuss/clip/ComfortableMistyYakinikuThisIsSparta-PsXR5fpHf6nEW6OI",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "a des chauves. Celle-là, elle était pas mal. Elle était pas mal. Tu t'es envoyé dans le front là. Je lui ai envoyé un vrai truc. Je ai envoyé un vrai truc. Je crois pas qu'il s'est réveillé là. Non, c"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-1035-michou-delimitee-dort-explique-gta-micho"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15810,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
