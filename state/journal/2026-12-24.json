@@ -309,6 +309,255 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T18:07:09Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 9 lus\nFile : RAS\nÉcartés journalisés : 9",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 9,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/DreamyBlightedMooseDeIlluminati--Uj3ePP09MYGGSVX",
+      "streamer": "leothecrack",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/GleamingLittleJayTBCheesePull-EIxjg-PcaGF0dGXK",
+      "streamer": "sakiexz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/CuteNastyTapirSmoocherZ-Aqj1YUJNi2pX5CP7",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CoweringGlutenFreeJellyfishShazBotstix-4z1qUea0CJ7DaRXq",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/FrigidTrappedSkunkWOOP-cvFQeGa0FBuUhMMx",
+      "streamer": "d4ws7n",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/KnottyCuteKiwiStoneLightning-bZAXOAAqtozxz920",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melyoh/clip/AmazingNiceCurlewDogFace-bNDGXOE2AKSdxNnD",
+      "streamer": "melyoh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/PhilanthropicColdLatteDatSheffy-x95GtVDoKJtV02-V",
+      "streamer": "sakiexz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/EnchantingArtisticTriangleRickroll-hZKF7MGt4hKW5Eq_",
+      "streamer": "sakiexz",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/GleamingLittleJayTBCheesePull-EIxjg-PcaGF0dGXK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "montre nous attendez c'est une blague ou quoi les gars les gars allo les gars peux nous montrer rasé le shuriken arène de feu s'il te plaît on a envie de vérifier un truc rasé shuriken après c'est pas"
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/DreamyBlightedMooseDeIlluminati--Uj3ePP09MYGGSVX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ça tient, te tient m'a habillé une merde"
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/EnchantingArtisticTriangleRickroll-hZKF7MGt4hKW5Eq_",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Mais ça s'arrête jamais ! Ça s'arrête jamais ! Attends, t'as pas montré T'as pas montré Limots à 3K en même temps ? Non ! Non ! Ok ? Ok ?"
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/PhilanthropicColdLatteDatSheffy-x95GtVDoKJtV02-V",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Le Sniper hum hum hum hum hum il rigole tout celui des fous Il sort des dunes Qu'est ce qu'il a ? Quoi cette coagoule là ? Qu'est ce qu'il a ? L'ermite nerf Oh le spoil de fou ! j'ai Kenjutsu Nooon No"
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/KnottyCuteKiwiStoneLightning-bZAXOAAqtozxz920",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "vraiment cri"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/CuteNastyTapirSmoocherZ-Aqj1YUJNi2pX5CP7",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Je peux le serrer à toute ma main dedans. Oh, la dinguerie. Tu nous as sorti un foulard. Là, c'est pas une cravate. Ça, l'eau, les crie-me-faces, l'eau, les crie-me-faces. Oh, c'est une pièce de bœuf."
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CoweringGlutenFreeJellyfishShazBotstix-4z1qUea0CJ7DaRXq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "on sort, on est d'accord hein ? oui ? Prenez le van et cassez-vous si vous pouvez. Prenez juste le van et cassez-vous. Frérose, très jeune Lucky. des trucs ou pas Niski ? Non t'avais l'intention, t'av"
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/FrigidTrappedSkunkWOOP-cvFQeGa0FBuUhMMx",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Le roi c'est moi ! Moi je l'ai aussi ! Le roi c'est moi ! J'ai le roi c'est moi aussi. Et tout pour l'épic ! Et le temps libre ! L'équipe ! Let's go ! Oh la la la la ! On s'est débarrassé de ce jeu de"
+     },
+     {
+      "url": "https://www.twitch.tv/melyoh/clip/AmazingNiceCurlewDogFace-bNDGXOE2AKSdxNnD",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Reposez-vous bien. Je vous promets de trouver un prêtre tout de suite. Je vous respecte, vieille dame. Vous êtes différente des autres mortels. Je pense que j'aurais beaucoup à apprendre auprès de vou"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17909,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
