@@ -1434,6 +1434,311 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T22:06:19Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 15 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme023 balance une réquette lunaire sur la caméra en plein live, 8)\nAjoutés à un sujet déjà en file : c-20261220-2130-mastu-pire-chute-live-2026-12-20, c-20261220-2130-mastu-pire-chute-live-2026-12-20\nÉcartés journalisés : 12",
+   "anomalie": "",
+   "questions": [
+    "Est-ce que le clip de Ponce sur sa désorientation en live suffit pour une publication immédiate ou on le garde en file classique ? [Choix par défaut : File classique]"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 15,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 4,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnthusiasticBlitheCattleCoolCat-pB2ANmoUW2HGo6cQ",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlirtyPolishedOryxWow-gkNd8GEl9Kic3qNV",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AntediluvianImportantFungusNinjaGrumpy-5K1zDFarXUyINEg3",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/ObliqueVibrantPlumageKeepo-bNuKFLuO02cdyWCc",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/FamousSparklingDragonfruitPraiseIt-_chkIe__m4DZNo8a",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/SpineyDelightfulFiddleheadsRaccAttack-wQELN6k5vkY_BV6u",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/idater/clip/PeacefulManlyGazelleRuleFive-QwX5lh56zdY0nKIu",
+      "streamer": "idater",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/somioka/clip/PlausibleAbrasiveMooseSmoocherZ-JARSe9EgcqPujl0g",
+      "streamer": "somioka",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/towdaaa/clip/KawaiiDepressedBillWTRuck-ShIuCVnafcH9VTHr",
+      "streamer": "towdaaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/YawningHardMomTwitchRaid-L4H0rMyztPrASs2V",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/VictoriousAcceptableCrowChefFrank-gO_nwMdfRQEqyqlh",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FantasticAwkwardMeerkatSoBayed-hLfhhQqCpyrSmJpG",
+      "streamer": "anyme023",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SmokyAmorphousTardigradeTheTarFu-hrsaqdw02dgcKkTw",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/ThankfulDeafShrimpMingLee-kl8ls4aGHGAxTzmD",
+      "streamer": "ponce",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mastu (historique de recherche en live)",
+      "tweets": 2,
+      "reactions": 50,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Anyme023 (caméra live)",
+      "tweets": 2,
+      "reactions": 120,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SmokyAmorphousTardigradeTheTarFu-hrsaqdw02dgcKkTw",
+      "note": 8,
+      "rire_s": 1.5,
+      "parole": "Est-ce que t'es puceau ? Non ! Non ! Alors tu as tort, regarde, moi j'ai accès à ton historique et vu la gueule de tes recherches capte bien que t'es encore puceau je lis l'historique dans la barre de"
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/ThankfulDeafShrimpMingLee-kl8ls4aGHGAxTzmD",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "je sais pas c'est vrai que c'est vrai que je sais pas trop pourquoi mais non je savais pas que j'avais merci beaucoup Pense non non mais merci à toi je suis trop con je ne sais pas pourquoi j'y avais "
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/SpineyDelightfulFiddleheadsRaccAttack-wQELN6k5vkY_BV6u",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "quel âge parce que t'as beau ? J'suis une fille. Ah t'es une fille ? Ouais. Ok. Donc t'es comorienne du coup ? Euh non même pas. Tu m'as dit que t'étais comorienne et du coup t'es comorienne ? Euh je "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FantasticAwkwardMeerkatSoBayed-hLfhhQqCpyrSmJpG",
+      "note": 8,
+      "rire_s": 1.5,
+      "parole": "Ici votre commandant de bord, sur votre gauche, vous pourrez apercevoir une hoxtag avec 3-4 chiapas sous-payés avec des maillots de NBA. Regardez, profitez. Ah le con, on change la caméra, bordel."
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GiftedGeniusHippoItsBoshyTime-vjd3xobmqC4pyE0k",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vrai, c'est vrai."
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/FamousSparklingDragonfruitPraiseIt-_chkIe__m4DZNo8a",
+      "note": 4,
+      "rire_s": 4.9,
+      "parole": "Regarde, c'est trop bien. Fais-moi un RP là dessus maintenant. Action. Je me suis décoiffée et tout. Mais non. ma mère que je suis... Attends, au nom de Dieu. Je vais sur Omé TV, juste pour voir la à "
+     },
+     {
+      "url": "https://www.twitch.tv/idater/clip/PeacefulManlyGazelleRuleFive-QwX5lh56zdY0nKIu",
+      "note": 3,
+      "rire_s": 5.4,
+      "parole": "Très fier de toi. Marseille, mon tonton. Très fier de toi. Choteau ! T'es devenu une petite bâche-trague, toi, maintenant ! Ils sont passés où, tes cheveux ? Elle est passée où, ta coupe de cheveux ? "
+     },
+     {
+      "url": "https://www.twitch.tv/towdaaa/clip/KawaiiDepressedBillWTRuck-ShIuCVnafcH9VTHr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "les Oshigaki. Oui mon oncle. Vous devez gagner, je l'ai oublié ! Oui papa ! C'est bien ! Ouais ! C'est bien ! Ouais ! Ouais ! Ouais ! C'est bien ! Ouais ! C'est bien papa ! Ouais c'est bien ! Ouais ! "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlirtyPolishedOryxWow-gkNd8GEl9Kic3qNV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ils font chier. Ils font chier. Je suis qui, moi ? Je suis Nikos. tu es qui ? Moi, je suis fan. Ouais. Je n'ai pas fan à Nikos. On a vu 55 000 fois, elle était bonne ta clope. Ouais, elle était bonne "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnthusiasticBlitheCattleCoolCat-pB2ANmoUW2HGo6cQ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On ne peut plus rigoler ou quoi ? Elle va manger un peu, elle revient. Depuis tout à l'heure, je la vois, elle ne mange pas. Elle est là, l'assiette, elle est posée. Peut-être elle est gênée de manger"
+     }
+    ],
+    "file_fusions": [
+     "c-20261220-2130-mastu-pire-chute-live-2026-12-20",
+     "c-20261220-2130-mastu-pire-chute-live-2026-12-20"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 21218,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
