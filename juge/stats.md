@@ -1,6 +1,6 @@
 # Ce qui fait vraiment des vues chez nous (lu par le juge avant chaque notation)
 
-Source : stats Zernio. Mis à jour par la revue hebdo (`docs/revue.md`). Dernière mise à jour : 14 déc. 2026 (audit des 114 posts du 19 nov. au 9 déc.).
+Source : stats Zernio. Mis à jour après accord d'Alix par la revue des stats (`docs/revue.md`). Dernière mise à jour : 14 déc. 2026 (audit des 114 posts du 19 nov. au 9 déc.).
 
 ## Repères
 - Post « normal » : ~200 vues Instagram, ~290 vues TikTok (médianes). Moins de 0,3 abonné gagné pour 1 000 vues.

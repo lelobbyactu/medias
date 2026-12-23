@@ -36,10 +36,18 @@ jobs:
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: python3 scripts/sources.py run ${{ inputs.force_reddit && '--force' || '' }}
+      # Stats Zernio → state/stats.json (toutes les 6 h au plus), pour la revue ; une panne ici ne bloque pas la veille
+      - name: Stats des posts
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python3 scripts/stats.py
       - name: Commit de la collecte
         run: |
           git config user.name "lelobby-bot"; git config user.email "lelobbyactu@gmail.com"
           git add state/sources.json state/sources_cache.json
+          [ ! -f state/stats.json ] || git add state/stats.json
           git diff --cached --quiet && exit 0
           git commit -qm "sources: collecte"
           for i in 1 2 3 4; do
