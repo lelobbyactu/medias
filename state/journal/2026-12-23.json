@@ -1235,6 +1235,78 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T00:01:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie lâche une action folle sur Valorant en direct, 6)\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MagnificentWealthyPistachioOSsloth-G2OXzOyyRv3JrNsT",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/TolerantLightLasagnaJebaited-AYkiIVgW9cnSLCGH",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/priscillaliaud/clip/CovertSilkyRabbitAllenHuhu-pVu1FWE3uj8KcW7f",
+      "streamer": "priscillaliaud",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AnimatedFancyPeppermintStoneLightning-peHxYu33blh4dmMO",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/MoistNiceSandstormDoritosChip-ahjKXnihGr9wRU6O",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/EnthusiasticMoistPeppermintYee-FHXCWUHIMSmYz_9m",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/SpunkyPuzzledClipzSoBayed-LEf5LHNSW6aoxHLy",
+      "streamer": "hortyunderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/BombasticSleepyJuice4Head-L0qbo2r5MzKzJ6p-",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Squeezie sur Valorant",
+      "tweets": 1,
+      "reactions": 6653,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14924,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
