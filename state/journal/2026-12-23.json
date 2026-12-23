@@ -2319,6 +2319,49 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T09:02:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou découvre un kit d'hygiène et se désinfecte en direct sur GTA 6, 6)\nNon ajoutés à la file : michou-kit-hygiene-gta6-2026-12-21 : déjà ecarte\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/BenevolentRacyApeFunRun-pp-GKQvPzENxDCzw",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/BenevolentRacyApeFunRun-pp-GKQvPzENxDCzw",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "Mais attends, alors là déjà, je t'explique, je t'explique, d'entrée de jeu, hop là, hop là, je me désinfecte, oh là, ça c'est pas mal, ça c'est quoi, haute toilette, ça sent tellement meilleur, dentif"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "michou-kit-hygiene-gta6-2026-12-21 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14039,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
