@@ -2267,6 +2267,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-23T08:32:40Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear subit un putsch imminent en direct et risque la marche de la honte, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SassyFreezingDelicataPipeHype-HMFpRY_2LuGJzOiH",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HonorableOptimisticBatNerfRedBlaster-X41tLztM5UhWzMJ4",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HonorableOptimisticBatNerfRedBlaster-X41tLztM5UhWzMJ4",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "ses petites couilles qu'est ce qui se passe je comprends pas qu'est ce qui s'est passé là je comprends pas qu'est ce qui se passe qu'est ce qui se passe je comprends pas attend et eux ils sont terminé"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SassyFreezingDelicataPipeHype-HMFpRY_2LuGJzOiH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "En défense, tu choisis qui ? Alors en défense, je sais pas comment je change de perso, F2, non ? En défense, c'est simple. Ce chibouli de noeud ! Donc en fait, en défense, pareil, on court tout le tem"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14604,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
