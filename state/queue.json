@@ -845,7 +845,7 @@
    "source_time_utc": "2026-12-18T18:16:38Z",
    "expires_at_utc": "2026-12-25T18:16:38Z",
    "fiabilite": "🟢",
-   "score": 6,
+   "score": 7,
    "mentions": [
     "squeezie"
    ],
@@ -1171,6 +1171,42 @@
    "stats": {
     "vues": 219,
     "releve_utc": "2026-12-23T09:33:28Z"
+   }
+  },
+  {
+   "id": "c-20261223-1007-kamet0-twitch-reconnaissance-top1",
+   "added_at_utc": "2026-12-23T10:07:39Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Kamet0 réclame une reconnaissance de Twitch pour ses 6 ans de top 1 FR",
+   "topic_key": "kamet0-twitch-reconnaissance-top1",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
+   "source_time_utc": "2026-12-18T17:27:35Z",
+   "expires_at_utc": "2026-12-20T05:27:35Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
+   "media_repo_path": "",
+   "angle": "Kamet0 interpelle Twitch sur le manque de considération après 6 ans de domination en France.",
+   "titles": [
+    "Kamet0 recadre Twitch sur son statut de top 1",
+    "Kamet0 : 6 ans numéro 1 et toujours rien de Twitch ?"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1524,
+    "releve_utc": "2026-12-23T10:03:23Z"
    }
   }
  ]
