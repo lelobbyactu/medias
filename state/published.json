@@ -3427,7 +3427,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Nintendo dévoile la toute première bande-annonce officielle en prises de vues réelles (live-action) du film The Legend of Zelda avec Link, Zelda et l'univers d'Hyrule.",
+    "raison": "Annonce officielle majeure d'un film très attendu avec de la traction sur la veille FR, coupée au moment fort du reveal de Link.",
+    "grille": {
+     "demande": 2,
+     "nom_sujet": 1,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
