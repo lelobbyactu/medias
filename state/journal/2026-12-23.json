@@ -2040,6 +2040,25 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-23T06:27:32Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n✅ Travis Scott invite Lucia de *GTA 6* ! · 16:9 · 7/10 · file · au juge Claude\n✅ JL Tomy explose le *record*   de subs sur Twitch FR · 16:9 · 10/10 · file · au juge Claude\nFile : {\"en_attente\": 15, \"pris\": 0, \"publie\": 0, \"expire\": 11, \"ecarte\": 5}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 3,
+     "tokens": 29253,
+     "modeles": {
+      "gemini-3.5-flash": 2,
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
