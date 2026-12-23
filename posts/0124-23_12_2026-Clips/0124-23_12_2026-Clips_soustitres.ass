@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.06,0:00:05.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}WE{\c&HFFFFFF&} DON'T REALLY HAVE A
+Dialogue: 0,0:00:05.42,0:00:05.60,Sub,,0,0,0,,{\pos(540,1428)}WE {\c&H3DFFF2&}DON'T{\c&HFFFFFF&} REALLY HAVE A
+Dialogue: 0,0:00:05.60,0:00:05.78,Sub,,0,0,0,,{\pos(540,1428)}WE DON'T {\c&H3DFFF2&}REALLY{\c&HFFFFFF&} HAVE A
+Dialogue: 0,0:00:05.78,0:00:05.96,Sub,,0,0,0,,{\pos(540,1428)}WE DON'T REALLY {\c&H3DFFF2&}HAVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:05.96,0:00:06.08,Sub,,0,0,0,,{\pos(540,1428)}WE DON'T REALLY HAVE {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.08,0:00:07.12,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CHOICE.{\c&HFFFFFF&}
