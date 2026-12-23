@@ -1,6 +1,9 @@
 // Le Lobby — Worker Cloudflare : reçoit les clics Telegram d'Alix et déclenche les workflows GitHub.
 // Aucune clé dans le code : TELEGRAM_BOT_TOKEN et GH_DISPATCH_TOKEN sont des secrets du Worker.
 const REPO = "lelobbyactu/medias";
+// Publication Actu, heure de Paris « h:mm » (minutes multiples de 10). Garder identique à `slots` de config.json.
+const CRENEAUX = ["12:30", "18:00", "21:00"];   // 3 posts par jour depuis le 23 déc. 2026 (décision d'Alix)
+const CONTROLES = ["13:30", "19:00", "22:00"];   // une heure après : contrôle seulement, jamais un 2e post
 const RAISONS = ["Sujet", "Titre", "Clip", "Montage", "Déjà vu"];
 
 // Horloge des deux comptes : [dépôt, workflow, minutes (null = toutes les 10 min), heures UTC (null = toutes), entrées].
@@ -206,12 +209,12 @@ export default {
       if (heures && !heures.includes(hu)) continue;
       await lancer(repo, wf, inputs || {});
     }
-    if (m !== 0) return;
     const h = Number(new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", hourCycle: "h23", timeZone: "Europe/Paris" })
       .format(t).slice(0, 2));
     // créneaux + un passage une heure après, pour confirmer les posts urgents et rattraper une publication interrompue
-    const controle = [19, 22].includes(h);   // contrôle seulement : jamais un 2e post
-    if (controle || [18, 21].includes(h)) {   // 2 créneaux depuis le 14 déc. 2026 (audit, décision d'Alix)
+    const heure = `${h}:${String(m).padStart(2, "0")}`;
+    const controle = CONTROLES.includes(heure);
+    if (controle || CRENEAUX.includes(heure)) {
       await lancer(REPO, "publish.yml", { mode: controle ? "confirmer" : "publier" });
     }
   },
