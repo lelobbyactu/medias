@@ -2563,6 +2563,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T10:35:16Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou explique qu'il dort par terre dans une zone délimitée pour platiner GTA 6, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObservantRelievedWrenchHumbleLife-_Ypm1SUGy2FAJvat",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/MistyInexpensiveStingrayItsBoshyTime-RzdF7pzFVNudrdSa",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenuousPrettyCatJKanStyle-jmtP7sJ0Li2xhkJz",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/SwissDistinctSproutHassaanChop-zuFRMHGvpX-BWbdD",
+      "note": 7,
+      "rire_s": 3.4,
+      "parole": "des viewers, je reviens ici et on continue et on platine le jeu sachant que faut que je vous dise quelque chose les gars comment tu dors, il va falloir que je débloque il va falloir que je débloque, p"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObservantRelievedWrenchHumbleLife-_Ypm1SUGy2FAJvat",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Donnez-moi un numéro, vite ! Un numéro, un numéro, s'il vous plaît ! Un numéro, un numéro, neuf ! Bam ! Attends, attends, attends, attends ! Attends, je viens de mettre 25 000 dessus, non ?"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenuousPrettyCatJKanStyle-jmtP7sJ0Li2xhkJz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "sont faits en plus, c'est magnifique frérou j'étais trop confiant je te montre pas c'est trop bien eux ils ont 2-0 hein attention des gens ils ne connaissent peut-être pas eux ils se disent ah tier 2 "
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/MistyInexpensiveStingrayItsBoshyTime-RzdF7pzFVNudrdSa",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "peux présenter si vous voulez. Oui, oui. Étoile, je suis français. J'ai joué Minecraft depuis 15 ans. ne suis pas encore 15 ans. joué en QSMP, et j'ai joué en mais joué en mais ok. joué joué ça. I'm r"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15767,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
