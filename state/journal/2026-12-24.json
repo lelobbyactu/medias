@@ -678,6 +678,135 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T19:09:02Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 9 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 recadre un viewer sur sa culture générale, 7)\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "clips_ecoutes": 9,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/PreciousBraveAdminPMSTwin-kM79VFkuShotVXui",
+      "streamer": "etostark__",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/SuspiciousRepleteEchidnaPJSugar-7IVqdn_DAsKd-6-M",
+      "streamer": "rnboisurtwitch",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/ConsiderateSecretiveSowMoreCowbell-7acTGKKUu7AAeVv8",
+      "streamer": "rnboisurtwitch",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/GoldenAbrasiveHamburgerPanicBasket-yeNR8F4yFRbs_V1_",
+      "streamer": "yoona",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/SavoryBigMeerkatTriHard-lMY0Obfc1Vo2g3pB",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/DreamyCheerfulPartridgePJSalt-KD7EUxpXXYLv7oOF",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dofla/clip/SolidSparklingJuiceSwiftRage-Zyrte3KNXa9f8mio",
+      "streamer": "dofla",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FitShyPidgeonTheTarFu-2ZwMl7pYTPxHPh1M",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Tu m'expliques ? Petit ? connais pas un petit ? T'es en train de te branler sur moi connais pas un petit parles de culture, tu connais pas un petit Genre la France Bah non Genre Emmanuel Petit ça te d"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FitShyPidgeonTheTarFu-2ZwMl7pYTPxHPh1M",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "a dû regarder Narcos ou un truc comme ça. Il y avait un Carlos Gambinos dedans qui baisait tout. Il s'est dit, c'est moi Carlos Gambinos, je vais faire un son dessus. Et du coup, ce mec-là, comment je"
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/ConsiderateSecretiveSowMoreCowbell-7acTGKKUu7AAeVv8",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai relancé là, les gens ils me voient là petits ils sont partis dormir, maintenant on va jouer à gt1 Allez ça part ! Je rigole les gars, je rigole gars C'était une petite blague C'était rien qu'une "
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/SuspiciousRepleteEchidnaPJSugar-7IVqdn_DAsKd-6-M",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je vais vous expliquer comment on fait un bon son les gars, fruit de la passion, que du jus fruit de la passion les gars, tu te cales, incroyable les gars, c'est le meilleur jus du monde, ne parlez pa"
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/SavoryBigMeerkatTriHard-lMY0Obfc1Vo2g3pB",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas ce appelle de merde là le lui wesh jouer avec toi ma gueule arrête de faire le bot là voilà mais soyez pas il fait pas mal c'est ninja le plus nul du monde shinobi qui m'attaque s'il vous plaît so"
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/PreciousBraveAdminPMSTwin-kM79VFkuShotVXui",
+      "note": 4,
+      "rire_s": 7.3,
+      "parole": "Il y a des journées, il faut les hiberner. C'est comme ça. Il y a des journées, elles ne sont pas faites pour vivre. Il y a des journées, il faut juste dormir. C'est comme ça, on n'y peut rien. Je com"
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/GoldenAbrasiveHamburgerPanicBasket-yeNR8F4yFRbs_V1_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il se chie dessus, je le sens. J'ai plus de balle. T'as plus de balle du tout ? m'a jeté une guitare ! Excuse-nous, elle est rare ! Il m'a jeté une guitare à la gueule ! Il est bloqué à vous ? Ouais, "
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/DreamyCheerfulPartridgePJSalt-KD7EUxpXXYLv7oOF",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "il l'envoie, l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'envoie, il l'env"
+     },
+     {
+      "url": "https://www.twitch.tv/dofla/clip/SolidSparklingJuiceSwiftRage-Zyrte3KNXa9f8mio",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Soit t'as un bonhomme et tu dis ta mère, je m'excuse pas Je m'excuse le roi de toute C'est bien, c'est bien C'est bien, c'est bien, c'est bien Tu vois, c'est bien C'est comme ça, couche-toi mon gars C"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19066,
+     "modeles": {
+      "gemini-3.1-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
