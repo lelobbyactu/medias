@@ -2059,6 +2059,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T06:32:54Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Un streamer hurle en obtenant Maradona sur un pack opening, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/niasenn9/clip/SuspiciousStrangeThymeGrammarKing-j6VY6n2QkAkYZAL5",
+      "streamer": "niasenn9",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kevin02340/clip/GiantOutstandingLatteStinkyCheese-fW5tOu6TJfbkoY3v",
+      "streamer": "kevin02340",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kevin02340/clip/GiantOutstandingLatteStinkyCheese-fW5tOu6TJfbkoY3v",
+      "note": 6,
+      "rire_s": 1.9,
+      "parole": "maradona moi on m'a promis maradona moi oh bah c'est maintenant c'est maradona c'est maintenant et moi c'est argentin c'est maintenant parlais en plus c'est maintenant on me l'a promis c'est tout de s"
+     },
+     {
+      "url": "https://www.twitch.tv/niasenn9/clip/SuspiciousStrangeThymeGrammarKing-j6VY6n2QkAkYZAL5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "il n'y a pas n'y a pas C'est même pas la même équipe !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14381,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
