@@ -3386,7 +3386,20 @@
    ],
    "judge_score": "10/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "JL Tomy et toute son équipe fêtent le passage du cap des 70 000 abonnés Twitch en plein subathon, battant ainsi le record historique de subs sur le Twitch français.",
+    "raison": "Événement majeur du Twitch FR datant de moins de 7h avec un streamer de la liste blanche et un record historique battu en direct.",
+    "grille": {
+     "demande": 3,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
