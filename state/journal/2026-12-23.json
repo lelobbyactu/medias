@@ -1361,6 +1361,50 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T01:01:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CarelessTastyGrouseFloof-AsXuHtiSD9MZGQpw",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/UninterestedSavoryEmuPRChase-bZCRd8eNzhnx4gis",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SuaveTangiblePorcupineHeyGirl-RluYGXk1eGqIUkTy",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mohleking/clip/DarkObservantStaplePeoplesChamp-wiMNR_LxBmNxHGNy",
+      "streamer": "mohleking",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 13468,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
