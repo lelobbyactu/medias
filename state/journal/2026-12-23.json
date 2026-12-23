@@ -1307,6 +1307,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T00:31:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CarelessTastyGrouseFloof-AsXuHtiSD9MZGQpw",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AnimatedFancyPeppermintStoneLightning-peHxYu33blh4dmMO",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/MoistNiceSandstormDoritosChip-ahjKXnihGr9wRU6O",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/EnthusiasticMoistPeppermintYee-FHXCWUHIMSmYz_9m",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/UninterestedSavoryEmuPRChase-bZCRd8eNzhnx4gis",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/SpunkyPuzzledClipzSoBayed-LEf5LHNSW6aoxHLy",
+      "streamer": "hortyunderscore",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14120,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
