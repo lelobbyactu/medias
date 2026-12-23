@@ -2713,6 +2713,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T11:32:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Gotaga pète un câble sur un bug technique en plein live, 6)\nAjoutés à un sujet déjà en file : c-20261222-1931-tatiana-tv-appeler-qui-2026-12-22\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/InexpensiveTardyHippoShadyLulu-xTIPTl5ECTQPuPbe",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/RepleteBrightBunnySuperVinlin-bVbDgUvxUpwP37yr",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BashfulDreamyGazelleEleGiggle-qel71x7DI4u4BZE0",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/BashfulDreamyGazelleEleGiggle-qel71x7DI4u4BZE0",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Je peux pas cliquer droit, on va signaler, et bah c'est super, super, faire les choses bien maintenant."
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/InexpensiveTardyHippoShadyLulu-xTIPTl5ECTQPuPbe",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On a complètement bété les plombs, ça c'est la connerie du casin, rouge 0 .23, oh mon dieu"
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/RepleteBrightBunnySuperVinlin-bVbDgUvxUpwP37yr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Comment ça t'es platine ? Tu fais un move et... Ah de lire le focus la game. Ouais je focus, mais je sais pas pourquoi Soso il me demande ça là, c'est bizarre. même, même. Je suis là ? Nice, excellent"
+     }
+    ],
+    "file_fusions": [
+     "c-20261222-1931-tatiana-tv-appeler-qui-2026-12-22"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15003,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
