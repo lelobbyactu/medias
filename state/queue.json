@@ -48,88 +48,6 @@
    "closed_at_utc": "2026-12-21T12:02:46Z"
   },
   {
-   "id": "c-20261220-2130-developpeur-quitte-industrie-ia-chatgpt",
-   "added_at_utc": "2026-12-20T21:30:30Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Un développeur quitte l'industrie après la copie de son jeu par ChatGPT en 20 minutes",
-   "topic_key": "developpeur-quitte-industrie-ia-chatgpt-2026-12-20",
-   "origin": "FrenchRapUS",
-   "source_tweet": "https://x.com/FrenchRapUS/status/2134741376205984177",
-   "primary_source": "https://x.com/FrenchRapUS/status/2134741376205984177",
-   "source_time_utc": "2026-12-20T20:03:00Z",
-   "expires_at_utc": "2026-12-21T08:03:00Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "FrenchRapUS"
-   ],
-   "media_url": "",
-   "media_repo_path": "",
-   "angle": "Un post viral avec plus de 40k vues qui relance le débat brulant sur l'IA dans le jeu vidéo.",
-   "titles": [
-    "Il quitte le jeu vidéo après qu'une IA a cloné son jeu en 20 minutes",
-    "5 ans de travail détruits par ChatGPT : ce dev lâche l'affaire"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": true,
-   "pistes": "Jeu SPGP Super Polygon Grand Prix, tweet FrenchRapUS 2134741376205984177",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 40419,
-    "likes": 458,
-    "commentaires": 24,
-    "reprises": 53,
-    "abonnes": 537839,
-    "releve_utc": "2026-12-20T21:28:42Z"
-   },
-   "closed_at_utc": "2026-12-21T08:31:32Z"
-  },
-  {
-   "id": "c-20261220-2130-joyca-friperie-chere-michael-jackson-202",
-   "added_at_utc": "2026-12-20T21:30:30Z",
-   "found_by": "veille",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Joyca pète les plombs dans une friperie hors de prix et imite Michael Jackson",
-   "topic_key": "joyca-friperie-chere-michael-jackson-2026-12-20",
-   "origin": "youtube_replay1",
-   "source_tweet": "https://x.com/youtube_replay1/status/2134746245822324876",
-   "primary_source": "https://x.com/youtube_replay1/status/2134746245822324876",
-   "source_time_utc": "2026-12-20T20:22:21Z",
-   "expires_at_utc": "2026-12-21T08:22:21Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "youtube_replay1"
-   ],
-   "media_url": "https://x.com/youtube_replay1/status/2134746245822324876",
-   "media_repo_path": "",
-   "angle": "Plus de 12k vues pour le passage de Joyca face à des tarifs aberrants en friperie.",
-   "titles": [
-    "900 euros la veste : Joyca devient fou dans une friperie",
-    "Quand Joyca pète un câble face aux prix d'une friperie"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 12315,
-    "likes": 27,
-    "commentaires": 1,
-    "reprises": 2,
-    "abonnes": 22447,
-    "releve_utc": "2026-12-20T21:28:42Z"
-   },
-   "closed_at_utc": "2026-12-21T08:31:32Z"
-  },
-  {
    "id": "c-20261220-2130-mastu-pire-chute-live-2026-12-20",
    "added_at_utc": "2026-12-20T21:30:30Z",
    "found_by": "sources:twitch_clip",
@@ -1180,6 +1098,42 @@
    "stats": {
     "vues": 1642,
     "releve_utc": "2026-12-23T07:02:14Z"
+   }
+  },
+  {
+   "id": "c-20261223-0832-locklear-putsch-marche-de-la-honte-2026",
+   "added_at_utc": "2026-12-23T08:32:34Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear subit un putsch imminent en direct et risque la marche de la honte",
+   "topic_key": "locklear-putsch-marche-de-la-honte-2026-12-22",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/HonorableOptimisticBatNerfRedBlaster-X41tLztM5UhWzMJ4",
+   "primary_source": "https://www.twitch.tv/locklear/clip/HonorableOptimisticBatNerfRedBlaster-X41tLztM5UhWzMJ4",
+   "source_time_utc": "2026-12-22T22:24:49Z",
+   "expires_at_utc": "2026-12-29T22:24:49Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/HonorableOptimisticBatNerfRedBlaster-X41tLztM5UhWzMJ4",
+   "media_repo_path": "",
+   "angle": "Locklear panique en direct face à un putsch de sa guilde et risque la marche de la honte pour payer sa dette.",
+   "titles": [
+    "Locklear découvre qu'il va se faire putsch par sa guilde en direct",
+    "Quand Locklear panique face au putsch de sa guilde"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 85,
+    "releve_utc": "2026-12-23T08:32:31Z"
    }
   }
  ]
