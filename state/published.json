@@ -3362,13 +3362,31 @@
   },
   {
    "id": "0125-23_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "JL Tomy explose le record de subs sur le Twitch français avec plus de 70 000 abonnés",
    "origin": "jltomy",
    "source_tweet": "https://x.com/riyadinhoo_/status/2135521622761054234",
    "queue_id": "c-20261223-0203-jltomy-record-subs-twitch-70k-2026-12-22",
-   "reserved_at_utc": "2026-12-23T06:27:01Z"
+   "reserved_at_utc": "2026-12-23T06:27:01Z",
+   "clip": {
+    "url": "https://www.twitch.tv/jltomy/clip/RichAmazonianCormorantShadyLulu-X3eY6lFXGLaro7Ce",
+    "offset": 0.0,
+    "dur": 41.4
+   },
+   "topic_key": "jltomy-record-subs-twitch-70k-2026-12-22",
+   "expires_at_utc": "2026-12-24T11:43:25Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-23T06:27:28Z",
+   "titre": "JL Tomy explose le *record* | de subs sur Twitch FR",
+   "legende": "JL Tomy vient de franchir la barre mythique des 70 000 abonnés en plein subathon ! Tu as suivi ce moment en direct ?\n\nClip : twitch.tv/jltomy\n\n#jltomy #subathon #twitchfr #twitch #record",
+   "titres_alt": [
+    "JL Tomy dépasse les *70 000* | abonnés en direct",
+    "JL Tomy devient le *numéro 1* | de Twitch France"
+   ],
+   "judge_score": "10/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
