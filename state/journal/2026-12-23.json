@@ -2952,6 +2952,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T13:06:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 s'énerve contre son chat qui le traite d'aigri, 8)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [
+    "Faut-il valider le sujet sur le film Zelda live-action (valide) et la collab Fortnite x Smiling Friends (valide) en priorité ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/SpunkyThoughtfulYakPunchTrees-eDAGgY0yhfph8tVg",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/UninterestedHealthyBottleUncleNox-Eh9br1iWYrPqDfOl",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/LaconicChillyCardPanicVis-4WVra2h15XJ31rL4",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mayucca/clip/TalentedEnjoyableLegAllenHuhu-mZk4HfER209ELeo1",
+      "streamer": "mayucca",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GlamorousColdVampireAllenHuhu-4Iks8AkPqX51_fxI",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/LaconicChillyCardPanicVis-4WVra2h15XJ31rL4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Donc voilà. Bon soyez, ma haine est le noctif là. Vous vous êtes cru sur un channel Allez hop. Dis donc là. Ça va ? On vous dérange pas ? On vous dérange pas là ? Qu'est-ce que c'était boulon ?"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/UninterestedHealthyBottleUncleNox-Eh9br1iWYrPqDfOl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est bien Skydive ou pas les gars, j'ai test ça par contre. Je mettra IA à ta place un jour, non ? Je mettra mon fils moi aussi, je suis vraiment fan, tch'Allah. Merci Emre Kofit. C'est pas les machi"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/SpunkyThoughtfulYakPunchTrees-eDAGgY0yhfph8tVg",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "très beau ce qu'il fait qu'est-ce qu'il fait ? Oh oui mais il est flic a un vrai silence vais juste le mec tomber Non les gars, c'est chaud ce qu'il met sont là les deux Attention les gars, tire un pe"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GlamorousColdVampireAllenHuhu-4Iks8AkPqX51_fxI",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Les seuls moments que j'aime vis-à-vis de LoL, c'est quand Faker joue avec T1 au Worlds. Hormis ce scénario précis, nul, le jeu est nul, tu te fais chier, t'as 20 minutes de phasing lane où t'es en tr"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
+      "note": 8,
+      "rire_s": 2.9,
+      "parole": "Ça me spam un délire que je ne comprends pas, que je ne connais pas. Je n'ai même pas le temps de voir. Du coup, ça ne me fait pas rire de base. Et après, ça me dit que je suis aigri. Mais si je n'ai "
+     },
+     {
+      "url": "https://www.twitch.tv/mayucca/clip/TalentedEnjoyableLegAllenHuhu-mZk4HfER209ELeo1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot voulais Oh mais y'a rien qui"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16805,
+     "modeles": {
+      "gemini-3.1-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
