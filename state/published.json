@@ -3304,7 +3304,20 @@
    ],
    "judge_score": "9/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "En pleine interview, l'acteur Anthony Mackie s'en prend sur le ton de l'humour au YouTubeur TommyInnit car ses vidéos Minecraft ont donné un accent britannique à son fils.",
+    "raison": "Moment viral fort (>2M vues, 4 comptes FR) coupé directement sur la phrase choc d'Anthony Mackie.",
+    "grille": {
+     "demande": 3,
+     "nom_sujet": 1,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "Sous-titres FR à générer/traduire. Petit filigrane 'yonann' présent au centre bas sur la vidéo source.",
+    "raison_169": ""
+   }
   }
  ]
 }
