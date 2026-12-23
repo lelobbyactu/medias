@@ -13,13 +13,14 @@ Champs à remplir pour un élément venu d'ici : `source_url` = `url`, `source_t
 Le rapport ajoute une ligne : « Sources hors X : N lus (+M en file) ». Si `collecte.retard_min` > 90 ou si `collecte.rapport` montre une erreur, l'écrire en 1re ligne (« Collecte hors X en panne : … »).
 
 ## Juger un clip Twitch (23 déc. 2026)
-`parole` = transcription automatique de ce qui est dit dans le clip. **Elle prime sur le titre**, écrit à la va-vite par un viewer (« rythme », « mdrr »). Quatre critères :
+`parole` = transcription automatique de ce qui est dit dans le clip. **Elle prime sur le titre**, écrit à la va-vite par un viewer (« rythme », « mdrr »). Cinq critères :
 1. **Une phrase forte** : avis tranché, clash, aveu, anecdote, vanne. Attente, salutations, lecture de dons ou discussion plate = non.
 2. **Compréhensible sans contexte** : quelqu'un qui n'a pas vu le live comprend en quelques secondes.
-3. **Une chute ou une réaction** : retournement, éclat de rire, dispute avec le chat, imprévu.
+3. **Une chute ou une réaction** : retournement, dispute avec le chat, imprévu.
 4. **Un streamer ou un sujet qui parle au public français** (`suivi: true`, invité connu, sujet du moment).
+5. **Un gros rire** (critère important, au même titre que les autres, Alix, 23 déc. 2026) : `rire.secondes` ≥ 1.5 (rires entendus dans le son ; `rire.a` = à quelles secondes), ou un fou rire évident dans `parole`. Un ricanement de politesse ne compte pas.
 
-Note de base : 4 critères = 7, 3 critères = 6, 2 critères ou moins = 4. **Bonus** jusqu'à +2 si ça fait réagir : `clippeurs_meme_moment` ≥ 2, `vs_norme_chaine` ≥ 3, `views_per_h` élevé, ou même moment repris sur X. **Peu de vues n'est jamais, à lui seul, un motif d'écart** : le seuil de stats est déjà appliqué à la collecte. La fraîcheur et les exclusions de `docs/clips.md` §4 s'appliquent toujours, y compris à ce qui est dit.
+Note de base : 4 critères ou plus = 7, 3 critères = 6, 2 critères ou moins = 4. Les cinq critères ont le même poids. Un rire couvert par la voix peut ne pas être détecté : pas de rire mesuré n'est jamais un motif d'écart. **Bonus** jusqu'à +2 si ça fait réagir : `clippeurs_meme_moment` ≥ 2, `vs_norme_chaine` ≥ 3, `views_per_h` élevé, ou même moment repris sur X. **Peu de vues n'est jamais, à lui seul, un motif d'écart** : le seuil de stats est déjà appliqué à la collecte. La fraîcheur et les exclusions de `docs/clips.md` §4 s'appliquent toujours, y compris à ce qui est dit.
 `parole` = « (personne ne parle) » : moment visuel ou gameplay, juger sur les signaux et le titre. `parole` absente : clip non écouté, règles du tableau ci-dessus.
 
 **Reddit** (règle d'Alix, 2 déc. 2026) : la collecte (GitHub Actions via Apify, toutes les 6 h) marche ; c'est la session de veille qui ne peut pas ouvrir reddit.com (réseau de l'environnement limité). Ne jamais essayer d'ouvrir reddit.com : utiliser les champs de l'élément (`media_url`, `metrics.link` → clip Twitch d'origine, titre, votes). Sans vidéo exploitable : en file `a_sourcer` avec le lien, pas « ignoré ». Ce n'est pas une anomalie.

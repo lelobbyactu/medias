@@ -269,9 +269,12 @@ def veille(force_x=False):
     S["sources_hors_x"] = len(items_src)
     # ce qui est dit dans les clips (scripts/transcrire.py, étape précédente du workflow) ; "" = écouté, personne ne parle
     parole = L.load(f"{LOT}/parole.json", {})
-    for i, texte in parole.items():
-        if i in items_src: items_src[i]["parole"] = texte or "(personne ne parle)"
+    for i, x in parole.items():
+        if i not in items_src: continue
+        items_src[i]["parole"] = x["parole"] or "(personne ne parle)"
+        if "rire" in x: items_src[i]["rire"] = x["rire"]
     S["clips_ecoutes"] = sum(1 for i in parole if i in items_src)
+    S["clips_gros_rire"] = sum(1 for i, x in parole.items() if i in items_src and x.get("rire", {}).get("secondes", 0) >= 1.5)
     col = src.get("collecte") or {}
     if (col.get("retard_min") or 0) > 90 or col.get("rapport"):
         JOURNAL["anomalie"] = JOURNAL["anomalie"] or f"Collecte hors X en panne : retard {col.get('retard_min')} min {col.get('rapport') or ''}"[:300]

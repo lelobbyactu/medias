@@ -61,6 +61,8 @@ jobs:
         run: |
           command -v ffmpeg > /dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
           pip install -q -U "yt-dlp[default]" numpy faster-whisper
+          # détection des rires (scripts/rires.py) : en cas d'échec, la transcription a lieu quand même
+          pip install -q ai-edge-litert && curl -sSfL --retry 2 -o /tmp/yamnet.tflite https://storage.googleapis.com/mediapipe-models/audio_classifier/yamnet/float32/1/yamnet.tflite && echo "4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf  /tmp/yamnet.tflite" | sha256sum -c - || { rm -f /tmp/yamnet.tflite; echo "::warning::rires non mesurés"; }
       - name: Modèle de transcription (cache)
         if: ${{ steps.ecoute.outputs.nombre > 0 }}
         continue-on-error: true
