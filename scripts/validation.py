@@ -179,6 +179,31 @@ def sparse_add(pid):
     if os.environ.get("GITHUB_ACTIONS") and not os.path.isdir(f"{L.ROOT}/posts/{pid}"):
         L.sh(f"git sparse-checkout add 'posts/{pid}'")
 
+def outils():
+    """Outils de montage, installés seulement quand un titre est à refaire (les workflows d'envoi ne les ont pas d'avance)."""
+    if not os.environ.get("GITHUB_ACTIONS"): return
+    import importlib.util
+    if not importlib.util.find_spec("playwright"):
+        L.sh(f"{sys.executable} -m pip install -q playwright numpy opencv-python-headless pillow yt-dlp")
+    L.sh(f"command -v google-chrome > /dev/null || {sys.executable} -m playwright install --with-deps chromium")
+    L.sh("command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)")
+
+def incruster_titre(x):
+    """Titre corrigé par le juge : le remplace dans la vidéo avant l'envoi. En échec, la vidéo part avec son titre d'origine,
+    et le message affiche ce titre-là : l'image et le texte disent toujours la même chose."""
+    import shutil
+    pid, ancien = x["id"], x["titre_incruste"]
+    try: outils(); new, cover = retitrer(x, x["titre"])
+    except Exception as e:
+        say(f"⚠️ #{num(x)} : le juge proposait « {x['titre'].replace('|', ' ').replace('*', '')} », impossible à incruster ({str(e)[:200]}). "
+            "La vidéo garde son titre d'origine.")
+        return update(pid, {"titre": ancien, "titre_incruste": None}, f"validation: titre d'origine gardé {pid}") or x
+    def apply():
+        p = L.pload(); y = next(i for i in p["posts"] if i["id"] == pid)
+        shutil.copy(new, f"{L.ROOT}/posts/{pid}/{pid}.mp4"); shutil.copy(cover, f"{L.ROOT}/posts/{pid}/{pid}_cover.jpg")
+        y.pop("titre_incruste", None); L.save(L.P, p); return dict(y)
+    return L.transact(apply, f"validation: titre du juge incrusté {pid}", f"state posts/{pid}")
+
 def envoyer():
     L.sync()
     todo = [x for x in L.pload()["posts"] if x["status"] == "a_valider" and not x.get("telegram_msg")]
@@ -197,6 +222,7 @@ def envoyer():
             update(pid, {"status": "expire"}, f"validation: {pid} expiré avant envoi"); continue
         try:
             sparse_add(pid)
+            if x.get("titre_incruste"): x = incruster_titre(x)
             with open(f"{L.ROOT}/posts/{pid}/{pid}.mp4", "rb") as f: video = f.read()
             if len(video) > 49_500_000: raise RuntimeError(f"vidéo de {len(video) / 1e6:.0f} Mo (limite Telegram 50 Mo)")
             r = tg("sendVideo", {"chat_id": cid, "caption": legende_message(x), "width": 1080, "height": 1920,
@@ -239,7 +265,8 @@ def retitrer(x, titre):
     import make_reel as R
     pid = x["id"]; sparse_add(pid); d = f"{L.ROOT}/posts/{pid}"
     meta = L.load(f"{d}/{pid}_montage.json") or {}
-    if not meta.get("bande"): raise RuntimeError("titre non remplaçable sur cette mise en page")
+    if not meta.get("bande"):      # pas de bande titre à recouvrir : remontage depuis la source avec le nouveau titre
+        out = retoucher({**x, "titre": titre}, "titre"); return f"{out}/{pid}.mp4", f"{out}/{pid}_cover.jpg"
     y0, y1 = meta["bande"]; h = y1 - y0
     th, _ = R.title_html(titre)
     css = "".join([R.font_face("Unbounded", "unbounded-latin-800-normal.woff2", 800)])

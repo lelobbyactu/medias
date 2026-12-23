@@ -19,7 +19,7 @@ que la note d'un juge ne prédit pas les vues). Les **choix d'Alix** et les **ur
    publiés, validés avec Alix : regarder 2-3 planches) et `references_refus`.
    - bon tel quel → `python3 scripts/lobby.py juger <post> ok --raison "<1 ligne>"` ;
    - bon montage mais titre ou légende à corriger → `juger <post> ok --titre "<titre corrigé>" --legende "<légende corrigée>" --raison "…"`
-     (même format : lignes séparées par `|`, un seul `*mot*` ; le titre de Gemini devient un titre alternatif) ;
+     (même format : lignes séparées par `|`, un seul `*mot*` ; le titre de Gemini devient un titre alternatif ; l'envoi Telegram remplace aussi le titre dans la vidéo, 23 déc. 2026) ;
    - **montage raté mais rattrapable → V2** : `juger <post> v2 --consignes "<quoi changer>" --raison "…"` (+ `--titre` / `--legende`
      si besoin). La prochaine production (11:07, 15:07, 20:07 Taipei) remonte la vidéo avec ces consignes et l'envoie sur Telegram
      marquée 🔁 V2, sans repasser au juge (une seule V2 par post). Leviers possibles, à nommer précisément dans les consignes :

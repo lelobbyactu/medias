@@ -462,7 +462,10 @@ def cmd_juger(a):
         if a.verdict == "v2" and x.get("version", 1) >= 2: raise SystemExit(f"{a.post} est déjà une V2 : ok ou non")
         x["juge_claude"] = {"verdict": a.verdict, "raison": a.raison or "", "note": a.note or "", "utc": iso(now())}
         if a.verdict in ("ok", "v2"):
-            if a.titre: x["titres_alt"] = [s for s in [x["titre"]] + x.get("titres_alt", []) if s != a.titre][:2]; x["titre"] = a.titre
+            if a.titre and a.titre != x["titre"]:
+                # le titre est aussi incrusté dans la vidéo : `validation.py envoyer` l'y remplace avant l'envoi (une V2 est remontée avec)
+                if a.verdict == "ok": x["titre_incruste"] = x["titre"]
+                x["titres_alt"] = [s for s in [x["titre"]] + x.get("titres_alt", []) if s != a.titre][:2]; x["titre"] = a.titre
             if a.legende: x["legende"] = a.legende
         if a.verdict == "v2":
             x["juge_claude"]["consignes"] = a.consignes
