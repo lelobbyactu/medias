@@ -2778,6 +2778,82 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T12:04:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 lâche une phrase lunaire sur la résilience en direct, 7)\nAjoutés à un sujet déjà en file : c-20261223-1204-kamet0-resilience-phrase-lunaire-2026-12\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyQuaintCasetteDancingBaby-CD4cdw2CgIYM1ToA",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jamelinho213/clip/PuzzledExuberantNightingaleMingLee-9uvX20zjGfcX1KWr",
+      "streamer": "jamelinho213",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/InspiringTenaciousCrowPeteZaroll-za47TcEmcxq_sNY_",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Résilience. Résilience n'est pas être invulnérable. C'est à refuser de pas défendre à vous. Peut-être... Kamel ! Je suis là ! moi, je ne peux plus que Vas-y, reprend Kamel, reprend Kamel ! Peut-être q"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/InspiringTenaciousCrowPeteZaroll-za47TcEmcxq_sNY_",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Vous êtes peut-être l'ami de Végéta ou quelque chose dans le genre, et vous venez de gâcher la fête que j'avais organisée pour mes 38 ans. Maintenant, on sait quel est son âge."
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyQuaintCasetteDancingBaby-CD4cdw2CgIYM1ToA",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Mais c'est pas grave les gars C'est pas grave Regardez moi ça Oh la la la la la la la Oh la la la la la la Regardez ce qu'on vient de le donner Oh la la J'aime ce qui se passe C'est quoi ça petite sto"
+     },
+     {
+      "url": "https://www.twitch.tv/jamelinho213/clip/PuzzledExuberantNightingaleMingLee-9uvX20zjGfcX1KWr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ils tous là, ils attaquent. c'est pas mal. Ah oui, ils avaient perdu contre Barça. Et t'aimes bien Barça ? j'ai pas encore review car tellement je suis triste encore. sensé le plage de ma mère. y aura"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-1204-kamet0-resilience-phrase-lunaire-2026-12"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15883,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
