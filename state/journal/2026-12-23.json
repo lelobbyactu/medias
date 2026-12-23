@@ -1669,6 +1669,97 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T03:33:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 13 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu fait face à une séance douloureuse en direct, 6)\nÉcartés journalisés : 10",
+   "anomalie": "",
+   "questions": [
+    "Est-ce qu'on garde les clips de la session épilation/corps de Mastu pour la file ? Fait par défaut : oui, retenu avec score 6."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 13,
+    "collecte_partielle": false,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/CheerfulMildApePeteZaroll-jxXcytNTwKGxAjM_",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SoftLittleRatHeyGuys-o7xTYzzafy_t4R92",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/PhilanthropicUnsightlyWhaleTwitchRPG-BAYZsqXF3PgESvca",
+      "streamer": "byilhann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/TenaciousRelentlessDaikonPJSalt-AbS_FWvJIKuUHXi3",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BombasticAlluringHabaneroCharlietheUnicorn-Q-Gfy5fKI-vKZxRj",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mistermv/clip/BetterVibrantKoalaAllenHuhu-zvA253PLEl10k-_K",
+      "streamer": "mistermv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EncouragingPolitePotatoBleedPurple-ttlEUFGyBGdg9Lq6",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/TransparentFineNeanderthalOSfrog-aM6yI1fAT86YX6bV",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/DistinctAggressiveZucchiniAllenHuhu-ecRdArom3lLX99C6",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MagnificentGoodPheasantArsonNoSexy-9ZsFUpXgnivEPYi2",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PowerfulBloodyHamburgerTF2John-ftKx67Z0GbLMrjOs",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mastu sessions live / défis",
+      "tweets": 4,
+      "reactions": 799,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18856,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
