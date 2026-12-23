@@ -2637,6 +2637,82 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T11:03:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : AntoineDaniel s'exclame s'être fait coasser en plein live sur GTA 6, 7)\nAjoutés à un sujet déjà en file : c-20261223-0502-antoinedaniel-coasser-gta6-2026-12-22\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnergeticFunSandstormPeoplesChamp-MCFhxo7Rgii3E9RY",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/RudeResilientBurritoCorgiDerp-cNw3QIu7lVtDK4Iw",
+      "streamer": "alderiate",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/CharmingUninterestedNarwhalKAPOW-P2Rqi412LlXmTKL4",
+      "streamer": "kenbogard",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/LitigiousVainAuberginePeoplesChamp-qgrNQ2bcaVK-MbMK",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/LitigiousVainAuberginePeoplesChamp-qgrNQ2bcaVK-MbMK",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Là-bas. Non ! Vraiment ! Je me suis fait coasser, quoi !"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnergeticFunSandstormPeoplesChamp-MCFhxo7Rgii3E9RY",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "J'ai tellement kiffé la saison Wanda, les séries, alors que c'est un truc que tout le monde déteste, je crois, que je me rappelle bien de ce qui s'est passé. En gros, t'es un paf. Je suis un paf. Mais"
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/CharmingUninterestedNarwhalKAPOW-P2Rqi412LlXmTKL4",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "intéressant, c'est que les roms, c'est pas des maschroms, mais c'est pas des éproms non plus. What the fuck c'est quoi ? tada ? non, attendez, maschroms, éproms, je vous suivez jusque là, là il se pas"
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/RudeResilientBurritoCorgiDerp-cNw3QIu7lVtDK4Iw",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "C'est un bébé. Ça prouve quoi, au juste ? Ça prouve que c'est inné en nous, que dès qu'on naît, on est programmé pour avoir peur des araignées. Du coup, c'est ancré en nous. On ne peut pas cohabiter a"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0502-antoinedaniel-coasser-gta6-2026-12-22"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15731,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
