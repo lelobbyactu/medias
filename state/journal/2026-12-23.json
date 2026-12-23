@@ -2930,6 +2930,28 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T12:37:41Z",
+   "tache": "production",
+   "rapport": "3 vidéo(s) envoyée(s)\n🔧 V2 du juge 0124-23_12_2026-Clips : 9:16\n✅ Michou décroche le *platine*   de GTA 6 · 16:9 · 10/10 · file · au juge Claude\n✅ Fortnite annonce une *collab* complètement lunaire · 16:9 · 6/10 · file · au juge Claude\n❌ Un joueur japonais réalise un headshot à distance extrême sur GTA 6 : 3.0/10, Présence d'un filigrane tiers (NPCPranks) interdit par la ligne éditoriale et score insuffisant pour un gameplay sans streamer (3/10).\n✅ IShowSpeed ouvre le *concert*   de BTS · 16:9 · 8/10 · file · au juge Claude\nFile : {\"en_attente\": 14, \"pris\": 0, \"publie\": 0, \"expire\": 10, \"ecarte\": 5}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 7,
+     "tokens": 60792,
+     "modeles": {
+      "gemini-flash-lite-latest": 3,
+      "gemini-flash-latest": 1,
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 1,
+      "gemini-3-flash-preview": 1
+     }
+    }
+   }
   }
  ]
 }
