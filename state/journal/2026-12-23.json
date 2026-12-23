@@ -3148,6 +3148,217 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T14:05:28Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 181 (comptes distincts : 31, dont tendance : 2)\nSources hors X : 1 lus\nFile : +4 (dont 7 à sourcer ; meilleur : JL Tomy et son équipe explosent le record historique des abonnés sur le Twitch français pendant leur subathon à Miami avec plus de 70 000 subs, 10)\nNon ajoutés à la file : jltomy-record-subs-twitch-70k-2026-12-22 : déjà monté ou publié ; travis-scott-lucia-gta6-clip-2026-12-22 : déjà monté ou publié ; michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié ; fortnite-smiling-friends-collab-2026-12-22 : déjà monté ou publié\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [
+    "Faut-il valider la recherche prioritaire de la version brute du teaser de Travis Scott avec Lucia pour la production du jour ? [Choix par défaut : oui]"
+   ],
+   "stats": {
+    "tweets_lus": 181,
+    "comptes": 31,
+    "tweets_tendance": 2,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 56,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik was busy, so 1 target failed. Busy answers are never charged. No results were saved. Wrote 1 diagnostic to the diagnostics output. Input status says why f"
+       },
+       {
+        "acteur": "altimis~scweet",
+        "tweets": 8,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 11,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 60,
+        "statut": "SUCCEEDED",
+        "message": ""
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0384,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://x.com/Dexerto/status/2135554265053544564",
+      "streamer": "Dexerto",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2135722340562686149",
+      "streamer": "Pirat_Nation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2135692897815011812",
+      "streamer": "Pirat_Nation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2135677041928491090",
+      "streamer": "Pirat_Nation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2135556245583016122",
+      "streamer": "Pirat_Nation",
+      "retenu": false
+     },
+     {
+      "url": "https://x.com/JLTomyTV/status/2135526068035702812",
+      "streamer": "twitch.tv/jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Media_FrenchRap/status/2135485069389439341",
+      "streamer": "x.com/Media_FrenchRap",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/ViewerOfficiel/status/2135721092119412767",
+      "streamer": "twitch.tv/michou",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/FortniteFR/status/2135737533355192482",
+      "streamer": "x.com/FortniteFR",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Pirat_Nation/status/2135586947993096250",
+      "streamer": "x.com/Pirat_Nation",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/JVCom/status/2135703213949223085",
+      "streamer": "x.com/JVCom",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Sheep_Esports/status/2135674313453777121",
+      "streamer": "x.com/Sheep_Esports",
+      "retenu": true
+     },
+     {
+      "url": "https://x.com/Wario64/status/2135604978303767028",
+      "streamer": "x.com/Wario64",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Subathon de JL Tomy à Miami et record de subs",
+      "tweets": 35,
+      "reactions": 5000,
+      "meilleur_tweet": "https://x.com/JLTomyTV/status/2135526068035702812",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Annonce du clip de Travis Scott avec l'actrice de Lucia (GTA 6)",
+      "tweets": 12,
+      "reactions": 15000,
+      "meilleur_tweet": "https://x.com/Media_FrenchRap/status/2135485069389439341",
+      "resultat": "en file a_sourcer"
+     },
+     {
+      "sujet": "Annonce de l'extension Steelslayer pour Hollow Knight: Silksong",
+      "tweets": 10,
+      "reactions": 22000,
+      "meilleur_tweet": "https://x.com/Wario64/status/2135604978303767028",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Michou décroche le platine sur GTA 6",
+      "tweets": 3,
+      "reactions": 500,
+      "meilleur_tweet": "https://x.com/ViewerOfficiel/status/2135721092119412767",
+      "resultat": "en file a_sourcer"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FineSweetGooseSSSsss-QZzoZnITFxdL9v91",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "un moment donné tu t'es pris genre une vague et tout t'as les cheveux devant et lui il est venu il t'a fait comme ça il te les a remis derrière il t'a mis devant mais il a pas mis ça non mais genre tu"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "jltomy-record-subs-twitch-70k-2026-12-22 : déjà monté ou publié",
+     "travis-scott-lucia-gta6-clip-2026-12-22 : déjà monté ou publié",
+     "michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié",
+     "fortnite-smiling-friends-collab-2026-12-22 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 67097,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
