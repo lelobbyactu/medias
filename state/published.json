@@ -3321,13 +3321,31 @@
   },
   {
    "id": "0124-23_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Travis Scott annonce un clip de Burn This Shit Down avec Lucia de GTA 6",
    "origin": "FrenchRapUS",
    "source_tweet": "https://x.com/FrenchRapUS/status/2135485187760795795",
    "queue_id": "c-20261222-2207-travis-scott-lucia-gta6-clip-2026-12-22",
-   "reserved_at_utc": "2026-12-23T06:23:23Z"
+   "reserved_at_utc": "2026-12-23T06:23:23Z",
+   "clip": {
+    "url": "https://video.twimg.com/amplify_video/2135485038493847552/vid/avc1/1280x720/wlKR5Rvd6xvMdBo9.mp4?tag=29",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "travis-scott-lucia-gta6-clip-2026-12-22",
+   "expires_at_utc": "2026-12-24T09:18:38Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-23T06:24:04Z",
+   "titre": "Travis Scott invite Lucia de *GTA 6* !",
+   "legende": "Travis Scott a dévoilé le teaser de son futur clip avec l'actrice officielle de Lucia dans GTA 6. Tu valides ce crossover ?\n\nClip : x.com/FrenchRapUS\n\n#gta6 #gtavi #travisscott #gta #jeuxvideo",
+   "titres_alt": [
+    "L'actrice de *Lucia* joue avec Travis Scott",
+    "Travis Scott officialise son clip *GTA 6*"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
