@@ -2163,6 +2163,24 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-23T07:14:44Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n✅ Le film *Zelda* dévoile son premier trailer · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 16, \"pris\": 0, \"publie\": 0, \"expire\": 9, \"ecarte\": 5}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 1,
+     "tokens": 22438,
+     "modeles": {
+      "gemini-3.6-flash": 1
+     }
+    }
+   }
   }
  ]
 }
