@@ -3345,7 +3345,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Travis Scott passe un coup de téléphone à l'actrice incarnant Lucia dans GTA 6 pour amorcer son nouveau clip 'Burn This Shit Down'. On voit l'actrice répondre puis apparaître dans le teaser.",
+    "raison": "Gros sujet d'actualité croisant GTA 6 et la pop-culture, très relayé sur X en France aujourd'hui.",
+    "grille": {
+     "demande": 2,
+     "nom_sujet": 1,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "Logo filigrane 'FR' du compte tiers présent en haut à droite du clip d'origine.",
+    "raison_169": ""
+   }
   }
  ]
 }
