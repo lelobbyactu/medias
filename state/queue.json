@@ -902,12 +902,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1642,
     "releve_utc": "2026-12-23T07:02:14Z"
-   }
+   },
+   "closed_at_utc": "2026-12-23T23:04:53Z"
   },
   {
    "id": "c-20261223-0832-locklear-putsch-marche-de-la-honte-2026",
@@ -1719,12 +1720,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 10015,
     "releve_utc": "2026-12-23T22:33:40Z"
-   }
+   },
+   "closed_at_utc": "2026-12-23T23:04:53Z"
   }
  ]
 }
