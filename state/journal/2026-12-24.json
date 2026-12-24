@@ -2998,6 +2998,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T09:02:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/EntertainingOnerousMosquitoOMGScoots-IrfPjFrsHb3S6bGm",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyPiercingRingTBTacoLeft-qur7UST6hVmFXUta",
+      "streamer": "kamet0",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyPiercingRingTBTacoLeft-qur7UST6hVmFXUta",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Comme des frères ! Aimez Anakin !"
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/EntertainingOnerousMosquitoOMGScoots-IrfPjFrsHb3S6bGm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ok facile Le problème c'est qu'il suffit d'une seule vague de zone au sol pour que je sois dead que je sois dead Ok rayon C'était sur la phase 1 en fait les zones au sol j'ai l'impression Vu qu'il a d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14993,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
