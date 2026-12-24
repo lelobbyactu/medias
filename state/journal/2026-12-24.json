@@ -3158,6 +3158,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T10:34:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 pète un câble contre Yoda et les Jedi en direct, 7)\nNon ajoutés à la file : kamet0-jedi-maitre-yoda-deglingue-2026-12 : déjà expire\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/PlacidAthleticAlpacaImGlitch-xp_qHq9JPYg5YDil",
+      "streamer": "yann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/maitrearmand/clip/AgitatedEnticingCockroachMrDestructoid-P_icFwQmxWZMceeA",
+      "streamer": "maitrearmand",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/FlirtyGiftedCoyoteSpicyBoy-zqb6usxCPFvc17FR",
+      "streamer": "florence",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BigStupidMuleRaccAttack-m-cS7vNBKrDfIrTV",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BigStupidMuleRaccAttack-m-cS7vNBKrDfIrTV",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "des les jedi sont des bites, c'est tout ce que j'allais dire ! Tu parles comme si, papa, que c'est des biais ! Non, les jedi sont pas des biais, les jedi sont arrogants ! Non, pas des biais, des bites"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Annie, tu es magnifique. Mon fils. Mon garçon. Comme je suis fière de toi. Tu m'as moqué. Maintenant, je suis comblée. va mourir. Je t'aime. Reste avec moi, maman. Tout va. Je t'aime. tête là, le bout"
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/FlirtyGiftedCoyoteSpicyBoy-zqb6usxCPFvc17FR",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Personne ne s'est visé. Mais après pour... On a vraiment une discussion sur le pipi là j'en peux plus. C'est-à-dire que je pense que tu contrôles pas nécessairement toujours de façon rectiligne, tout "
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/PlacidAthleticAlpacaImGlitch-xp_qHq9JPYg5YDil",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ça va c'est pas exagéré. Elle l'a rangé où sa crème solaire là ? Elle l'a rangé où ? Vous pourrez me le clipper s'il vous plaît parce que il est bizarre son vanity case. Je trouvais ça curieux."
+     },
+     {
+      "url": "https://www.twitch.tv/maitrearmand/clip/AgitatedEnticingCockroachMrDestructoid-P_icFwQmxWZMceeA",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "a astatique plus la mangeoire et c'est la mangeoire qui elle va le plus influencer parce que comme elle attire des natures particulières bien je l'ai dit ! C'est un mâle ! OUI ! OUI ! Ok, alors attend"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "kamet0-jedi-maitre-yoda-deglingue-2026-12 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16732,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
