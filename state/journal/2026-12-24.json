@@ -2591,6 +2591,27 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-24T04:31:26Z",
+   "tache": "veille",
+   "rapport": "RAS : rien de neuf (X pas ce passage).",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 0,
+    "collecte_partielle": false,
+    "clips_ecoutes": 0,
+    "clips_gros_rire": 0,
+    "gemini": {
+     "appels": 0,
+     "tokens": 0,
+     "modeles": {}
+    }
+   }
   }
  ]
 }
