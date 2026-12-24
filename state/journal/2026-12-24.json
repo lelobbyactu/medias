@@ -3323,6 +3323,99 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T11:33:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie pète un câble sur Valorant face à une action humiliante, 7)\nNon ajoutés à la file : squeezie-valorant-action-folle-2026-12-18 : déjà monté ou publié\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CourteousPunchyDadDxAbomb-_joCw81hOQPnb3FM",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/EnticingSpunkyBeefSmoocherZ-RpZQHJCxLVNC3uVy",
+      "streamer": "fairypeak",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyyart/clip/PuzzledSullenRabbitKappaRoss-5ZMr0hQEW4iRVBqh",
+      "streamer": "skyyart",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenderVastManateeCoolStoryBob-XpErKVDebvtF43tJ",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/InventiveDistinctWaterMikeHogu-uxA8bVZ7aIZDrcqF",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/InventiveDistinctWaterMikeHogu-uxA8bVZ7aIZDrcqF",
+      "note": 7,
+      "rire_s": 6.8,
+      "parole": "et le mec, il est rentré dans ça depuis le début, ouais ! Les gars, la morale de l'histoire, faites attention aux femmes, elle vous retourne le cerveau. Ça n'a rien à voir avec les femmes, n'a rien à "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "vous deviendrez, désormais, vous répondrez au nom de Dark, C'était dingues Attends, je suis obligé de mettre pause, parce que je crois que j'ai été le mec le plus con de l'histoire depuis le début en "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CourteousPunchyDadDxAbomb-_joCw81hOQPnb3FM",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Tu sens une grande frayeur en toi, Skywalker. Tu as de la haine, tu as de la colère, mais tu ne t'en serres pas. Oui ! Oh là là là là ! Oh oui, Anakin, très bien. Élimine-le. Tue-le, maintenant. Je ne"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenderVastManateeCoolStoryBob-XpErKVDebvtF43tJ",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Allez mon capitaine, montre-le qui tué cette saison S'il te plaît, s'il te plaît monstreur, tire sont deux, ils Les angles L'humiliation Oh non c'est trop, c'est trop"
+     },
+     {
+      "url": "https://www.twitch.tv/skyyart/clip/PuzzledSullenRabbitKappaRoss-5ZMr0hQEW4iRVBqh",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "joué non mais quelle horreur il s'en sort mais quoi mais pardon attend mais quoi mais il ya que moi qui est choqué les frères ou pas il s'en sort là nique ta mère un peu à foyer au bout d'un moment fr"
+     },
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/EnticingSpunkyBeefSmoocherZ-RpZQHJCxLVNC3uVy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ah j'ai le je ne sais pas s'il avait... merci, il n'est pas..."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "squeezie-valorant-action-folle-2026-12-18 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17063,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
