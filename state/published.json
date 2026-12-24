@@ -3842,7 +3842,20 @@
    ],
    "judge_score": "6/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Kameto tente de lire un texte de motivation sur la résilience en anglais avec une musique épique, mais il finit par péter un câble et rigoler face à la difficulté.",
+    "raison": "Kameto est un gros streamer de la liste blanche et le moment est drôle, atteignant tout juste le seuil de 6/10 malgré des stats de source faibles.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 1,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
