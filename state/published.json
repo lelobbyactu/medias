@@ -3801,7 +3801,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Michou explique la règle de son marathon : entouré d'une ligne rouge dans son studio, il n'a pas encore débloqué de lit et doit dormir à même le sol pour avancer.",
+    "raison": "Moment amusant d'un streamer de la liste blanche (Michou) sur un défi GTA 6, le format 16:9 convient car c'est un décor complet sans gameplay au bas.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
