@@ -3981,7 +3981,7 @@
   },
   {
    "id": "0137-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Mastu découvre que Samy a ramené une fille en live et l'accueille avec Aristide",
    "origin": "mastu",
@@ -3997,11 +3997,11 @@
    "expires_at_utc": "2026-12-30T20:26:41Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-24T12:25:33Z",
-   "titre": "Mastu découvre la *fille* ramenée par Samy",
-   "legende": "Mastu et Aristide ont eu la réaction la plus drôle possible. Tu aurais réagi pareil à leur place ?\n\nClip : twitch.tv/mastu\n\n#mastu #samy #twitchfr #humour #live",
+   "titre": "Mastu découvre la *fille*|ramenée par Samy",
+   "legende": "« T'as ramené une meuf ? » Mastu et Aristide débarquent direct pour les présentations. Tu aurais réagi comment à la place de Samy ?\n\nClip : twitch.tv/mastu\n\n#mastu #samy #twitchfr #humour #irl",
    "titres_alt": [
-    "Mastu et Aristide *débarquent* devant l'invitée",
-    "Aristide propose un *Mario Kart* à l'invitée"
+    "Mastu découvre la *fille* ramenée par Samy",
+    "Mastu et Aristide *débarquent* devant l'invitée"
    ],
    "judge_score": "9/10",
    "format": "16:9",
@@ -4018,7 +4018,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Bon moment IRL, image propre, streamer FR connu, mais sous-titres affichés en double sur toute la vidéo",
+    "note": "",
+    "utc": "2026-12-24T12:43:31Z",
+    "consignes": "Garder le format 16:9. Sans sous-titres (sans_sous_titres: true) : la source a déjà ses sous-titres incrustés, les nôtres font doublon. Début à 8 s et fin à 35 s (secondes de la vidéo source) pour démarrer sur « Samy, t'as ramené une meuf ». Titre : Mastu découvre la *fille*|ramenée par Samy"
+   },
+   "demande": "Garder le format 16:9. Sans sous-titres (sans_sous_titres: true) : la source a déjà ses sous-titres incrustés, les nôtres font doublon. Début à 8 s et fin à 35 s (secondes de la vidéo source) pour démarrer sur « Samy, t'as ramené une meuf ». Titre : Mastu découvre la *fille*|ramenée par Samy",
+   "demande_par": "juge",
+   "version": 2
   }
  ]
 }
