@@ -3830,7 +3830,7 @@
   },
   {
    "id": "0134-24_12_2026-Clips",
-   "status": "retouche",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Kamet0 lâche une phrase lunaire sur la résilience en direct",
    "origin": "kamet0",
@@ -3853,7 +3853,7 @@
     "Kameto *craque* en plein discours d'anglais"
    ],
    "judge_score": "6/10",
-   "format": "16:9",
+   "format": "9:16",
    "garde_fou": "SECOURS",
    "gemini": {
     "comprehension": "Kameto tente de lire un texte de motivation sur la résilience en anglais avec une musique épique, mais il finit par péter un câble et rigoler face à la difficulté.",
@@ -3875,8 +3875,6 @@
     "utc": "2026-12-24T07:43:09Z",
     "consignes": "Passer en format 9:16 : webcam de Kameto (en haut à droite de la source) en grand en haut, et en bas le texte du discours (colonne centre-gauche de l'écran) lisible en entier ; pas de dézoom. Garder début 0 s et fin 28 s. Sans sous-titres (le texte anglais est déjà à l'écran et la transcription est fausse). Garder exactement le titre sur 3 lignes : Kameto *craque*|en plein discours|en anglais"
    },
-   "demande": "Passer en format 9:16 : webcam de Kameto (en haut à droite de la source) en grand en haut, et en bas le texte du discours (colonne centre-gauche de l'écran) lisible en entier ; pas de dézoom. Garder début 0 s et fin 28 s. Sans sous-titres (le texte anglais est déjà à l'écran et la transcription est fausse). Garder exactement le titre sur 3 lignes : Kameto *craque*|en plein discours|en anglais",
-   "demande_par": "juge",
    "version": 2
   }
  ]
