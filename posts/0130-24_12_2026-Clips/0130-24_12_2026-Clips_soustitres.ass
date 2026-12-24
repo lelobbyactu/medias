@@ -1,0 +1,108 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.38,0:00:00.56,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PLAYED{\c&HFFFFFF&} THE CHARACTER
+Dialogue: 0,0:00:00.56,0:00:00.66,Sub,,0,0,0,,{\pos(540,1518)}PLAYED {\c&H3DFFF2&}THE{\c&HFFFFFF&} CHARACTER
+Dialogue: 0,0:00:00.66,0:00:00.92,Sub,,0,0,0,,{\pos(540,1518)}PLAYED THE {\c&H3DFFF2&}CHARACTER{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.92,0:00:01.32,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NICOLE{\c&HFFFFFF&} IN GTA 6 AND
+Dialogue: 0,0:00:01.32,0:00:01.70,Sub,,0,0,0,,{\pos(540,1518)}NICOLE {\c&H3DFFF2&}IN{\c&HFFFFFF&} GTA 6 AND
+Dialogue: 0,0:00:01.70,0:00:01.98,Sub,,0,0,0,,{\pos(540,1518)}NICOLE IN {\c&H3DFFF2&}GTA{\c&HFFFFFF&} 6 AND
+Dialogue: 0,0:00:01.98,0:00:02.36,Sub,,0,0,0,,{\pos(540,1518)}NICOLE IN GTA {\c&H3DFFF2&}6{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:02.36,0:00:02.86,Sub,,0,0,0,,{\pos(540,1518)}NICOLE IN GTA 6 {\c&H3DFFF2&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.86,0:00:03.52,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}I{\c&HFFFFFF&} HAD SO MUCH FUN,
+Dialogue: 0,0:00:03.52,0:00:03.90,Sub,,0,0,0,,{\pos(540,1518)}I {\c&H3DFFF2&}HAD{\c&HFFFFFF&} SO MUCH FUN,
+Dialogue: 0,0:00:03.90,0:00:03.98,Sub,,0,0,0,,{\pos(540,1518)}I HAD {\c&H3DFFF2&}SO{\c&HFFFFFF&} MUCH FUN,
+Dialogue: 0,0:00:03.98,0:00:04.10,Sub,,0,0,0,,{\pos(540,1518)}I HAD SO {\c&H3DFFF2&}MUCH{\c&HFFFFFF&} FUN,
+Dialogue: 0,0:00:04.10,0:00:04.28,Sub,,0,0,0,,{\pos(540,1518)}I HAD SO MUCH {\c&H3DFFF2&}FUN,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.28,0:00:04.54,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}YOU{\c&HFFFFFF&} KNOW, WE DID VOICE
+Dialogue: 0,0:00:04.54,0:00:04.66,Sub,,0,0,0,,{\pos(540,1518)}YOU {\c&H3DFFF2&}KNOW,{\c&HFFFFFF&} WE DID VOICE
+Dialogue: 0,0:00:04.66,0:00:04.74,Sub,,0,0,0,,{\pos(540,1518)}YOU KNOW, {\c&H3DFFF2&}WE{\c&HFFFFFF&} DID VOICE
+Dialogue: 0,0:00:04.74,0:00:04.92,Sub,,0,0,0,,{\pos(540,1518)}YOU KNOW, WE {\c&H3DFFF2&}DID{\c&HFFFFFF&} VOICE
+Dialogue: 0,0:00:04.92,0:00:05.54,Sub,,0,0,0,,{\pos(540,1518)}YOU KNOW, WE DID {\c&H3DFFF2&}VOICE{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.54,0:00:05.82,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ACTING{\c&HFFFFFF&} FOR THE
+Dialogue: 0,0:00:05.82,0:00:05.94,Sub,,0,0,0,,{\pos(540,1518)}ACTING {\c&H3DFFF2&}FOR{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:05.94,0:00:06.02,Sub,,0,0,0,,{\pos(540,1518)}ACTING FOR {\c&H3DFFF2&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.02,0:00:06.32,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CHARACTER,{\c&HFFFFFF&} BUT WE
+Dialogue: 0,0:00:06.32,0:00:06.36,Sub,,0,0,0,,{\pos(540,1518)}CHARACTER, {\c&H3DFFF2&}BUT{\c&HFFFFFF&} WE
+Dialogue: 0,0:00:06.36,0:00:06.46,Sub,,0,0,0,,{\pos(540,1518)}CHARACTER, BUT {\c&H3DFFF2&}WE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.46,0:00:06.60,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ALSO{\c&HFFFFFF&} DID PERFORMANCE
+Dialogue: 0,0:00:06.60,0:00:06.74,Sub,,0,0,0,,{\pos(540,1518)}ALSO {\c&H3DFFF2&}DID{\c&HFFFFFF&} PERFORMANCE
+Dialogue: 0,0:00:06.74,0:00:07.06,Sub,,0,0,0,,{\pos(540,1518)}ALSO DID {\c&H3DFFF2&}PERFORMANCE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.06,0:00:07.62,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CAPTURE,{\c&HFFFFFF&} SO WE WERE
+Dialogue: 0,0:00:07.62,0:00:07.74,Sub,,0,0,0,,{\pos(540,1518)}CAPTURE, {\c&H3DFFF2&}SO{\c&HFFFFFF&} WE WERE
+Dialogue: 0,0:00:07.74,0:00:08.38,Sub,,0,0,0,,{\pos(540,1518)}CAPTURE, SO {\c&H3DFFF2&}WE{\c&HFFFFFF&} WERE
+Dialogue: 0,0:00:08.38,0:00:08.56,Sub,,0,0,0,,{\pos(540,1518)}CAPTURE, SO WE {\c&H3DFFF2&}WERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.56,0:00:09.18,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LIKE,{\c&HFFFFFF&} YOU KNOW, KIND OF
+Dialogue: 0,0:00:09.18,0:00:09.30,Sub,,0,0,0,,{\pos(540,1518)}LIKE, {\c&H3DFFF2&}YOU{\c&HFFFFFF&} KNOW, KIND OF
+Dialogue: 0,0:00:09.30,0:00:09.72,Sub,,0,0,0,,{\pos(540,1518)}LIKE, YOU {\c&H3DFFF2&}KNOW,{\c&HFFFFFF&} KIND OF
+Dialogue: 0,0:00:09.72,0:00:09.86,Sub,,0,0,0,,{\pos(540,1518)}LIKE, YOU KNOW, {\c&H3DFFF2&}KIND{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:09.86,0:00:09.96,Sub,,0,0,0,,{\pos(540,1518)}LIKE, YOU KNOW, KIND {\c&H3DFFF2&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.96,0:00:10.08,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LIKE{\c&HFFFFFF&} WHEN YOU SEE LIKE
+Dialogue: 0,0:00:10.08,0:00:10.18,Sub,,0,0,0,,{\pos(540,1518)}LIKE {\c&H3DFFF2&}WHEN{\c&HFFFFFF&} YOU SEE LIKE
+Dialogue: 0,0:00:10.18,0:00:10.26,Sub,,0,0,0,,{\pos(540,1518)}LIKE WHEN {\c&H3DFFF2&}YOU{\c&HFFFFFF&} SEE LIKE
+Dialogue: 0,0:00:10.26,0:00:10.38,Sub,,0,0,0,,{\pos(540,1518)}LIKE WHEN YOU {\c&H3DFFF2&}SEE{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:10.38,0:00:10.52,Sub,,0,0,0,,{\pos(540,1518)}LIKE WHEN YOU SEE {\c&H3DFFF2&}LIKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.52,0:00:10.70,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BEHIND{\c&HFFFFFF&} THE SCENES OF
+Dialogue: 0,0:00:10.70,0:00:10.80,Sub,,0,0,0,,{\pos(540,1518)}BEHIND {\c&H3DFFF2&}THE{\c&HFFFFFF&} SCENES OF
+Dialogue: 0,0:00:10.80,0:00:10.98,Sub,,0,0,0,,{\pos(540,1518)}BEHIND THE {\c&H3DFFF2&}SCENES{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:10.98,0:00:11.16,Sub,,0,0,0,,{\pos(540,1518)}BEHIND THE SCENES {\c&H3DFFF2&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.16,0:00:11.26,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LIKE{\c&HFFFFFF&} AVATAR,
+Dialogue: 0,0:00:11.26,0:00:12.34,Sub,,0,0,0,,{\pos(540,1518)}LIKE {\c&H3DFFF2&}AVATAR,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:12.70,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RIGHT,{\c&HFFFFFF&} WE'RE LIKE
+Dialogue: 0,0:00:12.70,0:00:12.80,Sub,,0,0,0,,{\pos(540,1518)}RIGHT, {\c&H3DFFF2&}WE'RE{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:12.80,0:00:12.96,Sub,,0,0,0,,{\pos(540,1518)}RIGHT, WE'RE {\c&H3DFFF2&}LIKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.96,0:00:13.60,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}WEARING{\c&HFFFFFF&} STUFF AND
+Dialogue: 0,0:00:13.60,0:00:14.10,Sub,,0,0,0,,{\pos(540,1518)}WEARING {\c&H3DFFF2&}STUFF{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:14.10,0:00:14.44,Sub,,0,0,0,,{\pos(540,1518)}WEARING STUFF {\c&H3DFFF2&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.44,0:00:15.04,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CAMERAS{\c&HFFFFFF&} AND S***, BUT
+Dialogue: 0,0:00:15.04,0:00:15.24,Sub,,0,0,0,,{\pos(540,1518)}CAMERAS {\c&H3DFFF2&}AND{\c&HFFFFFF&} S***, BUT
+Dialogue: 0,0:00:15.24,0:00:15.62,Sub,,0,0,0,,{\pos(540,1518)}CAMERAS AND {\c&H3DFFF2&}S***,{\c&HFFFFFF&} BUT
+Dialogue: 0,0:00:15.62,0:00:15.74,Sub,,0,0,0,,{\pos(540,1518)}CAMERAS AND S***, {\c&H3DFFF2&}BUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.74,0:00:16.44,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ALL{\c&HFFFFFF&} TO SAY,
+Dialogue: 0,0:00:16.44,0:00:16.58,Sub,,0,0,0,,{\pos(540,1518)}ALL {\c&H3DFFF2&}TO{\c&HFFFFFF&} SAY,
+Dialogue: 0,0:00:16.58,0:00:17.50,Sub,,0,0,0,,{\pos(540,1518)}ALL TO {\c&H3DFFF2&}SAY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.50,0:00:17.84,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THOUGH{\c&HFFFFFF&} I DID DO
+Dialogue: 0,0:00:17.84,0:00:18.00,Sub,,0,0,0,,{\pos(540,1518)}THOUGH {\c&H3DFFF2&}I{\c&HFFFFFF&} DID DO
+Dialogue: 0,0:00:18.00,0:00:18.16,Sub,,0,0,0,,{\pos(540,1518)}THOUGH I {\c&H3DFFF2&}DID{\c&HFFFFFF&} DO
+Dialogue: 0,0:00:18.16,0:00:18.32,Sub,,0,0,0,,{\pos(540,1518)}THOUGH I DID {\c&H3DFFF2&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.32,0:00:18.68,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PERFORMANCE{\c&HFFFFFF&} CAPTURE
+Dialogue: 0,0:00:18.68,0:00:19.04,Sub,,0,0,0,,{\pos(540,1518)}PERFORMANCE {\c&H3DFFF2&}CAPTURE{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.04,0:00:19.22,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FOR{\c&HFFFFFF&} NICOLE, SOMEBODY
+Dialogue: 0,0:00:19.22,0:00:19.92,Sub,,0,0,0,,{\pos(540,1518)}FOR {\c&H3DFFF2&}NICOLE,{\c&HFFFFFF&} SOMEBODY
+Dialogue: 0,0:00:19.92,0:00:20.30,Sub,,0,0,0,,{\pos(540,1518)}FOR NICOLE, {\c&H3DFFF2&}SOMEBODY{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.30,0:00:20.46,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOOK{\c&HFFFFFF&} THIS AWESOME
+Dialogue: 0,0:00:20.46,0:00:20.60,Sub,,0,0,0,,{\pos(540,1518)}TOOK {\c&H3DFFF2&}THIS{\c&HFFFFFF&} AWESOME
+Dialogue: 0,0:00:20.60,0:00:20.78,Sub,,0,0,0,,{\pos(540,1518)}TOOK THIS {\c&H3DFFF2&}AWESOME{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.78,0:00:21.02,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PICTURE{\c&HFFFFFF&} OF HER, THAT
+Dialogue: 0,0:00:21.02,0:00:21.16,Sub,,0,0,0,,{\pos(540,1518)}PICTURE {\c&H3DFFF2&}OF{\c&HFFFFFF&} HER, THAT
+Dialogue: 0,0:00:21.16,0:00:21.52,Sub,,0,0,0,,{\pos(540,1518)}PICTURE OF {\c&H3DFFF2&}HER,{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:21.52,0:00:21.92,Sub,,0,0,0,,{\pos(540,1518)}PICTURE OF HER, {\c&H3DFFF2&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.92,0:00:22.48,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BOOTY,{\c&HFFFFFF&} I DON'T KNOW
+Dialogue: 0,0:00:22.48,0:00:23.48,Sub,,0,0,0,,{\pos(540,1518)}BOOTY, {\c&H3DFFF2&}I{\c&HFFFFFF&} DON'T KNOW
+Dialogue: 0,0:00:23.48,0:00:23.58,Sub,,0,0,0,,{\pos(540,1518)}BOOTY, I {\c&H3DFFF2&}DON'T{\c&HFFFFFF&} KNOW
+Dialogue: 0,0:00:23.58,0:00:23.66,Sub,,0,0,0,,{\pos(540,1518)}BOOTY, I DON'T {\c&H3DFFF2&}KNOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.66,0:00:23.76,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}WHERE{\c&HFFFFFF&} THEY CAPTURED
+Dialogue: 0,0:00:23.76,0:00:23.88,Sub,,0,0,0,,{\pos(540,1518)}WHERE {\c&H3DFFF2&}THEY{\c&HFFFFFF&} CAPTURED
+Dialogue: 0,0:00:23.88,0:00:24.24,Sub,,0,0,0,,{\pos(540,1518)}WHERE THEY {\c&H3DFFF2&}CAPTURED{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.24,0:00:24.56,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THAT{\c&HFFFFFF&} BECAUSE I DON'T
+Dialogue: 0,0:00:24.56,0:00:25.02,Sub,,0,0,0,,{\pos(540,1518)}THAT {\c&H3DFFF2&}BECAUSE{\c&HFFFFFF&} I DON'T
+Dialogue: 0,0:00:25.02,0:00:26.30,Sub,,0,0,0,,{\pos(540,1518)}THAT BECAUSE {\c&H3DFFF2&}I{\c&HFFFFFF&} DON'T
+Dialogue: 0,0:00:26.30,0:00:26.44,Sub,,0,0,0,,{\pos(540,1518)}THAT BECAUSE I {\c&H3DFFF2&}DON'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.44,0:00:26.62,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}HAVE{\c&HFFFFFF&} THAT MUCH.
+Dialogue: 0,0:00:26.62,0:00:26.80,Sub,,0,0,0,,{\pos(540,1518)}HAVE {\c&H3DFFF2&}THAT{\c&HFFFFFF&} MUCH.
+Dialogue: 0,0:00:26.80,0:00:27.70,Sub,,0,0,0,,{\pos(540,1518)}HAVE THAT {\c&H3DFFF2&}MUCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.78,0:00:29.48,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THAT'S{\c&HFFFFFF&} WHAT TOOK 13
+Dialogue: 0,0:00:29.48,0:00:29.58,Sub,,0,0,0,,{\pos(540,1518)}THAT'S {\c&H3DFFF2&}WHAT{\c&HFFFFFF&} TOOK 13
+Dialogue: 0,0:00:29.58,0:00:29.80,Sub,,0,0,0,,{\pos(540,1518)}THAT'S WHAT {\c&H3DFFF2&}TOOK{\c&HFFFFFF&} 13
+Dialogue: 0,0:00:29.80,0:00:30.62,Sub,,0,0,0,,{\pos(540,1518)}THAT'S WHAT TOOK {\c&H3DFFF2&}13{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.62,0:00:31.00,Sub,,0,0,0,,{\pos(540,1518)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}YEARS{\c&HFFFFFF&}
