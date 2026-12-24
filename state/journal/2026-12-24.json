@@ -3104,6 +3104,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T10:02:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip éligible avec un score suffisant n'a été détecté lors de cette session de veille. Faut-il élargir les recherches sur de nouveaux créateurs non listés ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ResoluteHungryDuckDxAbomb-gUe1GlB4y_6WXT6Q",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gil2_/clip/BlushingWealthyDoveHumbleLife-hem0lRMDSBeYnXXY",
+      "streamer": "gil2_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ResoluteHungryDuckDxAbomb-gUe1GlB4y_6WXT6Q",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Non. La"
+     },
+     {
+      "url": "https://www.twitch.tv/gil2_/clip/BlushingWealthyDoveHumbleLife-hem0lRMDSBeYnXXY",
+      "note": 3,
+      "rire_s": 1.0,
+      "parole": "Allez, allez, allez, allez, allez, s'il vous plaît, oui, mais non, attendez-vous pas trop que je crie, ouais."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14965,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
