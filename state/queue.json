@@ -85,49 +85,6 @@
    "closed_at_utc": "2026-12-22T14:04:50Z"
   },
   {
-   "id": "c-20261221-2131-wamax-sabote-date-twitch-2026-12-18",
-   "added_at_utc": "2026-12-21T21:31:27Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Wamax sabote un date en direct sur Twitch",
-   "topic_key": "wamax-sabote-date-twitch-2026-12-18",
-   "origin": "youladecadd",
-   "source_tweet": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
-   "primary_source": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
-   "source_time_utc": "2026-12-18T21:29:40Z",
-   "expires_at_utc": "2026-12-25T21:29:40Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "youladecadd"
-   ],
-   "media_url": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
-   "media_repo_path": "",
-   "angle": "Un moment de date gâché en direct qui cumule plus de 2600 vues sur la chaîne de Youla.",
-   "titles": [
-    "Il tente un date en live et se fait saboter en direct",
-    "Quand ton pote vient tout gâcher en plein date"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 4.0/10 : Moment vieux de plus de 77h sans réelle traction, streamer hors liste blanche et demande quasi nulle pour ce créneau.",
-   "stats": {
-    "vues": 2601,
-    "releve_utc": "2026-12-21T21:31:20Z"
-   },
-   "taken_at_utc": "2026-12-22T03:01:39Z",
-   "clip": {
-    "url": "https://www.twitch.tv/youladecadd/clip/DependableSaltySnakeChefFrank-34PwE0PyfenWF8AK",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-22T03:05:26Z"
-  },
-  {
    "id": "c-20261222-0401-gotaga-finale-tpc-emea-cup-2026-12-20",
    "added_at_utc": "2026-12-22T04:01:18Z",
    "found_by": "sources:twitch_clip",
@@ -443,7 +400,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "Rechercher la déclaration officielle d'Epic Games ou les clips de test de l'IA Skydive sur Fortnite.",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 150259,
@@ -452,7 +409,8 @@
     "reprises": 65,
     "abonnes": 1943119,
     "releve_utc": "2026-12-22T18:01:23Z"
-   }
+   },
+   "closed_at_utc": "2026-12-24T03:31:24Z"
   },
   {
    "id": "c-20261222-1901-hctuan-chute-lourde-direct-2026-12-22",
