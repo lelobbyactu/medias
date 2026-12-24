@@ -1,5 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
+- 24/12 · **Sujet** · titre « Ponce comprend qu'il *marche* sur la tête en live » · Ponce réalise en plein live qu'il marche complètement sur la tête · juge 7/10
 - 23/12 · **Sujet** · titre « Fortnite annonce une *collab* complètement lunaire » · Fortnite officialise sa collaboration explosive avec Smiling Friends · juge 6/10
 # Refus d'Alix (le juge lit les 15 premières entrées avant chaque notation)
 Quand Alix donne une raison, la noter après « · raison : » ; sinon, une cause déduite peut être ajoutée avec « (supposée) ».
