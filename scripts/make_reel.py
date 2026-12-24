@@ -33,8 +33,33 @@ def probe(path):
     return int(s["width"]), int(s["height"]), float(j["format"]["duration"])
 
 
+LIGNE_MAX = 22   # caractères par ligne de titre ; au-delà, la police tombait à son minimum et la ligne sortait de l'écran (24 déc. 2026)
+
+
+def title_lines(title):
+    """Lignes du titre : les « | » d'abord, puis toute ligne trop longue est coupée entre deux mots, en lignes équilibrées.
+    Un surligneur coupé en deux est refermé puis rouvert (*a b* → *a* / *b*). Les lignes qui tiennent ne changent pas."""
+    def long(t): return len(t.replace("*", ""))
+    out = []
+    for l in (x.strip() for x in title.split("|")):
+        if not l: continue
+        if long(l) <= LIGNE_MAX: out.append(l); continue
+        mots = l.split(); best = {len(mots): (0, 0, [])}   # depuis le mot i : (nb de lignes, somme des carrés, coupes)
+        for i in range(len(mots) - 1, -1, -1):
+            for j in range(i + 1, len(mots) + 1):
+                n = long(" ".join(mots[i:j]))
+                if n > LIGNE_MAX and j > i + 1: break
+                c = (best[j][0] + 1, best[j][1] + n * n, [j] + best[j][2])
+                if i not in best or c[:2] < best[i][:2]: best[i] = c
+        i, ouvert = 0, False
+        for j in best[0][2]:
+            t = ("*" if ouvert else "") + " ".join(mots[i:j]); ouvert = t.count("*") % 2 == 1
+            out.append(t + ("*" if ouvert else "")); i = j
+    return out
+
+
 def title_html(title):
-    lines = [l.strip() for l in title.split("|") if l.strip()]
+    lines = title_lines(title)
     out = []
     for l in lines:
         esc = html.escape(l)
@@ -90,7 +115,7 @@ body{{position:relative;color:#fff;font-family:Bricolage}}
 </body></html>"""
 
 
-def render_png(html_text, out_png, transparent):
+def render_png(html_text, out_png, transparent, max_h=600):
     from playwright.sync_api import sync_playwright
     f = out_png.with_suffix(".html")
     f.write_text(html_text, encoding="utf-8")
@@ -104,12 +129,12 @@ def render_png(html_text, out_png, transparent):
         pg.goto(f.as_uri())
         pg.evaluate("document.fonts.ready")
         pg.wait_for_timeout(500)
-        # ajuste la taille du titre pour tenir dans 940 px de large
-        pg.evaluate("""() => {
+        # ajuste la taille du titre pour tenir dans 940 px de large et ne pas descendre sur la vidéo
+        pg.evaluate("""(maxh) => {
           const t = document.getElementById('t'); let fs = parseFloat(getComputedStyle(t).fontSize);
           const maxw = () => Math.max(...[...t.querySelectorAll('.ln')].map(e => e.getBoundingClientRect().width));
-          let guard = 0; while (maxw() > 940 && fs > 40 && guard++ < 60) { fs -= 2; t.style.fontSize = fs + 'px'; }
-        }""")
+          let guard = 0; while ((maxw() > 940 || t.getBoundingClientRect().height > maxh) && fs > 24 && guard++ < 60) { fs -= 2; t.style.fontSize = fs + 'px'; }
+        }""", max_h)
         pg.wait_for_timeout(150)
         pg.screenshot(path=str(out_png), omit_background=transparent)
         b.close()
@@ -157,7 +182,8 @@ def main():
     mp4 = out_dir / f"{a.post}.mp4"
     cover = out_dir / f"{a.post}_cover.jpg"
 
-    render_png(build_html(layout, a.title, a.credit_label, a.credit, vy, hbox), png, transparent=(layout == "cover"))
+    render_png(build_html(layout, a.title, a.credit_label, a.credit, vy, hbox), png, transparent=(layout == "cover"),
+               max_h=vy - (270 if vy < 700 else 290) - 16 if layout == "framed" else 460)
 
     rep = {}
     subs = ""

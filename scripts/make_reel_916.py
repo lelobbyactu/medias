@@ -272,7 +272,8 @@ def font_face(fam, fname, w):
 
 def render_overlay(title, out_png, logo_xy, haut=140):
     """Calque transparent : titre DA dans la bande du haut + petit logo (le fond sombre vient de ffmpeg)."""
-    lines = [l.strip() for l in title.split("|") if l.strip()]
+    from make_reel import title_lines
+    lines = title_lines(title)
     th = "".join("<div class='ln'>" + re.sub(r"\*(.+?)\*", r"<span class='hl'>\1</span>", html.escape(l)) + "</div>" for l in lines)
     css = "".join([font_face("Unbounded", "unbounded-latin-800-normal.woff2", 800),
                    font_face("Unbounded", "unbounded-latin-900-normal.woff2", 900)])
@@ -298,7 +299,7 @@ body{{position:relative;color:#fff}}
         fit = pg.evaluate(f"""() => {{
           const t = document.getElementById('t'); let fs = 64;
           const W = () => Math.max(...[...t.querySelectorAll('.ln')].map(e => e.getBoundingClientRect().width));
-          while ((W() > 980 || t.getBoundingClientRect().height > {box_h}) && fs > 34) {{ fs -= 2; t.style.fontSize = fs + 'px'; }}
+          while ((W() > 980 || t.getBoundingClientRect().height > {box_h}) && fs > 24) {{ fs -= 2; t.style.fontSize = fs + 'px'; }}
           return fs; }}""")
         pg.wait_for_timeout(100); pg.screenshot(path=str(out_png), omit_background=True); b.close()
     f.unlink()
