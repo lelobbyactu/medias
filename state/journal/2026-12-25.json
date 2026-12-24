@@ -76,6 +76,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T16:33:16Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu explique sa gestion lunaire du logement des employés en direct, 7)\nNon ajoutés à la file : mastu-logement-employes-proximite-2026-12-23 : déjà ecarte\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HotSourCheesePartyTime-d8pLmXbxEVdq-e93",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/akiiral2/clip/SecretiveRefinedWolfSoonerLater-mg17yf_9i2ZPqd1z",
+      "streamer": "akiiral2",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/VivaciousProudSharkDogFace-PVqKcV35KIWjZa1M",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/VivaciousProudSharkDogFace-PVqKcV35KIWjZa1M",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Putain, t'as fini dedans ! Je crois que tu dis ça que à 10 ans, mais non, t'as jamais arrêté en fait. Après c'est... Non, t'inquiète pas, c'est juste que je dors avec les employés par soucis de proxim"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HotSourCheesePartyTime-d8pLmXbxEVdq-e93",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Allez vite, allez, ok, allez, 3, 2, 1, go ! Alors, il y a un mec qui t'est pas synchro comme Je ne pouvais pas bouger. Non, non, c'est bon, c'est bien. Je n'ai pas pu bouger mes fesses, les gars. Rega"
+     },
+     {
+      "url": "https://www.twitch.tv/akiiral2/clip/SecretiveRefinedWolfSoonerLater-mg17yf_9i2ZPqd1z",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il nous open ici, fais gaffe, il nous attend, il attend, il tape le corolle, il y a qu'un joueur. Ah il veut nous hardgill je crois, il va bouger maintenant. Vas-y, tu nous donne de la gueule s'il fau"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "mastu-logement-employes-proximite-2026-12-23 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15732,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
