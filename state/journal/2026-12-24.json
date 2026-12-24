@@ -2486,6 +2486,49 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T03:02:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau clip ou sujet éligible avec un score suffisant n'a été détecté lors de cette collecte. On maintient la file d'attente actuelle ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/EnticingEnthusiasticSwallowSeemsGood-iCtpRkbicpyI3esX",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/EnticingEnthusiasticSwallowSeemsGood-iCtpRkbicpyI3esX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "un bel w avez fini de discuter les femmes de la vie oui c'était une bonne discussion oui très bien avez l'air super suspect non du tout vous êtes suspecte non on a parlé de la lettre que je lui ai off"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14882,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
