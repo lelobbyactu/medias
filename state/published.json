@@ -3903,7 +3903,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Michou sauvegarde sa partie après 3 heures de session intensive de chasse sur GTA 6, persuadé d'avoir avancé dans le jeu, mais découvre qu'il est toujours à 72% de progression (0% gagné).",
+    "raison": "Gros streamer de la liste blanche sur GTA 6 avec une chute claire et un format court (27 s après coupe).",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": "garde-fou NON"
+   }
   }
  ]
 }
