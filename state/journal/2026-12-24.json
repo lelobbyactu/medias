@@ -3437,6 +3437,27 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-24T12:25:36Z",
+   "tache": "production",
+   "rapport": "3 vidéo(s) envoyée(s)\n🔧 V2 du juge 0134-24_12_2026-Clips : 9:16\n❌ Anyme023 panique complètement en réalisant qu'il est en multijoueur : 3.0/10, Clip vieux de plus de 110 h sans traction, et présence éliminatoire de sous-titres incrustés d'un tiers.\n❌ Domingo s'embrouille avec un viewer sur Emmanuel Petit : 4.0/10, Demande quasi nulle (130 vues source, aucun relais fort) pour une simple séquence de jeu du Petit Bac sans enjeu ni hype du moment.\n✅ Michou *découvre* son score   après 3h sur GTA 6 · 16:9 · 7/10 · file · au juge Claude\n✅ Ponce comprend qu'il *marche* sur la tête en live · 16:9 · 7/10 · file · au juge Claude\n✅ Mastu découvre la *fille* ramenée par Samy · 16:9 · 9/10 · file · au juge Claude\nFile : {\"en_attente\": 13, \"pris\": 0, \"publie\": 0, \"expire\": 18, \"ecarte\": 10}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 2,
+    "gemini": {
+     "appels": 10,
+     "tokens": 72377,
+     "modeles": {
+      "gemini-flash-lite-latest": 5,
+      "gemini-flash-latest": 1,
+      "gemini-3.7-flash": 1,
+      "gemini-3.6-flash": 3
+     }
+    }
+   }
   }
  ]
 }
