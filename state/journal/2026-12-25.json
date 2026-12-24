@@ -1088,6 +1088,206 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T22:04:15Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 5 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 s'esclaffe en direct en plein visionnage de Star Wars avec son chat, 6)\nNon ajoutés à la file : kamet0-visionnage-star-wars-fou-rire-2026-12-24 : déjà expire\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/ArtisticAssiduousBulgogiCoolStoryBro-lCVzKDUuWR34dlRD",
+      "streamer": "miidouw_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrazyFamousWeaselAMPTropPunch-UCDO7dHo0Wv4dbrh",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Kamet0 visionnage Star Wars en live",
+      "tweets": 4,
+      "reactions": 320,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrazyFamousWeaselAMPTropPunch-UCDO7dHo0Wv4dbrh",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "Bacar il vit le film ! putain, trop compliqué ! ouais, il l'avenir. Il fait des rêves skin. monitoire. Il fait des stocks en plus. Les gars, j'ai rigolé pour la transition. Les pecs qui amusent ! Baca"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ToughManlyMochaOSfrog-vrgKNQMtlQEHyV0y",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Chansonnier, vous êtes sains et saufs. Le comte d'Ocru. Putain. Les Cette fois-ci, nous ferons ça à deux. C'est exactement ce que j'allais dire. Il est Rappelez du renfort. Vous n'êtes pas assez puiss"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AlluringSpeedyBillCharlieBitMe-nEPEntpj17XnrVxw",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "non, non, non,"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ImpossibleAntediluvianPeanutAsianGlow-iLrOtagGO1cCk_oD",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "regarde deux, je ne le suis pas renforcé, mais je ne le suis pas renforcé, je ne le suis pas renforcé, je ne le suis pas renforcé, je ne le suis pas renforcé, je ne le suis pas renforcé, je ne le suis"
+     },
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/ArtisticAssiduousBulgogiCoolStoryBro-lCVzKDUuWR34dlRD",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vas-y, s'il te plaît, écoute-moi, t'inquiète ! bas de la tête de lui, on s'en prie ! Vas-y, très clair ! Vas-y, c'est très clair ! Vas-y, c'est très clair ! c'est clair ! c'est très clair ! c'est très"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "kamet0-visionnage-star-wars-fou-rire-2026-12-24 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16872,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
