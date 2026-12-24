@@ -2738,6 +2738,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T07:02:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga explique pourquoi l'item est turbo broken mais risque de ruiner la game, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BadKawaiiClipsmomKappa-iW5UtaduGihevQQL",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TardyLazyIguanaEleGiggle-9a2VuWds3mQdwyfF",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FancyTransparentGoblinTwitchRPG-1y-vYICv78I7r1dU",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FancyTransparentGoblinTwitchRPG-1y-vYICv78I7r1dU",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "Tu mets un peu trop de temps à choisir là les cocos si jamais les gars c'est deux choix qui te sont proposés quand tu mets les gouffeng alors l'item il est turbo broken mais si tu perds deux failles d"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BadKawaiiClipsmomKappa-iW5UtaduGihevQQL",
+      "note": 4,
+      "rire_s": 6.8,
+      "parole": "pas bouboule, regarde, j'ai rien d'une boule, j'ai rien. Lève-toi, et mets-toi de profil. Non, non, mets-toi genre comme ça. Non, non, non, un peu plus genre là, là, sans faire rien à ton corps. Ça fa"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TardyLazyIguanaEleGiggle-9a2VuWds3mQdwyfF",
+      "note": 4,
+      "rire_s": 3.9,
+      "parole": "qui arrive en fait c'est ce out du coup tu seras pas payé pour ce bâton C'est à dire les 50€ que je dois te donner à la fin tu les auras pas C'est bon gros, on voit les 50€ préfère les 50€ ? C'est com"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15952,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
