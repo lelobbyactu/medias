@@ -2081,6 +2081,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T00:03:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/SpoopyShakingFishBudBlast-5jEagixDz-PVKm2Q",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/IronicArtisticTrayEagleEye-fXtqf-cZyvtB3q7X",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yavanah__/clip/LittleUnusualMarjoramTriHard-tOGP6kcWy-USUul1",
+      "streamer": "yavanah__",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/IronicArtisticTrayEagleEye-fXtqf-cZyvtB3q7X",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Bah j'en avais plus rat Le rat qui a failli nous troll Ah non arrêt Mec ça a tiré droit les a canner les flics vrai que ça a tiré droit Mais c'est bon là maintenant les gars c'est plus la crise C'est "
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/SpoopyShakingFishBudBlast-5jEagixDz-PVKm2Q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est quoi ? Pourquoi il fait ça ? Vous avez vu ou pas ? Pourquoi il fait ça avec sa souris gros ? Il joue manette mais j'aurais préféré qu'il joue manette. C'est ça que je voulais dire les gars, t'as"
+     },
+     {
+      "url": "https://www.twitch.tv/yavanah__/clip/LittleUnusualMarjoramTriHard-tOGP6kcWy-USUul1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "chaud ? Je vais péter mon crâne. Ça s'appelle le cherry popper et il n'y a absolument rien à la cerise. Presse, banane, chocolat ? Banane. Il faudrait changer votre nom. Cherry mensonge. Tu tu tu."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15640,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
