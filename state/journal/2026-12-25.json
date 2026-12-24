@@ -1,0 +1,81 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-24T16:02:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Anyme023 panique en direct en lisant des messages sur son anniversaire, 6)\nNon ajoutés à la file : anyme023-panique-anniversaire-direct-2026-12-19 : déjà ecarte\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/CogentHeartlessPartridgeFloof-YZLRImmiS6Vy4mqX",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ResourcefulThirstySaladCoolCat-EYZoS1Q7uy4Ze-HY",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/iliesomg/clip/CheerfulBoxyVelociraptorCclamChamp-hDbDGElnTnBo1yHJ",
+      "streamer": "iliesomg",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/CallousStrongCourgetteKeepo-FB_cayH6YBYc_T8D",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/CogentHeartlessPartridgeFloof-YZLRImmiS6Vy4mqX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "1, 2, 3, 4, 5, 6, 7, 8, 9 ! Allez, je mets un gros coup le dernier. Pourquoi j'ai mis un gros coup ? Pourquoi j'ai mis un gros coup, sa mère ? Pourquoi j'ai mis un gros coup, frère ? Je voudrais que j"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/CallousStrongCourgetteKeepo-FB_cayH6YBYc_T8D",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "Non mais là, non mais là ça devient presque obscène, ça devient presque obscène, je suis désolé. Ça devient presque obscène. Les gars, non mais doucement... mon anniversaire aujourd'hui, tu me le souh"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ResourcefulThirstySaladCoolCat-EYZoS1Q7uy4Ze-HY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mec faut qu'on Faut qu'on parte ! Gros je suis refait ! NON ! TOUR !"
+     },
+     {
+      "url": "https://www.twitch.tv/iliesomg/clip/CheerfulBoxyVelociraptorCclamChamp-hDbDGElnTnBo1yHJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ça racontait des gens qui ont fait des masters sont caissiers vous êtes là encore les masters les masters intello bac plus 20 caissiers là les frères vous vous rendez vraiment pas compte de la France "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "anyme023-panique-anniversaire-direct-2026-12-19 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16050,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
