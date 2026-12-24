@@ -2801,6 +2801,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T07:15:47Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n🔧 V2 du juge 0131-24_12_2026-Clips : 16:9\n✅ Michou forcé de *dormir* par terre sur GTA 6 · 16:9 · 7/10 · file · au juge Claude\n✅ Kameto tente un *discours* en anglais · 16:9 · 6/10 · file · au juge Claude\n❌ Un ancien développeur de Nintendo explique pourquoi le remake de The Legend of Zelda: Majora’s Mask est très compliqué à réaliser : source introuvable\n❌ Sony dépose un brevet de manette avec capteurs magnétiques et IA pour prédire les actions : source introuvable\n❌ Faker et la chanteuse IU confirmés comme invités vedettes de l'émission coréenne Chef & My Fridge : source introuvable\nFile : {\"en_attente\": 17, \"pris\": 0, \"publie\": 0, \"expire\": 15, \"ecarte\": 9}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 8,
+     "tokens": 30039,
+     "modeles": {
+      "gemini-flash-lite-latest": 6,
+      "gemini-3.6-flash": 2
+     }
+    }
+   }
   }
  ]
 }
