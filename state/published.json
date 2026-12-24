@@ -3697,7 +3697,20 @@
    ],
    "judge_score": "7/10",
    "format": "9:16",
-   "garde_fou": "OK"
+   "garde_fou": "OK",
+   "gemini": {
+    "comprehension": "Squeezie réalise un clutch impressionnant sur Valorant en stream, déclenchant l'hystérie de ses coéquipiers sur le plateau.",
+    "raison": "Moment fort et très visuel d'un top streamer de la liste blanche avec une réaction dynamique, la coupe courte permet de maintenir un très bon rythme.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
