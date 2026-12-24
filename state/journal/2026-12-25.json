@@ -291,6 +291,202 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T18:03:30Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy lance un live spécial pour ceux qui sont seuls ou ne fêtent pas Noël à Miami, 8)\nAjoutés à un sujet déjà en file : c-20261224-1502-kamet0-nuit-blanche-noel-seuls-2026-12-2\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/marex/clip/BlindingImpossibleSalsifyBudStar-hifdCD1mMuV0C2DU",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/SwissBlueApeOSfrog-PV5I7oIs-Um29rih",
+      "streamer": "altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/PiercingIncredulousBillMikeHogu--1LeYODAcaJOmMnz",
+      "streamer": "zongoled0z0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HumblePolishedJaguarBleedPurple-o6pSsuT-soFWxOx_",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HumblePolishedJaguarBleedPurple-o6pSsuT-soFWxOx_",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "sais pas s'il est content ou s'il est pas content du tout ok je crois qu'il est pas content je commence pas je te rends on est d'accord heure il est en france là je sais pas il est quelle heure de 19 "
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/BlindingImpossibleSalsifyBudStar-hifdCD1mMuV0C2DU",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/SwissBlueApeOSfrog-PV5I7oIs-Um29rih",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh my goodness ! Plus 3 toutes les aptitudes de mêlée, plus 60% dégâts physiques, 14 à 20 dégâts physiques... Jesus !"
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/PiercingIncredulousBillMikeHogu--1LeYODAcaJOmMnz",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "pas de soin, j'ai pas de soin peut capturer les deux Viens je te soigne, viens je te soigne Regarde je te soigne Attends recule il y a les roues Ok parfait C'est bon c'est bon bien bien Ouhou"
+     }
+    ],
+    "file_fusions": [
+     "c-20261224-1502-kamet0-nuit-blanche-noel-seuls-2026-12-2"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16057,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
