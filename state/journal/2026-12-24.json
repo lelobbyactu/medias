@@ -2209,6 +2209,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T01:03:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Mastu découvre que Samy a ramené une fille en live et l'accueille avec Aristide, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TolerantBeautifulSpiderRuleFive-a1LVDcl-_msOIYFW",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HeartlessUninterestedPicklesFutureMan-VOdOSksO64cL8g4f",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HeartlessUninterestedPicklesFutureMan-VOdOSksO64cL8g4f",
+      "note": 7,
+      "rire_s": 3.9,
+      "parole": "Merci beaucoup ! Super ! Jure ! Samy, t'as ramené une meuf ! T'as ramené une meuf ! ramené une meuf ! t'enculer ! Tu fais la ferme ta gueule ! pas un truc super sérieux tu la fermes ta gueule ! Mais S"
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TolerantBeautifulSpiderRuleFive-a1LVDcl-_msOIYFW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tempête tout en se protégeant avec un bouclier de mana ah oui alors attendez deux secondes je réalise un truc je reviens j'arrive"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15479,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
