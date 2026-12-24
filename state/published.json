@@ -3933,7 +3933,7 @@
   },
   {
    "id": "0136-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Ponce réalise en plein live qu'il marche complètement sur la tête",
    "origin": "ponce",
@@ -3949,11 +3949,11 @@
    "expires_at_utc": "2026-12-25T00:28:08Z",
    "nature": "evenement",
    "proposed_at_utc": "2026-12-24T12:23:09Z",
-   "titre": "Ponce comprend qu'il *marche*|sur la tête en live",
-   "legende": "Ponce a mis presque toute sa session avant de capter le problème avec sa caméra. Ça te serait arrivé aussi ?\n\nClip : twitch.tv/ponce\n\n#ponce #twitchfr #streamer #humour #jeuxvideo",
+   "titre": "Ponce streame la|*tête à l'envers*",
+   "legende": "« C'est moi qui suis à l'envers ou c'est le monde ? » Ponce a trouvé un nouvel angle de caméra. Tu tiendrais combien de temps devant ce live ?\n\nClip : twitch.tv/ponce\n\n#ponce #twitchfr #streamer #humour #stream",
    "titres_alt": [
-    "Ponce réalise qu'il a la|*caméra* complètement à l'envers",
-    "Ponce se rend compte qu'il|est à l'envers en *stream*"
+    "Ponce comprend qu'il *marche*|sur la tête en live",
+    "Ponce réalise qu'il a la|*caméra* complètement à l'envers"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -3970,7 +3970,14 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "ok",
+    "raison": "Visuel absurde dès la 1re seconde, image propre, clip court (8 s). Titre resserré, légende corrigée (« presque toute sa session » n'est pas vérifié). Expire à 1 h 28 Paris",
+    "note": "",
+    "utc": "2026-12-24T12:43:28Z"
+   },
+   "titre_incruste": "Ponce comprend qu'il *marche*|sur la tête en live"
   },
   {
    "id": "0137-24_12_2026-Clips",
