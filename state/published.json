@@ -3826,7 +3826,7 @@
   },
   {
    "id": "0134-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Kamet0 lâche une phrase lunaire sur la résilience en direct",
    "origin": "kamet0",
@@ -3842,11 +3842,11 @@
    "expires_at_utc": "2026-12-29T20:03:21Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-24T07:15:04Z",
-   "titre": "Kameto tente un *discours* en anglais",
-   "legende": "Kameto a voulu tenter une leçon de résilience en anglais en plein live. Tu valides son accent ?\nClip : twitch.tv/kamet0\n#kameto #twitchfr #anglais #streamer #humour",
+   "titre": "Kameto *craque*|en plein discours|en anglais",
+   "legende": "« Vas-y, reprends Kamel ! » : la leçon de résilience de Kameto tourne court 😭 Toi, ton accent anglais, c'est combien sur 10 ?\n\nClip : twitch.tv/kamet0\n\n#kameto #twitchfr #anglais #streamer #humour",
    "titres_alt": [
-    "Kameto *craque* en plein discours d'anglais",
-    "La leçon de *résilience* selon Kameto"
+    "Kameto tente un *discours* en anglais",
+    "Kameto *craque* en plein discours d'anglais"
    ],
    "judge_score": "6/10",
    "format": "16:9",
@@ -3863,7 +3863,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Moment drôle mais illisible en 16:9 : texte et webcam minuscules sur écran noir, sous-titre anglais faux, titre sans chute",
+    "note": "",
+    "utc": "2026-12-24T07:43:09Z",
+    "consignes": "Passer en format 9:16 : webcam de Kameto (en haut à droite de la source) en grand en haut, et en bas le texte du discours (colonne centre-gauche de l'écran) lisible en entier ; pas de dézoom. Garder début 0 s et fin 28 s. Sans sous-titres (le texte anglais est déjà à l'écran et la transcription est fausse). Garder exactement le titre sur 3 lignes : Kameto *craque*|en plein discours|en anglais"
+   },
+   "demande": "Passer en format 9:16 : webcam de Kameto (en haut à droite de la source) en grand en haut, et en bas le texte du discours (colonne centre-gauche de l'écran) lisible en entier ; pas de dézoom. Garder début 0 s et fin 28 s. Sans sous-titres (le texte anglais est déjà à l'écran et la transcription est fausse). Garder exactement le titre sur 3 lignes : Kameto *craque*|en plein discours|en anglais",
+   "demande_par": "juge",
+   "version": 2
   }
  ]
 }
