@@ -2529,6 +2529,26 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T03:23:46Z",
+   "tache": "production",
+   "rapport": "3 vidéo(s) envoyée(s)\n❌ Mastu fait une chute lunaire en live : 4.0/10, Clip datant de plus de 85 h avec sous-titres tiers déjà incrustés et note de 4/10 en dessous du seuil.\n❌ Team Cherry annonce Steelslayer, la deuxième extension gratuite de Hollow Knight: Silksong prévue pour 2027 : source introuvable\n✅ Pourquoi GTA 6   a pris   *13 ans* ? · 16:9 · 7/10 · file · au juge Claude\n✅ Squeezie lâche un *clutch* légendaire sur Valorant · 9:16 · 7/10 · file · au juge Claude\n✅ AntoineDaniel se fait littéralement *coasser*   en plein live · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 22, \"pris\": 0, \"publie\": 0, \"expire\": 14, \"ecarte\": 7}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 2,
+    "gemini": {
+     "appels": 9,
+     "tokens": 54471,
+     "modeles": {
+      "gemini-3.7-flash": 1,
+      "gemini-flash-lite-latest": 5,
+      "gemini-3.6-flash": 3
+     }
+    }
+   }
   }
  ]
 }
