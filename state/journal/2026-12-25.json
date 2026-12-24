@@ -1480,6 +1480,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T23:33:11Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Byilhann raconte une anecdote lunaire sur un paquet de pop-corn périmé et salé qui l'a rendu malade, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TallCrowdedLeopardTBCheesePull-JtnYh_n5wkScW6Cu",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BovineSilkySheepMau5-eJwTPoAF8eQKaRhE",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/ScrumptiousDirtyArugulaFrankerZ-Vf4OJmIab-Iwj1cf",
+      "streamer": "byilhann",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/ScrumptiousDirtyArugulaFrankerZ-Vf4OJmIab-Iwj1cf",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "paquet de pop-corn, il faut le faire. Tu sais quoi ? Je vais regarder. Et les gars, en fait, quand elle marchait, elle se tenait au bord. Donc, vraiment, elle longeait les bords, tu vois. Et boum, ell"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BovineSilkySheepMau5-eJwTPoAF8eQKaRhE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tout mon cœur, de toute mon âme, je voulais que tu le saches avant qu'on disparaisse. Mais tu m'as dit n'aurait pu s'en passer. Non. Non, mais elle n'embrassait plus quand elle était condamnée à la mo"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TallCrowdedLeopardTBCheesePull-JtnYh_n5wkScW6Cu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "WTF mec WTF"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15888,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
