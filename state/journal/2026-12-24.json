@@ -2261,6 +2261,49 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T01:32:29Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Squeezie lâche une action folle sur Valorant en direct, 6)\nAjoutés à un sujet déjà en file : c-20261223-0001-squeezie-valorant-action-folle-2026-12-1\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/RelentlessHeadstrongButterLitFam-PZlefzZI24SZ_4no",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/RelentlessHeadstrongButterLitFam-PZlefzZI24SZ_4no",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "un mois, il déroule à son let him play, friend. Please let him play, please, Rios. Cozy2VCT, hashtag CozyVCT. We will all buy so many skins, Rios. So many eggs we will buy."
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0001-squeezie-valorant-action-folle-2026-12-1"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14932,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
