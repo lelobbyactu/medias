@@ -801,6 +801,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T20:33:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Samuel Étienne s'adresse à lui-même en 2032 avec une menace cash, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/UnsightlyHedonisticAubergineNononoCat-cwaHIrf1WATGrJG9",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/RealPlayfulTermiteSuperVinlin-WUJmWNUAHTiv2EoB",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/SilkySassyOryxPJSugar-iKOYFVypX9id5VEB",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/RealPlayfulTermiteSuperVinlin-WUJmWNUAHTiv2EoB",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Il a trop de flots, frère. Dis-moi, elle a plus de flots que lui, il est bon. Non. Non, c'est fou quoi. La cicatrice, elle est légendaire. Ah, la cicatrice, la tenue et tout, non. Le bras. La coupe. E"
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/UnsightlyHedonisticAubergineNononoCat-cwaHIrf1WATGrJG9",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Et donc je me suis dit, c'est super, pas d'examen, non pas d'examen pour upgrader, évidemment que t'as un examen sur le permis auto de base, mais pas d'examen pour upgrader le DLC Season Pass. Voilà. "
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Sam de dans 6 ans. Sam de 2032. J'espère déjà que 2027 s'est bien passé. J'espère que ça n'a pas été trop des dingueries après la présidentielle et que le pays existe toujours aujourd'hui au moment où"
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/SilkySassyOryxPJSugar-iKOYFVypX9id5VEB",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "faut rajouter un petit peu. Camilla, attends, attends. Je peux pas te fisser, Camilla ? Ah, ça, monsieur. Faut pas te fisser. Faut pas te fisser. Tu rajoutes avec ton patron. Tu rajoutes combien ? Non"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16438,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
