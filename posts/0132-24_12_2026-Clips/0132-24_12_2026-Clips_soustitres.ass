@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.29,0:00:08.05,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ME{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.76,0:00:13.90,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SUIS{\c&HFFFFFF&} FAIT COASSER, QUOI !
+Dialogue: 0,0:00:13.90,0:00:14.06,Sub,,0,0,0,,{\pos(540,1428)}SUIS {\c&H3DFFF2&}FAIT{\c&HFFFFFF&} COASSER, QUOI !
+Dialogue: 0,0:00:14.06,0:00:14.86,Sub,,0,0,0,,{\pos(540,1428)}SUIS FAIT {\c&H3DFFF2&}COASSER,{\c&HFFFFFF&} QUOI !
+Dialogue: 0,0:00:14.86,0:00:15.92,Sub,,0,0,0,,{\pos(540,1428)}SUIS FAIT COASSER, {\c&H3DFFF2&}QUOI !{\c&HFFFFFF&}
