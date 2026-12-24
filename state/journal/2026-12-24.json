@@ -3458,6 +3458,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T12:32:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : MasterSnakou pète un câble sur un saut raté de Lucia dans GTA 6, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BoredInnocentStapleDoritosChip-8MGSyrTyohGSRZnM",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BoredInnocentStapleDoritosChip-8MGSyrTyohGSRZnM",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Merde les gars, j'ai fait un petit peu le ménage, j'arrive. Man en 2008. Dans les films, de quel métal est fait le bouclier de Captain America ? La réponse, Vibranium. C'est le métal extraterrestre du"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "Est-ce que moi je suis marié avec Iron Man ? est-ce que je suis marié avec Shihulk ? C'est quoi ce saut de baiser là ? Elle est où ? Mais c'est quoi ce saut de baiser là ? Lucia, remène tes fesses, bê"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15337,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
