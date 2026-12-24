@@ -992,6 +992,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T21:35:43Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ConcernedBeautifulDolphinRuleFive-RsAubkHYrT_2GxKL",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TsundereYummyPigeonMVGame-fz4W8W_yokiMUacZ",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HonorableColdbloodedTardigradeOSsloth-dVj_h0ETmnj-Th3C",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ShortFurtiveDillBlargNaut-A7-jIA7VOeshYdyN",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KawaiiMistyStinkbugOhMyDog-49t7rdfsRaV0elSL",
+      "streamer": "kamet0",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ShortFurtiveDillBlargNaut-A7-jIA7VOeshYdyN",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "ouais en gros si jamais donc ça c'est le site de CyberG vous avez 20% de réduction sur si jamais vous commandez avec le code Domingo donc si vous voulez tester etc ils ont plein de trucs en vrai diffé"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KawaiiMistyStinkbugOhMyDog-49t7rdfsRaV0elSL",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "a oublié ça dans le code de l'honneur de Didaï qui n'existait pas. Kim Jong-un là, le film d'avant, j'ai oublié comment il s'appelle. Il a voulu se un marchand avec la force. Il a voulu mettre une Ah "
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ConcernedBeautifulDolphinRuleFive-RsAubkHYrT_2GxKL",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "merde ça me ferait trop chier que vous foutiez dans la merde pour ça fait quoi cette tendre ? ok il fait ça"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/LongWrongShrimpCharlieBitMe-RgqL7TREp_Pg_nMD",
+      "note": 5,
+      "rire_s": 1.5,
+      "parole": "Déclare toi frérot Ouaiiii la la Mais tu fais vraiment la même taille que le mannequin Mais mec c'était parfait black vais peut-être pas tenter de te déshabiller tout pareil Oh la la la Les gars décèd"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TsundereYummyPigeonMVGame-fz4W8W_yokiMUacZ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "T'inquiète pas frérot, t'inquiète pas, t'inquiète pas. Augmente le son, je sais pas pourquoi t'abaisse. Je me bats contre toi comme si j'étais l'UTS. Je suis beaucoup trop fort, je le fais avec mon ki"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HonorableColdbloodedTardigradeOSsloth-dVj_h0ETmnj-Th3C",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "Ça sent tellement meilleur. Dentifrice. Pour me brosser les dents. Oh, quel bonheur. Oh, quel bonheur. Oh, wesh. Wesh, c'est le labo de drogue de Tyron. Wow. Wow. Appendant, ça sent tellement meilleur"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17500,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
