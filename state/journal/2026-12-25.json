@@ -487,6 +487,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T18:33:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga panique complètement et termine mort de rire après un mauvais move sur Fortnite, 6)\nNon ajoutés à la file : gotaga-panique-mort-rire-fortnite-2026-12-21 : déjà ecarte\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SolidFrozenAmazonRiPepperonis-oFSTfuXG_oTULnwv",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itsremake_/clip/ImpartialSmokyCiderRalpherZ-LPYMpYtLVpGQASfm",
+      "streamer": "itsremake_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/crocodyletv/clip/UninterestedFreezingVelociraptorKeepo-Jy5RMsHnd3jbA43f",
+      "streamer": "crocodyletv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DepressedFrailGarbageDatBoi-Yn97EBVP1XMNqbmN",
+      "streamer": "gotaga",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SolidFrozenAmazonRiPepperonis-oFSTfuXG_oTULnwv",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "est-ce que je n'ai rien pu faire ? Pourquoi fallait-il qu'elle meure ? Si j'avais été là, je l'aurais sauvée. Il y a des choses contre lesquelles on ne peut rien. Tu n'es pas tout puissant, Annie. Je "
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AuspiciousBravePoultryPhilosoraptor-LqrdmTgPIkbEdtAf",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Dites-le aux informations. Je suis millionnaire ! Énorme ! BOUM ! One million dollars !"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DepressedFrailGarbageDatBoi-Yn97EBVP1XMNqbmN",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "il m'a laser avec ça. Ouais mais il peut être laser de proche. Mais moi je l'ai mis à la place d'une R et du coup je perdais tous mes fights de loin. J'ai littéralement 5 HP les gars, 100 Allez mon Do"
+     },
+     {
+      "url": "https://www.twitch.tv/itsremake_/clip/ImpartialSmokyCiderRalpherZ-LPYMpYtLVpGQASfm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ça"
+     },
+     {
+      "url": "https://www.twitch.tv/crocodyletv/clip/UninterestedFreezingVelociraptorKeepo-Jy5RMsHnd3jbA43f",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'était un long. Mais attends, mais il tanque pas les chutes par contre lui. Non mais il y a des limites à la tankinèse des chutes."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "gotaga-panique-mort-rire-fortnite-2026-12-21 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16739,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
