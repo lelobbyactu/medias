@@ -2633,6 +2633,49 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-24T05:32:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Locklear subit un putsch imminent en direct et risque la marche de la honte, 6)\nAjoutés à un sujet déjà en file : c-20261223-0832-locklear-putsch-marche-de-la-honte-2026\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
+      "note": 6,
+      "rire_s": 1.9,
+      "parole": "rangez votre arme les gars, comment vous rangez votre arme ? Les gars qui est où là, parce que là tout le monde cache bien son jeu là Les gars, les gars, les gars, il y a un de vous qui est ce qu'un p"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0832-locklear-putsch-marche-de-la-honte-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14825,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
