@@ -556,12 +556,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 309,
     "releve_utc": "2026-12-22T21:01:21Z"
-   }
+   },
+   "closed_at_utc": "2026-12-24T02:32:20Z"
   },
   {
    "id": "c-20261222-2207-sierra-katow-gta6-delai-13-ans-2026-12-2",
@@ -1725,6 +1726,42 @@
    "stats": {
     "vues": 80,
     "releve_utc": "2026-12-24T01:02:43Z"
+   }
+  },
+  {
+   "id": "c-20261224-0232-chowh1-8-millions-dollars-2026-12-21",
+   "added_at_utc": "2026-12-24T02:32:20Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Chowh1 s'enflamme en direct après avoir atteint les 8 millions de dollars",
+   "topic_key": "chowh1-8-millions-dollars-2026-12-21",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+   "source_time_utc": "2026-12-21T17:20:35Z",
+   "expires_at_utc": "2026-12-28T17:20:35Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+   "media_repo_path": "",
+   "angle": "Chowh1 explose de joie et lâche un gros fou rire après avoir passé les 3 millions et atteint 8 millions sur son défi.",
+   "titles": [
+    "Chowh1 s'enflamme totalement après avoir atteint les 8 millions",
+    "Quand Chowh1 pète un câble en direct avec ses 8 millions"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2026-12-24T02:32:18Z"
    }
   }
  ]
