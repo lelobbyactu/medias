@@ -2445,6 +2445,47 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-24T02:32:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Chowh1 s'enflamme en direct après avoir atteint les 8 millions de dollars, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "une ration. Je vibre ! Tu vibres ? Je vibre ! Mec, j'ai passé 3 millions, j'en ai 8 !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14970,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
