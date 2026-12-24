@@ -141,6 +141,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T17:04:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 lâche un freestyle en clashant Kotei en direct, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/FreezingSlickWitchGOWSkull-QshuLH9u8D113Xr_",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BillowingTolerantTardigradeBrainSlug-hSv31FOWQVHfi9cX",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/FitZanyPelicanHeyGuys-Tudam324496-o3Q2",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ObliviousEvilSlothTF2John-wx8v17bp_RuAnEEP",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TubularMagnificentGoosePeanutButterJellyTime-lYlVo69MqEHh_5zY",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/FreezingSlickWitchGOWSkull-QshuLH9u8D113Xr_",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Profitez des fêtes Profitez bien Dites nous vos cadeaux de Noël pourris Quand on fera le tweet On regardera ça en rentrant Et puis voilà Passez de bonnes fêtes Salut Profitez bien A l'année prochaine "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TubularMagnificentGoosePeanutButterJellyTime-lYlVo69MqEHh_5zY",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Qu'est-ce que t'as coté, t'es tout rouge, tu zozo ? On dirait un petit animal dans le zoo te vois souvent faire des magouilles Starfall à tes cheveux, ils ressemblent à des nouilles Tu me fais rire, a"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/FitZanyPelicanHeyGuys-Tudam324496-o3Q2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est pas dingue ça ? T'es nul, prends où ça va ? Chips, t'es pas obligé de m'insulter de me critiquer quand tu me donnes de la thune T'es pas du tout obligé les gars On peut envoyer des W pour Chips "
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BillowingTolerantTardigradeBrainSlug-hSv31FOWQVHfi9cX",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "la martèche je ne vois rien c'est une flashbang convivente Ouais c'est vrai que la neige tu verras que d'alpha Moi je vois moi, je l'ai vu celle-là ils l'ont pas vu eux voit que toi Brox dans la neige"
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ObliviousEvilSlothTF2John-wx8v17bp_RuAnEEP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "morts. Attendez les gars, je me plaques, je vous raise. Moi j'ai tué deux mecs, mais moi ils m'ont foutu et j'arrive, j'arrive. mis ce que rafale d'être derrière. les gars. Armoseux il a raise un enne"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16901,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
