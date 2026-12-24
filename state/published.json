@@ -3944,7 +3944,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Ponce discute avec son chat pendant que sa webcam est orientée la tête en bas, avant de réaliser soudainement qu'il est complètement à l'envers en plein live.",
+    "raison": "Moment amusant et très court d'un streamer de la liste blanche avec un visuel décalé dès la première seconde.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
