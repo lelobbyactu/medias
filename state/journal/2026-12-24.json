@@ -2861,6 +2861,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T08:02:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TrustworthyObeseShrewFreakinStinkin-getJcGqGfl2rIbyy",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/SassyBlazingKumquatBIRB-kF7GFYwnX--BMSFz",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/DependableDeafGrouseDAESuppy-NvNE03_aVtyNJwqJ",
+      "streamer": "sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TrustworthyObeseShrewFreakinStinkin-getJcGqGfl2rIbyy",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Ok, côté, t'es tellement moche, tu mérites un corset En plus, on m'a dit que tu sais pas faire tes lacets Dans l'étendard, c'est toi le standard Quand tu manges, on dirait un phare Ok, heuss, t'es gra"
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/SassyBlazingKumquatBIRB-kF7GFYwnX--BMSFz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Attendez. Oh la gueule. Hmm j'irais bien voir d'une ici."
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/DependableDeafGrouseDAESuppy-NvNE03_aVtyNJwqJ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est un peu con. En fait, ce que je voulais faire, c'est sélectionner tous les poissons qui manquaient et les afficher. Putain, mais elle est là, elle. Mais c'est quoi ce bordel ? J'ai perdu vos buti"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15515,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
