@@ -3050,6 +3050,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T09:33:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau signal fort sur X ni de clip Twitch majeur dépassant le seuil n'a été relevé pour cette session. On maintient la veille active."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/wazz/clip/ManlyExpensiveOstrichSmoocherZ-YJQQUD3BF83wdvMW",
+      "streamer": "wazz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/ManlySincereBottleUWot-URgoPMOIH5XxraEm",
+      "streamer": "alphacast",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/ManlySincereBottleUWot-URgoPMOIH5XxraEm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Les fameuses portes sont d'ailleurs fortifiées par Al-Kadizar. Oui ? Oui. Oui, tout à fait, oui. Oui ? Ah oui ! Il a fait quoi, lui ? C'était le grand architecte. Non. Non, son surnom, ce n'était pas "
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/ManlyExpensiveOstrichSmoocherZ-YJQQUD3BF83wdvMW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "3v2v2 3v3 finale On a le full low ground Est-ce qu'on va tenter une retake Avec les mats là ou pas ? Hydro est un peu agressif, il essaye de remonter On a plus beaucoup de mats C'est ce qu'il essaye d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15094,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
