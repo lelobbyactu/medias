@@ -1560,8 +1560,9 @@
    "source_time_utc": "2026-12-23T21:01:02Z",
    "expires_at_utc": "2026-12-25T09:01:02Z",
    "fiabilite": "🟢",
-   "score": 6,
+   "score": 8,
    "mentions": [
+    "jltomy",
     "kamet0"
    ],
    "media_url": "https://www.twitch.tv/kamet0/clip/HomelyPluckyPorcupineStrawBeary-1rNrIdblW6S5VTEN",
@@ -1648,12 +1649,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 723,
     "releve_utc": "2026-12-24T17:33:05Z"
-   }
+   },
+   "closed_at_utc": "2026-12-24T18:03:25Z"
   }
  ]
 }
