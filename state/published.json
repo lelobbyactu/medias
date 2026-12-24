@@ -3680,7 +3680,7 @@
   },
   {
    "id": "0131-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Squeezie lâche une action folle sur Valorant en direct",
    "origin": "squeezie",
@@ -3696,11 +3696,11 @@
    "expires_at_utc": "2026-12-25T18:16:38Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-24T03:21:58Z",
-   "titre": "Squeezie lâche un *clutch* légendaire sur Valorant",
-   "legende": "Squeezie a complètement sidéré son plateau avec cette action sur Valorant. Tu penses qu'il a le niveau pro ?\n\nClip : twitch.tv/squeezie\n\n#squeezie #valorant #twitchfr #gaming #gentlemates",
+   "titre": "Squeezie exulte|devant le *carton*|de Kozzy",
+   "legende": "Kozzy enchaîne les kills, Gentle Mates plie la map 13-7 contre BBL et ça explose chez Squeezie 🎅 Tu regardais le match ?\n\nClip : twitch.tv/squeezie\n\n#squeezie #gentlemates #valorant #kozzy #twitchfr",
    "titres_alt": [
-    "Squeezie choque tout son plateau sur *Valorant*",
-    "Squeezie éteint le match avec ce *clutch* sur Valorant"
+    "Squeezie lâche un *clutch* légendaire sur Valorant",
+    "Squeezie choque tout son plateau sur *Valorant*"
    ],
    "judge_score": "7/10",
    "format": "9:16",
@@ -3717,7 +3717,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Le joueur est Kozzy (Gentle Mates), pas Squeezie qui regarde le match : titre et légende faux. Cadre webcam raté et titre coupé, mais bon moment (8 459 vues Twitch, 9,8x la norme de la chaîne)",
+    "note": "",
+    "utc": "2026-12-24T03:43:56Z",
+    "consignes": "Passer en format 16:9 (clip entier tel qu'en live, sans recadrage webcam : le cadre webcam actuel montre l'interface du jeu puis un mur). Garder début 2 s et fin 20 s. Sans sous-titres. Garder exactement le titre actuel, sur 3 lignes avec les barres : Squeezie exulte|devant le *carton*|de Kozzy (l'ancien titre était faux et coupé à l'écran)."
+   },
+   "demande": "Passer en format 16:9 (clip entier tel qu'en live, sans recadrage webcam : le cadre webcam actuel montre l'interface du jeu puis un mur). Garder début 2 s et fin 20 s. Sans sous-titres. Garder exactement le titre actuel, sur 3 lignes avec les barres : Squeezie exulte|devant le *carton*|de Kozzy (l'ancien titre était faux et coupé à l'écran).",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0132-24_12_2026-Clips",
