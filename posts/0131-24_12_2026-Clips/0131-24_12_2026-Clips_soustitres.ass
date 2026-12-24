@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.74,0:00:01.14,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} FAIT UN PREMIER
+Dialogue: 0,0:00:01.14,0:00:01.28,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}FAIT{\c&HFFFFFF&} UN PREMIER
+Dialogue: 0,0:00:01.28,0:00:01.38,Sub,,0,0,0,,{\pos(540,940)}IL FAIT {\c&H3DFFF2&}UN{\c&HFFFFFF&} PREMIER
+Dialogue: 0,0:00:01.38,0:00:02.24,Sub,,0,0,0,,{\pos(540,940)}IL FAIT UN {\c&H3DFFF2&}PREMIER{\c&HFFFFFF&}
