@@ -2144,6 +2144,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T00:32:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Squeezie analyse les déplacements de ses adversaires et pète un câble sur un pigeon qui strafe dans Valorant, 7)\nAjoutés à un sujet déjà en file : c-20261223-0001-squeezie-valorant-action-folle-2026-12-1\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ResilientLitigiousWrenchTriHard-p6_a_pVXlLnSovth",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itslexah/clip/MushyChillySowPeteZarollTie-dp-3AHIrXEjlHCZl",
+      "streamer": "itslexah",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Les gars qui est où là ? Parce que là tout le monde cache bien son jeu là Les gars les gars les gars il y a un bon qu'est-ce qu'un pigeon là y est vous jouez enfin au jeu j'ai l'impression Messieurs, "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ResilientLitigiousWrenchTriHard-p6_a_pVXlLnSovth",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "parti, c'est parti."
+     },
+     {
+      "url": "https://www.twitch.tv/itslexah/clip/MushyChillySowPeteZarollTie-dp-3AHIrXEjlHCZl",
+      "note": 4,
+      "rire_s": 4.9,
+      "parole": "C'est le même, je paye mes affaires. Arrêtez d'appeler, sinon je mets votre nom dans mon chapeau. Mais je comprends pas la blanche de ma mère, là. Je comprends pas, je comprends pas. Oui, de matériel,"
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0001-squeezie-valorant-action-folle-2026-12-1"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15805,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
