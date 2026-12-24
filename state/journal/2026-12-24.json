@@ -3510,6 +3510,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T13:03:13Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/GleamingCreativeFerretBloodTrail-OAzNtc6-cy1VEBNo",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyHedonisticTubersTTours-LYsNrWmZ2G_V1v-f",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aztral/clip/GlutenFreeBoredScallionPMSTwin-H7VuPRKJeNhIArtJ",
+      "streamer": "aztral",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/GleamingCreativeFerretBloodTrail-OAzNtc6-cy1VEBNo",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "nous allons nous occuper du Comte Doku, quant à toi, reste où tu es, ne bouge surtout pas, prothèse la sénatrice coûte que coûte, c'est ta priorité absolue. Entendu, Maître. Ils arriveront trop tard p"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyHedonisticTubersTTours-LYsNrWmZ2G_V1v-f",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est pas mal. Ça va, il respecte l'ancien frère. suis prêt à affronter les épreuves mais il me trouve trop imprévisible il ne veut pas que j'aille de l'avant doit être pénible mais c'est pire il n'ar"
+     },
+     {
+      "url": "https://www.twitch.tv/aztral/clip/GlutenFreeBoredScallionPMSTwin-H7VuPRKJeNhIArtJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Bon, mon mate, c'est un bot par contre, ouais. Bon, mon mate... Alors, je me fais peut-être mog par un vrai bot. Peut-être."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15577,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
