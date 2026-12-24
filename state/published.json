@@ -3882,7 +3882,7 @@
   },
   {
    "id": "0135-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Michou réalise qu'il n'a pas pris 1% sur GTA 6 malgré sa session intensive",
    "origin": "michou",
@@ -3898,11 +3898,11 @@
    "expires_at_utc": "2026-12-25T15:06:13Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-24T12:21:39Z",
-   "titre": "Michou *découvre* son score | après 3h sur GTA 6",
-   "legende": "Michou a passé 3h à charbonner sur GTA 6 pour réaliser qu'il n'a pas pris 1% de progression. Ça t'est déjà arrivé de bloquer sur un jeu ?\n\nClip : twitch.tv/michou\n\n#michou #gta6 #gtavi #twitchfr #jeuxvideo",
+   "titre": "Michou charbonne 3h|sur GTA 6 pour *0%*",
+   "legende": "3h de chasse sur GTA 6 et toujours bloqué à 72% : Michou n'a pas pris un seul pourcent. C'est quoi le jeu qui t'a fait perdre le plus de temps ?\n\nClip : twitch.tv/michou\n\n#michou #gta6 #gtavi #twitchfr #jeuxvideo",
    "titres_alt": [
-    "Michou perd 3h de *farm* | sur GTA 6",
-    "Michou prend la *clim* ultime | sur GTA 6"
+    "Michou *découvre* son score | après 3h sur GTA 6",
+    "Michou perd 3h de *farm* | sur GTA 6"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -3919,7 +3919,17 @@
     },
     "avertissement": "",
     "raison_169": "garde-fou NON"
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Chute claire et gros streamer, mais sous-titres en double, 8 s de silence sur un menu et titre sans chute. À savoir : clip antérieur à son platine (72 %, 34/55)",
+    "note": "",
+    "utc": "2026-12-24T12:43:26Z",
+    "consignes": "Garder le format 16:9. Sans sous-titres (sans_sous_titres: true) : la source a déjà ses sous-titres incrustés, les nôtres font doublon. Début à 43.5 s et fin à 58 s (secondes de la vidéo source) pour couper 8 s de silence sur un menu fixe. Titre : Michou charbonne 3h|sur GTA 6 pour *0%*"
+   },
+   "demande": "Garder le format 16:9. Sans sous-titres (sans_sous_titres: true) : la source a déjà ses sous-titres incrustés, les nôtres font doublon. Début à 43.5 s et fin à 58 s (secondes de la vidéo source) pour couper 8 s de silence sur un menu fixe. Titre : Michou charbonne 3h|sur GTA 6 pour *0%*",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0136-24_12_2026-Clips",
