@@ -727,6 +727,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T20:03:17Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableMuddyVampireKappaClaus-N_jW1mcK9iCbWPAu",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/SilkyWittyPastaHotPokket-hg25kDXjM4pPyH7H",
+      "streamer": "aenot",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/ScrumptiousAmazingElkPeteZaroll-LHbTeTTPx33JFx12",
+      "streamer": "qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/RelievedWittyPuddingBIRB-H_sHKktQpmsK_ZJS",
+      "streamer": "qassimiento",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableMuddyVampireKappaClaus-N_jW1mcK9iCbWPAu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Qu'est-ce que tu fais ? Remets, remets, wesh ! Sale ! tu..."
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/SilkyWittyPastaHotPokket-hg25kDXjM4pPyH7H",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "même ou le lendemain. Prenez ça comme acquis, le soir même ou le lendemain. Je me rêvais dans la nuit. Plus de souffle. Rien. Je ne peux plus bouger mes mains. Je ne sens plus qu'on me touche mes main"
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/ScrumptiousAmazingElkPeteZaroll-LHbTeTTPx33JFx12",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "pas là je peux rien faire là où il est vraiment ferru mais par contre niveau chakra c'est dur un peu oui ça c'est clair mais c'est pour ça"
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/RelievedWittyPuddingBIRB-H_sHKktQpmsK_ZJS",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "mis ma boule tonne pour te sauver, mais y a des ninjas de chez nous, y a des ninjas de chez nous, ils sont arrivés en bas J'ai vraiment besoin d'un soin encore, vous avez pas besoin d'un soin ou pas S"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16141,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
