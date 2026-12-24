@@ -226,6 +226,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T17:33:23Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear confesse en direct que le jeu le détruit IRL et qu'il ne fait plus rien d'autre, 7)\nNon ajoutés à la file : kamet0-delire-elimination-jeu-2026-12-23 : déjà ecarte\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/GoldenRockyStorkKappaWealth-ecYUKH8J9dCVs4HD",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/VictoriousBreakableMoonHeyGirl-hsvEIj8r6Ha6D6l2",
+      "streamer": "locklear",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/StupidDifferentHamburgerChefFrank-bZ9qkYFgrACXH9m6",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/StupidDifferentHamburgerChefFrank-bZ9qkYFgrACXH9m6",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "de la mort ça c'est la faute jaloux de grandir mais il n'a pas tort raconte dans la cabine a été terrible ils sont tous morts je les ai tués je les ai tous tués sans exception même les femmes et aussi"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/GoldenRockyStorkKappaWealth-ecYUKH8J9dCVs4HD",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Ah oui aussi, on fait 25 minutes au lit de 10 là on fait 25 minutes de ce truc là ? Non les gars c'est trop I'm believing En fait le mec, une fois que la cabine est fermée En fait tu me rigoles rigole"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/VictoriousBreakableMoonHeyGirl-hsvEIj8r6Ha6D6l2",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "mais je sais mais les gars c'est irresponsable mais c'est que dans ces moments là donc en fait ça me pourrit la vie IRL genre je fais plus mon sport je mange plus, je bois plus, je sors plus je vois p"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "kamet0-delire-elimination-jeu-2026-12-23 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15918,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
