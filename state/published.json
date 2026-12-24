@@ -3656,7 +3656,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Sierra Katow, l'actrice qui incarne Nicole dans GTA 6, explique avoir fait de la motion capture puis plaisante sur les formes plus généreuses de son personnage 3D par rapport à la réalité, concluant avec humour que c'est ce qui a pris 13 ans à Rockstar.",
+    "raison": "Actu GTA 6 très populaire issue d'une actrice officielle du jeu avec une chute drôle.",
+    "grille": {
+     "demande": 2,
+     "nom_sujet": 1,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "Sous-titres anglais originaux déjà incrustés dans la vidéo source.",
+    "raison_169": ""
+   }
   }
  ]
 }
