@@ -3775,6 +3775,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T14:32:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme face à une cinématique inattendue en direct, 6)\nAjoutés à un sujet déjà en file : c-20261224-1133-kamet0-realise-con-histoire-2026-12-24\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/GrossConsiderateSmoothieMoreCowbell-_5b5CPHRLEg3kObE",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrazySaltyCobblerBibleThump-jVIP7HdI9ACFvuSz",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/GrossConsiderateSmoothieMoreCowbell-_5b5CPHRLEg3kObE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "va ? Je t'aime. Je... Non. Ah, la tête là. C'est C'est qui ? Par contre, on ne sait pas ce qu'elle en est à dire. À tout moment, ce n'est pas je t'aime. Après, là, le chat, ils vont se mes spoils. Mai"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrazySaltyCobblerBibleThump-jVIP7HdI9ACFvuSz",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "où est-il ? Moi, je dirais, où est-elle ? Et je crois que c'est une changeante. Alors, sois d'autant plus attentif. Retrouve-la. Où allez-vous, maître ? Borane ? Wesh ! C'est horrible ! Ah, là, c'est "
+     }
+    ],
+    "file_fusions": [
+     "c-20261224-1133-kamet0-realise-con-histoire-2026-12-24"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15289,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
