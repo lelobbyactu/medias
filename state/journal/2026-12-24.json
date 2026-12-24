@@ -3881,6 +3881,94 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T15:34:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 réalise enfin la vérité sur Dark Vador et Luke Skywalker en direct, 7)\nAjoutés à un sujet déjà en file : c-20261224-1133-kamet0-realise-con-histoire-2026-12-24\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/RudeRelentlessGaurBCWarrior-sUIsjjxo6ArEDLk5",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrowdedFunnyPlumKlappa-y3levESC3Tm2WLzx",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ExuberantResilientHedgehogCoolStoryBob--ehHBPacEPEcgcXl",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "t'en connais plus, Anakil, je n'ai jamais été aussi malheureuse, tu t'engages sur une dans laquelle je ne peux pas te suivre, à cause d'Obi-Wan ? Non, à cause de ce que tu as fait et de ce que tu as l"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrowdedFunnyPlumKlappa-y3levESC3Tm2WLzx",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "C'était le père de Luke Skywalker. De Anakin Skywalker. Quand il dit je suis ton père, je pensais que c'était son père à lui. Mais non ! Je me suis dit, mais pourquoi on ne le voit pas, frère ? on ne "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ScaryBrightKangarooFreakinStinkin-41kPuSja-Mz5a_Ex",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "je pouvais je préférerais rêver de padmé wesh être de nouveaux prêts maîtrise mieux tes pensées anakin elle te trahissent tu as pris un engagement à l'égard des jedi un engagement qu'il est dur de rom"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Aïe aïe aïe aïe aïe du coup ça a donné l'information à Dwagby, Dwagby qu'il va peut-être pouvoir faire le mouv casse tes couilles je vais le fumer Il va pas te lâcher Il va pas te lâcher lui Il va mou"
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "coup coup coup coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup d'un coup "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/RudeRelentlessGaurBCWarrior-sUIsjjxo6ArEDLk5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "L'AMG elle ne fait que drifter vais essayer de la sauver s'est retournée carrément Attention la course terrible La course de l'AMG qui ferme le cul Elle perd le cul, c'est une traction arrière C'est l"
+     }
+    ],
+    "file_fusions": [
+     "c-20261224-1133-kamet0-realise-con-histoire-2026-12-24"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17374,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
