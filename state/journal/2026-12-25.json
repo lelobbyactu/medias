@@ -1417,6 +1417,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T23:03:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LachrymoseRelatedSnoodSSSsss-9kn3pPbkQLJ_HDDg",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CoweringCourteousDadGOWSkull-y_ddDqKReYHAJmc2",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtisticEmpathicEggplantShazBotstix-aGZVzyBBDYIG0doV",
+      "streamer": "kamet0",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtisticEmpathicEggplantShazBotstix-aGZVzyBBDYIG0doV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Or, il te reste à apprendre. Il est évident que cette querelle ne se réglera pas sur notre seule maîtrise de la force. oui, il faut y aller au sabre. Mets bien le sabre laser à la main. À l'ancienne !"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CoweringCourteousDadGOWSkull-y_ddDqKReYHAJmc2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Exclure de l'ordre, je l'abandonnerai jamais ! Réfléchis une seconde, Alakine ! Demande-toi ce que ferait Pat Mésil était dans cette situation ! ça parce que Gwani a peur d'un véant ! fous, il va y al"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LachrymoseRelatedSnoodSSSsss-9kn3pPbkQLJ_HDDg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "t'as-tu en sparring vais te gifler comme si j'étais mort Gant Au final mes tarts elles vont te faire tout oublier Tu vas tellement te prendre les gants Tu vas finir en toboggan Après tu vas m'appeler "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15856,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
