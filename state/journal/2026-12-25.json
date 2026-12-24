@@ -653,6 +653,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T19:33:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Joueur_du_Grenier s'interroge sur un correctif inattendu après avoir vu un PNJ valdinguer dans les escaliers, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/NaiveAmazingPangolin4Head-1qp7WlRuZg2_tCGO",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FragileCleanGrouseMikeHogu-CQU9iu5hK0ULR8vz",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CallousCalmBeanTwitchRaid-Cg6mbvvuFFGJCMOQ",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BeautifulBillowingBurritoPeoplesChamp-JG65g3_rcDegK7yq",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CallousCalmBeanTwitchRaid-Cg6mbvvuFFGJCMOQ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Quoi, Gonjin ne vous aurait pas soutenu ? N'en soyez pas si sûr, mon jeune Jedi. Vous oubliez qu'il fut un temps mon apprenti, comme vous avez vous-même été de siens. Il n'ignorait rien de la corrupti"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FragileCleanGrouseMikeHogu-CQU9iu5hK0ULR8vz",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BeautifulBillowingBurritoPeoplesChamp-JG65g3_rcDegK7yq",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "Ils savent ce qu'il les attend ! Ils savent ce qu'il les attend ! C'est vrai qu'ils ont peur la dernière fois que l'étranger est Il a mis des coups de pied aux enfants ! escaliers, j'me plaît. Dans le"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/NaiveAmazingPangolin4Head-1qp7WlRuZg2_tCGO",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "oh oh oh oh"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16165,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
