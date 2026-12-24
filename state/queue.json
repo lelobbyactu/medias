@@ -85,49 +85,6 @@
    "closed_at_utc": "2026-12-22T14:04:50Z"
   },
   {
-   "id": "c-20261222-0701-jdg-geoguessr-galere-2026-12-19",
-   "added_at_utc": "2026-12-22T07:01:15Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Joueur du Grenier galère sur un jeu en direct",
-   "topic_key": "jdg-geoguessr-galere-2026-12-19",
-   "origin": "joueur_du_grenier",
-   "source_tweet": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
-   "primary_source": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
-   "source_time_utc": "2026-12-19T03:24:08Z",
-   "expires_at_utc": "2026-12-26T03:24:08Z",
-   "fiabilite": "🟢",
-   "score": 5,
-   "mentions": [
-    "joueur_du_grenier"
-   ],
-   "media_url": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
-   "media_repo_path": "",
-   "angle": "Un moment de live de JDG sur Geoguessr qui amuse sa communauté.",
-   "titles": [
-    "Joueur du Grenier perd totalement le fil sur Geoguessr",
-    "Quand JDG se trompe complètement de pays en direct"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 4.0/10 : Moment de stream ordinaire vieux de plus de 75 h sans aucune traction ni demande d'actualité en France.",
-   "stats": {
-    "vues": 307,
-    "releve_utc": "2026-12-22T07:01:13Z"
-   },
-   "taken_at_utc": "2026-12-22T07:01:39Z",
-   "clip": {
-    "url": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-22T07:04:05Z"
-  },
-  {
    "id": "c-20261222-0801-gotaga-fortnite-action-2026-12-21",
    "added_at_utc": "2026-12-22T08:01:44Z",
    "found_by": "sources:twitch_clip",
@@ -516,7 +473,7 @@
    "photo_needed": "",
    "a_sourcer": true,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 84910,
@@ -525,7 +482,8 @@
     "reprises": 81,
     "abonnes": 538347,
     "releve_utc": "2026-12-22T22:01:23Z"
-   }
+   },
+   "closed_at_utc": "2026-12-24T07:32:44Z"
   },
   {
    "id": "c-20261223-0203-mastu-streamhack-irl-ski-2026-12-23",
@@ -1208,12 +1166,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 311,
     "releve_utc": "2026-12-23T19:04:46Z"
-   }
+   },
+   "closed_at_utc": "2026-12-24T07:32:44Z"
   },
   {
    "id": "c-20261223-1908-domingo-embrouille-emmanuel-petit-2026-1",
@@ -1577,6 +1536,42 @@
    "stats": {
     "vues": 2931,
     "releve_utc": "2026-12-24T07:02:38Z"
+   }
+  },
+  {
+   "id": "c-20261224-0732-gotaga-skin-maillot-interpelle-squeezie",
+   "added_at_utc": "2026-12-24T07:32:44Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Gotaga réagit à un skin de maillot et interpelle Squeezie en direct",
+   "topic_key": "gotaga-skin-maillot-interpelle-squeezie-2026-12-18",
+   "origin": "gotaga",
+   "source_tweet": "https://www.twitch.tv/gotaga/clip/VastLitigiousOpossumUncleNox-BBgQlWe5V9dUmhJv",
+   "primary_source": "https://www.twitch.tv/gotaga/clip/VastLitigiousOpossumUncleNox-BBgQlWe5V9dUmhJv",
+   "source_time_utc": "2026-12-18T21:52:11Z",
+   "expires_at_utc": "2026-12-25T21:52:11Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "gotaga"
+   ],
+   "media_url": "https://www.twitch.tv/gotaga/clip/VastLitigiousOpossumUncleNox-BBgQlWe5V9dUmhJv",
+   "media_repo_path": "",
+   "angle": "Gotaga valide un maillot en direct et demande à Squeezie d'en faire de même.",
+   "titles": [
+    "Gotaga interpelle Squeezie en direct pour un skin",
+    "Quand Gotaga réclame une collab à Squeezie en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 464,
+    "releve_utc": "2026-12-24T07:32:42Z"
    }
   }
  ]
