@@ -574,6 +574,85 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T19:03:31Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/JoyousJoyousAniseOneHand-GjazFVLJEkc7zx83",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/RudeFuriousKathyPicoMause-yJ2tPbJ2rhAyrXXE",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CulturedDeterminedConsoleAMPEnergyCherry-ZxkjeEZBlhb9VRJM",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/FurtiveEnticingLasagnaHeyGirl-3xMH41WR_-zwPVoq",
+      "streamer": "ragevl_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BombasticSmoothMallardFunRun-U7Tyc4jFCgTgTBlr",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "Je fais les douze travaux comme Hercule, j'affronte un mec, il n'a même pas de niveau, qu'est-ce qu'il est nul ? Dans sa vie, comme un jardinier, il prend que des râteaux, changez-le moi au prochain M"
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/FurtiveEnticingLasagnaHeyGirl-3xMH41WR_-zwPVoq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/JoyousJoyousAniseOneHand-GjazFVLJEkc7zx83",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Et l'autre en juillet Elle a gagné 28 000 euros les gars Vous imaginez grave J'ai offert un voyage à ma mère J'avais pris un voyage Pour moi et quelqu'un En fait J'ai tellement fait de la merde avec m"
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CulturedDeterminedConsoleAMPEnergyCherry-ZxkjeEZBlhb9VRJM",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "Et c'est lui qui utilise la Fellblade buter Nagash Il se souvient Fusion Et Fusion il se souvient alors qu'il n'est pas à ta place Bon bah je vais aller à la régie Allez bah vas-y Fusion on échange Bo"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16489,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
