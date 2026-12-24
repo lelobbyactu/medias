@@ -3721,7 +3721,7 @@
   },
   {
    "id": "0132-24_12_2026-Clips",
-   "status": "a_juger",
+   "status": "ecarte_juge",
    "type": "reel",
    "topic": "AntoineDaniel s'exclame s'être fait coasser en plein live sur GTA 6",
    "origin": "antoinedaniel",
@@ -3758,7 +3758,14 @@
     },
     "avertissement": "Texte rouge incrusté « coassé » au milieu de l'image sur la source.",
     "raison_169": "cinématique (81% du clip avec bandes noires) → secours make_reel.py (16:9, Instagram + TikTok)"
-   }
+   },
+   "juge_claude": {
+    "verdict": "non",
+    "raison": "Écran presque tout noir sur la moitié du clip et contexte illisible (on ne comprend pas ce qui arrive avant « coassé ») ; traction faible sur Twitch (690 vues, 1,3x la norme de la chaîne, 1 seul clippeur). Titre aussi coupé à l'écran",
+    "note": "",
+    "utc": "2026-12-24T03:43:54Z"
+   },
+   "note": "Écran presque tout noir sur la moitié du clip et contexte illisible (on ne comprend pas ce qui arrive avant « coassé ») ; traction faible sur Twitch (690 vues, 1,3x la norme de la chaîne, 1 seul clippeur). Titre aussi coupé à l'écran"
   }
  ]
 }
