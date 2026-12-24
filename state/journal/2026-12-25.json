@@ -875,6 +875,123 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T21:03:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Squeezie pète un câble en plein live sur Valo et hurle de rage, 7)\nNon ajoutés à la file : squeezie-pete-cable-valo-hurle-2026-12-23 : déjà expire\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DeadAliveAppleSpicyBoy-_sw97BjOcUydNVWk",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ObservantTastySandstormTBTacoLeft-us4j8CFFGNJ8-yCP",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/achrafdesss/clip/MoldyOilyRadicchioKAPOW-V3HK2ZlngOJMUC1U",
+      "streamer": "achrafdesss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/TawdrySuperStarlingOSsloth-FcvXyB_bdu4DGYpH",
+      "streamer": "mehdoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/IronicOriginalKoupreyNerfBlueBlaster-gK4IeS97XwT6fyC6",
+      "streamer": "mickalow",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/PlumpPoliteDonkeyCoolStoryBob-BxomOJvV6p34pfaZ",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TiredExquisiteMetalSquadGoals-oLvD2ENk-x4cIxw8",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Squeezie en live Valorant",
+      "tweets": 1,
+      "reactions": 303,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TiredExquisiteMetalSquadGoals-oLvD2ENk-x4cIxw8",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "tout ton temps, laisse le push c'est un débile Il a pas les couilles de push Il a jamais les couilles de toute façon Même sur Valo il me push Il y a plus personne tombé pour lui Il y a plus personne t"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ObservantTastySandstormTBTacoLeft-us4j8CFFGNJ8-yCP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "domaine je suis meilleur que lui épreuves mais il me trouve trop imprévisible ne veut pas que j'aille de l'avant ce doit être pénible c'est pire n'arrête pas de me critiquer ne m'écoute pas ne compren"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DeadAliveAppleSpicyBoy-_sw97BjOcUydNVWk",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Et j'aime aussi les hommes, j'en m'appelle Les gars, s'il vous plaît, bon ben..."
+     },
+     {
+      "url": "https://www.twitch.tv/achrafdesss/clip/MoldyOilyRadicchioKAPOW-V3HK2ZlngOJMUC1U",
+      "note": 4,
+      "rire_s": 4.9,
+      "parole": "a trouvé une perruche qu'il nous casse les couilles avec sa perruche il est fou que cette vidéo"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/TawdrySuperStarlingOSsloth-FcvXyB_bdu4DGYpH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est bon ! C'est ça, c'est ça, c'est ça. ça, c'est ça. gante sur une instrui Ce soir je viens j'te casse le cul Quand tu parles ta bouche elle pue Pense un peu toi les dents Tu parles de la HP Mais p"
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/IronicOriginalKoupreyNerfBlueBlaster-gK4IeS97XwT6fyC6",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "Du coup, j'avoue que c'est un boost. Après, t'as l'argent pour. Vas-y, passe par ici, là. Après, il y a le talent et il y a le bouilleux, quoi. Merci à tous."
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/PlumpPoliteDonkeyCoolStoryBob-BxomOJvV6p34pfaZ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mais ils sont sortis d'où tous ces mobs là, c'est une singerie là. Ok, il y a un fouineur 2 étoiles, il m'a one top."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "squeezie-pete-cable-valo-hurle-2026-12-23 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17711,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
