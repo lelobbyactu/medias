@@ -3829,6 +3829,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T15:02:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 annonce une nuit blanche spéciale pour le 24 décembre pour ceux qui sont seuls ou ne fêtent pas Noël, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/FragileCleverEmuRiPepperonis-NbYi5NCjiAeKkEpY",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HomelyPluckyPorcupineStrawBeary-1rNrIdblW6S5VTEN",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HomelyPluckyPorcupineStrawBeary-1rNrIdblW6S5VTEN",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "Et puis tu perds les gens qui ne connaissent rien. Là, le but, c'est de toucher un peu les gens qui ne connaissent rien, un peu les gens qui connaissent et que tout le monde kiffe. Et voilà, tu n'es p"
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/FragileCleverEmuRiPepperonis-NbYi5NCjiAeKkEpY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "lâche pas la victoire Zenator 5 abonnements mais ça ne s'arrête pas merci Zenator et Marvel qui offre 5 subs sur ces subs là les gars et qui active le train de la hype"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15338,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
