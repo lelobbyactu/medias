@@ -3573,6 +3573,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T13:32:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/StylishGloriousMagpiePoooound-M5YfEgcaiPzzFAu5",
+      "streamer": "samueletienne",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/StylishGloriousMagpiePoooound-M5YfEgcaiPzzFAu5",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "Allez, saute l'ange, c'est parti. Je suis capable de me rater. Oh putain, putain !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14573,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
