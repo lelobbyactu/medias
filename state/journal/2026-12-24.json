@@ -3245,6 +3245,84 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-24T11:03:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy réclame un pyjama Bob l'Éponge en direct de la villa à Miami, 6)\nAjoutés à un sujet déjà en file : c-20261223-0403-mastu-bug-camera-ia-live-2026-12-18\nNon ajoutés à la file : jltomy-pyjama-bob-eponge-miami-2026-12-23 : déjà expire\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/JollyVibrantPeachAllenHuhu-87ynEpwUEbuIAFDU",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/DeliciousPluckyEggnogUWot-W1bGzSB8KaTXBF92",
+      "streamer": "anaismrn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/InquisitiveShyEyeballWutFace-VPWpSQlxTHGMwTc9",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AthleticBoredWrenchCorgiDerp-cNeBZk1jj9CURZS9",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/JollyVibrantPeachAllenHuhu-87ynEpwUEbuIAFDU",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "les bâtards pour le coup pour le coup si vous me dites que le 1 c'était pas le meilleur moi j'ai kiffé quand même j'ai kiffé je trouve ça pas si mal vieilli après moi je m'attarde pas trop aux détails"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AthleticBoredWrenchCorgiDerp-cNeBZk1jj9CURZS9",
+      "note": 6,
+      "rire_s": 6.8,
+      "parole": "ont ça fait le bébé s'il te plaît je le ferais ? C'est quelqu'un qui a demandé Ah bah a demandé je vais le faire le bébé Et là tu ne bannes pas là ? Bah non Ah tu l'as fait là ? Bah non c'est je te mo"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/InquisitiveShyEyeballWutFace-VPWpSQlxTHGMwTc9",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Il y a que en français tout y a l'impression qu'il s'habille bien Tout le monde va mettre des pyjamas ? Je pense qu'il va en acheter un C'est ça, on tire bam au 3-5-7 Tu veux un pyjama de Noël ? Je su"
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/DeliciousPluckyEggnogUWot-W1bGzSB8KaTXBF92",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je n'envis pas ces pauvres rongeurs, on peut commencer à poser les pièges. Mon jouet a disparu. Putain, mamie, mamie ! Elle peut très bien se lever, elle nous a menti."
+     }
+    ],
+    "file_fusions": [
+     "c-20261223-0403-mastu-bug-camera-ia-live-2026-12-18"
+    ],
+    "file_refuses": [
+     "jltomy-pyjama-bob-eponge-miami-2026-12-23 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16701,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
