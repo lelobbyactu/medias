@@ -3985,7 +3985,20 @@
    ],
    "judge_score": "9/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Mastu débarque en direct et pense que Samy a ramené une fille à la maison, déclenchant une séquence hilarante avec Aristide en peignoir qui tente de faire connaissance.",
+    "raison": "Moment IRL très efficace avec un créateur phare de la liste blanche et un démarrage immédiat sur l'action.",
+    "grille": {
+     "demande": 2,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
