@@ -263,6 +263,211 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T18:04:09Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie et son équipe s'embrouillent et jettent toutes leurs armes pour acheter uniquement des Stingers sur Valorant, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/DeadProductiveCurryYouDontSay-FasccOFS7Si2y0kQ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/RepleteCoyLampBibleThump-FCflWv0w8W2nCmCu",
+      "streamer": "lestwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/ObservantEnticingSardineBuddhaBar-qnX-OJgw_rmOO2bG",
+      "streamer": "etostark__",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/YummyFaithfulAyeayeNotLikeThis-ZIteaf_pwE62vH8r",
+      "streamer": "leothecrack",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/LovelyAthleticCucumberDogFace-jmGAOkpwA3GOoKP5",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/DeadProductiveCurryYouDontSay-FasccOFS7Si2y0kQ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "that's a weird place to be sitting and talking with all those waves. They begin blowing around. You mind? Oh my God. Hey! Hey! Keep it family friendly! Lucia, de la picture Oh, oh, oh, oh my god, Luci"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/LovelyAthleticCucumberDogFace-jmGAOkpwA3GOoKP5",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "a voulu juste train notre rune aux Stingers Vraiment ouais On a vendu ce qu'on avait pour prendre des Stingers Non en gros c'est pas ça pense pas Si oui Mais oui Mais oui Mais oui ont tous jetés Ils o"
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/ObservantEnticingSardineBuddhaBar-qnX-OJgw_rmOO2bG",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ah gros lard, j'ai le droit, j'ai le droit Il a envoyé en premier, il a agro en premier J'ai le droit d'y aller, ouais ton gros pif, j'ai le droit Y'a pas un mec qui va me dire ouais je fais du body s"
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/YummyFaithfulAyeayeNotLikeThis-ZIteaf_pwE62vH8r",
+      "note": 3,
+      "rire_s": 1.5,
+      "parole": "si tu veux tu peux, je te voir Je pense pas que tu Je pense pas que tu veux sorry Padding over Aïe aïe aïe aïe aïe my god ha ha ha Yo I'm gonna go back and loot"
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/RepleteCoyLampBibleThump-FCflWv0w8W2nCmCu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "moi cette défaite là les gars elle est pas inquiétante Elle est pas inquiétante pour moi cette défaite là Je me prends une défaite comme ça en future champion me dis ok c'est un avertissement Premier "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16425,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
