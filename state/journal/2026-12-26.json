@@ -1321,6 +1321,258 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T22:06:49Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 11 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou découvre un PNJ sosie d'Emmanuel Macron dans GTA 6, 8)\nNon ajoutés à la file : domingo-table-multiplication-embrouille-2026-12-21 : déjà monté ou publié\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 11,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ScrumptiousSoftQuailTwitchRPG-wYQbj4QYA-QjOXn1",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObliviousBrainyHamburgerAsianGlow-D3wL5lDbSX_fMT5e",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/RefinedUnusualLorisThisIsSparta-fCjeUIeaLOu7YPai",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/troma/clip/DiligentVenomousOrcaDancingBanana-GiFCBOefJliV7XZZ",
+      "streamer": "troma",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/ModernDreamyJalapenoPunchTrees-PSQfv4HXNVrzp7if",
+      "streamer": "youladecadd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mrsal_59/clip/DarlingBlightedToadStrawBeary-GBuOVPE3Td-t1T62",
+      "streamer": "mrsal_59",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ShyWiseGoblinItsBoshyTime-EParshnIDfAo2w_X",
+      "streamer": "domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ShyWiseGoblinItsBoshyTime-EParshnIDfAo2w_X",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "plus vite. 7 x 6 c'est que c'est Pardon. Pardon. Non, non, pardon, pardon. J'ai toujours eu un problème mental avec 7 x 6. Non, pardon. L'océan royaume de Kouch se trouvait au sud de l'Egypte. Non, no"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+      "note": 8,
+      "rire_s": 1.9,
+      "parole": "Oh putain c'est celui-là Mais la vie de ma mère Mais non mais c'est Emmanuel Macron C'est fait exprès non Carte illustrée représentant Xander Patton Xander Patton Manuel Macron Moi je dis ça déjà c'es"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ScrumptiousSoftQuailTwitchRPG-wYQbj4QYA-QjOXn1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Tu me l'envoies voler le petit. Allez, tu vas mon Mewen. Allez, bise le petit. Très vitesse, Mewen. Allez, c'est la chute. C'est un bon, c'est un bon, ce gars. Il est obligé. Qui y va les gars ? C'est"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/MagnificentCleanRabbitSwiftRage-40XUjMvtrRcaK2yR",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "y a un mec qui a explosé quelque chose, non ? Peut-être un bruit de fou. Non. Non, mais ça, c'est moi qui me suis servi. Ah ouais ? Ouais. C'est trop bon. Vive le oui. a c'est vrai ou pas ? Ben oui, c"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/CrunchyVibrantMuleSMOrc-_eF4T5-juFXiduDX",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "C'est normal à Paris, hein ? Mais il se sert ! pas la bouffe ! Pas la bouffe ! C'est ok ! C'est normal hein, tout va bien ! Oh j'vois rien ! Oh j'ai les yeux qui brûlent ! Il s'est rien passé ! C'est "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/TameExuberantFennelPMSTwin-TiHoK1Z9scKVAUrg",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "pas moi le plus riche de la salle plus riche il est là Je suis pauvre moi Ok rien fait Super cambrioleur merci T'es gentil Ne vous faites pas c'est normal à Paris C'est normal normal"
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/RefinedUnusualLorisThisIsSparta-fCjeUIeaLOu7YPai",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Ou alors un que beaucoup ont fait mais qui est quand même gouttesque, enfin je ne sais pas. On verra. Je vais trouver. Je vais trouver, je vais trouver. Un jeu de Mintos donc. Ah putain un jeu incréme"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ObliviousBrainyHamburgerAsianGlow-D3wL5lDbSX_fMT5e",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "que tu penses de moi M-Lok ? M-Lok avec cop car policeur mon ami M-Lok M-Lok mec fois ça passe"
+     },
+     {
+      "url": "https://www.twitch.tv/troma/clip/DiligentVenomousOrcaDancingBanana-GiFCBOefJliV7XZZ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "et t'avais les humains t'avais les humains pardon ok excusez moi petite interruption ok vous êtes des putains de saloperies dégage dégage forme de merde allez casse toi d'ici"
+     },
+     {
+      "url": "https://www.twitch.tv/youladecadd/clip/ModernDreamyJalapenoPunchTrees-PSQfv4HXNVrzp7if",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "C'est Hôtel F1 là là Vomir gars c'est quoi le pire l'hôtel F1 Les mecs qui ont acheté ces trucs là Les hôtels F1 Les hôtels Iblis ça et tout Ils sont maudits à vie ces mecs là T'imagines le Le nombre "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "domingo-table-multiplication-embrouille-2026-12-21 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19123,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
