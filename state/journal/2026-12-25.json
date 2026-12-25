@@ -2227,6 +2227,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T05:02:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+      "streamer": "chowh1",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Après la bonne nouvelle, c'est que plus ils mettent du temps, plus ils lootent, donc plus ils lootent ils mettent du temps, plus ils sont riches, donc plus ils sont riches, mieux c'est, et mieux c'est"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "I'm just playing I'm just playing oh right"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15145,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
