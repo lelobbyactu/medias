@@ -1705,6 +1705,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T23:03:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 décrit son rythme de vie lunaire entre canapé et PC sans voir la lumière du jour, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FurtiveGoodCormorantShazBotstix-yysX0fB2YcwhCFCT",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/BlightedNastyDiscNerfBlueBlaster-iTqMN4hDziD6WW-Q",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BeautifulPoisedGrousePrimeMe-fRWFduka3BezNCif",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BashfulAdventurousParrotStrawBeary-kGpB2RjtN3gOVDpd",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FurtiveGoodCormorantShazBotstix-yysX0fB2YcwhCFCT",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "veille, vous dormez tous demain, on est d'accord ? Sur place, pas de... Tout le monde l'a dit, tu dors tout seul dans ta salle pourrie sans clim, frérot. Les gars, on n'aura pas de douche, on n'aura p"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/BlightedNastyDiscNerfBlueBlaster-iTqMN4hDziD6WW-Q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ouais Samy ! Franchement, c'est cool ! Vas-y, continue ! Bord à bord ! Il a attaqué le cadreur ! Ça va ? a sorti les lunettes ski là !"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/BashfulAdventurousParrotStrawBeary-kGpB2RjtN3gOVDpd",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "En ce moment, j'ai un train de vie, c'est du jamais vu, frère. Vite que ma dame revienne. Je me réveille à 16h, j'envoie deux bols de céréales au réveil. Après, je suis stunlock pendant trois heures s"
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BeautifulPoisedGrousePrimeMe-fRWFduka3BezNCif",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Faut la caler sur son front mais vraiment derrière l'oeil, tu vois. Loin, loin à droite. Arrête de cliquer sur la poêle une demi-seconde. Laisse-la maintenue vers le haut pour que la saucisse glisse v"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16406,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
