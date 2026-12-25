@@ -4064,7 +4064,20 @@
    ],
    "judge_score": "6/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Kameto et ses potes sont en plein débat sur Star Wars après le film. Kameto affirme très sérieusement qu'Obi-Wan Kenobi est l'équivalent de Ronaldinho (puis Kakashi), déclenchant l'hilarité.",
+    "raison": "Gros streamer de la liste blanche (Kameto) dans une séquence drôle, atteignant le seuil de 6/10 malgré une faible traction de la source.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 1,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
