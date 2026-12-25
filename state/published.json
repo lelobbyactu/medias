@@ -4040,7 +4040,7 @@
   },
   {
    "id": "0138-25_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Kamet0 compare Obi-Wan à Ronaldinho en plein débat sur Star Wars",
    "origin": "kamet0",
@@ -4056,11 +4056,11 @@
    "expires_at_utc": "2026-12-31T03:17:44Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-25T07:16:19Z",
-   "titre": "Kameto compare *Obi-Wan*|à Ronaldinho en live",
+   "titre": "Pour Kameto,|Obi-Wan c'est|*Ronaldinho*",
    "legende": "Kameto a sorti une comparaison lunaire en plein débat sur Star Wars. Tu es d'accord avec sa théorie ?\n\nClip : twitch.tv/kamet0\n\n#kameto #starwars #twitchfr #ronaldinho #debat",
    "titres_alt": [
-    "Kameto explique pourquoi|Obi-Wan est le *Ronaldinho* de Star Wars",
-    "Pour Kameto Obi-Wan|est le *Ronaldinho* des Jedi"
+    "Kameto compare *Obi-Wan*|à Ronaldinho en live",
+    "Kameto explique pourquoi|Obi-Wan est le *Ronaldinho* de Star Wars"
    ],
    "judge_score": "6/10",
    "format": "16:9",
@@ -4077,7 +4077,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "16:9 illisible : écran noir de générique pendant 17 s et Kameto minuscule dans un coin ; tout l'intérêt est dans sa tête et sa phrase",
+    "note": "",
+    "utc": "2026-12-25T07:43:06Z",
+    "consignes": "Passer en format 9:16 avec la webcam de Kameto en grand (webcam en haut à droite de l'image, comme sur « Kameto craque en plein discours en anglais »). Garder le même début (41 s), la même fin (58 s) et les sous-titres."
+   },
+   "demande": "Passer en format 9:16 avec la webcam de Kameto en grand (webcam en haut à droite de l'image, comme sur « Kameto craque en plein discours en anglais »). Garder le même début (41 s), la même fin (58 s) et les sous-titres.",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0139-25_12_2026-Clips",
