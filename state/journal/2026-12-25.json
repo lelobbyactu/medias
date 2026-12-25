@@ -2447,6 +2447,25 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-25T07:22:37Z",
+   "tache": "production",
+   "rapport": "3 vidéo(s) envoyée(s)\n✅ Kameto compare *Obi-Wan* à Ronaldinho en live · 16:9 · 6/10 · file · au juge Claude\n❌ Kaatsup découvre en direct un dessin exceptionnel de fan représentant le loup d'Intermarché : 6.0/10, Faible traction de la source (300 vues) et moment de réaction de fan-art datant de plus de 38h, sans tension narrative forte pour le grand public.\n✅ Locklear frôle la *marche*   de la honte · 16:9 · 7/10 · file · au juge Claude\n✅ Gotaga *justifie* son tout premier pseudo · 9:16 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 12, \"pris\": 0, \"publie\": 0, \"expire\": 20, \"ecarte\": 14}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 8,
+     "tokens": 65462,
+     "modeles": {
+      "gemini-3.6-flash": 4,
+      "gemini-flash-lite-latest": 4
+     }
+    }
+   }
   }
  ]
 }
