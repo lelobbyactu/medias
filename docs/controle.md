@@ -22,6 +22,7 @@ production, SPORT qui attend la décision d'Alix (la série ne monte pas le mome
 | `production_echec`, `production_sans_trace`, `montage_rate`, `montage_coince`, `post_en_echec` | Lire le journal du run, trouver la cause, corriger le code s'il est en cause, puis relancer la production une seule fois. |
 | `juge_manque` | Actu : faire le travail du juge soi-même, `docs/juge-claude.md` à la lettre. SPORT : `docs/juge-claude.md` du dépôt sport. |
 | `telegram_manque` | Actu : lancer `telegram.yml`. SPORT : lancer `bot.yml` avec `cmd=envoyer`. Lire le journal si l'envoi échoue encore. |
+| `titre_rate` | Lire « titre non incrusté » dans le journal de `telegram.yml`, corriger, puis lancer `decision.yml` (`numero`, `action=titre`, `valeur=<titre du juge>`) : la vidéo repart à Alix avec le bon titre. |
 | `v2_manquee` | Lire pourquoi dans le journal de production, corriger ; SPORT : `juge.yml` puis production ; Actu : production. |
 | `veille_arretee`, `bot_arrete`, `juge_arrete` | Lire le dernier run du workflow, corriger, le relancer. |
 

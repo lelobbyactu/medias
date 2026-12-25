@@ -1,0 +1,38 @@
+name: essai-titre
+on: { push: { branches: [claude/essai-titre] } }
+permissions: { contents: read }
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /scripts/
+            /state/
+            /juge/
+            /config.json
+          sparse-checkout-cone-mode: false
+      - env: { LOBBY_NOPUSH: "1", PID: 0140-25_12_2026-Clips }
+        run: |
+          cat > /tmp/essai.py <<'PY'
+          import os, sys
+          sys.path.insert(0, "scripts"); import lobby as L, validation as V
+          pid = os.environ["PID"]; log = []
+          V.chat_id = lambda: "1"
+          V.tg = lambda m, f, files=None: (log.append((m, f.get("caption", f.get("text", ""))[:200])), {"message_id": 9})[1]
+          p = L.pload()
+          for y in p["posts"]:
+              if y["status"] == "a_valider": y["telegram_msg"] = 1
+          x = next(i for i in p["posts"] if i["id"] == pid)
+          x.update(status="a_valider", titre="Gotaga *affiché*|pour son vieux|pseudo Ubisoft", titre_incruste="Gotaga *justifie*|son tout premier pseudo", expires_at_utc="2027-01-01T00:00:00Z")
+          for k in ("telegram_msg", "envoi_utc"): x.pop(k, None)
+          L.save(L.P, p); V.envoyer(); print(log)
+          x = next(i for i in L.pload()["posts"] if i["id"] == pid)
+          assert "affiché" in x["titre"] and not x.get("titre_rate") and [m for m, _ in log] == ["sendVideo"], x
+          PY
+          python3 /tmp/essai.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: cover, path: "posts/*/*_cover.jpg" }
