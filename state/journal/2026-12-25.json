@@ -2694,6 +2694,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T11:32:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Itachi pète un câble sur son propre talent sur Rocket League en direct, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PowerfulThirstyLEDWTRuck-9op393ym2birjUM5",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PowerfulThirstyLEDWTRuck-9op393ym2birjUM5",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Rendez-vous compte de mon métier depuis tout à l'heure, là je joue Rocket League en parlant tout seul devant une cam et personne trouve ça bizarre ça streamer en 2026, je rappelle Ça me crispe carréme"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14840,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
