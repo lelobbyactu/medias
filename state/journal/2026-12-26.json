@@ -137,6 +137,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T17:02:52Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie recadre un modérateur de longue date sur son abonnement en direct, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SillyBumblingEelDAESuppy-R5ndGjbXa7AaiHB_",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AcceptableOutstandingTarsierBloodTrail-Z8FYtob4s-dtbsTq",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/BashfulBrightTofuMikeHogu-Shvi0S4ko9Fsuqut",
+      "streamer": "zetfartv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AverageDoubtfulDolphinTwitchRaid-5ZnEs1lDekQWscMR",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SillyBumblingEelDAESuppy-R5ndGjbXa7AaiHB_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est parti, c'est parti."
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AcceptableOutstandingTarsierBloodTrail-Z8FYtob4s-dtbsTq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "je donne pas ma sensi les gars je lis pas ma sensi que après si je vous donne ma sensi vous allez tous monter radio en deux secondes je peux pas faire ça désolé à part si vous me dites que je suis bea"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AverageDoubtfulDolphinTwitchRaid-5ZnEs1lDekQWscMR",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Merci Gibrax pour ton 57e mois. Merci Azérius pour ton 67e mois. Non, mais il est... T'es modérateur en plus, Azérius, et tes subs de depuis 5 ans. Qu'est-ce que tu nous fais, Azérius ? Il faut que tu"
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/BashfulBrightTofuMikeHogu-Shvi0S4ko9Fsuqut",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "allez saute je me mettre ici je bouge plus on est bien est ce qu'on va réussir à faire au moins un top 1 dans cette vidéo c'est la question au moins"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15730,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
