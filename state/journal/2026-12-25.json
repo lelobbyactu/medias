@@ -1543,6 +1543,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T00:03:01Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/MoistCloudyStarKappaRoss-k822IxF6juDW-TQs",
+      "streamer": "squeezie",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/MoistCloudyStarKappaRoss-k822IxF6juDW-TQs",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "en bout du doigt, il y a que lui, il a une arme Oula Regarde les grosses filles Regarde les grosses filles Ohlala Ohlalala Ohlalala Ohlalala Ohlalala Attends quoi mais"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14647,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
