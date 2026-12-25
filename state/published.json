@@ -4122,13 +4122,31 @@
   },
   {
    "id": "0140-25_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Gotaga recadre son équipe en direct sur le choix des pseudos",
    "origin": "gotaga",
    "source_tweet": "https://www.twitch.tv/gotaga/clip/CooperativeAwkwardGoldfishUWot-U2ypaOPw5MIgQUII",
    "queue_id": "c-20261223-1334-gotaga-recadre-equipe-pseudo-2026-12-22",
-   "reserved_at_utc": "2026-12-25T07:20:41Z"
+   "reserved_at_utc": "2026-12-25T07:20:41Z",
+   "clip": {
+    "url": "https://www.twitch.tv/gotaga/clip/CooperativeAwkwardGoldfishUWot-U2ypaOPw5MIgQUII",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "gotaga-recadre-equipe-pseudo-2026-12-22",
+   "expires_at_utc": "2026-12-29T19:58:19Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-25T07:22:34Z",
+   "titre": "Gotaga *justifie*|son tout premier pseudo",
+   "legende": "Gotaga s'est fait afficher par tout son lobby à cause de son pseudo Ubisoft datant d'il y a 10 ans. Tu avais aussi un pseudo honteux à l'époque ?\nClip : twitch.tv/gotaga\n#gotaga #twitchfr #gaming #rainbowsix #streamer",
+   "titres_alt": [
+    "L'équipe *affiche*|le vieux pseudo|de Gotaga",
+    "Gotaga *affiché*|pour son vieux pseudo|Ubisoft"
+   ],
+   "judge_score": "7/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
