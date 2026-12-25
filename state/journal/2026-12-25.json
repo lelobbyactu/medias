@@ -2787,6 +2787,22 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T12:04:11Z",
+   "tache": "production",
+   "rapport": "🔧 V2 du juge 0138-25_12_2026-Clips : 9:16\n🔧 V2 du juge 0139-25_12_2026-Clips : 16:9\nRAS production : stock suffisant : 6 vidéos à valider ou validées (cible 6)",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "gemini": {
+     "appels": 2,
+     "tokens": 613,
+     "modeles": {
+      "gemini-flash-lite-latest": 2
+     }
+    }
+   }
   }
  ]
 }
