@@ -63,6 +63,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T16:32:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/CuriousConsiderateBasenjiSeemsGood-rrYtNR2ArzHOUX4S",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ConfidentMotionlessBeanGingerPower-EeJrLjAiDsnxDOHu",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/BoldKnottyShrewNomNom-IS0XQZGx8XZhuhiP",
+      "streamer": "trinity",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/PlumpDignifiedPistachioRickroll-peIHqxQLYil2-tvH",
+      "streamer": "aloonea",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/CuriousConsiderateBasenjiSeemsGood-rrYtNR2ArzHOUX4S",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "une flèche un mort par contre j'ai même pas récupérer l'alarme donc ça"
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/PlumpDignifiedPistachioRickroll-peIHqxQLYil2-tvH",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "c'est quoi ça ?"
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/BoldKnottyShrewNomNom-IS0XQZGx8XZhuhiP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "y a des piñatas à gauche il y en a d'autres il y a des piñatas ça y est les clichés ça commence allez les sombreros je crois qu'on peut se garer sortez moi tout je sais pas j'en sais rien je travaille"
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/ConfidentMotionlessBeanGingerPower-EeJrLjAiDsnxDOHu",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15389,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
