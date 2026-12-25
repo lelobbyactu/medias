@@ -2003,6 +2003,26 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-25T03:28:54Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n🔧 V2 du juge 0135-24_12_2026-Clips : 16:9\n🔧 V2 du juge 0137-24_12_2026-Clips : 16:9\n❌ Chowh1 s'enflamme en direct après avoir atteint les 8 millions de dollars : 5.0/10, Clip vieux de plus de 81 heures avec très peu de traction (300 vues) sur un casino GTA classique, demande FR trop faible pour le créneau.\n❌ Gotaga explique pourquoi l'item est turbo broken mais risque de ruiner la game : 4.0/10, Clip vieux de plus de 4 jours (105 h) sur une simple lecture de tooltip TFT sans moment fort ni action marquante, très en dessous du seuil de 6/10.\n❌ Kamet0 réalise qu'il a été berné et se prend un fou rire en direct : 4.0/10, Sous-titres tiers déjà incrustés dans la vidéo et diffusion d'un extrait de film sous droits (Star Wars), deux motifs éliminatoires stricts.\n❌ Byilhann raconte une anecdote lunaire sur un paquet de pop-corn périmé et salé qui l'a rendu malade : 5.0/10, Simple anecdote personnelle sans tension ni sujet d'actualité chaude (note 5.0/10 sous le seuil d'envoi de 6/10).\n❌ ZeratoR balance sur un joueur qui n'achète pas ses sorts en plein raid : 5.0/10, Moment datant de plus de 4 jours (+102h) sans traction particulière, et anecdote purement orale sur du gameplay WoW passif sans accroche visuelle forte.\nFile : {\"en_attente\": 15, \"pris\": 0, \"publie\": 0, \"expire\": 19, \"ecarte\": 14}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 5,
+    "gemini": {
+     "appels": 7,
+     "tokens": 66543,
+     "modeles": {
+      "gemini-flash-lite-latest": 2,
+      "gemini-3.7-flash": 3,
+      "gemini-3.6-flash": 2
+     }
+    }
+   }
   }
  ]
 }
