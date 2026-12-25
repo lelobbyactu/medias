@@ -717,43 +717,6 @@
    "closed_at_utc": "2026-12-24T12:14:03Z"
   },
   {
-   "id": "c-20261223-2036-terracid-verite-op-enrichissement-person",
-   "added_at_utc": "2026-12-23T20:36:16Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Terracid balance cash sur les placements de produits des créateurs et l'enrichissement personnel",
-   "topic_key": "terracid-verite-op-enrichissement-personnel-2026-12-17",
-   "origin": "terracid",
-   "source_tweet": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
-   "primary_source": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
-   "source_time_utc": "2026-12-17T15:11:40Z",
-   "expires_at_utc": "2026-12-19T03:11:40Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "terracid"
-   ],
-   "media_url": "https://www.twitch.tv/terracid/clip/PunchyFantasticPieBuddhaBar-v55zqoeZNVVJFjST",
-   "media_repo_path": "",
-   "angle": "Terracid démonte sans filtre le discours des placements de produits et l'enrichissement personnel des créateurs.",
-   "titles": [
-    "Terracid balance la vérité sur l'argent des placements de produits",
-    "Arrêtez de mentir sur les OP"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 980,
-    "releve_utc": "2026-12-23T20:35:50Z"
-   },
-   "closed_at_utc": "2026-12-23T21:05:19Z"
-  },
-  {
    "id": "c-20261223-2105-wissksrr-pete-cable-direct-2026-12-17",
    "added_at_utc": "2026-12-23T21:05:19Z",
    "found_by": "sources:twitch_clip",
@@ -1937,14 +1900,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-25T19:03:24Z"
    },
    "live_id": "2962264476",
-   "live_s": 11730
+   "live_s": 11730,
+   "closed_at_utc": "2026-12-25T21:34:09Z"
   },
   {
    "id": "c-20261225-1933-samueletienne-cheval-tabagisme-passif-20",
@@ -2051,14 +2015,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 668,
     "releve_utc": "2026-12-25T21:04:33Z"
    },
    "live_id": "2963294507",
-   "live_s": 1704
+   "live_s": 1704,
+   "closed_at_utc": "2026-12-25T21:34:09Z"
   },
   {
    "id": "c-20261225-2104-antoinedaniel-poker-face-absolue-direct",
@@ -2135,6 +2100,82 @@
    },
    "live_id": "2962958627",
    "live_s": 47070
+  },
+  {
+   "id": "c-20261225-2134-squeezie-valorant-call-magnum-rate-2026",
+   "added_at_utc": "2026-12-25T21:34:09Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Squeezie pète un câble sur Valorant après un call complètement raté",
+   "topic_key": "squeezie-valorant-call-magnum-rate-2026-12-19",
+   "origin": "squeezie",
+   "source_tweet": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
+   "primary_source": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
+   "source_time_utc": "2026-12-19T15:45:09Z",
+   "expires_at_utc": "2026-12-26T15:45:09Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "squeezie"
+   ],
+   "media_url": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
+   "media_repo_path": "",
+   "angle": "Squeezie hurle et s'emporte en plein match Valorant suite à un call jugé catastrophique par son équipe.",
+   "titles": [
+    "Quand le call de ton coéquipier est tellement pire que prévu",
+    "Squeezie au bout de sa vie après le pire call de sa game"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1262,
+    "releve_utc": "2026-12-25T21:34:04Z"
+   },
+   "live_id": "2963096698",
+   "live_s": 2305
+  },
+  {
+   "id": "c-20261225-2134-joueur-du-grenier-geoguessr-sud-crade-20",
+   "added_at_utc": "2026-12-25T21:34:09Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Joueur du Grenier hésite lourdement sur une map Geoguessr en ciblant le sud crade",
+   "topic_key": "joueur-du-grenier-geoguessr-sud-crade-2026-12-19",
+   "origin": "joueur_du_grenier",
+   "source_tweet": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
+   "primary_source": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
+   "source_time_utc": "2026-12-19T03:24:08Z",
+   "expires_at_utc": "2026-12-26T03:24:08Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "joueur_du_grenier"
+   ],
+   "media_url": "https://www.twitch.tv/joueur_du_grenier/clip/BlatantVainLatteRiPepperonis-Q2wFFjE2zBxkukUR",
+   "media_repo_path": "",
+   "angle": "Joueur du Grenier lâche une analyse lunaire sur la France profonde et le 'sud crade' en plein Geoguessr.",
+   "titles": [
+    "Joueur du Grenier en roue libre totale sur sa géographie",
+    "Quand JDG tente de reconnaître le sud crade sur Geoguessr"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1094,
+    "releve_utc": "2026-12-25T21:34:04Z"
+   },
+   "live_id": "2962264476",
+   "live_s": 3582
   }
  ]
 }
