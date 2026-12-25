@@ -316,43 +316,6 @@
    "closed_at_utc": "2026-12-23T23:04:53Z"
   },
   {
-   "id": "c-20261223-1306-kamet0-aigri-chat-contre-enerve-kamet0-2",
-   "added_at_utc": "2026-12-23T13:06:21Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Kamet0 s'énerve contre son chat qui le traite d'aigri",
-   "topic_key": "kamet0-aigri-chat-contre-enerve-kamet0-2026-12-21",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
-   "source_time_utc": "2026-12-21T21:02:51Z",
-   "expires_at_utc": "2026-12-23T09:02:51Z",
-   "fiabilite": "🟢",
-   "score": 8,
-   "mentions": [
-    "kamet0"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
-   "media_repo_path": "",
-   "angle": "Kamet0 explose en direct face à son chat qui le spamme sur des memes qu'il ne comprend pas, déclenchant un fou rire nerveux.",
-   "titles": [
-    "Kamet0 perd patience face à son chat : « Je ne suis pas aigri, la p*tain de ta mère ! »",
-    "Kamet0 s'énerve en direct : pourquoi il refuse de faire l'acteur pour son chat"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 301,
-    "releve_utc": "2026-12-23T13:03:46Z"
-   },
-   "closed_at_utc": "2026-12-23T13:34:46Z"
-  },
-  {
    "id": "c-20261223-1306-itachi-avis-lol-nul",
    "added_at_utc": "2026-12-23T13:06:21Z",
    "found_by": "sources:twitch_clip",
@@ -1790,6 +1753,44 @@
    },
    "live_id": "2967917143",
    "live_s": 10359
+  },
+  {
+   "id": "c-20261225-1403-chowh1-attaque-thermonucl-aire-gta6-2026",
+   "added_at_utc": "2026-12-25T14:03:54Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Chowh1 s'enflamme et déclenche une attaque thermonucléaire en direct sur GTA 6",
+   "topic_key": "chowh1-attaque-thermonucléaire-gta6-2026-12-20",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/JollyAmusedGoshawkPupper-bz02EpTURWWbNnI8",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/JollyAmusedGoshawkPupper-bz02EpTURWWbNnI8",
+   "source_time_utc": "2026-12-20T19:31:52Z",
+   "expires_at_utc": "2026-12-27T19:31:52Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/JollyAmusedGoshawkPupper-bz02EpTURWWbNnI8",
+   "media_repo_path": "",
+   "angle": "Chowh1 s'emballe complètement en plein braquage et balance une attaque thermonucléaire sur le rouge sous les rires.",
+   "titles": [
+    "Chowh1 lâche une attaque thermonucléaire en direct",
+    "Quand Chowh1 perd le contrôle en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2026-12-25T14:02:55Z"
+   },
+   "live_id": "2964093454",
+   "live_s": 12740
   }
  ]
 }
