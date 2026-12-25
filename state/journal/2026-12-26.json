@@ -468,6 +468,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T18:32:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/titoune/clip/VastAbstruseTrollPermaSmug-S4W8nmhW59fGL2U0",
+      "streamer": "titoune",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/EvilAliveWasabiBleedPurple-m8BtcMkmVrULsIAm",
+      "streamer": "khadim",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/JollyOddMarjoramKlappa-8fv85jwftUhWgORD",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/JollyOddMarjoramKlappa-8fv85jwftUhWgORD",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/titoune/clip/VastAbstruseTrollPermaSmug-S4W8nmhW59fGL2U0",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "job good job guys can we take"
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/EvilAliveWasabiBleedPurple-m8BtcMkmVrULsIAm",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "les gars je préchote un équipe et les gaz clippé et on ressort le clip quand ça se passe les outils vont faire quoi on va vous baiser c'est comme ça successe sur du château enfin du chapeau c'est comm"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15264,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
