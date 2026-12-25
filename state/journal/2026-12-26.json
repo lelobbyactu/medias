@@ -627,6 +627,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T19:33:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Samuel Étienne lâche une punchline lunaire sur un cheval malade du tabagisme passif en direct, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/yoona/clip/WrongPerfectMangetoutDerp-rXxGiZcw5QfV42H4",
+      "streamer": "yoona",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/BoxyGrossDadEagleEye-y_35MUUGSxl1m5Bd",
+      "streamer": "fcm_itoshi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/InnocentSavoryMelonGrammarKing-h8g68UTl9Ozx8q6l",
+      "streamer": "moman",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/DelightfulSeductiveNikudonTwitchRaid-Kqrf342vPChCqolh",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/DelightfulSeductiveNikudonTwitchRaid-Kqrf342vPChCqolh",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "vu le jour je vous écrit ton cheval il est sous côté ouais je fais très mal de cheval aussi vice championne du monde elle a été étouffée dès la première dernière seconde on parle des allemandes j'arri"
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/WrongPerfectMangetoutDerp-rXxGiZcw5QfV42H4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non je l'ai prévenu non alors là non qu'est ce que j'ai fait qu'est ce que j'ai fait je maintiens cet endroit propre et le chien qui mange dans le truc c'est normal ça mais il mais c'est pas on va j'a"
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/BoxyGrossDadEagleEye-y_35MUUGSxl1m5Bd",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "T'as vu ton chiffre, héros, il a 99 de niveau dans le berthager, il va savoir si c'est la vraie berre ou pas, en fait. Attends, on est branché berre depuis au BG. Non, non, non, non, non, en fait, je "
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/InnocentSavoryMelonGrammarKing-h8g68UTl9Ozx8q6l",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "Par contre après je ne te crois plus quoi ne te crois plus pas comment elle a réussi à te... Peut-être qu'elle est un bâtard Bon vas-y c'était sûr Mais qu'est-ce qui s'est passé ?"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16042,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
