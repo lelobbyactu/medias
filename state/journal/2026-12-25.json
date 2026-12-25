@@ -2653,6 +2653,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T11:02:28Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 découvre les sabres laser et hurle de rire en comprenant qu'il peut se protéger, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Ah non c'est un autre, ok, je me disais, wesh, c'est ma mine dinguerie frère ! vous avez choisi le jeu de la de On a dit, elle a repos ! Allez chouette ! Et ils font que de sauter frère ! Vise pour te"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14845,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
