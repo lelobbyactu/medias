@@ -2803,6 +2803,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T12:32:40Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear réagit cash sur la protection des mineurs et les débordements de son chat en direct, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/GeniusDeafBatteryGrammarKing-6D9MOoLOpGhxV_8X",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/GeniusDeafBatteryGrammarKing-6D9MOoLOpGhxV_8X",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "peut considérer que c'est un préjudice c'est toi qui as dit ça tout à l'heure ? non non non c'est moi qui ai mis un message je suis pas responsable des actes des débiles mentaux de mon chat oui mais i"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14982,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
