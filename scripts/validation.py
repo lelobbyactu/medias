@@ -182,9 +182,11 @@ def sparse_add(pid):
 def outils():
     """Outils de montage, installés seulement quand un titre est à refaire (les workflows d'envoi ne les ont pas d'avance)."""
     if not os.environ.get("GITHUB_ACTIONS"): return
-    import importlib.util
+    import importlib.util, site
     if not importlib.util.find_spec("playwright"):
         L.sh(f"{sys.executable} -m pip install -q playwright numpy opencv-python-headless pillow yt-dlp")
+        # pip installe dans le dossier utilisateur, créé après le démarrage de Python : sans cela, il reste invisible (25 déc. 2026)
+        site.addsitedir(site.getusersitepackages()); importlib.invalidate_caches()
     L.sh(f"command -v google-chrome > /dev/null || {sys.executable} -m playwright install --with-deps chromium")
     L.sh("command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)")
 
@@ -195,9 +197,10 @@ def incruster_titre(x):
     pid, ancien = x["id"], x["titre_incruste"]
     try: outils(); new, cover = retitrer(x, x["titre"])
     except Exception as e:
+        print("titre non incrusté :", e)
         say(f"⚠️ #{num(x)} : le juge proposait « {x['titre'].replace('|', ' ').replace('*', '')} », impossible à incruster ({str(e)[:200]}). "
             "La vidéo garde son titre d'origine.")
-        return update(pid, {"titre": ancien, "titre_incruste": None}, f"validation: titre d'origine gardé {pid}") or x
+        return update(pid, {"titre": ancien, "titre_incruste": None, "titre_rate": x["titre"]}, f"validation: titre d'origine gardé {pid}") or x
     def apply():
         p = L.pload(); y = next(i for i in p["posts"] if i["id"] == pid)
         shutil.copy(new, f"{L.ROOT}/posts/{pid}/{pid}.mp4"); shutil.copy(cover, f"{L.ROOT}/posts/{pid}/{pid}_cover.jpg")
@@ -343,7 +346,7 @@ def decider(n, action, valeur=""):
             if y["status"] != "a_valider": return None
             import shutil
             shutil.copy(new, f"{L.ROOT}/posts/{pid}/{pid}.mp4"); shutil.copy(cover, f"{L.ROOT}/posts/{pid}/{pid}_cover.jpg")
-            y.update({"titre": titre, "titres_alt": alts}); y.pop("telegram_msg", None); y.pop("envoi_utc", None)
+            y.update({"titre": titre, "titres_alt": alts}); y.pop("titre_rate", None); y.pop("telegram_msg", None); y.pop("envoi_utc", None)
             L.save(L.P, p); return True
         if L.transact(apply, f"validation: nouveau titre {pid}", f"state posts/{pid}"):
             clear_buttons(x); time.sleep(0 if os.environ.get("LOBBY_NOCHECK") else 20); envoyer()
