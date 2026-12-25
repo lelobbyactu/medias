@@ -4091,7 +4091,7 @@
   },
   {
    "id": "0139-25_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Locklear subit un putsch imminent en direct et risque la marche de la honte",
    "origin": "locklear",
@@ -4107,11 +4107,11 @@
    "expires_at_utc": "2026-12-29T22:24:49Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-25T07:19:20Z",
-   "titre": "Locklear frôle la *marche* | de la honte",
+   "titre": "Locklear frôle la|*marche de la honte*",
    "legende": "Sa guilde veut le forcer à faire la marche de la honte en direct pour éponger sa dette. Tu l'aurais fait à sa place ?\nClip : twitch.tv/locklear\n#locklear #wow #twitchfr #gaming #jeuxvideo",
    "titres_alt": [
-    "Sa guilde force Locklear | à la *honte*",
-    "Locklear va se faire *putsch* | en live"
+    "Locklear frôle la *marche* | de la honte",
+    "Sa guilde force Locklear | à la *honte*"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -4128,7 +4128,17 @@
     },
     "avertissement": "",
     "raison_169": "pas de place pour un cadre 4:3 hors de la webcam → secours make_reel.py (16:9, Instagram + TikTok)"
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "sous-titres en double (ceux de l'image + les nôtres), les nôtres absents pendant 11 s ; surligneur étendu à l'expression entière",
+    "note": "",
+    "utc": "2026-12-25T07:43:09Z",
+    "consignes": "Sans sous-titres : l'image du live en contient déjà, les nôtres font doublon et manquent sur les 11 premières secondes. Garder le format 16:9, le même début (32 s) et la même fin (52 s)."
+   },
+   "demande": "Sans sous-titres : l'image du live en contient déjà, les nôtres font doublon et manquent sur les 11 premières secondes. Garder le format 16:9, le même début (32 s) et la même fin (52 s).",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0140-25_12_2026-Clips",
