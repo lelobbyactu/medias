@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.20,0:00:11.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}GUILDE{\c&HFFFFFF&} PROPOSE
+Dialogue: 0,0:00:11.40,0:00:11.72,Sub,,0,0,0,,{\pos(540,1428)}GUILDE {\c&H3DFFF2&}PROPOSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.72,0:00:11.86,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}À{\c&HFFFFFF&} CE QUE JE FASSE
+Dialogue: 0,0:00:11.86,0:00:11.90,Sub,,0,0,0,,{\pos(540,1428)}À {\c&H3DFFF2&}CE{\c&HFFFFFF&} QUE JE FASSE
+Dialogue: 0,0:00:11.90,0:00:12.00,Sub,,0,0,0,,{\pos(540,1428)}À CE {\c&H3DFFF2&}QUE{\c&HFFFFFF&} JE FASSE
+Dialogue: 0,0:00:12.00,0:00:12.06,Sub,,0,0,0,,{\pos(540,1428)}À CE QUE {\c&H3DFFF2&}JE{\c&HFFFFFF&} FASSE
+Dialogue: 0,0:00:12.06,0:00:12.24,Sub,,0,0,0,,{\pos(540,1428)}À CE QUE JE {\c&H3DFFF2&}FASSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.24,0:00:12.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UNE{\c&HFFFFFF&} MARCHE
+Dialogue: 0,0:00:12.40,0:00:12.60,Sub,,0,0,0,,{\pos(540,1428)}UNE {\c&H3DFFF2&}MARCHE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.60,0:00:12.70,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} LA HONTE.
+Dialogue: 0,0:00:12.70,0:00:12.82,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}LA{\c&HFFFFFF&} HONTE.
+Dialogue: 0,0:00:12.82,0:00:13.72,Sub,,0,0,0,,{\pos(540,1428)}DE LA {\c&H3DFFF2&}HONTE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.30,0:00:16.62,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} GUILDE PROPOSE
+Dialogue: 0,0:00:16.62,0:00:16.94,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}GUILDE{\c&HFFFFFF&} PROPOSE
+Dialogue: 0,0:00:16.94,0:00:17.26,Sub,,0,0,0,,{\pos(540,1428)}LA GUILDE {\c&H3DFFF2&}PROPOSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.26,0:00:17.46,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}À{\c&HFFFFFF&} CE QUE JE FASSE
+Dialogue: 0,0:00:17.46,0:00:17.48,Sub,,0,0,0,,{\pos(540,1428)}À {\c&H3DFFF2&}CE{\c&HFFFFFF&} QUE JE FASSE
+Dialogue: 0,0:00:17.48,0:00:17.56,Sub,,0,0,0,,{\pos(540,1428)}À CE {\c&H3DFFF2&}QUE{\c&HFFFFFF&} JE FASSE
+Dialogue: 0,0:00:17.56,0:00:17.62,Sub,,0,0,0,,{\pos(540,1428)}À CE QUE {\c&H3DFFF2&}JE{\c&HFFFFFF&} FASSE
+Dialogue: 0,0:00:17.62,0:00:17.78,Sub,,0,0,0,,{\pos(540,1428)}À CE QUE JE {\c&H3DFFF2&}FASSE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.78,0:00:17.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UNE{\c&HFFFFFF&} MARCHE
+Dialogue: 0,0:00:17.92,0:00:18.12,Sub,,0,0,0,,{\pos(540,1428)}UNE {\c&H3DFFF2&}MARCHE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.12,0:00:18.22,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} LA HONTE POUR PAYER
+Dialogue: 0,0:00:18.22,0:00:18.28,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}LA{\c&HFFFFFF&} HONTE POUR PAYER
+Dialogue: 0,0:00:18.28,0:00:18.48,Sub,,0,0,0,,{\pos(540,1428)}DE LA {\c&H3DFFF2&}HONTE{\c&HFFFFFF&} POUR PAYER
+Dialogue: 0,0:00:18.48,0:00:18.64,Sub,,0,0,0,,{\pos(540,1428)}DE LA HONTE {\c&H3DFFF2&}POUR{\c&HFFFFFF&} PAYER
+Dialogue: 0,0:00:18.64,0:00:18.86,Sub,,0,0,0,,{\pos(540,1428)}DE LA HONTE POUR {\c&H3DFFF2&}PAYER{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.86,0:00:19.00,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MA{\c&HFFFFFF&} DETTE.
+Dialogue: 0,0:00:19.00,0:00:19.80,Sub,,0,0,0,,{\pos(540,1428)}MA {\c&H3DFFF2&}DETTE.{\c&HFFFFFF&}
