@@ -3226,6 +3226,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T15:32:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga pète un câble sur l'efficacité d'une arme sur Fortnite, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DelightfulEsteemedYamBudBlast-EvHy0O4UFD7N92KK",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DelightfulEsteemedYamBudBlast-EvHy0O4UFD7N92KK",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Suis-je nul ou est-ce l'arme qui est nul ? Le Freak Monster, il se back ? C'est lui, c'est le vrai ? Il faut mettre combien de balles dans ce jeu, frère ? Le Freak Monster, il se back. Le Freak Monste"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14600,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
