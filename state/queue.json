@@ -234,12 +234,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 14485,
     "releve_utc": "2026-12-23T04:03:36Z"
-   }
+   },
+   "closed_at_utc": "2026-12-25T22:06:44Z"
   },
   {
    "id": "c-20261223-0632-kevin02340-maradona-pack-opening-2026-12",
@@ -717,43 +718,6 @@
    "closed_at_utc": "2026-12-24T12:14:03Z"
   },
   {
-   "id": "c-20261223-2105-wissksrr-pete-cable-direct-2026-12-17",
-   "added_at_utc": "2026-12-23T21:05:19Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Wissksrr explose de rire et pète un câble en direct sur un sujet en Just Chatting",
-   "topic_key": "wissksrr-pete-cable-direct-2026-12-17",
-   "origin": "wissksrr",
-   "source_tweet": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
-   "primary_source": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
-   "source_time_utc": "2026-12-17T22:56:04Z",
-   "expires_at_utc": "2026-12-19T10:56:04Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "wissksrr"
-   ],
-   "media_url": "https://www.twitch.tv/wissksrr/clip/SpoopySuccessfulNewtTooSpicy-jMebVinZECgQ48tx",
-   "media_repo_path": "",
-   "angle": "Un fou rire communicatif et une réaction lunaire qui fait réagir le chat.",
-   "titles": [
-    "Wissksrr pète un câble en plein live sur un sujet absurde",
-    "Quand Wissksrr réalise ce qu'il se passe en direct"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 2503,
-    "releve_utc": "2026-12-23T21:05:14Z"
-   },
-   "closed_at_utc": "2026-12-23T21:36:24Z"
-  },
-  {
    "id": "c-20261223-2233-kaatsup-chat-coupe-live-2026-12-19",
    "added_at_utc": "2026-12-23T22:33:43Z",
    "found_by": "sources:twitch_clip",
@@ -942,12 +906,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 464,
     "releve_utc": "2026-12-24T07:32:42Z"
-   }
+   },
+   "closed_at_utc": "2026-12-25T22:06:44Z"
   },
   {
    "id": "c-20261224-0832-mistermv-deteste-final-fantasy-8-2026-12",
@@ -2176,6 +2141,45 @@
    },
    "live_id": "2962264476",
    "live_s": 3582
+  },
+  {
+   "id": "c-20261225-2206-michou-macron-gta6-decouverte-2026-12-20",
+   "added_at_utc": "2026-12-25T22:06:44Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Michou découvre un PNJ sosie d'Emmanuel Macron dans GTA 6",
+   "topic_key": "michou-macron-gta6-decouverte-2026-12-20",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+   "primary_source": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+   "source_time_utc": "2026-12-20T14:07:41Z",
+   "expires_at_utc": "2026-12-27T14:07:41Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "michou",
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+   "media_repo_path": "",
+   "angle": "Michou tombe sur une carte de joueur de football américain dans GTA 6 qui ressemble étrangement à Emmanuel Macron",
+   "titles": [
+    "Michou découvre Emmanuel Macron caché dans GTA 6",
+    "Quand tu croises Macron en joueur de foot US dans GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 569,
+    "releve_utc": "2026-12-25T22:05:48Z"
+   },
+   "live_id": "2963885065",
+   "live_s": 13632
   }
  ]
 }
