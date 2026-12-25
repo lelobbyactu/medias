@@ -531,6 +531,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T19:03:31Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Joueur_du_Grenier lâche une phrase lunaire en direct sur des clichés racistes, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/EnchantingClumsyToothStinkyCheese-CmkjiWVPCCUZVLhS",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/StupidBumblingPorcupinePRChase-rW4Z_-owPTsxp74_",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SavoryMushySageCoolCat-Ia2JlpKMdxYHmXGP",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/GrossGleamingDragonKappaRoss-cXftXtCBpg6lwOyO",
+      "streamer": "furl3x",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SwissLongEggnogUWot-n5fotHjFY6l8ZtMy",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/CooperativeBigThymeBrainSlug-i_b723Nu3gt0rrBM",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/EnchantingClumsyToothStinkyCheese-CmkjiWVPCCUZVLhS",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "J'ouvre un comme ça. Icône. Mais Icône Ligue des Champions, je crois. Barclays semaine, non ? Qu'est-ce que c'est que ça ? Wesh ! Double couleur ! Oh, Valencia, du coup ! Gérard ! Wesh, oui ! Voilà ! "
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SavoryMushySageCoolCat-Ia2JlpKMdxYHmXGP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ok, deux secondes, je vais peut-être me TP ailleurs. Voir, voir, voir, voir ! Ah oui ! C'est ce qu'un jeu fait accueillir aux personnes. jeux vidéo rendent violent. Ouais, c'est abusé. T'as vu ça en r"
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/StupidBumblingPorcupinePRChase-rW4Z_-owPTsxp74_",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "tu vois si ça trouve j'ai pas besoin de comment dire de aujourd'hui morts exceptionnel en fait tu m'as débloqué cette mécanique au moment où j'étais sur le bloc en me disant merde ça n'a pas capturé ç"
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/GrossGleamingDragonKappaRoss-cXftXtCBpg6lwOyO",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Ok nice, c'est ce que je voulais faire. Oh la la la la la destruction ! Oh la la ! Je viens d'avoir une satisfaction sur ce kill. Double taille garete keycard. Double taille garete keycard. Green keyc"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/CooperativeBigThymeBrainSlug-i_b723Nu3gt0rrBM",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "sent la Colombie, ça sent la drogue, ça sent la marijuana, tout ça. La soya coca, bien sûr. Là, j'ai l'impression d'être dans Far Cry. Alors, on partira sur une Venezuela colombiana. C'est vrai qu'on "
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SwissLongEggnogUWot-n5fotHjFY6l8ZtMy",
+      "note": 3,
+      "rire_s": 1.9,
+      "parole": "C'est une télé que je veux C'est une télé Pourquoi est-ce que je dois me justifier De vouloir une télé"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16666,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
