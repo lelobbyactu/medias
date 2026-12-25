@@ -2529,6 +2529,47 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-25T09:02:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/WittySillyCheetahANELE-xJXSITBlsFqse_Di",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/WittySillyCheetahANELE-xJXSITBlsFqse_Di",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "est-ce que je peux reçoir un peu d'aide ou pas ? Vu le camping hardcore que je suis en train de me prendre là vous plaît un peu d'aide ? Ok Hop là on lâche le petit fanboy"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14591,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
