@@ -1742,6 +1742,200 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T02:04:54Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 compare Obi-Wan à Ronaldinho en plein débat sur Star Wars, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BusyDaintyLaptopBibleThump-F5z_tFI5jpCjL4UJ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/SeductiveVainBibimbapCmonBruh-yEMVkwCpuENNCbej",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SneakyViscousYakKreygasm-zGvjfWW3V7gcBvep",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ExquisiteRamshackleTortoiseBrainSlug-RIgAVqYrbqpItxhZ",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ExquisiteRamshackleTortoiseBrainSlug-RIgAVqYrbqpItxhZ",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "moins de 12, en fait, sur 10. Oui, bah oui. tellement il vous a choqué, vous avez fait pause et avez commencé à déviter tout le monde. Dirige ta haine. Kamel, il soutient un personnage qui tue les enf"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SneakyViscousYakKreygasm-zGvjfWW3V7gcBvep",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "lui fais pas ouais l'ancien moi a copré trop la honte ça par contre On en a dans le temple jedi et tout crois qu'il va parfumer les petits quand même putain Mets Skullwalker, il se en moi va-t-on fair"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BusyDaintyLaptopBibleThump-F5z_tFI5jpCjL4UJ",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Oh, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, n"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/SeductiveVainBibimbapCmonBruh-yEMVkwCpuENNCbej",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "bah à la prochaine pour d'autres vidéos, voilà, alors je sais même pas si je dis ça parce que je sais même pas si il y a une vidéo de vous, j'en sais rien du coup à la prochaine des bisous, salut tcho"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16676,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
