@@ -443,43 +443,6 @@
    "closed_at_utc": "2026-12-23T23:04:53Z"
   },
   {
-   "id": "c-20261223-1007-kamet0-twitch-reconnaissance-top1",
-   "added_at_utc": "2026-12-23T10:07:39Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Kamet0 réclame une reconnaissance de Twitch pour ses 6 ans de top 1 FR",
-   "topic_key": "kamet0-twitch-reconnaissance-top1",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
-   "source_time_utc": "2026-12-18T17:27:35Z",
-   "expires_at_utc": "2026-12-20T05:27:35Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "kamet0"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/PerfectManlySandpiperFUNgineer-24oV5bqvzsjt6K8X",
-   "media_repo_path": "",
-   "angle": "Kamet0 interpelle Twitch sur le manque de considération après 6 ans de domination en France.",
-   "titles": [
-    "Kamet0 recadre Twitch sur son statut de top 1",
-    "Kamet0 : 6 ans numéro 1 et toujours rien de Twitch ?"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1524,
-    "releve_utc": "2026-12-23T10:03:23Z"
-   },
-   "closed_at_utc": "2026-12-23T10:35:10Z"
-  },
-  {
    "id": "c-20261223-1306-kamet0-aigri-chat-contre-enerve-kamet0-2",
    "added_at_utc": "2026-12-23T13:06:21Z",
    "found_by": "sources:twitch_clip",
@@ -1839,6 +1802,44 @@
    },
    "live_id": "2968034017",
    "live_s": 2238
+  },
+  {
+   "id": "c-20261225-1102-kamet0-sabres-laser-protection-star-wars",
+   "added_at_utc": "2026-12-25T11:02:24Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 découvre les sabres laser et hurle de rire en comprenant qu'il peut se protéger",
+   "topic_key": "kamet0-sabres-laser-protection-star-wars-2026-12-25",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+   "source_time_utc": "2026-12-25T02:39:41Z",
+   "expires_at_utc": "2027-01-01T02:39:41Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+   "media_repo_path": "",
+   "angle": "Kamet0 teste Star Wars sur Twitch et s'emballe complètement en découvrant les mécaniques de combat, repris par plusieurs clippeurs.",
+   "titles": [
+    "Kamet0 découvre qu'on peut se protéger avec les sabres laser et pète un câble",
+    "Quand Kamet0 réalise en direct qu'il y a une touche pour parer avec le sabre laser"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 98,
+    "releve_utc": "2026-12-25T11:02:21Z"
+   },
+   "live_id": "2968034017",
+   "live_s": 12996
   }
  ]
 }
