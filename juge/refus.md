@@ -1,8 +1,6 @@
 # Refus d'Alix (le juge lit les 15 premiers avant chaque notation)
 
-- 25/12 · **Sujet** · titre « Pour Kameto,
-Obi-Wan c'est
-*Ronaldinho* » · Kamet0 compare Obi-Wan à Ronaldinho en plein débat sur Star Wars · juge 6/10
+- 25/12 · **Sujet** · titre « Locklear frôle la *marche de la honte* » · Locklear subit un putsch imminent en direct et risque la marche de la honte · juge 7/10
 - 24/12 · **Sujet** · titre « Ponce comprend qu'il *marche* sur la tête en live » · Ponce réalise en plein live qu'il marche complètement sur la tête · juge 7/10
 - 23/12 · **Sujet** · titre « Fortnite annonce une *collab* complètement lunaire » · Fortnite officialise sa collaboration explosive avec Smiling Friends · juge 6/10
 # Refus d'Alix (le juge lit les 15 premières entrées avant chaque notation)
