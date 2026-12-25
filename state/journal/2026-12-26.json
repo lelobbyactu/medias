@@ -1,0 +1,68 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-25T16:02:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HelplessSplendidChamoisDoritosChip-wA7HpMzF7jhuHBrs",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/EntertainingAthleticCarrotNotLikeThis-4DuO5FInDQzKJWew",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/IncredulousSweetBobaFloof-o7VtDpCM8KSLgs17",
+      "streamer": "sardoche",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/EntertainingAthleticCarrotNotLikeThis-4DuO5FInDQzKJWew",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ensuite, la Kathleen, là, de la game. Donc, Luciane. On est reparti. Qui a carré la game, quand même. Donc, mériterait de... OK, 50 euros de bon d'achat. Régale. Ça m'est bien. Non, t'inquiète, on sai"
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/IncredulousSweetBobaFloof-o7VtDpCM8KSLgs17",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "visse par là. Il faut que je clip. Il faut que j'aie un milliard de clips de moi quand je réussis et que je fasse une synthèse mentale. Enfin une factorisation quoi. Pour voir quand est-ce que je réus"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HelplessSplendidChamoisDoritosChip-wA7HpMzF7jhuHBrs",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas problème. pas problème, hein? pas un problème, hein? C'est pas un problème, hein? C'est pas un problème, hein? C'est pas un problème. C'est pas un problème. C'est pas un problème. C'est pas un pro"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15478,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
