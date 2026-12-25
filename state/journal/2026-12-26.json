@@ -211,6 +211,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T17:32:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/bibixhd/clip/WonderfulPeppyOkapiDancingBanana-xquBx9aHDihc9Xcl",
+      "streamer": "bibixhd",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/adamchico_/clip/CrazySpunkyAnteaterDAESuppy-BVS001TGH0K33jcM",
+      "streamer": "adamchico_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/bibixhd/clip/WonderfulPeppyOkapiDancingBanana-xquBx9aHDihc9Xcl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "sais que je passe super près des poteaux. ça. vrai, t'es crazy un peu quand même. Ça fait pas si fonce dans un poteau ? Je pense qu'on est mal. Il a pas détruit le vaisseau mais je pense qu'on est mal"
+     },
+     {
+      "url": "https://www.twitch.tv/adamchico_/clip/CrazySpunkyAnteaterDAESuppy-BVS001TGH0K33jcM",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "mal ! Oh, il est où le cœur ? Oh, je vais voir comme ça ! Mais Sogifu, tu es un homme poire ! Quoi ? Nous allons faire du sport, Sogifu. Nous allons à la militaire le mois prochain."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14960,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
