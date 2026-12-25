@@ -2735,6 +2735,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T12:02:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/amonsterfrench/clip/LachrymoseTsundereLatteYouDontSay-3750hKEQ_rIdYJ4f",
+      "streamer": "amonsterfrench",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/amonsterfrench/clip/CallousCulturedLadiesMoreCowbell-PiGv1yr2h5at9DEF",
+      "streamer": "amonsterfrench",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/amonsterfrench/clip/LachrymoseTsundereLatteYouDontSay-3750hKEQ_rIdYJ4f",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Tu m'as pas bec."
+     },
+     {
+      "url": "https://www.twitch.tv/amonsterfrench/clip/CallousCulturedLadiesMoreCowbell-PiGv1yr2h5at9DEF",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Couééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15200,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
