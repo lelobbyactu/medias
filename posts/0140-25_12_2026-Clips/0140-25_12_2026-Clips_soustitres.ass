@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.52,0:00:00.98,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} THE GUNFIGHTER ?
+Dialogue: 0,0:00:00.98,0:00:01.16,Sub,,0,0,0,,{\pos(540,940)}C'EST {\c&H3DFFF2&}THE{\c&HFFFFFF&} GUNFIGHTER ?
+Dialogue: 0,0:00:01.16,0:00:01.94,Sub,,0,0,0,,{\pos(540,940)}C'EST THE {\c&H3DFFF2&}GUNFIGHTER ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.94,0:00:02.12,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MOI, CALME !
+Dialogue: 0,0:00:02.12,0:00:02.38,Sub,,0,0,0,,{\pos(540,940)}C'EST {\c&H3DFFF2&}MOI,{\c&HFFFFFF&} CALME !
+Dialogue: 0,0:00:02.38,0:00:04.02,Sub,,0,0,0,,{\pos(540,940)}C'EST MOI, {\c&H3DFFF2&}CALME !{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.44,0:00:05.72,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CE{\c&HFFFFFF&} BLASE, GROS ?
+Dialogue: 0,0:00:05.72,0:00:06.28,Sub,,0,0,0,,{\pos(540,940)}CE {\c&H3DFFF2&}BLASE,{\c&HFFFFFF&} GROS ?
+Dialogue: 0,0:00:06.28,0:00:07.08,Sub,,0,0,0,,{\pos(540,940)}CE BLASE, {\c&H3DFFF2&}GROS ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.30,0:00:08.14,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EXCUSE-MOI,{\c&HFFFFFF&} QUAND
+Dialogue: 0,0:00:08.14,0:00:08.42,Sub,,0,0,0,,{\pos(540,940)}EXCUSE-MOI, {\c&H3DFFF2&}QUAND{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.42,0:00:08.52,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} ME SUIS CRÉÉ
+Dialogue: 0,0:00:08.52,0:00:08.60,Sub,,0,0,0,,{\pos(540,940)}JE {\c&H3DFFF2&}ME{\c&HFFFFFF&} SUIS CRÉÉ
+Dialogue: 0,0:00:08.60,0:00:08.70,Sub,,0,0,0,,{\pos(540,940)}JE ME {\c&H3DFFF2&}SUIS{\c&HFFFFFF&} CRÉÉ
+Dialogue: 0,0:00:08.70,0:00:08.86,Sub,,0,0,0,,{\pos(540,940)}JE ME SUIS {\c&H3DFFF2&}CRÉÉ{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.86,0:00:08.96,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MON{\c&HFFFFFF&} COMPTE GOTAGA
+Dialogue: 0,0:00:08.96,0:00:09.56,Sub,,0,0,0,,{\pos(540,940)}MON {\c&H3DFFF2&}COMPTE{\c&HFFFFFF&} GOTAGA
+Dialogue: 0,0:00:09.56,0:00:09.84,Sub,,0,0,0,,{\pos(540,940)}MON COMPTE {\c&H3DFFF2&}GOTAGA{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.84,0:00:10.02,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}S'ÉTAIT{\c&HFFFFFF&} PRIS, AGATHOK
+Dialogue: 0,0:00:10.02,0:00:10.26,Sub,,0,0,0,,{\pos(540,940)}S'ÉTAIT {\c&H3DFFF2&}PRIS,{\c&HFFFFFF&} AGATHOK
+Dialogue: 0,0:00:10.26,0:00:10.56,Sub,,0,0,0,,{\pos(540,940)}S'ÉTAIT PRIS, {\c&H3DFFF2&}AGATHOK{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.56,0:00:10.70,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}S'ÉTAIT{\c&HFFFFFF&} PRIS, TOUT ÉTAIT
+Dialogue: 0,0:00:10.70,0:00:10.88,Sub,,0,0,0,,{\pos(540,940)}S'ÉTAIT {\c&H3DFFF2&}PRIS,{\c&HFFFFFF&} TOUT ÉTAIT
+Dialogue: 0,0:00:10.88,0:00:10.96,Sub,,0,0,0,,{\pos(540,940)}S'ÉTAIT PRIS, {\c&H3DFFF2&}TOUT{\c&HFFFFFF&} ÉTAIT
+Dialogue: 0,0:00:10.96,0:00:11.12,Sub,,0,0,0,,{\pos(540,940)}S'ÉTAIT PRIS, TOUT {\c&H3DFFF2&}ÉTAIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.12,0:00:11.96,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PRIS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.12,0:00:12.30,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} ME SUIS APPELÉ THE
+Dialogue: 0,0:00:12.30,0:00:12.46,Sub,,0,0,0,,{\pos(540,940)}JE {\c&H3DFFF2&}ME{\c&HFFFFFF&} SUIS APPELÉ THE
+Dialogue: 0,0:00:12.46,0:00:12.54,Sub,,0,0,0,,{\pos(540,940)}JE ME {\c&H3DFFF2&}SUIS{\c&HFFFFFF&} APPELÉ THE
+Dialogue: 0,0:00:12.54,0:00:12.78,Sub,,0,0,0,,{\pos(540,940)}JE ME SUIS {\c&H3DFFF2&}APPELÉ{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:12.78,0:00:12.90,Sub,,0,0,0,,{\pos(540,940)}JE ME SUIS APPELÉ {\c&H3DFFF2&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.90,0:00:13.52,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}GUNFIGHTER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.52,0:00:13.82,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}OUI,{\c&HFFFFFF&} C'ÉTAIT IL Y A
+Dialogue: 0,0:00:13.82,0:00:13.92,Sub,,0,0,0,,{\pos(540,940)}OUI, {\c&H3DFFF2&}C'ÉTAIT{\c&HFFFFFF&} IL Y A
+Dialogue: 0,0:00:13.92,0:00:14.00,Sub,,0,0,0,,{\pos(540,940)}OUI, C'ÉTAIT {\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A
+Dialogue: 0,0:00:14.00,0:00:14.02,Sub,,0,0,0,,{\pos(540,940)}OUI, C'ÉTAIT IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A
+Dialogue: 0,0:00:14.02,0:00:14.06,Sub,,0,0,0,,{\pos(540,940)}OUI, C'ÉTAIT IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.06,0:00:14.18,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}10{\c&HFFFFFF&} ANS, LES GARS,
+Dialogue: 0,0:00:14.18,0:00:14.38,Sub,,0,0,0,,{\pos(540,940)}10 {\c&H3DFFF2&}ANS,{\c&HFFFFFF&} LES GARS,
+Dialogue: 0,0:00:14.38,0:00:14.44,Sub,,0,0,0,,{\pos(540,940)}10 ANS, {\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS,
+Dialogue: 0,0:00:14.44,0:00:14.60,Sub,,0,0,0,,{\pos(540,940)}10 ANS, LES {\c&H3DFFF2&}GARS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.60,0:00:14.82,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LAISSEZ-MOI{\c&HFFFFFF&} TRANQUILLE.
+Dialogue: 0,0:00:14.82,0:00:15.82,Sub,,0,0,0,,{\pos(540,940)}LAISSEZ-MOI {\c&H3DFFF2&}TRANQUILLE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.88,0:00:17.44,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:17.44,0:00:17.94,Sub,,0,0,0,,{\pos(540,940)}LE {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.94,0:00:18.08,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}POUR{\c&HFFFFFF&} M'ABATTRE.
+Dialogue: 0,0:00:18.08,0:00:18.90,Sub,,0,0,0,,{\pos(540,940)}POUR {\c&H3DFFF2&}M'ABATTRE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.90,0:00:19.04,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AH,{\c&HFFFFFF&} C'EST MAIS CALME,
+Dialogue: 0,0:00:19.04,0:00:19.50,Sub,,0,0,0,,{\pos(540,940)}AH, {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MAIS CALME,
+Dialogue: 0,0:00:19.50,0:00:19.54,Sub,,0,0,0,,{\pos(540,940)}AH, C'EST {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} CALME,
+Dialogue: 0,0:00:19.54,0:00:19.74,Sub,,0,0,0,,{\pos(540,940)}AH, C'EST MAIS {\c&H3DFFF2&}CALME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.74,0:00:20.18,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.18,0:00:20.18,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}THE{\c&HFFFFFF&} GUNFIGHTER.
+Dialogue: 0,0:00:20.18,0:00:21.42,Sub,,0,0,0,,{\pos(540,940)}THE {\c&H3DFFF2&}GUNFIGHTER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.86,0:00:23.42,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}J'ADORE{\c&HFFFFFF&} MON ÉQUIPE.
+Dialogue: 0,0:00:23.42,0:00:23.60,Sub,,0,0,0,,{\pos(540,940)}J'ADORE {\c&H3DFFF2&}MON{\c&HFFFFFF&} ÉQUIPE.
+Dialogue: 0,0:00:23.60,0:00:24.00,Sub,,0,0,0,,{\pos(540,940)}J'ADORE MON {\c&H3DFFF2&}ÉQUIPE.{\c&HFFFFFF&}
