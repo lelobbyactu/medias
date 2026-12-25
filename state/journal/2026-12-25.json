@@ -2064,6 +2064,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T04:04:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy lâche une révélation inattendue sur sa vie privée en direct de Miami, 7)\nNon ajoutés à la file : anyme023-anecdote-lunaire-seau-2026-12-24 : déjà ecarte\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BraveIronicBatteryHassaanChop-OuXryVqY25RcGKkF",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlirtyPhilanthropicBisonSpicyBoy-QmObWFKhMk7MiteN",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AggressiveTentativeDolphinHumbleLife-LDhKdwWpY4CSIEXa",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BashfulBashfulSrirachaVoteYea-9kaXroBqr37vRZ1C",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpartialSlipperyAppleAllenHuhu-e1Q2Db1pQeuQp76S",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpartialSlipperyAppleAllenHuhu-e1Q2Db1pQeuQp76S",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "Et donc, il fallait raccorder l'eau, prendre de l'eau, de l'étang, pour mettre dans le toilette. Ouais. Et donc, il y avait un seau. Ouais. Et moi, j'ai chié dans le seau. Ça veut dire que t'as posé t"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AggressiveTentativeDolphinHumbleLife-LDhKdwWpY4CSIEXa",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BashfulBashfulSrirachaVoteYea-9kaXroBqr37vRZ1C",
+      "note": 7,
+      "rire_s": 17.1,
+      "parole": "fou ou quoi ? gars, vous savez pas, j'ai une gaji, moi. Eh ouais, les gars, il y a plein de trucs que vous savez pas sur moi. J'ai une meuf ? Oui. Merci. Mais frère, à chaque fois que je vois mon blas"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BraveIronicBatteryHassaanChop-OuXryVqY25RcGKkF",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "la tête parlait de ce bâton et tout trois jours je crois c'est pour ça ! Il y avait Tonton aussi non ? Je sais plus il n'y avait pas Tonton c'était il y a deux ans c'était cette Paragamsuc là là Dans "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FlirtyPhilanthropicBisonSpicyBoy-QmObWFKhMk7MiteN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Spider-Man il fait de la taille et il a une jette là-bas non mais on a regardé Spider-Man quand on est parti au Maroc trou de balle et du coup le lendemain vu que vas-y Thomas il avait fait son boudeu"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "anyme023-anecdote-lunaire-seau-2026-12-24 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17477,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
