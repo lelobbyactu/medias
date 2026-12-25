@@ -1,5 +1,11 @@
 [
 {
+"debut": 0.0,
+"fin": 0.1,
+"mot": "Bon,",
+"confiance": 0.26
+},
+{
 "debut": 0.18,
 "fin": 0.24,
 "mot": "mon",
@@ -15,19 +21,19 @@
 "debut": 0.56,
 "fin": 0.66,
 "mot": "c'est",
-"confiance": 0.62
+"confiance": 0.61
 },
 {
 "debut": 0.66,
 "fin": 0.76,
 "mot": "que",
-"confiance": 0.93
+"confiance": 0.95
 },
 {
 "debut": 0.76,
 "fin": 0.82,
 "mot": "le",
-"confiance": 0.98
+"confiance": 0.97
 },
 {
 "debut": 0.82,
@@ -66,7 +72,7 @@
 "confiance": 1.0
 },
 {
-"debut": 2.12,
+"debut": 2.14,
 "fin": 2.18,
 "mot": "Je",
 "confiance": 1.0
@@ -99,49 +105,49 @@
 "debut": 4.04,
 "fin": 4.2,
 "mot": "Oui.",
-"confiance": 0.92
+"confiance": 0.91
 },
 {
 "debut": 6.04,
 "fin": 6.52,
 "mot": "C'est",
-"confiance": 0.76
+"confiance": 0.75
 },
 {
 "debut": 6.52,
-"fin": 6.64,
+"fin": 6.62,
 "mot": "son",
-"confiance": 0.89
+"confiance": 0.94
 },
 {
-"debut": 6.64,
+"debut": 6.62,
 "fin": 6.92,
 "mot": "histoire.",
 "confiance": 1.0
 },
 {
 "debut": 7.02,
-"fin": 7.12,
+"fin": 7.14,
 "mot": "Quand",
 "confiance": 0.94
 },
 {
-"debut": 7.12,
-"fin": 7.36,
+"debut": 7.14,
+"fin": 7.38,
 "mot": "j'avais",
 "confiance": 1.0
 },
 {
-"debut": 7.36,
+"debut": 7.38,
 "fin": 7.52,
 "mot": "dit",
 "confiance": 1.0
 },
 {
 "debut": 7.52,
-"fin": 8.04,
+"fin": 8.06,
 "mot": "qu'Obi-Wan,",
-"confiance": 0.51
+"confiance": 0.56
 },
 {
 "debut": 8.08,
@@ -153,7 +159,7 @@
 "debut": 8.24,
 "fin": 8.74,
 "mot": "Ronaldinho.",
-"confiance": 0.92
+"confiance": 0.91
 },
 {
 "debut": 9.1,
@@ -171,17 +177,17 @@
 "debut": 9.94,
 "fin": 10.0,
 "mot": "mec.",
-"confiance": 0.86
+"confiance": 0.81
 },
 {
 "debut": 10.4,
 "fin": 10.64,
 "mot": "En",
-"confiance": 0.61
+"confiance": 0.64
 },
 {
 "debut": 10.64,
-"fin": 10.76,
+"fin": 10.78,
 "mot": "fait,",
 "confiance": 1.0
 },
@@ -189,16 +195,16 @@
 "debut": 10.88,
 "fin": 10.88,
 "mot": "moi,",
-"confiance": 0.98
+"confiance": 0.97
 },
 {
 "debut": 10.94,
-"fin": 11.06,
+"fin": 11.08,
 "mot": "j'aime",
 "confiance": 1.0
 },
 {
-"debut": 11.06,
+"debut": 11.08,
 "fin": 11.2,
 "mot": "bien",
 "confiance": 1.0
@@ -213,7 +219,7 @@
 "debut": 11.34,
 "fin": 11.5,
 "mot": "fait",
-"confiance": 0.98
+"confiance": 0.99
 },
 {
 "debut": 11.5,
@@ -225,7 +231,7 @@
 "debut": 11.88,
 "fin": 12.02,
 "mot": "soit",
-"confiance": 0.69
+"confiance": 0.63
 },
 {
 "debut": 12.02,
@@ -235,12 +241,12 @@
 },
 {
 "debut": 12.2,
-"fin": 12.42,
+"fin": 12.4,
 "mot": "trop",
 "confiance": 1.0
 },
 {
-"debut": 12.42,
+"debut": 12.4,
 "fin": 12.66,
 "mot": "fort,",
 "confiance": 1.0
@@ -267,13 +273,13 @@
 "debut": 13.78,
 "fin": 13.96,
 "mot": "putain",
-"confiance": 0.97
+"confiance": 0.98
 },
 {
 "debut": 13.96,
 "fin": 14.2,
 "mot": "d'humain,",
-"confiance": 0.95
+"confiance": 0.96
 },
 {
 "debut": 14.26,
@@ -330,10 +336,16 @@
 "confiance": 1.0
 },
 {
-"debut": 15.6,
+"debut": 15.34,
+"fin": 15.44,
+"mot": "tas,",
+"confiance": 0.36
+},
+{
+"debut": 15.56,
 "fin": 15.84,
 "mot": "c'est",
-"confiance": 0.84
+"confiance": 0.65
 },
 {
 "debut": 15.84,
