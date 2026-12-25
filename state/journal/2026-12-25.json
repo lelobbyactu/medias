@@ -3122,6 +3122,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T14:33:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CallousAliveMagpieTriHard-r0lzG7UVqShNtmV9",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/SourAnimatedPoultryTheThing-2rHetuXfYSOEFkej",
+      "streamer": "manatylol",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CallousAliveMagpieTriHard-r0lzG7UVqShNtmV9",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ils back, c'est devenu nerf. beam longer activate. Et puis ils Magneto power. sûr qu'il y a Black Panther Clause. Oh, full. Looks like Doom is... Doomed. you see what ranks I've been eliminating? if I"
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/SourAnimatedPoultryTheThing-2rHetuXfYSOEFkej",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tuer le keuf et les autres ok on appuie sur f et là on essaie de tuer le mec vous voyez le mec il est là je sors le flic y'a un mec go tuer tuer y'a un mec dans le buisson aussi j'ai plus je suis mort"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14845,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
