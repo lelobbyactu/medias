@@ -1779,6 +1779,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T23:32:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/AbnegateMiniatureDelicataBatChest-RILe1meUl8HhDJBR",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/AlertBetterAsparagusHoneyBadger-ISQZA1quKyfEMKjC",
+      "streamer": "mehdoche",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/AbnegateMiniatureDelicataBatChest-RILe1meUl8HhDJBR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "augmente va parler du Yone de Nito j'ai hâte de le voir il fait son petit boucan ce Yone il essaye mais bon il est un peu steak en diamant du coup c'est déjà bien il s'est fait une place quand même al"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/AlertBetterAsparagusHoneyBadger-ISQZA1quKyfEMKjC",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "viens indéguadé, j'suis venu pour t'abasser, ce soir tu vas pleurer K1 ne veut pas de toi, personne ne veut de toi Mais j'te monte sur le toit, j'te jette, j'te là Magon t'a attaqué, va falloir assume"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15390,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
