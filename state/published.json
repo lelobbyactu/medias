@@ -4105,7 +4105,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Locklear panique en direct devant l'hôtel des ventes sur WoW alors qu'il risque de subir un putsch et d'être forcé à faire la marche de la honte pour éponger sa dette envers sa guilde.",
+    "raison": "Gros streamer de la liste blanche (Locklear) avec un extrait drôle et punchy découpé à 20s.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": "pas de place pour un cadre 4:3 hors de la webcam → secours make_reel.py (16:9, Instagram + TikTok)"
+   }
   }
  ]
 }
