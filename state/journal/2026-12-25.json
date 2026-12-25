@@ -1936,6 +1936,52 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T02:36:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [
+    "Aucun nouveau tweet ni clip récent pertinent n'a été collecté lors de cette session (les sources Twitch affichant des clips datant de plusieurs jours). Souhaitez-vous élargir la recherche ou forcer une relance de la veille ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 0,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ObeseHonorableTigerMikeHogu-SnQqcUTHfjqEN89L",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EnchantingProudBatteryNotLikeThis-R46axhpFl0wC0Nbf",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CogentHeadstrongOysterRitzMitz-gksGd1cYW-_aah3w",
+      "streamer": "jltomy",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15458,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
