@@ -2885,6 +2885,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T13:32:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Squeezie lâche une action folle sur Valorant en direct, 6)\nNon ajoutés à la file : squeezie-valorant-action-folle-2026-12-18 : déjà monté ou publié\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/twiks/clip/ObservantResourcefulSproutDansGame-lKD2X1tHmf5Ws-jk",
+      "streamer": "twiks",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/CaringInspiringDolphinOhMyDog--8YZEOu4fVrCCNn9",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/CaringInspiringDolphinOhMyDog--8YZEOu4fVrCCNn9",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "On a direct, du coup, il redirige sur Cozy et Boster. La ligne cassée, la ligne cassée, il est incroyable. Là, il fait un premier kill Oh, oh, oh, oh, flash. vas-y Attends, où tu es ? Oui, c'est bon, "
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/ObservantResourcefulSproutDansGame-lKD2X1tHmf5Ws-jk",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "a un flic devant à moi ouais Faut m'aider, nice Eh, go le grenade, t'es prêt ? Ah le grenade, la lambeau regarde, il ne bouge pas Vas-y 2, 3, go Ok, it's time Il faisait du shadow boxing frère quand i"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "squeezie-valorant-action-folle-2026-12-18 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15346,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
