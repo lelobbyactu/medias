@@ -173,6 +173,19 @@ def proche(it, e):
     meme = (it.get("origin") or "").lower() == (e.get("origin") or "").lower()
     return n >= 3 and (j >= 0.5 or (meme and j >= 0.4))
 
+def autre_moment(it, e):
+    """Deux clips Twitch d'un même streamer qui montrent des moments DIFFÉRENTS : ni fusion, ni refus « déjà traité » (25 déc. 2026).
+    Même live : comparés à la seconde près dans le live ; sinon à leur heure de création, puis aux mots du sujet."""
+    u, v = it.get("source_tweet") or "", e.get("source_tweet") or ""
+    if "twitch.tv" not in u or "twitch.tv" not in v or u == v: return False
+    if it.get("live_id") and e.get("live_id"):
+        if it["live_id"] != e["live_id"]: return True
+        if it.get("live_s") is not None and e.get("live_s") is not None: return abs(it["live_s"] - e["live_s"]) > 120
+    a, b = parse(it.get("source_time_utc")), parse(e.get("source_time_utc"))
+    if a and b and abs((a - b).total_seconds()) <= 600: return False
+    m, n = _mots(it.get("topic")), _mots(e.get("topic"))
+    return not m or not n or len(m & n) / min(len(m), len(n)) < 0.5
+
 # ---------- commandes ----------
 def cmd_queries(a):
     c = cfg(); m = load(M, {}); t = now()
@@ -236,12 +249,14 @@ def cmd_add(a):
             if it.get("score") is None or not all(it.get(k) for k in ("type", "topic", "topic_key", "origin", "source_tweet", "source_time_utc")):
                 res["ignores"].append((it.get("topic_key"), "champs manquants")); continue
             alix = bool(it.get("choix_alix"))
+            if any(x.get("topic_key") == it["topic_key"] and autre_moment(it, x) for x in q["candidates"] + p["posts"]):
+                it["topic_key"] += "-" + parse(it["source_time_utc"]).strftime("%d%H%M")   # clé d'un autre moment du même streamer
             if any(x.get("source_tweet") == it["source_tweet"] or x.get("topic_key") == it["topic_key"]
                    for x in p["posts"] if x.get("status") in (ACTIF if alix else PRIS)):
                 res["ignores"].append((it["topic_key"], "déjà monté ou publié")); continue
             ex = next((e for e in q["candidates"] if e.get("topic_key") == it["topic_key"] or e.get("source_tweet") == it["source_tweet"]), None)
             if not ex:   # même sujet sous un autre nom, encore ouvert ou fermé depuis moins de 48 h → fusion, pas de doublon
-                ex = next((e for e in q["candidates"] if proche(it, e) and (e["status"] == "en_attente"
+                ex = next((e for e in q["candidates"] if proche(it, e) and not autre_moment(it, e) and (e["status"] == "en_attente"
                            or (t - parse(e.get("closed_at_utc") or e["added_at_utc"])).total_seconds() < 48 * 3600)), None)
             ttl_h = c["ttl_hours"]
             if ex:
@@ -284,6 +299,8 @@ def cmd_add(a):
                     e.update({"choix_alix": True, "note_alix": it.get("note_alix")})
                     for k in ("avertissement", "reprise", "credit"):
                         if it.get(k): e[k] = it[k]
+                for k in ("live_id", "live_s"):
+                    if it.get(k) is not None: e[k] = it[k]
                 q["candidates"].append(e); res["ajoutes"].append(e["id"])
             if alix and it.get("local_file"):   # vidéo du reel choisi : rangée dans le dépôt, dans la même transaction
                 rel = f"{ALIX_DIR}/{re.sub(r'[^a-z0-9]+', '-', it['topic_key'].lower()).strip('-')}.mp4"
@@ -309,7 +326,7 @@ def rank(q, p):
         age = (t - parse(e["source_time_utc"])).total_seconds() / 3600
         bonus = 1 if age < 2 else (0 if age < 4 else -1)
         cands.append((e["score"] + bonus, e, age))
-    cands.sort(key=lambda x: (0, -note_choix(x[1]), x[1]["added_at_utc"]) if x[1].get("choix_alix") else (1, -x[0], ""))
+    cands.sort(key=lambda x: (0, -note_choix(x[1]), x[1]["added_at_utc"]) if x[1].get("choix_alix") else (1, -x[0], x[2]))   # à note égale, le plus frais
     return cands
 
 def cmd_slot(a):

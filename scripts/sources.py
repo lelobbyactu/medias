@@ -175,7 +175,8 @@ class Collector:
                    "channel": by_id.get(cl["broadcaster_id"], cl["broadcaster_name"].lower()), "lang": cl.get("language"),
                    "metrics": {"views": views, "views_per_h": int(vel), "duration_s": cl.get("duration"),
                                "game": games.get(cl.get("game_id"), ""), "streamer": cl["broadcaster_name"], "suivi": tracked,
-                               "clippeurs_meme_moment": multi, "vs_norme_chaine": rel, "clips_chaine": nclips},
+                               "clippeurs_meme_moment": multi, "vs_norme_chaine": rel, "clips_chaine": nclips,
+                               "live_id": cl.get("video_id"), "live_s": cl.get("vod_offset")},
                    "hint": 2 * math.log10(max(views, 1)) - 1 + (1 if tracked else 0)
                            + min(multi - 1, 3) + (1 if rel >= 3 and nclips >= 3 else 0)})
         return f"{len(ids)} chaînes suivies, {len(fr)} lives FR lus, {len(clips)} clips retenus"
@@ -342,7 +343,7 @@ def brief(items, since=None, n=20):
     rows = []
     for i in sel[:n]:
         m = i.get("metrics", {})
-        keep = {k: m[k] for k in ("views", "views_per_h", "viewers", "score", "comments", "duration_s", "game", "streamer", "suivi", "clippeurs_meme_moment", "vs_norme_chaine", "players", "peak_24h", "flair", "link") if m.get(k) not in (None, "")}
+        keep = {k: m[k] for k in ("views", "views_per_h", "viewers", "score", "comments", "duration_s", "game", "streamer", "suivi", "clippeurs_meme_moment", "vs_norme_chaine", "players", "peak_24h", "flair", "link", "live_id", "live_s") if m.get(k) not in (None, "")}
         rows.append({"id": i["id"], "kind": i["kind"], "hint": i.get("hint"), "title": i["title"][:160], "channel": i.get("channel"),
                      "created_utc": i.get("created_utc"), "url": i.get("url"), "media_url": i.get("media_url") or None, **keep})
     return {"total_nouveaux": len(sel), "items": rows}
