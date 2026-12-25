@@ -71,6 +71,7 @@ def actu(debut, t, posts, entrees, etat, pb, infos, recu):
         verdict = parse((x.get("juge_claude") or {}).get("utc"))
         if s == "a_juger" and juge_passe: pb("actu", "juge_manque", f"{nom} attend encore le juge")
         if s == "a_valider" and not x.get("telegram_msg"): pb("actu", "telegram_manque", f"{nom} validé par le juge, pas envoyé")
+        if s == "a_valider" and x.get("titre_rate"): pb("actu", "titre_rate", f"{nom} envoyé sans le titre du juge : {x['titre_rate']}")
         if s == "retouche" and etat != "en_cours" and (not verdict or verdict < debut): pb("actu", "v2_manquee", f"{nom} : retouche pas faite")
         if s == "en_cours" and etat != "en_cours" and cree and t - cree < dt.timedelta(days=1): pb("actu", "montage_coince", nom)
         if s == "echec" and cree and cree >= debut: pb("actu", "post_en_echec", f"{nom} : {x.get('note', '')}")
