@@ -4040,13 +4040,31 @@
   },
   {
    "id": "0138-25_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Kamet0 compare Obi-Wan à Ronaldinho en plein débat sur Star Wars",
    "origin": "kamet0",
    "source_tweet": "https://www.twitch.tv/kamet0/clip/ExquisiteRamshackleTortoiseBrainSlug-RIgAVqYrbqpItxhZ",
    "queue_id": "c-20261225-0204-kamet0-obi-wan-ronaldinho-star-wars-2026",
-   "reserved_at_utc": "2026-12-25T07:15:31Z"
+   "reserved_at_utc": "2026-12-25T07:15:31Z",
+   "clip": {
+    "url": "https://www.twitch.tv/kamet0/clip/ExquisiteRamshackleTortoiseBrainSlug-RIgAVqYrbqpItxhZ",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "kamet0-obi-wan-ronaldinho-star-wars-2026-12-24",
+   "expires_at_utc": "2026-12-31T03:17:44Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-25T07:16:19Z",
+   "titre": "Kameto compare *Obi-Wan*|à Ronaldinho en live",
+   "legende": "Kameto a sorti une comparaison lunaire en plein débat sur Star Wars. Tu es d'accord avec sa théorie ?\n\nClip : twitch.tv/kamet0\n\n#kameto #starwars #twitchfr #ronaldinho #debat",
+   "titres_alt": [
+    "Kameto explique pourquoi|Obi-Wan est le *Ronaldinho* de Star Wars",
+    "Pour Kameto Obi-Wan|est le *Ronaldinho* des Jedi"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
