@@ -2320,6 +2320,43 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T06:02:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [
+    "Le clip de Locklear contient une phrase très ambiguë sur les mineurs (« les mineurs j'aime bien »). Même s'il s'agit vraisemblablement d'une sortie ironique ou d'une mauvaise lecture du chat, est-ce qu'on applique l'exclusion sur les mineurs et les propos limites, ou on laisse Alix trancher à la validation ? Par défaut, mis en candidat avec score bas."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/OriginalFilthyTardigradeLitFam-u95FwEnX6tnYvu0O",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ah ok ok ok les mineurs j'aime bien j'aime bien j'aime bien t'as parlé des mineurs j'aime bien effectivement"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15000,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
