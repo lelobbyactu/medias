@@ -1625,6 +1625,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-25T01:03:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Domingo fait gagner une PS5 à un viewer en direct, 6)\nNon ajoutés à la file : domingo-gagne-ps5-viewer-2026-12-24 : déjà ecarte\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ColorfulRamshackleShrewMoreCowbell-aAcUNfok53IOv8Vg",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/LazyTangibleSnoodShadyLulu-i0fGexGpFDlkG2df",
+      "streamer": "noahlunsi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CourageousObliqueMochaTheThing-gIlTRyhJTN53AR17",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CourageousObliqueMochaTheThing-gIlTRyhJTN53AR17",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Smarties, on va tirer au sort en premier pour Smarties Smarties Alors Ok Smarties Il nous reste 5 clons Smarties qui gagne la play Smarties félicitations Putain c'est le brum C'est pas celui qui a le "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ColorfulRamshackleShrewMoreCowbell-aAcUNfok53IOv8Vg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pouvaient mettre une de 6 minutes, gueule, ils... c'est vrai ! une privilège, toi ! on va arriver là, moment ! une aide, c'est pas une aide sur les distances. Moi, je veux savoir trop de vrai, c'est q"
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/LazyTangibleSnoodShadyLulu-i0fGexGpFDlkG2df",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "exemple pour toi Iniesta c'est un génie ? Iniesta c'est pas un génie Pourquoi c'est pas un génie ? La calvitie ? C'est pas un génie Iniesta avec le ballon Iniesta c'est pas un génie ? Mais non t'aies "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "domingo-gagne-ps5-viewer-2026-12-24 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15868,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
