@@ -969,6 +969,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T21:34:17Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 découvre les dialogues de Star Wars et réagit en direct, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EncouragingPolitePotatoBleedPurple-ttlEUFGyBGdg9Lq6",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HedonisticVibrantPineappleSuperVinlin-vK23TAF3y0NdeNW-",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ClumsyDeliciousKimchiShadyLulu-ZUGPvg-pJsApL_s5",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SuaveTangiblePorcupineHeyGirl-RluYGXk1eGqIUkTy",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/HonestHilariousDelicataKappaPride-JyYffaJcMAlvmcoc",
+      "streamer": "kindalegoat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/DirtyHonorableVelociraptorLeeroyJenkins-KeARlJ8DZw0337TK",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EncouragingPolitePotatoBleedPurple-ttlEUFGyBGdg9Lq6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HedonisticVibrantPineappleSuperVinlin-vK23TAF3y0NdeNW-",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "d'expliquer que la la mairie de new york allait faire des places pas chères pour les new york et pauvre pour qu'ils puissent aller au théâtre et à l'opéra parce que le théâtre et l'opéra ça fait parti"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/DirtyHonorableVelociraptorLeeroyJenkins-KeARlJ8DZw0337TK",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "chaque fois il me baisse comme ça A chaque fois vous me baisse les gars A chaque fois vous me baisse les gars Ah j'en ai marre Containment inventory Manual access requires last two digits for each Des"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Ouais, ouais, ouais, c'est tout ce qu'ils voulaient. Oh non, non. On a créé ce qu'ils voulaient exactement. suis sûr, les enfants doivent être gardés. Il faut les cacher quelque part où les sites ne p"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ClumsyDeliciousKimchiShadyLulu-ZUGPvg-pJsApL_s5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Bon messieurs, très concentré. Très bien. Laisse-moi faire la voiture. Van. Putain, connard. Des fils de pute, faites attention les gars. Descendez pas. Oh je suis mal p***. Ça pêche là."
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/HonestHilariousDelicataKappaPride-JyYffaJcMAlvmcoc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Rentre dans la cage vas voir c'est quoi aboie plus fort quand je te parle Plus fort Les gars vous savez que je suis choqué de cette vidéo Mais vous savez que je suis choqué Rentre dans la cage la tête"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/SuaveTangiblePorcupineHeyGirl-RluYGXk1eGqIUkTy",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "tout ça pour rien mais continue ta course oui Raphael a quitté l'hyper des victoires"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17993,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
