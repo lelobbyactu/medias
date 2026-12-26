@@ -502,43 +502,6 @@
    "closed_at_utc": "2026-12-25T09:02:16Z"
   },
   {
-   "id": "c-20261224-1733-locklear-jeu-detruit-irl-vie-privee-2026",
-   "added_at_utc": "2026-12-24T17:33:19Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Locklear confesse en direct que le jeu le détruit IRL et qu'il ne fait plus rien d'autre",
-   "topic_key": "locklear-jeu-detruit-irl-vie-privee-2026-12-18",
-   "origin": "locklear",
-   "source_tweet": "https://www.twitch.tv/locklear/clip/VictoriousBreakableMoonHeyGirl-hsvEIj8r6Ha6D6l2",
-   "primary_source": "https://www.twitch.tv/locklear/clip/VictoriousBreakableMoonHeyGirl-hsvEIj8r6Ha6D6l2",
-   "source_time_utc": "2026-12-18T21:36:09Z",
-   "expires_at_utc": "2026-12-20T09:36:09Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "locklear"
-   ],
-   "media_url": "https://www.twitch.tv/locklear/clip/VictoriousBreakableMoonHeyGirl-hsvEIj8r6Ha6D6l2",
-   "media_repo_path": "",
-   "angle": "Confession cash de Locklear sur sa descente aux enfers niveau hygiène de vie à cause du jeu",
-   "titles": [
-    "Locklear avoue en direct que le jeu détruit sa vie IRL",
-    "Quand Locklear réalise qu'il ne fait plus rien d'autre que jouer"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 723,
-    "releve_utc": "2026-12-24T17:33:05Z"
-   },
-   "closed_at_utc": "2026-12-24T18:03:25Z"
-  },
-  {
    "id": "c-20261224-1833-antoinedaniel-millionnaire-gta6-2026-12",
    "added_at_utc": "2026-12-24T18:33:21Z",
    "found_by": "sources:twitch_clip",
@@ -2188,6 +2151,44 @@
    "live_id": "2965759721",
    "live_s": 13440,
    "closed_at_utc": "2026-12-26T17:02:38Z"
+  },
+  {
+   "id": "c-20261226-1804-domingo-bloque-calcul-7-fois-6-2026-12-2",
+   "added_at_utc": "2026-12-26T18:04:30Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Domingo bloque lamentablement sur un calcul de base en direct",
+   "topic_key": "domingo-bloque-calcul-7-fois-6-2026-12-22",
+   "origin": "domingo",
+   "source_tweet": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
+   "primary_source": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
+   "source_time_utc": "2026-12-22T14:08:32Z",
+   "expires_at_utc": "2026-12-29T14:08:32Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "domingo"
+   ],
+   "media_url": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
+   "media_repo_path": "",
+   "angle": "Domingo galère sur un simple 7 x 6 et balance qu'on abrutit la jeunesse.",
+   "titles": [
+    "Domingo bloque totalement sur un calcul de base en direct",
+    "Quand Domingo bug sur une multiplication simple en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2420,
+    "releve_utc": "2026-12-26T18:03:30Z"
+   },
+   "live_id": "2965807045",
+   "live_s": 769
   }
  ]
 }
