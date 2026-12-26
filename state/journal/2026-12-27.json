@@ -1076,6 +1076,255 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T22:05:47Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 9 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Mastu s'embrouille en direct sur la synchro de ses prises de vue avec Théo, 6)\nÉcartés journalisés : 8",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 9,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 9,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MagnificentGoodPheasantArsonNoSexy-9ZsFUpXgnivEPYi2",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BombasticAlluringHabaneroCharlietheUnicorn-Q-Gfy5fKI-vKZxRj",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/TenaciousRelentlessDaikonPJSalt-AbS_FWvJIKuUHXi3",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/DistinctAggressiveZucchiniAllenHuhu-ecRdArom3lLX99C6",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youss2ko/clip/BlazingColdChamoisAMPEnergyCherry-XiAoXTx864GAphfa",
+      "streamer": "youss2ko",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/GenerousArtsySkirretCopyThis-ORCLuqFEZQOdNNQz",
+      "streamer": "theguill84",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/HealthyColorfulPlumageArsonNoSexy-CplzL8FuO9S5fteb",
+      "streamer": "shisheyu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mizitw/clip/ResilientTrappedAppleKreygasm-QLn4Awn_dInYHqZ-",
+      "streamer": "mizitw",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PowerfulBloodyHamburgerTF2John-ftKx67Z0GbLMrjOs",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/BombasticAlluringHabaneroCharlietheUnicorn-Q-Gfy5fKI-vKZxRj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je vais utiliser ce a kills. Oh dang."
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MagnificentGoodPheasantArsonNoSexy-9ZsFUpXgnivEPYi2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "je sais pas trop. A mon avis c'est une section qui existe depuis des années. Qui sont jamais enlevées. Il y en a 1 500 000 personnes là. Tu peux me trouver STP ? Ouais t'inquiète. T'inquiète, t'inquiè"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PowerfulBloodyHamburgerTF2John-ftKx67Z0GbLMrjOs",
+      "note": 6,
+      "rire_s": 1.9,
+      "parole": "C'est sacros ! C'est premier rendu le final. va voir sur des sacros ! On leur montre pas comme hier je pense. Faut qu'il soit bien le TikTok les gars ! C'est des sacros ! C'est catastrophique ! Je cro"
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/TenaciousRelentlessDaikonPJSalt-AbS_FWvJIKuUHXi3",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "Tout simplement, ça allume au moment, ça va et toi ? Ça va tranquille. J'espère que vous allez oublier la gamme d'avants pour pas que vous votiez direct quand même. Bah moi j'avoue que je te save les "
+     },
+     {
+      "url": "https://www.twitch.tv/youss2ko/clip/BlazingColdChamoisAMPEnergyCherry-XiAoXTx864GAphfa",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Là, si vous voulez, wesh, prenez l'eskip, wesh. Oh, non, t'as là, c'est trop. Oh, non, t'as là, c'est trop. Oh, non, t'as là, c'est trop cette application."
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/DistinctAggressiveZucchiniAllenHuhu-ecRdArom3lLX99C6",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "mais c'est Chloé ? C'est Chloé ouai ? C'est incroyable .O elle est comme ça ! Ah c'est exceptionnel ! Oh c'est exceptionnel !"
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/HealthyColorfulPlumageArsonNoSexy-CplzL8FuO9S5fteb",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "lui ! Oula ! Mais... Bah... C'est plus. Il m'a redonné de l'énergie, trop cool. Mais qu'est-ce qu'il fait ?"
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/GenerousArtsySkirretCopyThis-ORCLuqFEZQOdNNQz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "hyper bien détaillé tu vois tu comprends ce que je veux dire une crevette ok au bout de 3 je me demande où le fromage dans le plat non mais ouais c'est clair franchement je sais pas cette année ce qu'"
+     },
+     {
+      "url": "https://www.twitch.tv/mizitw/clip/ResilientTrappedAppleKreygasm-QLn4Awn_dInYHqZ-",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "casse les billets. pas envie d'en parler chez la Kados. J'ai plus envie d'en parler. J'ai envie d'en parler. allez allez allez une galipette j'en ai rien à foutre. J'vais dire j'fais une salopette. Oh"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19004,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
