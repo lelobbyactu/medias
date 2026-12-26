@@ -2497,6 +2497,47 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-26T07:02:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : XababTV balance qu'on lui lance des Kiri-goûters dans la rue en l'insultant à cause de ses propos sur Amy et Shadow, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
+      "streamer": "xababtv",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/xababtv/clip/PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "C'est trop chiant, je vous le dis, voilà, j'en ai marre. J'en ai marre en ce moment. En ce moment, je me fais menacer, insulter tout le temps. Je sors de chez moi, ça me lance des kirigoutés dessus en"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15104,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
