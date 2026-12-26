@@ -85,6 +85,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T16:33:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Joueur du Grenier s'emporte en direct en refusant la contrebande dans son aéroport, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/EagerAstuteEelPanicVis-F0hEzc35yJSnBbiN",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/PrettiestIronicMeerkatNotATK-PtIyD5-UE38fZnO6",
+      "streamer": "kaatsup",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HyperEnticingGaragePartyTime-tFVXdwKf3UsSby3b",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/CreativeStylishCormorantBudBlast-rAe4rL1nCsWgz2OE",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BreakableAggressiveFungusPanicVis-_sp7Zfzat2h16OhK",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/humility/clip/RelievedPerfectScallionChefFrank-6_cmfn94QQEzW10q",
+      "streamer": "humility",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HyperEnticingGaragePartyTime-tFVXdwKf3UsSby3b",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je perds des cheveux, je perds des neurones, je perds... C'est supposé être un moment excitant, sympa, et au lieu de ça, je vais vous courir après pour vous offrir des cadeaux. Je vais vous vous attra"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/BreakableAggressiveFungusPanicVis-_sp7Zfzat2h16OhK",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Pas de contrebande dans mon aéroport !"
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/CreativeStylishCormorantBudBlast-rAe4rL1nCsWgz2OE",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "trop facile d'être mère et impactant Orne, en vrai Orne je suis d'accord Orne je suis d'accord je pense qu'on peut dire Orne on peut dire Oléna aussi la journaliste de Sana Oléna ouais je suis d'accor"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/EagerAstuteEelPanicVis-F0hEzc35yJSnBbiN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vas-y Inokzak ! Michou contre Inokzak ! C'est emplématique comme duel ! Inokzak il prend montage mais Michou prend la montage ! la la la la la la la la la la la la la la la la la la la la la la la la "
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/PrettiestIronicMeerkatNotATK-PtIyD5-UE38fZnO6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "gumboxes, ta tenue, tes petits chats, ton talent pour l'escalade. Ah oui, j'avoue, c'est pour ça que je grimpe le serpent de Noël. J'ai mangé tout ça avec Noël et Minecraft, alors que je n'y ai jamais"
+     },
+     {
+      "url": "https://www.twitch.tv/humility/clip/RelievedPerfectScallionChefFrank-6_cmfn94QQEzW10q",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Je ne peux plus laisser mon fils regarder tes lives le temps tu as la vulgarité facile Merci pour tout je retire mon sub On se croirait sur un stream de Feka Tu n'as jamais été sub à la chaîne Tu me s"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17867,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
