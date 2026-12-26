@@ -1,0 +1,94 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.72,0:00:01.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AH{\c&HFFFFFF&} P***** IL A REMIS
+Dialogue: 0,0:00:01.18,0:00:01.52,Sub,,0,0,0,,{\pos(540,1428)}AH {\c&H3DFFF2&}P*****{\c&HFFFFFF&} IL A REMIS
+Dialogue: 0,0:00:01.52,0:00:01.62,Sub,,0,0,0,,{\pos(540,1428)}AH P***** {\c&H3DFFF2&}IL{\c&HFFFFFF&} A REMIS
+Dialogue: 0,0:00:01.62,0:00:01.72,Sub,,0,0,0,,{\pos(540,1428)}AH P***** IL {\c&H3DFFF2&}A{\c&HFFFFFF&} REMIS
+Dialogue: 0,0:00:01.72,0:00:01.88,Sub,,0,0,0,,{\pos(540,1428)}AH P***** IL A {\c&H3DFFF2&}REMIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.88,0:00:02.00,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UNE{\c&HFFFFFF&} STORY
+Dialogue: 0,0:00:02.00,0:00:02.26,Sub,,0,0,0,,{\pos(540,1428)}UNE {\c&H3DFFF2&}STORY{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.26,0:00:02.38,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} RELANCEMENT
+Dialogue: 0,0:00:02.38,0:00:02.84,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}RELANCEMENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.84,0:00:02.96,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EN{\c&HFFFFFF&} MODE 50 HEURES
+Dialogue: 0,0:00:02.96,0:00:03.18,Sub,,0,0,0,,{\pos(540,1428)}EN {\c&H3DFFF2&}MODE{\c&HFFFFFF&} 50 HEURES
+Dialogue: 0,0:00:03.18,0:00:04.32,Sub,,0,0,0,,{\pos(540,1428)}EN MODE {\c&H3DFFF2&}50{\c&HFFFFFF&} HEURES
+Dialogue: 0,0:00:04.32,0:00:04.62,Sub,,0,0,0,,{\pos(540,1428)}EN MODE 50 {\c&H3DFFF2&}HEURES{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.62,0:00:04.76,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DE{\c&HFFFFFF&} LIVE NON-STOP
+Dialogue: 0,0:00:04.76,0:00:04.98,Sub,,0,0,0,,{\pos(540,1428)}DE {\c&H3DFFF2&}LIVE{\c&HFFFFFF&} NON-STOP
+Dialogue: 0,0:00:04.98,0:00:06.14,Sub,,0,0,0,,{\pos(540,1428)}DE LIVE {\c&H3DFFF2&}NON-STOP{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.74,0:00:07.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}STORY{\c&HFFFFFF&} 50 HEURES DE LIVE
+Dialogue: 0,0:00:07.18,0:00:07.54,Sub,,0,0,0,,{\pos(540,1428)}STORY {\c&H3DFFF2&}50{\c&HFFFFFF&} HEURES DE LIVE
+Dialogue: 0,0:00:07.54,0:00:07.84,Sub,,0,0,0,,{\pos(540,1428)}STORY 50 {\c&H3DFFF2&}HEURES{\c&HFFFFFF&} DE LIVE
+Dialogue: 0,0:00:07.84,0:00:07.94,Sub,,0,0,0,,{\pos(540,1428)}STORY 50 HEURES {\c&H3DFFF2&}DE{\c&HFFFFFF&} LIVE
+Dialogue: 0,0:00:07.94,0:00:08.12,Sub,,0,0,0,,{\pos(540,1428)}STORY 50 HEURES DE {\c&H3DFFF2&}LIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.12,0:00:08.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}NON-STOP{\c&HFFFFFF&} VOUS KIFFEZ
+Dialogue: 0,0:00:08.54,0:00:08.70,Sub,,0,0,0,,{\pos(540,1428)}NON-STOP {\c&H3DFFF2&}VOUS{\c&HFFFFFF&} KIFFEZ
+Dialogue: 0,0:00:08.70,0:00:09.78,Sub,,0,0,0,,{\pos(540,1428)}NON-STOP VOUS {\c&H3DFFF2&}KIFFEZ{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.05,0:00:15.47,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BRO{\c&HFFFFFF&} A PAS VU
+Dialogue: 0,0:00:15.47,0:00:15.85,Sub,,0,0,0,,{\pos(540,1428)}BRO {\c&H3DFFF2&}A{\c&HFFFFFF&} PAS VU
+Dialogue: 0,0:00:15.85,0:00:16.03,Sub,,0,0,0,,{\pos(540,1428)}BRO A {\c&H3DFFF2&}PAS{\c&HFFFFFF&} VU
+Dialogue: 0,0:00:16.03,0:00:16.19,Sub,,0,0,0,,{\pos(540,1428)}BRO A PAS {\c&H3DFFF2&}VU{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.19,0:00:16.29,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} SOLEIL DEPUIS 3 JOURS
+Dialogue: 0,0:00:16.29,0:00:16.57,Sub,,0,0,0,,{\pos(540,1428)}LE {\c&H3DFFF2&}SOLEIL{\c&HFFFFFF&} DEPUIS 3 JOURS
+Dialogue: 0,0:00:16.57,0:00:16.81,Sub,,0,0,0,,{\pos(540,1428)}LE SOLEIL {\c&H3DFFF2&}DEPUIS{\c&HFFFFFF&} 3 JOURS
+Dialogue: 0,0:00:16.81,0:00:17.09,Sub,,0,0,0,,{\pos(540,1428)}LE SOLEIL DEPUIS {\c&H3DFFF2&}3{\c&HFFFFFF&} JOURS
+Dialogue: 0,0:00:17.09,0:00:17.37,Sub,,0,0,0,,{\pos(540,1428)}LE SOLEIL DEPUIS 3 {\c&H3DFFF2&}JOURS{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.37,0:00:17.55,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS SORTEZ
+Dialogue: 0,0:00:17.55,0:00:17.65,Sub,,0,0,0,,{\pos(540,1428)}LES {\c&H3DFFF2&}GARS{\c&HFFFFFF&} SORTEZ
+Dialogue: 0,0:00:17.65,0:00:18.01,Sub,,0,0,0,,{\pos(540,1428)}LES GARS {\c&H3DFFF2&}SORTEZ{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.01,0:00:18.11,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} DE LÀ LE FOOTBALL
+Dialogue: 0,0:00:18.11,0:00:18.27,Sub,,0,0,0,,{\pos(540,1428)}LE {\c&H3DFFF2&}DE{\c&HFFFFFF&} LÀ LE FOOTBALL
+Dialogue: 0,0:00:18.27,0:00:18.35,Sub,,0,0,0,,{\pos(540,1428)}LE DE {\c&H3DFFF2&}LÀ{\c&HFFFFFF&} LE FOOTBALL
+Dialogue: 0,0:00:18.35,0:00:18.53,Sub,,0,0,0,,{\pos(540,1428)}LE DE LÀ {\c&H3DFFF2&}LE{\c&HFFFFFF&} FOOTBALL
+Dialogue: 0,0:00:18.53,0:00:18.85,Sub,,0,0,0,,{\pos(540,1428)}LE DE LÀ LE {\c&H3DFFF2&}FOOTBALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.85,0:00:19.01,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} A CHANGÉ MAIS QUEL
+Dialogue: 0,0:00:19.01,0:00:19.11,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}A{\c&HFFFFFF&} CHANGÉ MAIS QUEL
+Dialogue: 0,0:00:19.11,0:00:19.99,Sub,,0,0,0,,{\pos(540,1428)}IL A {\c&H3DFFF2&}CHANGÉ{\c&HFFFFFF&} MAIS QUEL
+Dialogue: 0,0:00:19.99,0:00:20.43,Sub,,0,0,0,,{\pos(540,1428)}IL A CHANGÉ {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} QUEL
+Dialogue: 0,0:00:20.43,0:00:20.83,Sub,,0,0,0,,{\pos(540,1428)}IL A CHANGÉ MAIS {\c&H3DFFF2&}QUEL{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.83,0:00:21.81,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}B*****{\c&HFFFFFF&} AH LE B*****
+Dialogue: 0,0:00:21.81,0:00:22.49,Sub,,0,0,0,,{\pos(540,1428)}B***** {\c&H3DFFF2&}AH{\c&HFFFFFF&} LE B*****
+Dialogue: 0,0:00:22.49,0:00:22.71,Sub,,0,0,0,,{\pos(540,1428)}B***** AH {\c&H3DFFF2&}LE{\c&HFFFFFF&} B*****
+Dialogue: 0,0:00:22.71,0:00:23.71,Sub,,0,0,0,,{\pos(540,1428)}B***** AH LE {\c&H3DFFF2&}B*****{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.00,0:00:25.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} LA PHOTO ELLE EST
+Dialogue: 0,0:00:25.42,0:00:25.58,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}LA{\c&HFFFFFF&} PHOTO ELLE EST
+Dialogue: 0,0:00:25.58,0:00:25.86,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA {\c&H3DFFF2&}PHOTO{\c&HFFFFFF&} ELLE EST
+Dialogue: 0,0:00:25.86,0:00:25.98,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA PHOTO {\c&H3DFFF2&}ELLE{\c&HFFFFFF&} EST
+Dialogue: 0,0:00:25.98,0:00:26.08,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA PHOTO ELLE {\c&H3DFFF2&}EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.08,0:00:26.32,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TELLEMENT{\c&HFFFFFF&} ASSASSINE
+Dialogue: 0,0:00:26.32,0:00:26.94,Sub,,0,0,0,,{\pos(540,1428)}TELLEMENT {\c&H3DFFF2&}ASSASSINE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.94,0:00:27.10,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS IL Y A
+Dialogue: 0,0:00:27.10,0:00:27.26,Sub,,0,0,0,,{\pos(540,1428)}LES {\c&H3DFFF2&}GARS{\c&HFFFFFF&} IL Y A
+Dialogue: 0,0:00:27.26,0:00:27.72,Sub,,0,0,0,,{\pos(540,1428)}LES GARS {\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A
+Dialogue: 0,0:00:27.72,0:00:27.74,Sub,,0,0,0,,{\pos(540,1428)}LES GARS IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A
+Dialogue: 0,0:00:27.74,0:00:27.78,Sub,,0,0,0,,{\pos(540,1428)}LES GARS IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.78,0:00:27.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} P***** DE MANNEQUIN
+Dialogue: 0,0:00:27.92,0:00:28.24,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}P*****{\c&HFFFFFF&} DE MANNEQUIN
+Dialogue: 0,0:00:28.24,0:00:28.38,Sub,,0,0,0,,{\pos(540,1428)}UN P***** {\c&H3DFFF2&}DE{\c&HFFFFFF&} MANNEQUIN
+Dialogue: 0,0:00:28.38,0:00:28.76,Sub,,0,0,0,,{\pos(540,1428)}UN P***** DE {\c&H3DFFF2&}MANNEQUIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.76,0:00:28.92,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}À{\c&HFFFFFF&} POIL DERRIÈRE MOI
+Dialogue: 0,0:00:28.92,0:00:29.24,Sub,,0,0,0,,{\pos(540,1428)}À {\c&H3DFFF2&}POIL{\c&HFFFFFF&} DERRIÈRE MOI
+Dialogue: 0,0:00:29.24,0:00:29.42,Sub,,0,0,0,,{\pos(540,1428)}À POIL {\c&H3DFFF2&}DERRIÈRE{\c&HFFFFFF&} MOI
+Dialogue: 0,0:00:29.42,0:00:30.40,Sub,,0,0,0,,{\pos(540,1428)}À POIL DERRIÈRE {\c&H3DFFF2&}MOI{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.50,0:00:30.94,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} PHOTO ELLE EST
+Dialogue: 0,0:00:30.94,0:00:31.28,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}PHOTO{\c&HFFFFFF&} ELLE EST
+Dialogue: 0,0:00:31.28,0:00:31.40,Sub,,0,0,0,,{\pos(540,1428)}LA PHOTO {\c&H3DFFF2&}ELLE{\c&HFFFFFF&} EST
+Dialogue: 0,0:00:31.40,0:00:31.50,Sub,,0,0,0,,{\pos(540,1428)}LA PHOTO ELLE {\c&H3DFFF2&}EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.50,0:00:31.88,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ASSASSINE{\c&HFFFFFF&} NON
+Dialogue: 0,0:00:31.88,0:00:31.98,Sub,,0,0,0,,{\pos(540,1428)}ASSASSINE {\c&H3DFFF2&}NON{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.98,0:00:32.12,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} PHOTO ELLE EST
+Dialogue: 0,0:00:32.12,0:00:32.32,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}PHOTO{\c&HFFFFFF&} ELLE EST
+Dialogue: 0,0:00:32.32,0:00:32.42,Sub,,0,0,0,,{\pos(540,1428)}LA PHOTO {\c&H3DFFF2&}ELLE{\c&HFFFFFF&} EST
+Dialogue: 0,0:00:32.42,0:00:32.46,Sub,,0,0,0,,{\pos(540,1428)}LA PHOTO ELLE {\c&H3DFFF2&}EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.46,0:00:33.00,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ASSASSINE{\c&HFFFFFF&}
