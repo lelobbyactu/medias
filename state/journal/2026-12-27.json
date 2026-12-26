@@ -468,6 +468,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T18:33:02Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent avec un voisin choqué pendant le subathon à Miami, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/aenot/clip/LongAwkwardGazelleDerp-12gzTpFSVgvDCwGq",
+      "streamer": "aenot",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/RamshackleInspiringMangetoutRlyTho-hk9saJrEKHy1Q0Ie",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itsremake_/clip/HeartlessMistySandstormShadyLulu-O_fmyJB5fj2XOFD1",
+      "streamer": "itsremake_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ColdFamousGerbilNotATK-mUfwdKFdrCxf7aOi",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ColdFamousGerbilNotATK-mUfwdKFdrCxf7aOi",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Remets du début, remets du début, tué son drop Attends, je tombe en arrière ? Attends, je te pousse pas juré Le voisin il est choc-bar les gars la vie, le voisin il est choc-bar de baiser Regardez, re"
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/RamshackleInspiringMangetoutRlyTho-hk9saJrEKHy1Q0Ie",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "5 ? Les gars, sur le chat, tous les 5 sub-gifs, j'envoie un secret sur une personne de votre choix dans le channel. Oh, wow ! Ça vaut pas 5 subs, ça vaut... C'est pas cher pays, non ? Franchement, ça "
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/LongAwkwardGazelleDerp-12gzTpFSVgvDCwGq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "mais vivement j'étais à 6 mais vas-y j'étais à 6 les gars vas-y je vais vous lire que le serveur flashback j'étais à 6 il est déjà prêt carrément c'est quoi ce foutage de gueule j'ai vu un message ça "
+     },
+     {
+      "url": "https://www.twitch.tv/itsremake_/clip/HeartlessMistySandstormShadyLulu-O_fmyJB5fj2XOFD1",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "que 30 ou pas ace lolo monstre à la jet follow mec"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16662,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
