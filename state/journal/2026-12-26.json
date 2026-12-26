@@ -2578,6 +2578,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-26T08:02:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Itachi balance une punchline lunaire sur les maillots du Pérou en plein live, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/PlainOriginalLobsterNotATK-Qsg2SCdvc1gxxkLt",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/FineSmallFinchPMSTwin-5F1kbZGqZ0HwemAi",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/FineSmallFinchPMSTwin-5F1kbZGqZ0HwemAi",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Dommage ! Je pense à partir du moment que tu as un maillot du Pérou et que tu n'es pas péruvien, c'est que tu as trop d'argent. C'est bourré de sens ce que tu dis là. C'est bourré de sens."
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/PlainOriginalLobsterNotATK-Qsg2SCdvc1gxxkLt",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "NAN ! Vous êtes mort !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15201,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
