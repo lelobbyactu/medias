@@ -60,7 +60,7 @@ def image_part(path):
 
 
 def demander(parts, famille="lite", systeme=None, temperature=0.3, essais_par_modele=3):
-    """Envoie `parts` (textes, images, vidéo) et renvoie le JSON produit par Gemini (dict ou liste)."""
+    """Envoie `parts` (textes, images, vidéo) et renvoie l'objet JSON produit par Gemini (toujours un dict)."""
     parts = [{"text": p} if isinstance(p, str) else p for p in parts]
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": temperature}}
@@ -73,6 +73,8 @@ def demander(parts, famille="lite", systeme=None, temperature=0.3, essais_par_mo
                 try:
                     txt = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
                     res = json.loads(re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip()))
+                    if isinstance(res, list) and len(res) == 1: res = res[0]   # objet attendu, parfois rendu entre crochets (#0141)
+                    if not isinstance(res, dict): raise ValueError("objet JSON attendu")
                 except Exception as e:
                     derniere = f"{m} : réponse illisible ({e})"; continue
                 u = j.get("usageMetadata", {}).get("totalTokenCount") or 0
