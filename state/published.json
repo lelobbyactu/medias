@@ -4201,13 +4201,31 @@
   },
   {
    "id": "0142-26_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Michou découvre une story insta de relancement postée par son équipe pendant son marathon GTA 6",
    "origin": "michou",
    "source_tweet": "https://www.twitch.tv/michou/clip/AbnegateResoluteAsteriskSwiftRage-kghDvFVWUZUBfgyw",
    "queue_id": "c-20261225-2104-michou-story-insta-marathon-gta6",
-   "reserved_at_utc": "2026-12-26T03:16:51Z"
+   "reserved_at_utc": "2026-12-26T03:16:51Z",
+   "clip": {
+    "url": "https://www.twitch.tv/michou/clip/AbnegateResoluteAsteriskSwiftRage-kghDvFVWUZUBfgyw",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "michou-story-insta-marathon-gta6",
+   "expires_at_utc": "2026-12-27T00:28:18Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-26T03:17:59Z",
+   "titre": "Michou *découvre* la story lunaire|de son équipe en live",
+   "legende": "Son équipe a posté une photo compromettante sur son propre compte Instagram pendant le marathon. Tu aurais réagi comment à sa place ?\n\nClip : twitch.tv/michou\n\n#michou #gta6 #gtavi #twitchfr #humour",
+   "titres_alt": [
+    "L'équipe de Michou l'*affiche*|en plein marathon GTA 6",
+    "Michou piégé par son *équipe*|sur son propre compte Instagram"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
