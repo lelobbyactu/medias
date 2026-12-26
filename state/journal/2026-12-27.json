@@ -1,0 +1,90 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-26T16:03:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/GiftedEnthusiasticButterGOWSkull-0cqXcF9-G9yAQf5r",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/CrazyHappyPeachMingLee-qnRYJP2_0cO04AGd",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/luuxia/clip/KnottyFastHumanOSsloth-9Qj5UxAfsohM79M3",
+      "streamer": "luuxia",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/guep/clip/PrettyBlightedSoymilkEagleEye-yNZz-Sx2YYZJ0bTF",
+      "streamer": "guep",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/HeadstrongVictoriousChowderBCWarrior-xk0G4U_r7Iun0xni",
+      "streamer": "mawkzy_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/CrazyHappyPeachMingLee-qnRYJP2_0cO04AGd",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "que je fais tellement les efforts Mais get, get comme je fais les efforts les gars A 7h de live je suis autant lucide pour faire des moves comme ça Le 1v2 il est exceptionnel là Ouais même TikTok ça l"
+     },
+     {
+      "url": "https://www.twitch.tv/luuxia/clip/KnottyFastHumanOSsloth-9Qj5UxAfsohM79M3",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est trop difficile. C'est trop retail-esque. C'est trop retail-esque. Il y a des lasers, il y a le boss jump partout, il y a des bleeds, des machins, il faut se déplacer. C'est quoi ? On joue à reta"
+     },
+     {
+      "url": "https://www.twitch.tv/guep/clip/PrettyBlightedSoymilkEagleEye-yNZz-Sx2YYZJ0bTF",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "je pense qu'effectivement... c'est vrai qu'il y a ce nouveau bouton qui permet d'offrir des subs à tous les gens qui ne sont pas subs sur le Bon let's go ! Merci Erico, l'envie ! 62 subs ! Attends mai"
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/GiftedEnthusiasticButterGOWSkull-0cqXcF9-G9yAQf5r",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "C'est la première fois qu'ils arrivent. Incroyable. Excellent. Tom 10 respect moment les gars. J'y fus. Clippez ça. Clippez ça vraiment. C'est exceptionnel. Prochain game il nous spanish. 12 kick-off "
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/HeadstrongVictoriousChowderBCWarrior-xk0G4U_r7Iun0xni",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Pour beaucoup de choses Non mais ce qu'il faut qu'on fasse pour gagner vraiment Oh la la la C'est superbe Ouais masterclass les gars qui m'est suis l'élément principal de ces deux actions Non pas comm"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16686,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
