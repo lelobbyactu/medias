@@ -4225,7 +4225,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Michou découvre en plein live GTA 6 une story Instagram publiée par son équipe pour annoncer la suite du marathon, dans laquelle apparaît un mannequin dévêtu en arrière-plan.",
+    "raison": "Moment amusant avec Michou (liste blanche) et GTA 6, accroche directe et bonne réaction.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
