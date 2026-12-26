@@ -2311,6 +2311,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T04:02:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/cazynox/clip/GloriousLovelyAppleTooSpicy-2mig-LUTdOKv3cCs",
+      "streamer": "cazynox",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/cazynox/clip/GloriousLovelyAppleTooSpicy-2mig-LUTdOKv3cCs",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "yes yes oh baby yes baby again thank you thank you thank you merci d'y avoir cru bingo bingo bongo max win bingo bingo bingo bongo ok ok 64 000 Je sais pas si je rêve sais pas si je rêve en ce moment "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 14790,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
