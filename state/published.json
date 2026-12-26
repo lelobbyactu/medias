@@ -4190,13 +4190,14 @@
   },
   {
    "id": "0141-26_12_2026-Clips",
-   "status": "en_cours",
+   "status": "echec",
    "type": "reel",
    "topic": "Michou découvre un PNJ sosie d'Emmanuel Macron dans GTA 6",
    "origin": "michou",
    "source_tweet": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
    "queue_id": "c-20261225-2206-michou-macron-gta6-decouverte-2026-12-20",
-   "reserved_at_utc": "2026-12-26T03:14:04Z"
+   "reserved_at_utc": "2026-12-26T03:14:04Z",
+   "note": "montage : 'list' object has no attribute 'get'"
   }
  ]
 }
