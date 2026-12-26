@@ -3487,7 +3487,7 @@
   },
   {
    "id": "0127-23_12_2026-Clips",
-   "status": "a_juger",
+   "status": "valide",
    "type": "reel",
    "topic": "Michou décroche le platine de GTA 6 après un marathon de 30h en direct",
    "origin": "michou",
@@ -3526,13 +3526,14 @@
     "raison_169": "garde-fou NON"
    },
    "juge_claude": {
-    "verdict": "v2",
-    "raison": "bon sujet, mais un sous-titre faux à 7 s",
+    "verdict": "ok",
+    "raison": "V2 conforme : sous-titres faux retirés, 16:9 et titre gardés ; platine et 100 % visibles dès la 1re image, gros streamer FR, exploit clair. Moment différent des autres clips Michou",
     "note": "",
-    "utc": "2026-12-26T11:22:25Z",
-    "consignes": "Garder le format 16:9, le même début, la même fin et le même titre. Sans sous-titres (sans_sous_titres: true) : la transcription est fausse (« On a plein de jeans »)."
+    "utc": "2026-12-26T12:43:40Z"
    },
-   "version": 2
+   "version": 2,
+   "validated_at_utc": "2026-12-26T12:43:40Z",
+   "valide_par": "juge"
   },
   {
    "id": "0128-23_12_2026-Clips",
