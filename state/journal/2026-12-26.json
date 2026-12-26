@@ -2251,6 +2251,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T03:24:21Z",
+   "tache": "production",
+   "rapport": "3 vidéo(s) envoyée(s)\n⚠️ Michou découvre un PNJ sosie d'Emmanuel Macron dans GTA 6 : montage en échec ('list' object has no attribute 'get')\n✅ Michou *découvre* la story lunaire de son équipe en live · 16:9 · 7/10 · file · au juge Claude\n✅ Kameto lâche un *freestyle* complètement lunaire · 9:16 · 7/10 · file · au juge Claude\n✅ Le *call* de merde   qui rend Squeezie fou · 16:9 · 6/10 · file · au juge Claude\nFile : {\"en_attente\": 24, \"pris\": 0, \"publie\": 0, \"expire\": 17, \"ecarte\": 13}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 3,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 9,
+     "tokens": 62559,
+     "modeles": {
+      "gemini-3.6-flash": 4,
+      "gemini-flash-lite-latest": 5
+     }
+    }
+   }
   }
  ]
 }
