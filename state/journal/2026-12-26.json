@@ -2210,6 +2210,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T03:02:19Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : SkyrrozTV découvre une mécanique totalement folle et inédite en direct, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/CautiousAnimatedCurryEleGiggle-FAlqEMn-HJA_E6vS",
+      "streamer": "skyrroztv",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/CautiousAnimatedCurryEleGiggle-FAlqEMn-HJA_E6vS",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Je lui ai collé. Oh putain, mais mec, je savais pas qu'on pouvait faire ça. Je lui ai collé et du coup là, il est sorti, ça l'a... What ? C'est incroyable ça par contre. Par contre, c'est exceptionnel"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15051,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
