@@ -4283,13 +4283,31 @@
   },
   {
    "id": "0144-26_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Squeezie pète un câble sur Valorant après un call complètement raté",
    "origin": "squeezie",
    "source_tweet": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
    "queue_id": "c-20261225-2134-squeezie-valorant-call-magnum-rate-2026",
-   "reserved_at_utc": "2026-12-26T03:23:27Z"
+   "reserved_at_utc": "2026-12-26T03:23:27Z",
+   "clip": {
+    "url": "https://www.twitch.tv/squeezie/clip/ProductiveGentleBillBabyRage-Jl_Q3U9ffa07CYoH",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "squeezie-valorant-call-magnum-rate-2026-12-19",
+   "expires_at_utc": "2026-12-26T15:45:09Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-26T03:24:17Z",
+   "titre": "Le *call* de merde | qui rend Squeezie fou",
+   "legende": "Squeezie craque complètement en live après une annonce ratée. C'est quoi le pire call qu'on t'ait jamais fait ?\n\nClip : twitch.tv/squeezie\n\n#squeezie #valorant #twitchfr #rage #gameplay",
+   "titres_alt": [
+    "Squeezie s'emporte après | un *call* catastrophique",
+    "Squeezie pète un câble | sur un *call* foiré"
+   ],
+   "judge_score": "6/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
