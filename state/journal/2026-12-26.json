@@ -3463,6 +3463,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T15:04:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou découvre enfin qu'il peut prendre une douche après 4 jours de marathon sur GTA 6, 8)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ApatheticAthleticDoveNomNom-nUPy616oT6yYES3C",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ObeseLuckyJamYouWHY-5gYfj-2NaiswOxzi",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FragileAntsyChickenTheRinger-SZgsjVrifVppMukl",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/LightBlitheStapleSaltBae-L5ug1an3XxJn3-B8",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
+      "note": 8,
+      "rire_s": 1.0,
+      "parole": "un bol. J'ai une trousse de toilette. Mon dieu. Après 4 jours. Après 4 jours. La trousse de toilette. Oh là là là là. Les gars. Quoi ? Les gars. On m'a dit. Que dans le 50ème trophée. Il y a un kit d'"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/ApatheticAthleticDoveNomNom-nUPy616oT6yYES3C",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Un puissant immuable a été venu du tout Un immuable de rien de rigide"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/ObeseLuckyJamYouWHY-5gYfj-2NaiswOxzi",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "a meeple ? Oui, il est venu !"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/FragileAntsyChickenTheRinger-SZgsjVrifVppMukl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "joué ! Un autre joué ? Un joué Y'a un mec devant moi qui..."
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/LightBlitheStapleSaltBae-L5ug1an3XxJn3-B8",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "qui est censé être beaucoup plus simple en théorie c'est parti hector ça ça et les câbles ça se joue maintenant on va claquer gicle et d'eau quand on peut je pense pour être sûr on n'est pas sûr pas d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16539,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
