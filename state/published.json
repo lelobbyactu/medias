@@ -3487,7 +3487,7 @@
   },
   {
    "id": "0127-23_12_2026-Clips",
-   "status": "a_valider",
+   "status": "retouche",
    "type": "reel",
    "topic": "Michou décroche le platine de GTA 6 après un marathon de 30h en direct",
    "origin": "michou",
@@ -3526,12 +3526,16 @@
     "raison_169": "garde-fou NON"
    },
    "juge_claude": {
-    "verdict": "ok",
-    "raison": "Gros streamer FR, exploit GTA 6 réel (55/55 et 100 % à l'écran, chrono 129 h 49), clip Twitch propre, DA respectée ; petit défaut : sous-titre « On a plein de jeans » douteux vers 7 s",
+    "verdict": "v2",
+    "raison": "bon sujet, mais un sous-titre faux à 7 s",
     "note": "",
-    "utc": "2026-12-23T12:43:34Z"
+    "utc": "2026-12-26T11:22:25Z",
+    "consignes": "Garder le format 16:9, le même début, la même fin et le même titre. Sans sous-titres (sans_sous_titres: true) : la transcription est fausse (« On a plein de jeans »)."
    },
-   "telegram_msg": 347
+   "telegram_msg": 347,
+   "demande": "Garder le format 16:9, le même début, la même fin et le même titre. Sans sous-titres (sans_sous_titres: true) : la transcription est fausse (« On a plein de jeans »).",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0128-23_12_2026-Clips",
@@ -3990,7 +3994,7 @@
   },
   {
    "id": "0137-24_12_2026-Clips",
-   "status": "a_valider",
+   "status": "valide",
    "type": "reel",
    "topic": "Mastu découvre que Samy a ramené une fille en live et l'accueille avec Aristide",
    "origin": "mastu",
@@ -4029,14 +4033,16 @@
     "raison_169": ""
    },
    "juge_claude": {
-    "verdict": "v2",
-    "raison": "Bon moment IRL, image propre, streamer FR connu, mais sous-titres affichés en double sur toute la vidéo",
+    "verdict": "ok",
+    "raison": "V2 vérifiée : sous-titres en double retirés, action dès la 1re image",
     "note": "",
-    "utc": "2026-12-24T12:43:31Z",
+    "utc": "2026-12-26T11:22:25Z",
     "consignes": "Garder le format 16:9. Sans sous-titres (sans_sous_titres: true) : la source a déjà ses sous-titres incrustés, les nôtres font doublon. Début à 8 s et fin à 35 s (secondes de la vidéo source) pour démarrer sur « Samy, t'as ramené une meuf ». Titre : Mastu découvre la *fille*|ramenée par Samy"
    },
    "version": 2,
-   "telegram_msg": 376
+   "telegram_msg": 376,
+   "validated_at_utc": "2026-12-26T11:22:25Z",
+   "valide_par": "juge"
   },
   {
    "id": "0138-25_12_2026-Clips",
@@ -4299,7 +4305,7 @@
   },
   {
    "id": "0144-26_12_2026-Clips",
-   "status": "a_valider",
+   "status": "ecarte_juge",
    "type": "reel",
    "topic": "Squeezie pète un câble sur Valorant après un call complètement raté",
    "origin": "squeezie",
@@ -4338,12 +4344,13 @@
     "raison_169": ""
    },
    "juge_claude": {
-    "verdict": "ok",
-    "raison": "Clip court et lisible ; Squeezie commente le match (il ne joue pas), titre et légende corrigés dans ce sens.",
+    "verdict": "non",
+    "raison": "6/10, moment de 7 jours, expire à 16 h 45 Paris, avant le créneau de 18 h",
     "note": "",
-    "utc": "2026-12-26T03:42:58Z"
+    "utc": "2026-12-26T11:22:25Z"
    },
-   "telegram_msg": 391
+   "telegram_msg": 391,
+   "note": "6/10, moment de 7 jours, expire à 16 h 45 Paris, avant le créneau de 18 h"
   },
   {
    "id": "0145-26_12_2026-Clips",
