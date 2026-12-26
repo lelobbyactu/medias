@@ -3389,6 +3389,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T14:33:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/OnerousBigCrocodileAliens-5mrNf_Vu85rw6k70",
+      "streamer": "altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/FaithfulCarelessWasabiPanicBasket-_i1RUkTqkZAdrq9q",
+      "streamer": "twiks",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ExquisiteBigStingrayWow-iVBhmoNbstQlV_Nr",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/SoftTenderGoldfishFutureMan-RlskyL1iuymOGwlR",
+      "streamer": "kaellyn",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/OnerousBigCrocodileAliens-5mrNf_Vu85rw6k70",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/FaithfulCarelessWasabiPanicBasket-_i1RUkTqkZAdrq9q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vient de des counter-red comme des monsts par contre Prends prends prends prends prends full decoder et tout là Attendez je loot Qu'c'est qu'il prend là putain Il est full sur moi, il est full sa gran"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ExquisiteBigStingrayWow-iVBhmoNbstQlV_Nr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "En fait, pour moi, il y a des trucs où j'ai l'impression que c'est pas grave, tu vois. Et pour les autres, ça va les saouler. Mais moi, je vais pas comprendre comme ça si on le dit pas. Genre précisém"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/SoftTenderGoldfishFutureMan-RlskyL1iuymOGwlR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est le premier degré. En fait, le second degré, par exemple. En fait, moi, quand quelqu'un me parle, j'estime que ce qu'il dit, c'est la vérité. Donc si ça commence à faire des second degrés, des je"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16272,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
