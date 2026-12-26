@@ -469,43 +469,6 @@
    "closed_at_utc": "2026-12-24T14:32:35Z"
   },
   {
-   "id": "c-20261224-1034-florence-pipi-assis-dego-t-chat-2026-12",
-   "added_at_utc": "2026-12-24T10:34:00Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Florence balance cash sur le fait de faire pipi assis et dégoûte son chat",
-   "topic_key": "florence-pipi-assis-degoût-chat-2026-12",
-   "origin": "florence",
-   "source_tweet": "https://www.twitch.tv/florence/clip/FlirtyGiftedCoyoteSpicyBoy-zqb6usxCPFvc17FR",
-   "primary_source": "https://www.twitch.tv/florence/clip/FlirtyGiftedCoyoteSpicyBoy-zqb6usxCPFvc17FR",
-   "source_time_utc": "2026-12-17T15:02:09Z",
-   "expires_at_utc": "2026-12-19T03:02:09Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "florence"
-   ],
-   "media_url": "https://www.twitch.tv/florence/clip/FlirtyGiftedCoyoteSpicyBoy-zqb6usxCPFvc17FR",
-   "media_repo_path": "",
-   "angle": "Florence s'emporte sur une discussion lunaire autour des éclaboussures et de la façon d'uriner.",
-   "titles": [
-    "Elle déballe tout sur le pipi assis en direct",
-    "Pourquoi elle refuse catégoriquement de faire autrement"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 9330,
-    "releve_utc": "2026-12-24T10:33:57Z"
-   },
-   "closed_at_utc": "2026-12-24T11:03:34Z"
-  },
-  {
    "id": "c-20261224-1133-kamet0-realise-con-histoire-2026-12-24",
    "added_at_utc": "2026-12-24T11:33:20Z",
    "found_by": "sources:twitch_clip",
@@ -2003,6 +1966,44 @@
     "vues": 950,
     "releve_utc": "2026-12-26T10:32:47Z"
    }
+  },
+  {
+   "id": "c-20261226-1133-etoiles-video-sortie-9-14-mois-2026-12-2",
+   "added_at_utc": "2026-12-26T11:33:15Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Étoiles annonce la sortie de sa prochaine vidéo entre 9 et 14 mois",
+   "topic_key": "etoiles-video-sortie-9-14-mois-2026-12-21",
+   "origin": "etoiles",
+   "source_tweet": "https://www.twitch.tv/etoiles/clip/FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
+   "primary_source": "https://www.twitch.tv/etoiles/clip/FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
+   "source_time_utc": "2026-12-21T21:50:38Z",
+   "expires_at_utc": "2026-12-28T21:50:38Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "etoiles"
+   ],
+   "media_url": "https://www.twitch.tv/etoiles/clip/FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
+   "media_repo_path": "",
+   "angle": "Etoiles lâche en direct que sa prochaine vidéo prendra entre 9 et 14 mois de travail.",
+   "titles": [
+    "Etoiles annonce que sa prochaine vidéo sortira entre 9 et 14 mois",
+    "Combien de temps prend la prochaine vidéo d'Etoiles ?"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 304,
+    "releve_utc": "2026-12-26T11:33:13Z"
+   },
+   "live_id": "2965131142",
+   "live_s": 10459
   }
  ]
 }
