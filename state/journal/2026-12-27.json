@@ -542,6 +542,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T19:02:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Une streameuse tacle Sacha en plein live avec un RP sarcastique, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CuriousHyperKangarooHeyGuys-k21DeT6_M-0ZgN4V",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/vibes_7_/clip/FunnyUnsightlyLeopardDancingBaby-qTiWlR7fiCmTJHIi",
+      "streamer": "vibes_7_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/ViscousSpicyAntelopeTheRinger-WyYUEYbJ3nu_pP4U",
+      "streamer": "melhssn_",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CuriousHyperKangarooHeyGuys-k21DeT6_M-0ZgN4V",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "là, c'est là, c'est là, c'est là la chatte Ouah, comment est-ce que tu me sentais ?"
+     },
+     {
+      "url": "https://www.twitch.tv/vibes_7_/clip/FunnyUnsightlyLeopardDancingBaby-qTiWlR7fiCmTJHIi",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/ViscousSpicyAntelopeTheRinger-WyYUEYbJ3nu_pP4U",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "je te fais un RP2 en ce moment parce que tu spammes, mais pour toi. Ça va, les garçons ? Coucou, les garçons. Coucou, Sacha. Sacha ? Sacha, ça va ? Coucou, les garçons. Moi, c'est super. Coucou, les g"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16202,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
