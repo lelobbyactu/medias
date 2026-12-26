@@ -2753,6 +2753,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T10:03:11Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/aspig/clip/SarcasticCrowdedCourgettePipeHype-1Epfne_SuO3XfYGt",
+      "streamer": "aspig",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/aspig/clip/SarcasticCrowdedCourgettePipeHype-1Epfne_SuO3XfYGt",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "Je comprends, je comprends. assez dur. Allez, s'il vous plaît, un back to back. C'est vraiment elle se fait à l'envers, le chat. L'invocation se fait à l'envers. Ok, il y a une early pour sauver le to"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15066,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
