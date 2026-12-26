@@ -3152,6 +3152,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T13:32:35Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Sundae découvre les tout petits pieds d'un personnage avec un fou rire en direct, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sundae/clip/DarlingSilkyBurritoTBTacoLeft-TYYsDNnOsyNeW1pU",
+      "streamer": "sundae",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/sundae/clip/DarlingSilkyBurritoTBTacoLeft-TYYsDNnOsyNeW1pU",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "pas censé voir ses pieds et sauf que là même pas les pieds quoi c'est vraiment il y a vraiment des mini-jambes je suis venue voir les petits pieds mais c'est vrai qu'il a vraiment des tout petits pied"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15201,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
