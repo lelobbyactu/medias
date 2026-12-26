@@ -1421,6 +1421,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T23:02:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : AntoineDaniel s'enflamme en direct sur un PNJ prêt à percuter un péage dans GTA 6, 6)\nNon ajoutés à la file : antoinedaniel-peage-venere-gta6-2026-12-22 : déjà expire\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/alcapoutee/clip/DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY",
+      "streamer": "alcapoutee",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ProudRefinedMouseCclamChamp-uv738R4x0nvDgUxB",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/VenomousBelovedBillMVGame-VCPRqCzzo8CWpWu4",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/VenomousBelovedBillMVGame-VCPRqCzzo8CWpWu4",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Il va te prendre le péage mais vénère !"
+     },
+     {
+      "url": "https://www.twitch.tv/alcapoutee/clip/DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "y a qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'il y a de ce qu'i"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ProudRefinedMouseCclamChamp-uv738R4x0nvDgUxB",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "allez le roi le roi le roi oui loi voile oui les gars allez les gars ouais tu peux mais Mais fais attention, t'as pas le rebord gros ! Wesh, le boulot !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "antoinedaniel-peage-venere-gta6-2026-12-22 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16600,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
