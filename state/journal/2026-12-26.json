@@ -3548,6 +3548,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T15:32:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : LesTwins découvre en direct la nouvelle carte de Griezmann sur EA Sports FC 27 et s'interroge sur son placement, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/EnticingZealousVanillaChocolateRain-3vLBZAVKeESyg3Q5",
+      "streamer": "lestwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/TrustworthyExuberantStarlingRaccAttack-g5fn3sxTUxvReWLO",
+      "streamer": "wazz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/FaithfulKindCarabeef4Head-XUDjdGW53QCpreNC",
+      "streamer": "lestwins",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/wazz/clip/TrustworthyExuberantStarlingRaccAttack-g5fn3sxTUxvReWLO",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "moi ? J'arrive. J'ai des mains touchées Y'a un gars il est blanc dans moi. Ah non encore sur moi. Mort. J'ai pas du tout eu un HP les gars. Pourquoi ils ont le niveau de Grims ? pas ranké là ? Attends"
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/FaithfulKindCarabeef4Head-XUDjdGW53QCpreNC",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Allez les gouttes, il est 19h SBC aura-t-on aujourd'hui en sachant qu'hier il y avait Dumfries ? Dumfries n'y a pas de nouvelle carte l'époque, il y a une nouvelle team Hardwick Antoine Griezmann Doub"
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/EnticingZealousVanillaChocolateRain-3vLBZAVKeESyg3Q5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "mec il va passer un sale moment dans ce match Je vais pas dire de faire tourner Mais tu vois va chercher les latéraux Va attaquer avec tes DG, DD tu vois Sois en plus dans cette mentalité Tue à petit "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15994,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
