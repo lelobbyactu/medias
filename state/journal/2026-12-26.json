@@ -1965,6 +1965,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T01:32:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme023 annonce en direct qu'il dépense l'argent des cadeaux de Noël de ses parents pour son propre compte, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/HealthySlickSnoodAMPTropPunch-KT7-1-Pk95yWRaXP",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/HealthySlickSnoodAMPTropPunch-KT7-1-Pk95yWRaXP",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Juste pour te préciser que c'est bien mon argent que je devais dépenser pour les cadeaux de Noël des darons, NDR. Tout pour toi, Nadish, disons. Dans votre cul, les darons ! Dans votre cul, la famille"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15199,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
