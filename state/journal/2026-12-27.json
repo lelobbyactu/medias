@@ -786,6 +786,71 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T20:32:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Chowh1 s'enflamme complètement en direct sur Rob Run, 6)\nNon ajoutés à la file : chowh1-s-enflamme-rob-run-2026-12-22 : déjà ecarte\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AmusedBillowingDaikonBudStar-MQBLkSs6qBmZ5NJN",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bmsjoel/clip/BelovedWimpyBadgerTheThing-spQrH8Aj6E9Zc61I",
+      "streamer": "bmsjoel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AnimatedFancyPeppermintStoneLightning-peHxYu33blh4dmMO",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AmusedBillowingDaikonBudStar-MQBLkSs6qBmZ5NJN",
+      "note": 5,
+      "rire_s": 1.5,
+      "parole": "mort était si proche mort était si proche chat les gars il a glissé les gars il a glissé il a glissé ou j'ai rêvé les gars il a glissé ou j'ai rêvé"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AnimatedFancyPeppermintStoneLightning-peHxYu33blh4dmMO",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "mère je la baisse ! Ta mère je la baisse tous les soirs ! Je la baisse ta mère ! Cette énorme chienne ! le goût de chat, ça s'est bien passé."
+     },
+     {
+      "url": "https://www.twitch.tv/bmsjoel/clip/BelovedWimpyBadgerTheThing-spQrH8Aj6E9Zc61I",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "suis, je suis, je suis, je suis, je suis, je suis"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "chowh1-s-enflamme-rob-run-2026-12-22 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16251,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
