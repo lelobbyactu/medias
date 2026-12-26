@@ -1325,6 +1325,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T22:33:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/HumbleTangibleArtichokeBrokeBack-eidXTy6JdR5OXWGH",
+      "streamer": "sylvainlyve",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/PrettiestEvilDonkeyGrammarKing-1dz0CYyZzip2k_NT",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/EnthusiasticMoistPeppermintYee-FHXCWUHIMSmYz_9m",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/SourFriendlyCamelNononoCat-TtlAtYwLaMDI3qwp",
+      "streamer": "loupiote3",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/HumbleTangibleArtichokeBrokeBack-eidXTy6JdR5OXWGH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On va en parler juste après. Merci à Sonia Sophie pour les trois mois. Ça se voit que je suis nouvelle pas vraie. Joyeux Noël en avance. Mais bienvenue. Bienvenue. Seulement trois mois. Il va falloir "
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/PrettiestEvilDonkeyGrammarKing-1dz0CYyZzip2k_NT",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non. Vraiment ! Je me suis fait coasser, quoi !"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "te jure, il est à fond. Je suis désolé de t'avoir réveillé patron. Désolé patron. Non, non, non. Tu m'as régalé, on l'a massé. On a fait 62 000 vu ? C'est encore encore je crois. Je crois que c'est en"
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/EnthusiasticMoistPeppermintYee-FHXCWUHIMSmYz_9m",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "ramène-toi avec un mètre la prochaine fois que tu croisais tout, s'il te plaît, il nous faut la vérité vous ne l'avez pas vu en event moi je pense 1m65 dans le bon"
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/SourFriendlyCamelNononoCat-TtlAtYwLaMDI3qwp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non mais en fait moi ce qui m'énerve c'est que tu étais là et que tu t'es dit c'est une bonne idée de faire ça. Tu t'es dit c'est une bonne idée de faire ça. Je veux juste ton pseudo twitch. Nitroze76"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17686,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
