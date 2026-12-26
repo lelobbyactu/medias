@@ -1831,6 +1831,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T00:02:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Étoiles s'enflamme en direct face aux émotions, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/shinii/clip/ResourcefulFunnyPartridgeBabyRage-bC_U9ln-bqN7H1lX",
+      "streamer": "shinii",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/SoftCovertPandaKappaRoss-30UhWH1F4SDQb3FH",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/SoftCovertPandaKappaRoss-30UhWH1F4SDQb3FH",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "1500 non les émotions Waouh waouh waouh waouh waouh waouh waouh Celui-là"
+     },
+     {
+      "url": "https://www.twitch.tv/shinii/clip/ResourcefulFunnyPartridgeBabyRage-bC_U9ln-bqN7H1lX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Putain j'ai loupé toutes les pièces les mecs faut que je recommence le niveau J'ai loupé trop de trucs là Vous croyez on est potes ou quoi ? Mais vous vous êtes des baisers frère Appelez moi Chini frè"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15373,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
