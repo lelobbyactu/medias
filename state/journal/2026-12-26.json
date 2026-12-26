@@ -3062,6 +3062,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T12:32:34Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : AntoineDaniel pète un câble en direct en enquêtant sur un PNJ qui lâche un pet sur GTA 6, 8)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "AntoineDaniel sur GTA 6 (PNJ qui pète)",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+      "note": 8,
+      "rire_s": 1.0,
+      "parole": "mais il y a quelqu'un qui a pété à côté de moi ? Halte ! Attends, attends, cette personne a pété à côté de moi ! Attends, cette personne pète, elle a peut-être un sac normal ! Mais cette personne pète"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15263,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
