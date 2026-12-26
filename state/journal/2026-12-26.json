@@ -2538,6 +2538,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T07:15:41Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n✅ Michou trouve le *sosie* de Macron sur GTA 6 · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 25, \"pris\": 0, \"publie\": 0, \"expire\": 16, \"ecarte\": 11}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 2,
+     "tokens": 15379,
+     "modeles": {
+      "gemini-3.7-flash": 1,
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
