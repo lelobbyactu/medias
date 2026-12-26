@@ -553,43 +553,6 @@
    "closed_at_utc": "2026-12-25T03:15:38Z"
   },
   {
-   "id": "c-20261224-0632-anyme023-vire-table-colere-2026-12-21",
-   "added_at_utc": "2026-12-24T06:32:41Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Anyme023 pique une colère noire en direct et balance sa table",
-   "topic_key": "anyme023-vire-table-colere-2026-12-21",
-   "origin": "anyme023",
-   "source_tweet": "https://www.twitch.tv/anyme023/clip/CrackyHealthyCattleDatBoi-GqHK5qYf5k4Qs1K5",
-   "primary_source": "https://www.twitch.tv/anyme023/clip/CrackyHealthyCattleDatBoi-GqHK5qYf5k4Qs1K5",
-   "source_time_utc": "2026-12-21T12:09:07Z",
-   "expires_at_utc": "2026-12-23T00:09:07Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "anyme023"
-   ],
-   "media_url": "https://www.twitch.tv/anyme023/clip/CrackyHealthyCattleDatBoi-GqHK5qYf5k4Qs1K5",
-   "media_repo_path": "",
-   "angle": "Anyme023 pète un câble en plein stream en hurlant 'je vire cette table'",
-   "titles": [
-    "Il pète un câble en plein live et explose sa table",
-    "Quand le stream part complètement en vrille"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 301,
-    "releve_utc": "2026-12-24T06:32:17Z"
-   },
-   "closed_at_utc": "2026-12-24T07:02:11Z"
-  },
-  {
    "id": "c-20261224-0702-gotaga-item-turbo-broken-2026-12-20",
    "added_at_utc": "2026-12-24T07:02:42Z",
    "found_by": "sources:twitch_clip",
@@ -2059,6 +2022,44 @@
    },
    "live_id": "2965119635",
    "live_s": 10604
+  },
+  {
+   "id": "c-20261226-0702-xababtv-menaces-rue-kirigouter-amy-shado",
+   "added_at_utc": "2026-12-26T07:02:26Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "XababTV balance qu'on lui lance des Kiri-goûters dans la rue en l'insultant à cause de ses propos sur Amy et Shadow",
+   "topic_key": "xababtv-menaces-rue-kirigouter-amy-shadow-2026-12-21",
+   "origin": "xababtv",
+   "source_tweet": "https://www.twitch.tv/xababtv/clip/PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
+   "primary_source": "https://www.twitch.tv/xababtv/clip/PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
+   "source_time_utc": "2026-12-21T19:39:36Z",
+   "expires_at_utc": "2026-12-23T07:39:36Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "xababtv"
+   ],
+   "media_url": "https://www.twitch.tv/xababtv/clip/PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
+   "media_repo_path": "",
+   "angle": "Le streamer XababTV lâche une anecdote lunaire où il affirme se faire harceler et attaquer au Kiri-goûter dans la rue à cause de prises de position sur Amy et Shadow.",
+   "titles": [
+    "XababTV balance qu'on lui lance des Kiri-goûters dans la rue à cause de ses avis sur Amy et Shadow",
+    "« Je me prends un piqué croque dans l'œil » : le stream de XababTV dérape sur des agressions improbables dans la rue"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 754,
+    "releve_utc": "2026-12-26T07:02:23Z"
+   },
+   "live_id": "2964751872",
+   "live_s": 42914
   }
  ]
 }
