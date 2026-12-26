@@ -181,6 +181,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T17:02:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/TemperedColdbloodedManateeRaccAttack-jsGqGhPEJGRHCGp5",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/TemperedColdbloodedManateeRaccAttack-jsGqGhPEJGRHCGp5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "sautent, je sais pas où, je vais guys, have a very good day à toi Il m'a reconnu Il l'a reconnu parce qu'on a fait du 13-1 les gars Sinon il m'aurait jamais reconnu Si ça avait été une game Où la Sage"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15299,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
