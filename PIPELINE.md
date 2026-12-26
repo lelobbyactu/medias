@@ -22,7 +22,9 @@ Un clip vidéo qu'Alix envoie par « Lobby inspi », téléchargeable et d'assez
 - Sorties de commandes silencieuses (`-q`, `| tail`), ne jamais afficher un fichier JSON entier.
 
 ## Les tâches
-**Contrôle des livraisons (23 déc. 2026)** : 3 fois par jour, une tâche Claude vérifie que les vidéos Actu et SPORT sont arrivées sur Telegram et répare sinon (`scripts/controle.py`, `docs/controle.md`).
+**Mode auto (règle d'Alix, 26 déc. 2026, jusqu'au 6 janvier 2027)** : plus de validation Telegram ; ce que le juge Claude accepte est publié seul au créneau, urgences et choix d'Alix compris. Réglage : `config.json` → `auto_publication` (`on: false` ou date passée = retour aux boutons Telegram). Détails : `docs/juge-claude.md`.
+
+**Contrôle quotidien (23 déc. 2026)** : une fois par jour, une tâche Claude vérifie que les posts Actu et SPORT sont en ligne et que les suivants sont prêts, et répare sinon (`scripts/controle.py`, `docs/controle.md`).
 
 **Depuis le 18 déc. 2026 (décision d'Alix) : veille et production tournent SANS CLAUDE** (GitHub Actions + Gemini gratuit, `scripts/auto.py`, workflows `veille.yml` et `production.yml`, activés par la variable `AUTO_ACTIF=oui`). Claude ne garde que le **juge** entre la production et Telegram (`docs/juge-claude.md`) et le bilan. Le tableau ci-dessous décrit l'ancien fonctionnement, gardé tant que la bascule n'est pas faite.
 
@@ -36,7 +38,7 @@ Un clip vidéo qu'Alix envoie par « Lobby inspi », téléchargeable et d'assez
 | **Inspirations** (1×/jour) | posts envoyés par Alix (« Lobby inspi ») → tous les clips vidéo mis en production en priorité (`inspi.py alix` : clip Twitch brut si retrouvé, sinon la vidéo du post) ; juge pour information, fiches (`juge/inspirations.md`) et calibrage | ce fichier + `docs/inspi.md` |
 
 ## Rythme (valeurs dans config.json)
-Sessions de production : 3 vidéos max chacune, seulement ce qui manque pour un stock de 6 vidéos à valider ou validées (une session par jour suffit en temps normal). **3 créneaux de publication par jour (12 h 30, 18 h et 21 h Paris, décision d'Alix du 23 déc. 2026 ; 2 depuis le 14 déc.)**, un post par créneau ; pendant un événement, posts en direct (`docs/evenement.md`) ; plafond 7/jour avec les urgences et les événements. Expiration selon `nature` : drama 24 h (règle d'Alix, 21 déc. 2026) et événement 12 h après le moment, gameplay 7 jours. Une vidéo montée sort de la file ; le journal `state/published.json` suit son statut (a_valider, valide, programme, publie, refuse, expire, echec).
+Sessions de production : 2 vidéos max chacune (15 h et 20 h Taipei), seulement ce qui manque pour un stock de 4. **2 créneaux de publication par jour (18 h et 21 h Paris, règle d'Alix du 26 déc. 2026)**, un post par créneau ; pendant un événement, posts en direct (`docs/evenement.md`) ; plafond 7/jour avec les urgences et les événements. Expiration selon `nature` : drama 24 h (règle d'Alix, 21 déc. 2026) et événement 12 h après le moment, gameplay 7 jours. Une vidéo montée sort de la file ; le journal `state/published.json` suit son statut (a_valider, valide, programme, publie, refuse, expire, echec).
 
 ## Démarrage d'une exécution (production / publication immédiate)
 1. `add_repo` (owner lelobbyactu, repo medias, access push) puis clone LÉGER : `git clone -q --depth 1 --filter=blob:none --sparse https://github.com/lelobbyactu/medias /home/claude/medias && cd /home/claude/medias && git sparse-checkout set --no-cone '/*' '!/posts/'` (429 : attendre 5 s, réessayer une fois). Ne jamais cloner sans ces options. `lobby.py push` ajoute seul les dossiers `posts/` exclus du clone léger (`git add --sparse`, 2 déc. 2026) : aucune étape `sparse-checkout add` à faire.

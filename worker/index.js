@@ -2,19 +2,19 @@
 // Aucune clé dans le code : TELEGRAM_BOT_TOKEN et GH_DISPATCH_TOKEN sont des secrets du Worker.
 const REPO = "lelobbyactu/medias";
 // Publication Actu, heure de Paris « h:mm » (minutes multiples de 10). Garder identique à `slots` de config.json.
-const CRENEAUX = ["12:30", "18:00", "21:00"];   // 3 posts par jour depuis le 23 déc. 2026 (décision d'Alix)
-const CONTROLES = ["13:30", "19:00", "22:00"];   // une heure après : contrôle seulement, jamais un 2e post
+const CRENEAUX = ["18:00", "21:00"];   // 2 posts par jour (règle d'Alix, 26 déc. 2026)
+const CONTROLES = ["19:00", "22:00"];   // une heure après : contrôle ; en mode auto, rattrape un créneau resté vide, jamais un 2e post
 const RAISONS = ["Sujet", "Titre", "Clip", "Montage", "Déjà vu"];
 
 // Horloge des deux comptes : [dépôt, workflow, minutes (null = toutes les 10 min), heures UTC (null = toutes), entrées].
 // Les workflows lancés ici n'ont plus de `schedule` GitHub (pas de doublon, donc pas de double quota Gemini).
 const PLANNING = [
   ["lelobbyactu/medias", "veille.yml", [0, 30], null],
-  ["lelobbyactu/medias", "production.yml", [0], [3, 7, 12], { planifie: "oui" }],   // 11 h, 15 h, 20 h Taipei ; juge Claude à :41
+  ["lelobbyactu/medias", "production.yml", [0], [7, 12], { planifie: "oui" }],   // 15 h et 20 h Taipei (règle d'Alix, 26 déc. 2026) ; juge Claude à 20 h 41
   ["lelobbyactu/sport", "bot.yml", null, null],
   ["lelobbyactu/sport", "sourcing.yml", [10, 40], null],
   ["lelobbyactu/sport", "juge.yml", [20, 50], null],
-  ["lelobbyactu/sport", "production.yml", [0], [3, 7, 12]],   // 11 h, 15 h, 20 h Taipei = heures de la prod Actu (règle d'Alix, 21 déc.) ; juge Claude SPORT à :50
+  ["lelobbyactu/sport", "production.yml", [0], [3, 7]],   // 11 h et 15 h Taipei ; juge Claude SPORT à 15 h 50 (26 déc. 2026)
 ];
 
 async function sha256(s) {

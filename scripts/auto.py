@@ -561,8 +561,8 @@ def un_clip(cand, hot=False):
     fiche = {"titre": d["titre"], "titres_alt": [combos[i]["titre"] for i in d0.get("titres_ok", []) if isinstance(i, int) and i < len(combos) and i != ch][:2],
              "legende": leg, "judge": f"{note:g}/10", **({"garde_fou": verdict} if fmt == "9:16" else {})}
     args = ["proposer", nom, ecrire(f"{LOT}/{nom}.json", fiche)]
-    if hot: args.append("--urgent")
-    elif c.get("auto", {}).get("juge_claude") and not alix: args.append("--a-juger")
+    if hot and not L.auto_pub(): args.append("--urgent")
+    elif c.get("auto", {}).get("juge_claude") and (not alix or L.auto_pub()): args.append("--a-juger")   # mode auto : tout passe par le juge
     r = lobby(*args, check=False)
     if r.get("_code"): lobby("fail", nom, f"proposer : {r.get('_erreur') or r.get('_sortie')}"[:200], check=False); return f"⚠️ {e['topic']} : envoi refusé"
     def gemini_note():   # ce que Gemini a compris, pour le juge Claude et Alix
@@ -571,7 +571,7 @@ def un_clip(cand, hot=False):
                        "avertissement": d0.get("avertissement") or "", "raison_169": d.get("raison_169", "")}
         L.save(L.P, p)
     L.transact(gemini_note, f"journal: notes Gemini {nom}")
-    dest = "urgent, part à +20 min sauf Annuler" if hot else ("au juge Claude" if "--a-juger" in args else "sur Telegram")
+    dest = "au juge Claude" if "--a-juger" in args else ("urgent, part à +20 min sauf Annuler" if hot else "sur Telegram")
     return f"✅ {d['titre'].replace('|', ' ')} · {fmt} · {note:g}/10 · {'choix d’Alix' if alix else 'file'} · {dest}"
 
 def retouche_libre(x):
