@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-19T11:08:45Z",
-   "url": "https://www.twitch.tv/gotaga/clip/BashfulDreamyGazelleEleGiggle-qel71x7DI4u4BZE0",
-   "compte": "gotaga",
-   "sujet": "Clip Gotaga sans contexte",
-   "raison": "Titre vide (x), durée trop courte (14s) et aucun contexte compréhensible.",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-19T11:34:39Z",
    "url": "https://www.twitch.tv/gotaga/clip/BoxyVastSashimiNomNom-LPqcE8QlhK2VpjI8",
    "compte": "gotaga",
@@ -4975,6 +4967,22 @@
    "compte": "aspig",
    "sujet": "AsPig pack opening déçu",
    "raison": "Streamer inconnu du grand public et stats/moment insuffisant pour le public français",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-26T11:33:19Z",
+   "url": "https://www.twitch.tv/chesscomfr/clip/CarefulAmusedMonitorChefFrank-CJva-3NMX-jl3GCN",
+   "compte": "chesscomfr",
+   "sujet": "Fin de partie d'échecs sur ChesscomFR",
+   "raison": "Streamer non suivi et moment technique d'échecs peu percutant pour le grand public.",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-26T11:33:19Z",
+   "url": "https://www.twitch.tv/galino/clip/PleasantBrightPangolinCoolCat-CFR63tj-AZxxW4TB",
+   "compte": "galino",
+   "sujet": "Galino invoque un Pokémon",
+   "raison": "Streamer inconnu du grand public et stats insuffisantes.",
    "score": 4
   }
  ]
