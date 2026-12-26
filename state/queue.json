@@ -104,12 +104,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 613,
     "releve_utc": "2026-12-23T06:32:44Z"
-   }
+   },
+   "closed_at_utc": "2026-12-26T10:35:14Z"
   },
   {
    "id": "c-20261223-1334-chowh1-plaques-lenny-rob-run-2026-12-18",
@@ -1965,6 +1966,42 @@
    },
    "live_id": "2967609452",
    "live_s": 7900
+  },
+  {
+   "id": "c-20261226-1035-payriixx-fou-rire-jeu-direct-2026-12-20",
+   "added_at_utc": "2026-12-26T10:35:14Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Un streamer explose de rire après un moment lunaire sur un jeu",
+   "topic_key": "payriixx-fou-rire-jeu-direct-2026-12-20",
+   "origin": "payriixx",
+   "source_tweet": "https://www.twitch.tv/payriixx/clip/CuteFrozenLadiesLitFam-Cj8kTJtBX0fGZ67a",
+   "primary_source": "https://www.twitch.tv/payriixx/clip/CuteFrozenLadiesLitFam-Cj8kTJtBX0fGZ67a",
+   "source_time_utc": "2026-12-20T13:07:54Z",
+   "expires_at_utc": "2026-12-27T13:07:54Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "payriixx"
+   ],
+   "media_url": "https://www.twitch.tv/payriixx/clip/CuteFrozenLadiesLitFam-Cj8kTJtBX0fGZ67a",
+   "media_repo_path": "",
+   "angle": "Un fou rire total en direct avec un moment absurde en jeu.",
+   "titles": [
+    "Il tente de faire le malin et termine en fou rire total",
+    "Quand tu t'y crois un peu trop sur le jeu"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 950,
+    "releve_utc": "2026-12-26T10:32:47Z"
+   }
   }
  ]
 }
