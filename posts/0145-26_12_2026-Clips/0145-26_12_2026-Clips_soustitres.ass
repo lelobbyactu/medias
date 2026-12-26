@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.77,0:00:02.21,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} LA VIE DE MA
+Dialogue: 0,0:00:02.21,0:00:02.35,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}LA{\c&HFFFFFF&} VIE DE MA
+Dialogue: 0,0:00:02.35,0:00:02.63,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA {\c&H3DFFF2&}VIE{\c&HFFFFFF&} DE MA
+Dialogue: 0,0:00:02.63,0:00:02.77,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA VIE {\c&H3DFFF2&}DE{\c&HFFFFFF&} MA
+Dialogue: 0,0:00:02.77,0:00:03.51,Sub,,0,0,0,,{\pos(540,1428)}MAIS LA VIE DE {\c&H3DFFF2&}MA{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.57,0:00:04.03,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} NON, MAIS C'EST
+Dialogue: 0,0:00:04.03,0:00:04.29,Sub,,0,0,0,,{\pos(540,1428)}MAIS {\c&H3DFFF2&}NON,{\c&HFFFFFF&} MAIS C'EST
+Dialogue: 0,0:00:04.29,0:00:04.29,Sub,,0,0,0,,{\pos(540,1428)}MAIS NON, {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:04.29,0:00:04.43,Sub,,0,0,0,,{\pos(540,1428)}MAIS NON, MAIS {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.43,0:00:04.65,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EMMANUEL{\c&HFFFFFF&} MACRON,
+Dialogue: 0,0:00:04.65,0:00:05.11,Sub,,0,0,0,,{\pos(540,1428)}EMMANUEL {\c&H3DFFF2&}MACRON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.11,0:00:05.17,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} FAIT EXPRÈS, NON ?
+Dialogue: 0,0:00:05.17,0:00:05.25,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}FAIT{\c&HFFFFFF&} EXPRÈS, NON ?
+Dialogue: 0,0:00:05.25,0:00:05.61,Sub,,0,0,0,,{\pos(540,1428)}C'EST FAIT {\c&H3DFFF2&}EXPRÈS,{\c&HFFFFFF&} NON ?
+Dialogue: 0,0:00:05.61,0:00:07.07,Sub,,0,0,0,,{\pos(540,1428)}C'EST FAIT EXPRÈS, {\c&H3DFFF2&}NON ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.48,0:00:08.78,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CARTE{\c&HFFFFFF&} ILLUSTRÉE
+Dialogue: 0,0:00:08.78,0:00:09.32,Sub,,0,0,0,,{\pos(540,1428)}CARTE {\c&H3DFFF2&}ILLUSTRÉE{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.32,0:00:09.98,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}REPRÉSENTANT{\c&HFFFFFF&} ZANDER
+Dialogue: 0,0:00:09.98,0:00:10.56,Sub,,0,0,0,,{\pos(540,1428)}REPRÉSENTANT {\c&H3DFFF2&}ZANDER{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.56,0:00:11.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PATON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.26,0:00:12.70,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}XANDER{\c&HFFFFFF&} PATTON,
+Dialogue: 0,0:00:12.70,0:00:13.46,Sub,,0,0,0,,{\pos(540,1428)}XANDER {\c&H3DFFF2&}PATTON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.46,0:00:14.02,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MACRON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.02,0:00:14.36,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MOI,{\c&HFFFFFF&} JE DIS ÇA J'AI
+Dialogue: 0,0:00:14.36,0:00:15.00,Sub,,0,0,0,,{\pos(540,1428)}MOI, {\c&H3DFFF2&}JE{\c&HFFFFFF&} DIS ÇA J'AI
+Dialogue: 0,0:00:15.00,0:00:15.08,Sub,,0,0,0,,{\pos(540,1428)}MOI, JE {\c&H3DFFF2&}DIS{\c&HFFFFFF&} ÇA J'AI
+Dialogue: 0,0:00:15.08,0:00:15.28,Sub,,0,0,0,,{\pos(540,1428)}MOI, JE DIS {\c&H3DFFF2&}ÇA{\c&HFFFFFF&} J'AI
+Dialogue: 0,0:00:15.28,0:00:15.46,Sub,,0,0,0,,{\pos(540,1428)}MOI, JE DIS ÇA {\c&H3DFFF2&}J'AI{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.46,0:00:15.58,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} PAREIL.
+Dialogue: 0,0:00:15.58,0:00:15.98,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}PAREIL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.98,0:00:16.10,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} LA MÊME.
+Dialogue: 0,0:00:16.10,0:00:16.18,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}LA{\c&HFFFFFF&} MÊME.
+Dialogue: 0,0:00:16.18,0:00:16.78,Sub,,0,0,0,,{\pos(540,1428)}C'EST LA {\c&H3DFFF2&}MÊME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.78,0:00:17.22,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} CHANGE DE LETTRES.
+Dialogue: 0,0:00:17.22,0:00:17.46,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}CHANGE{\c&HFFFFFF&} DE LETTRES.
+Dialogue: 0,0:00:17.46,0:00:17.58,Sub,,0,0,0,,{\pos(540,1428)}ON CHANGE {\c&H3DFFF2&}DE{\c&HFFFFFF&} LETTRES.
+Dialogue: 0,0:00:17.58,0:00:18.10,Sub,,0,0,0,,{\pos(540,1428)}ON CHANGE DE {\c&H3DFFF2&}LETTRES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.10,0:00:18.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} JOUEUR DE FOOTBALL
+Dialogue: 0,0:00:18.50,0:00:18.68,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}JOUEUR{\c&HFFFFFF&} DE FOOTBALL
+Dialogue: 0,0:00:18.68,0:00:18.80,Sub,,0,0,0,,{\pos(540,1428)}UN JOUEUR {\c&H3DFFF2&}DE{\c&HFFFFFF&} FOOTBALL
+Dialogue: 0,0:00:18.80,0:00:19.06,Sub,,0,0,0,,{\pos(540,1428)}UN JOUEUR DE {\c&H3DFFF2&}FOOTBALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.06,0:00:19.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AMÉRICAIN{\c&HFFFFFF&} DE LOS
+Dialogue: 0,0:00:19.50,0:00:19.60,Sub,,0,0,0,,{\pos(540,1428)}AMÉRICAIN {\c&H3DFFF2&}DE{\c&HFFFFFF&} LOS
+Dialogue: 0,0:00:19.60,0:00:19.78,Sub,,0,0,0,,{\pos(540,1428)}AMÉRICAIN DE {\c&H3DFFF2&}LOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.78,0:00:20.06,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SANTOS{\c&HFFFFFF&} POUNDERS.
+Dialogue: 0,0:00:20.06,0:00:20.76,Sub,,0,0,0,,{\pos(540,1428)}SANTOS {\c&H3DFFF2&}POUNDERS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.76,0:00:21.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}WESH !{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.42,0:00:21.86,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EMMANUEL{\c&HFFFFFF&} MACRON,
+Dialogue: 0,0:00:21.86,0:00:22.26,Sub,,0,0,0,,{\pos(540,1428)}EMMANUEL {\c&H3DFFF2&}MACRON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.26,0:00:22.40,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} JOUE AU FOOTBALL
+Dialogue: 0,0:00:22.40,0:00:22.62,Sub,,0,0,0,,{\pos(540,1428)}IL {\c&H3DFFF2&}JOUE{\c&HFFFFFF&} AU FOOTBALL
+Dialogue: 0,0:00:22.62,0:00:22.96,Sub,,0,0,0,,{\pos(540,1428)}IL JOUE {\c&H3DFFF2&}AU{\c&HFFFFFF&} FOOTBALL
+Dialogue: 0,0:00:22.96,0:00:23.24,Sub,,0,0,0,,{\pos(540,1428)}IL JOUE AU {\c&H3DFFF2&}FOOTBALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.24,0:00:23.68,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AMÉRICAIN{\c&HFFFFFF&} À LOS
+Dialogue: 0,0:00:23.68,0:00:23.76,Sub,,0,0,0,,{\pos(540,1428)}AMÉRICAIN {\c&H3DFFF2&}À{\c&HFFFFFF&} LOS
+Dialogue: 0,0:00:23.76,0:00:23.90,Sub,,0,0,0,,{\pos(540,1428)}AMÉRICAIN À {\c&H3DFFF2&}LOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:24.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SANTOS.{\c&HFFFFFF&}
