@@ -2,46 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-19T06:53:48Z",
-   "url": "https://www.twitch.tv/nickeh30/clip/FurryDignifiedBeanCclamChamp-cAfTy8PSrjeh8b1i",
-   "compte": "nickeh30",
-   "sujet": "NickEh30 sur GTA 6",
-   "raison": "Streamer non francophone avec de la parole, ne rentre pas dans les critères stricts de la ligne éditoriale.",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-19T06:53:48Z",
-   "url": "https://www.twitch.tv/buster",
-   "compte": "buster",
-   "sujet": "Buster dépasse 1M viewers",
-   "raison": "Événement international sans clip FR associé direct dans la liste.",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-19T07:27:44Z",
-   "url": "https://www.twitch.tv/squeezie/clip/WonderfulLazyEyeballNononoCat-Mym2dNEBD6nQPkP8",
-   "compte": "squeezie",
-   "sujet": "Squeezie sur Valorant",
-   "raison": "Vues par heure trop faibles (24 vues/h) et clip sans moment marquant particulier",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-19T07:27:44Z",
-   "url": "https://www.twitch.tv/sackzi/clip/YawningNeighborlyDolphinKreygasm-WGk2F7Vt5H2r3w9K",
-   "compte": "sackzi",
-   "sujet": "Sackzi perd sa sauvegarde de 175h sur GTA 6",
-   "raison": "Vues par heure insuffisantes (5 vues/h), clip datant de plus de 6 jours (TTL dépassé)",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-19T07:27:44Z",
-   "url": "https://www.twitch.tv/sackzi/clip/VenomousOddTriangleRaccAttack-2pCqju1Y5KMawf3E",
-   "compte": "sackzi",
-   "sujet": "Sackzi et le saut en parachute sur GTA 6",
-   "raison": "Vues par heure trop faibles (5 vues/h) et stats insuffisantes par rapport au seuil",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-19T08:14:32Z",
    "url": "https://www.twitch.tv/antoinedaniel/clip/AnimatedIronicNarwhalWutFace-aIrXHtO59Yi478rI",
    "compte": "antoinedaniel",
@@ -5056,6 +5016,14 @@
    "sujet": "Streamer gagne 64 000 aux machines à sous",
    "raison": "Contenu lié aux jeux d'argent / casino, exclu par les règles éditoriales (don / paris / machines à sous hors jeu vidéo classique).",
    "score": 3
+  },
+  {
+   "vu_utc": "2026-12-26T08:02:16Z",
+   "url": "https://www.twitch.tv/mynthos/clip/PlainOriginalLobsterNotATK-Qsg2SCdvc1gxxkLt",
+   "compte": "mynthos",
+   "sujet": "Mynthos fait un jumpscare",
+   "raison": "Moins de 2 critères forts validés, simple sursaut sans punchline ni gros rire",
+   "score": 4
   }
  ]
 }
