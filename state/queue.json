@@ -575,43 +575,6 @@
    }
   },
   {
-   "id": "c-20261224-2033-samueletienne-message-sam-du-futur-2032",
-   "added_at_utc": "2026-12-24T20:33:37Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Samuel Étienne s'adresse à lui-même en 2032 avec une menace cash",
-   "topic_key": "samueletienne-message-sam-du-futur-2032",
-   "origin": "samueletienne",
-   "source_tweet": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
-   "primary_source": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
-   "source_time_utc": "2026-12-18T17:34:17Z",
-   "expires_at_utc": "2026-12-20T05:34:17Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "samueletienne"
-   ],
-   "media_url": "https://www.twitch.tv/samueletienne/clip/IronicJoyousYakinikuTooSpicy-FdJmldT7f8YVN8WB",
-   "media_repo_path": "",
-   "angle": "Samuel Étienne se projette en 2032 et prévient le 'Sam du futur' qu'il viendra lui casser la gueule s'il quitte Twitch.",
-   "titles": [
-    "Samuel Étienne menace son double de 2032 en direct",
-    "« Si t'es plus sur Twitch je viens te casser la gueule » : le message lunaire de Samuel Étienne"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 536,
-    "releve_utc": "2026-12-24T20:33:31Z"
-   },
-   "closed_at_utc": "2026-12-24T21:03:15Z"
-  },
-  {
    "id": "c-20261224-2333-byilhann-pop-corn-perime-malade-2026-12",
    "added_at_utc": "2026-12-24T23:33:06Z",
    "found_by": "sources:twitch_clip",
@@ -2307,6 +2270,82 @@
    "live_id": "2968078350",
    "live_s": 2818,
    "closed_at_utc": "2026-12-26T20:32:31Z"
+  },
+  {
+   "id": "c-20261226-2104-kamet0-critique-series-declaration-lunai",
+   "added_at_utc": "2026-12-26T21:04:37Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Kamet0 critique vivement les séries et lâche une déclaration lunaire sur sa vie",
+   "topic_key": "kamet0-critique-series-declaration-lunaire-2026-12-23",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
+   "source_time_utc": "2026-12-23T21:25:30Z",
+   "expires_at_utc": "2026-12-25T09:25:30Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
+   "media_repo_path": "",
+   "angle": "Kamet0 lâche une phrase lunaire en direct sur sa façon de consommer les séries et sa vie",
+   "titles": [
+    "Kamet0 lâche une phrase lunaire sur sa vie et les séries en direct",
+    "Quand Kamet0 découvre le monde des séries en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 385,
+    "releve_utc": "2026-12-26T21:04:31Z"
+   },
+   "live_id": "2967070967",
+   "live_s": 2121
+  },
+  {
+   "id": "c-20261226-2104-kamet0-dialogues-star-wars-reactions-dir",
+   "added_at_utc": "2026-12-26T21:04:37Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 découvre les dialogues de Star Wars et réagit en direct",
+   "topic_key": "kamet0-dialogues-star-wars-reactions-direct-2026-12-24",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
+   "source_time_utc": "2026-12-24T01:26:31Z",
+   "expires_at_utc": "2026-12-31T01:26:31Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
+   "media_repo_path": "",
+   "angle": "Kamet0 réagit avec humour aux dialogues romantiques de Star Wars en plein live",
+   "titles": [
+    "Kamet0 hurle de rire en écoutant les dialogues romantiques de Star Wars",
+    "Quand Kamet0 découvre les punchlines de Star Wars en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 368,
+    "releve_utc": "2026-12-26T21:04:31Z"
+   },
+   "live_id": "2967070967",
+   "live_s": 16684
   }
  ]
 }
