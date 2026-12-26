@@ -851,6 +851,124 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T21:04:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 critique vivement les séries et lâche une déclaration lunaire sur sa vie, 7)\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_ecoutes": 8,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/InnocentLightBeefNerfBlueBlaster-vSxuX8CjbpSo6b8n",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/WanderingApatheticButterHoneyBadger-cUDzpoLj-VvspFxe",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/RepleteManlyDogeOpieOP-luffnu4m_4313eoS",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/AltruisticFuriousCormorantWTRuck-wyAg10nHjkwgNhY5",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/UnsightlyEnticingSpaghettiHassaanChop-9hRsKvbkx1zJAdXY",
+      "streamer": "mehdoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/CuriousFlaccidCardOMGScoots-qg94tjGYEa_PUvJZ",
+      "streamer": "mehdoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/InnocentLightBeefNerfBlueBlaster-vSxuX8CjbpSo6b8n",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "qu'il faisait les gars ? On l'ouvrira tout à l'événement, j'en ai rien à foutre. J'arrête de m'arrêter là. Mais attends, mais... Les gars, c'est allé trop vite ! Les gars, tout est allé trop vite. Tou"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Comment ça ? Peut-être que la démocratie que nous croyons servir a déjà cessé d'exister. Et que la République elle-même est devenue l'empire du mal contre lequel nous luttions. Je ne crois pas à ça. O"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "aime des séries, aime des jeux. En fait, il y a des séries. Non, là, je te parle surtout de regarder jouer, j'aurais après avoir tout regardé. Oh là là, tu s'entends de parler de séries, là ? Oh là là"
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/WanderingApatheticButterHoneyBadger-cUDzpoLj-VvspFxe",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est la Ligue qui fixe ça. Tu ne peux pas payer un... Si tu signes un joueur en illégal, tu ne peux pas être payé moins. C'est 9 mois de contrat, 1500 euros. En auto-entrepreneur, en prestation de se"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/CuriousFlaccidCardOMGScoots-qg94tjGYEa_PUvJZ",
+      "note": 1,
+      "rire_s": 0.0,
+      "parole": "Vous voulez acheter les nouveaux jeux Qui sortent en ce moment là Avec un code de réduction Vous avez moins 5% Avec le code Medosh Et vous avez moins 8% Donc n'hésitez pas vous régaler Comme des Gout "
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/RepleteManlyDogeOpieOP-luffnu4m_4313eoS",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Arrêtez de martyriser vos manettes, c'est un jeu en vrai, il faut être grave minutieux, c'est comme les contrôles, j'arrive pas à contrôler aussi bien que toi, vous devez être des putains de bourrins,"
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/AltruisticFuriousCormorantWTRuck-wyAg10nHjkwgNhY5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Y'a un moi et je fais un penta là ? Genre là tout de suite vrai je fais juste un penta là tout de suite on n'a pas le plus Est-ce que ça peut se bootforce un dive ?"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/UnsightlyEnticingSpaghettiHassaanChop-9hRsKvbkx1zJAdXY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je te mets une intro, tu fouilles style ou quoi ? C'est pas possible. Sous-titres par Jérémy Diaz"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18942,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
