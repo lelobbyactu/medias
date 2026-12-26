@@ -2712,6 +2712,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T09:32:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo réagit en direct à des soupçons d'accusations en plein League of Legends, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/KindColorfulStrawberryDAESuppy-o-FagP-sbnIl_HBQ",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/KindColorfulStrawberryDAESuppy-o-FagP-sbnIl_HBQ",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "sur Yone, qu'est-ce qui s'est passé ? Moi, j'ai une petite impression d'un petit hint. De moi ? De ma part. Ah, de toi ? Ok, ok. J'ai cru qu'on partait dans les accusations. un peu en direct. Je me su"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15155,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
