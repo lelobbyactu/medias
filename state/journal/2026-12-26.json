@@ -2794,6 +2794,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T10:35:17Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Un streamer explose de rire après un moment lunaire sur un jeu, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/CuteFrozenLadiesLitFam-Cj8kTJtBX0fGZ67a",
+      "streamer": "payriixx",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/CuteFrozenLadiesLitFam-Cj8kTJtBX0fGZ67a",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "Vas-y viens, viens qu'on bat de bum tu sais pas qu'il bat de bum si j'suis Ah ouais ? Ah ouais tu veux faire le mec ? Hop là y'a pas de bum fru ouais ? Ah merde Evite de faire la malle avec Vas-y vien"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15172,
+     "modeles": {
+      "gemini-3.5-flash-lite": 1
+     }
+    }
+   }
   }
  ]
 }
