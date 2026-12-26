@@ -4266,7 +4266,20 @@
    ],
    "judge_score": "7/10",
    "format": "9:16",
-   "garde_fou": "OK"
+   "garde_fou": "OK",
+   "gemini": {
+    "comprehension": "Kameto joue à The Rhyme Game en live et improvise un freestyle de rimes rapides avec des punchlines hilarantes jusqu'à exploser de rire à la fin.",
+    "raison": "Gros streamer de la liste blanche (Kameto) dans une séquence très divertissante et rythmée qui monte en tension jusqu'au fou rire final.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
