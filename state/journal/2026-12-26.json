@@ -2671,6 +2671,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T09:02:22Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Itachi s'amuse d'une alliance entre skins d'Inoxtag en pleine partie de Fortnite, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GoldenArborealYakSSSsss-A14kQ1r-Qn9E-Prc",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/GoldenArborealYakSSSsss-A14kQ1r-Qn9E-Prc",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "C'est Mika. Mika, alliance. Ho, ho, ho, go, go, go, là, gars. Le problème, c'est que t'as le même skin qu'Innes. Ah ouais, putain, j'avoue, je suis comme Innes, là. Bah ouais, t'es pas très malin, là."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15163,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
