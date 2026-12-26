@@ -150,49 +150,6 @@
    "closed_at_utc": "2026-12-25T13:02:35Z"
   },
   {
-   "id": "c-20261223-1502-anyme023-panique-multijoueur-2026-12-19",
-   "added_at_utc": "2026-12-23T15:02:36Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Anyme023 panique complètement en réalisant qu'il est en multijoueur",
-   "topic_key": "anyme023-panique-multijoueur-2026-12-19",
-   "origin": "anyme023",
-   "source_tweet": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
-   "primary_source": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
-   "source_time_utc": "2026-12-19T21:43:10Z",
-   "expires_at_utc": "2026-12-26T21:43:10Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "anyme023"
-   ],
-   "media_url": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
-   "media_repo_path": "",
-   "angle": "Anyme023 se trompe de touche, réalise qu'il est en multijoueur et panique en direct avec plus de 300 vues.",
-   "titles": [
-    "Il oublie qu'il est en multijoueur et panique en direct",
-    "Quand tu perds totalement le contrôle de ta caisse en live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 3.0/10 : Clip vieux de plus de 110 h sans traction, et présence éliminatoire de sous-titres incrustés d'un tiers.",
-   "stats": {
-    "vues": 301,
-    "releve_utc": "2026-12-23T15:02:29Z"
-   },
-   "taken_at_utc": "2026-12-24T12:03:18Z",
-   "clip": {
-    "url": "https://www.twitch.tv/anyme023/clip/FriendlyCorrectPartridgeTriHard-uPDiGP9tIaRhjX7s",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-24T12:06:30Z"
-  },
-  {
    "id": "c-20261223-1735-mastu-screamer-rob-run-2026-12-19",
    "added_at_utc": "2026-12-23T17:35:35Z",
    "found_by": "sources:twitch_clip",
@@ -265,49 +222,6 @@
     "releve_utc": "2026-12-23T18:33:25Z"
    },
    "closed_at_utc": "2026-12-25T18:32:23Z"
-  },
-  {
-   "id": "c-20261223-1908-domingo-embrouille-emmanuel-petit-2026-1",
-   "added_at_utc": "2026-12-23T19:08:58Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Domingo s'embrouille avec un viewer sur Emmanuel Petit",
-   "topic_key": "domingo-embrouille-emmanuel-petit-2026-12-23",
-   "origin": "domingo",
-   "source_tweet": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
-   "primary_source": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
-   "source_time_utc": "2026-12-23T14:15:44Z",
-   "expires_at_utc": "2026-12-25T02:15:44Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "domingo"
-   ],
-   "media_url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
-   "media_repo_path": "",
-   "angle": "Domingo s'agace en direct face à un viewer qui ne connaît pas Emmanuel Petit et conteste son existence.",
-   "titles": [
-    "Domingo hallucine face à un viewer",
-    "« Il existe pas ton rebeu » : Domingo perd la tête"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 4.0/10 : Demande quasi nulle (130 vues source, aucun relais fort) pour une simple séquence de jeu du Petit Bac sans enjeu ni hype du moment.",
-   "stats": {
-    "vues": 130,
-    "releve_utc": "2026-12-23T19:04:46Z"
-   },
-   "taken_at_utc": "2026-12-24T12:06:31Z",
-   "clip": {
-    "url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-24T12:14:03Z"
   },
   {
    "id": "c-20261224-0232-chowh1-8-millions-dollars-2026-12-21",
@@ -2035,14 +1949,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 616,
     "releve_utc": "2026-12-26T12:04:12Z"
    },
    "live_id": "2966799786",
-   "live_s": 3914
+   "live_s": 3914,
+   "closed_at_utc": "2026-12-26T12:32:31Z"
+  },
+  {
+   "id": "c-20261226-1232-antoinedaniel-enquete-pet-pnj-gta6-2026",
+   "added_at_utc": "2026-12-26T12:32:31Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "AntoineDaniel pète un câble en direct en enquêtant sur un PNJ qui lâche un pet sur GTA 6",
+   "topic_key": "antoinedaniel-enquete-pet-pnj-gta6-2026-12-21",
+   "origin": "antoinedaniel",
+   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+   "source_time_utc": "2026-12-21T21:47:05Z",
+   "expires_at_utc": "2026-12-28T21:47:05Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "antoinedaniel"
+   ],
+   "media_url": "https://www.twitch.tv/antoinedaniel/clip/AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
+   "media_repo_path": "",
+   "angle": "AntoineDaniel s'enflamme et hurle de rire en direct après avoir entendu un PNJ péter à côté de lui sur GTA 6",
+   "titles": [
+    "Il entend un PNJ péter en plein jeu et devient complètement parano",
+    "AntoineDaniel découvre un PNJ suspect et s'enflamme en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 912,
+    "releve_utc": "2026-12-26T12:32:29Z"
+   },
+   "live_id": "2965123666",
+   "live_s": 10883
   }
  ]
 }
