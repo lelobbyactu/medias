@@ -4307,7 +4307,20 @@
    ],
    "judge_score": "6/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Squeezie hurle et s'emporte en plein match Valorant après un kill puis un call qu'il juge catastrophique de son coéquipier.",
+    "raison": "Squeezie est en liste blanche et la séquence est courte et dynamique (15s), mais l'ancienneté du moment (plus de 6 jours) limite la demande au strict minimum.",
+    "grille": {
+     "demande": 0,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "Overlay d'événement VCT/Project Blender pré-incrusté sur la source.",
+    "raison_169": ""
+   }
   }
  ]
 }
