@@ -605,6 +605,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T19:32:55Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/HelplessObliqueKeyboardCoolStoryBro-TYDP9QcHYRbx2dZK",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/TsundereArtisticGuanacoTwitchRPG-rk2mnlybWQs4eLOq",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/BovineConfidentSageFunRun-dnCV5heRd3cU3qKx",
+      "streamer": "ravusssss",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/HelplessObliqueKeyboardCoolStoryBro-TYDP9QcHYRbx2dZK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/BovineConfidentSageFunRun-dnCV5heRd3cU3qKx",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "J'ai dit d'entre un film pas très vieux, Grand Torino, et il était Le Bon, la Brute et le Truant. Donc bon, il y en a un qui dure trois heures, bon je sais pas, j'en sais rien. J'en sais rien, je sais"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/TsundereArtisticGuanacoTwitchRPG-rk2mnlybWQs4eLOq",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Par où passe le message ? On entend souvent parler de chiffrements concrètement. De nombreuses applications de messagerie chiffrent vos conversations en les faisant transiter par les infrastructures e"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16299,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
