@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths: ["state/published.json"]
   workflow_dispatch:
+    inputs:
+      message:
+        description: "Message à Alix (panne qui empêche un post) ; vide = envoi normal"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency: { group: telegram, cancel-in-progress: false }
@@ -25,4 +30,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-        run: python3 scripts/validation.py envoyer
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          if [ -n "$MESSAGE" ]; then python3 scripts/validation.py dire "$MESSAGE"
+          else python3 scripts/validation.py envoyer; fi

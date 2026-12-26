@@ -7,6 +7,9 @@
   validation.py publier [--essai] [--confirmer]
                                         -> au créneau : publie la vidéo validée encore fraîche, choix d'Alix d'abord,
                                            sinon la mieux notée
+  validation.py dire "<message>"        -> message libre à Alix sur Telegram (panne qui empêche un post)
+
+Mode auto (config.json → auto_publication, règle d'Alix du 26 déc. 2026) : ce que le juge Claude accepte est validé sans Alix.
 
 Secrets (variables d'environnement) : TELEGRAM_BOT_TOKEN, ZERNIO_API_KEY.
 L'identifiant du chat d'Alix est demandé au Worker Cloudflare (adresse : state/worker.json), jamais écrit dans le dépôt.
@@ -198,8 +201,8 @@ def incruster_titre(x):
     try: outils(); new, cover = retitrer(x, x["titre"])
     except Exception as e:
         print("titre non incrusté :", e)
-        say(f"⚠️ #{num(x)} : le juge proposait « {x['titre'].replace('|', ' ').replace('*', '')} », impossible à incruster ({str(e)[:200]}). "
-            "La vidéo garde son titre d'origine.")
+        if not juge_ok(x): say(f"⚠️ #{num(x)} : le juge proposait « {x['titre'].replace('|', ' ').replace('*', '')} », impossible à incruster ({str(e)[:200]}). "
+                               "La vidéo garde son titre d'origine.")
         return update(pid, {"titre": ancien, "titre_incruste": None, "titre_rate": x["titre"]}, f"validation: titre d'origine gardé {pid}") or x
     def apply():
         p = L.pload(); y = next(i for i in p["posts"] if i["id"] == pid)
@@ -207,12 +210,18 @@ def incruster_titre(x):
         y.pop("titre_incruste", None); L.save(L.P, p); return dict(y)
     return L.transact(apply, f"validation: titre du juge incrusté {pid}", f"state posts/{pid}")
 
+def juge_ok(x):
+    """Mode auto : accepté par le juge Claude, donc publié sans validation d'Alix."""
+    return L.auto_pub() and (x.get("juge_claude") or {}).get("verdict") == "ok"
+
 def envoyer():
     L.sync()
-    todo = [x for x in L.pload()["posts"] if x["status"] == "a_valider" and not x.get("telegram_msg")]
+    # mode auto : un titre que le juge a corrigé mais qui n'a pas pu être incrusté bloque la vidéo (le contrôle le répare)
+    todo = [x for x in L.pload()["posts"] if x["status"] == "a_valider" and not x.get("telegram_msg")
+            and not (juge_ok(x) and x.get("titre_rate"))]
     if not todo: return print("rien à envoyer")
     cid = chat_id()
-    if not cid: return print("bot pas encore relié (déployer le Worker puis envoyer /start au bot)")
+    if not cid and not all(juge_ok(x) for x in todo): return print("bot pas encore relié (déployer le Worker puis envoyer /start au bot)")
     for item in sorted(todo, key=lambda x: (not x.get("urgent"), -score(x))):
         pid = item["id"]
         def claim():
@@ -226,6 +235,11 @@ def envoyer():
         try:
             sparse_add(pid)
             if x.get("titre_incruste"): x = incruster_titre(x)
+            if juge_ok(x):
+                if x.get("titre_rate"): update(pid, {"envoi_utc": None}, f"validation: titre à refaire {pid}")
+                else: update(pid, {"status": "valide", "validated_at_utc": L.iso(L.now()), "valide_par": "juge", "envoi_utc": None},
+                             f"validation: {pid} validé par le juge", ("a_valider",))
+                print("mode auto :", pid, "titre à refaire" if x.get("titre_rate") else "validé"); continue
             with open(f"{L.ROOT}/posts/{pid}/{pid}.mp4", "rb") as f: video = f.read()
             if len(video) > 49_500_000: raise RuntimeError(f"vidéo de {len(video) / 1e6:.0f} Mo (limite Telegram 50 Mo)")
             r = tg("sendVideo", {"chat_id": cid, "caption": legende_message(x), "width": 1080, "height": 1920,
@@ -430,8 +444,10 @@ def appliquer_retouche(n, x, choix):
 
 # ---------- publier ----------
 def ordre(x):
-    """Ordre de départ : les choix d'Alix d'abord (sa note prime sur celle du juge), puis la meilleure note du juge."""
+    """Ordre de départ : les choix d'Alix d'abord (sa note prime sur celle du juge), puis la meilleure note du juge.
+    En mode auto, ce qui expire dans les 24 h passe avant les mieux notées, pour ne rien perdre."""
     if x.get("choix_alix"): return (0, -L.note_choix(x), x["expires_at_utc"])
+    if L.auto_pub() and L.parse(x["expires_at_utc"]) < L.now() + dt.timedelta(hours=24): return (0.5, 0, x["expires_at_utc"])
     return (1, -score(x), x["expires_at_utc"])
 
 def streamer(x):
@@ -491,10 +507,12 @@ def publier(essai=False, confirmer=False, cible=None):
     for x in [x for x in L.pload()["posts"] if x["status"] in ("a_juger", "a_valider", "valide", "retouche")]:
         if L.parse(x["expires_at_utc"]) < t and not essai:
             update(x["id"], {"status": "expire"}, f"validation: {x['id']} expiré", ("a_juger", "a_valider", "valide", "retouche"))
-            clear_buttons(x); say(f"⌛ #{num(x)} expiré ({'validé mais pas de créneau libre' if x['status'] == 'valide' else 'pas de réponse'}).")
+            clear_buttons(x); say(f"⌛ #{num(x)} expiré ({'validé mais pas de créneau libre' if x['status'] == 'valide' else 'pas jugé à temps' if x['status'] == 'a_juger' or L.auto_pub() else 'pas de réponse'}).")
     # 3. un post par créneau
-    if confirmer: return print("passage de contrôle : rien à publier")
     c = L.cfg(); posts = L.pload()["posts"]; n, last = L.today_stats(posts)
+    # mode auto : le passage de contrôle rattrape un créneau resté vide (échec de publication une heure plus tôt)
+    if confirmer and (not L.auto_pub() or (last and (t - last).total_seconds() < 75 * 60)):
+        return print("passage de contrôle : rien à publier")
     valides = sorted([x for x in posts if x["status"] == "valide" and L.parse(x["expires_at_utc"]) > t],
                      key=ordre)
     if cible: valides = [x for x in valides if x["id"] == cible]
@@ -552,4 +570,5 @@ if __name__ == "__main__":
     elif a[0] == "publier":
         if "--essai" not in a: immediats()
         publier("--essai" in a, "--confirmer" in a)
+    elif a[0] == "dire" and len(a) == 2: say(a[1])
     else: raise SystemExit(__doc__)

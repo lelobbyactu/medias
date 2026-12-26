@@ -4,7 +4,23 @@ La veille et la production tournent sans Claude (GitHub Actions + Gemini, `scrip
 produite passe par le **juge Claude** : un filtre de qualité et de DA, pas un prédicteur de buzz (l'audit du 14 déc. a montré
 que la note d'un juge ne prédit pas les vues). Les **choix d'Alix** et les **urgences** ne passent pas par lui.
 
-## Ce que fait la tâche (3 fois par jour, 30 min après chaque production)
+## Mode auto (règle d'Alix, 26 déc. 2026, jusqu'au 6 janvier 2027 : `config.json` → `auto_publication`)
+Quand `lobby.py juger` rend `mode_auto: true`, **le juge a le dernier mot** : `ok` = la vidéo part seule sur Instagram et TikTok au
+prochain créneau (18 h ou 21 h Paris), sans qu'Alix la voie. Ces règles priment alors sur la suite :
+- La question à se poser : « est-ce qu'Alix aurait cliqué ✅ Poster ? ». **Dans le doute : v2 si un levier règle le problème, sinon non.**
+  Un créneau vide vaut mieux qu'une vidéo moyenne (accord d'Alix).
+- **Regarder la vidéo, pas seulement la planche** : `curl -sfL -o /tmp/<post>.mp4 <video>` puis UNE image de 10 vignettes au plus
+  (`ffmpeg -v error -y -i /tmp/<post>.mp4 -vf "fps=1/3,scale=270:-1,tile=5x2" -frames:v 1 /tmp/<post>_vue.jpg`).
+  Contrôler : titre entier et lisible, pas de sous-titres en double ni de mot absurde, l'action visible dès la 1re image, webcam non coupée.
+- **Sujet** : ses derniers refus sont surtout des refus de sujet (Locklear « marche de la honte », Ponce « marche sur la tête »,
+  collab Fortnite) : un moment dont l'intérêt n'est pas évident en une phrase, même avec un streamer connu → non. Ce qu'il valide :
+  gros streamer FR + chute claire et visible + titre qui la raconte.
+- **Doublon** : même moment ou même live qu'un post publié ou déjà validé → non.
+- **Jamais en auto** (il les validait lui-même) : mineurs, violences sexuelles, procédure judiciaire en cours, accusation grave → non.
+- Une **V2** revient au juge (`version: 2`, avec `consignes_v2`) : vérifier que la consigne est faite, puis ok ou non. Pas de 2e V2.
+- Un **choix d'Alix** (`choix_alix: true`) passe aussi par ici : ok sauf défaut technique ou contenu interdit.
+
+## Ce que fait la tâche (1 fois par jour depuis le 26 déc. 2026, à 20 h 41 Taipei, après la 2e production)
 1. `python3 scripts/lobby.py juger` → posts au statut `a_juger` (titre, légende, note et grille de Gemini, ce que Gemini a compris,
    liens de la planche, de la cover et de la vidéo). Liste vide → « RAS juge », fin.
 2. Pour chaque post : télécharger la planche (`curl -sfL -o /tmp/<post>.jpg <planche>`) et la regarder ; lire titre et légende.

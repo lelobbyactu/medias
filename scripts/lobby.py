@@ -62,6 +62,10 @@ def save(path, data):
         json.dump(data, f, ensure_ascii=False, indent=1); f.write("\n")
 def out(obj): print(json.dumps(obj, ensure_ascii=False, indent=1))
 def cfg(): return load(C, {})
+def auto_pub():
+    """Tout en auto (règle d'Alix, 26 déc. 2026) : le juge Claude décide seul, sans validation Telegram, jusqu'à la date de config.json."""
+    a = cfg().get("auto_publication") or {}
+    return bool(a.get("on")) and now().astimezone(PARIS).date().isoformat() <= (a.get("jusqu_au") or "")
 def sh(cmd, check=True):
     r = subprocess.run(cmd, shell=True, cwd=ROOT, capture_output=True, text=True)
     if check and r.returncode: raise RuntimeError(f"{cmd}\n{r.stdout}{r.stderr}")
@@ -436,7 +440,8 @@ def cmd_proposer(a):
         evt = bool(e and est_evt(e))
         if evt and not alix and len(evt_recents(p["posts"], t)) >= 2:
             raise SystemExit("soirée Fokus : 2 vidéos déjà envoyées cette heure")
-        if not a.urgent and not alix and not evt and len(produits_session(p["posts"], t)) >= c.get("lot_max", 4):
+        prioritaire = bool(e and e.get("hot")) and auto_pub()   # drama brûlant en auto : passe au juge, hors plafond de session
+        if not a.urgent and not alix and not evt and not prioritaire and len(produits_session(p["posts"], t)) >= c.get("lot_max", 4):
             raise SystemExit(f"plafond de {c.get('lot_max', 4)} vidéos par session atteint")
         if alix:
             x.update({"choix_alix": True, "note_alix": e.get("note_alix")})
@@ -444,7 +449,7 @@ def cmd_proposer(a):
         if e and e.get("clip"): x["clip"] = e["clip"]
         if e: x["topic_key"] = e["topic_key"]; x["expires_at_utc"] = e["expires_at_utc"]; x["nature"] = e.get("nature", "")
         x.setdefault("expires_at_utc", iso(t + dt.timedelta(hours=12)))
-        x.update({"status": "a_juger" if (a.a_juger and not alix and not a.urgent) else "a_valider", "proposed_at_utc": iso(t), "titre": d["titre"], "legende": d["legende"],
+        x.update({"status": "a_juger" if (a.a_juger and (not alix or auto_pub()) and not a.urgent) else "a_valider", "proposed_at_utc": iso(t), "titre": d["titre"], "legende": d["legende"],
                   "titres_alt": [s for s in d.get("titres_alt", []) if s and s != d["titre"]][:2],
                   "judge_score": str(d["judge"]), "format": meta["format"], "garde_fou": verdict or "SECOURS"})
         if a.urgent: x["urgent"] = True; x["hot_reason"] = "drama"
@@ -454,11 +459,14 @@ def cmd_proposer(a):
 
 def cmd_juger(a):
     """Juge Claude (18 déc. 2026) : entre la production automatique (Gemini) et Alix. Sans argument : les posts à juger.
+    Mode auto (`auto_pub`) : ok → validé, publié au prochain créneau sans Alix ; une V2 repasse au juge.
     Avec un post : ok → part sur Telegram (a_valider) ; v2 → remonté par la prochaine production avec les consignes du juge,
     puis part sur Telegram sans repasser au juge (une seule V2) ; non → écarté avec la raison (jamais pour un choix d'Alix)."""
     if not a.post:
         p = pload()
-        return out({"a_juger": [{"post": x["id"], "titre": x.get("titre"), "titres_alt": x.get("titres_alt", []), "legende": x.get("legende"),
+        return out({"mode_auto": auto_pub(),
+                    "a_juger": [{"post": x["id"], "version": x.get("version", 1), "choix_alix": bool(x.get("choix_alix")),
+                                  "consignes_v2": (x.get("juge_claude") or {}).get("consignes"), "titre": x.get("titre"), "titres_alt": x.get("titres_alt", []), "legende": x.get("legende"),
                                   "note_gemini": x.get("judge_score"), "format": x.get("format"), "garde_fou": x.get("garde_fou"),
                                   "sujet": x.get("topic"), "streamer": x.get("origin"), "source": x.get("source_tweet"), "nature": x.get("nature"),
                                   "gemini": x.get("gemini", {}), "expire_paris": parse(x["expires_at_utc"]).astimezone(PARIS).strftime("%d/%m %H:%M") if x.get("expires_at_utc") else None,
@@ -489,6 +497,8 @@ def cmd_juger(a):
             x.update({"status": "retouche", "demande": a.consignes, "demande_par": "juge", "version": 2})
         elif a.verdict == "ok":
             x["status"] = "a_valider"
+            if auto_pub() and not x.get("titre_incruste"):   # titre corrigé : `validation.py envoyer` l'incruste d'abord, puis valide
+                x.update({"status": "valide", "validated_at_utc": iso(now()), "valide_par": "juge"})
             if a.note: x["judge_score"] = a.note
         else:
             x["status"] = "ecarte_juge"; x["note"] = a.raison or ""
@@ -518,7 +528,7 @@ def cmd_renvoyer(a):
     def apply():
         p = pload(); x = next(i for i in p["posts"] if i["id"] == a.post)
         if x["status"] != "retouche": raise SystemExit(f"{a.post} est {x['status']}")
-        x.update({"status": "a_valider", "format": meta.get("format", x.get("format"))})
+        x.update({"status": "a_juger" if auto_pub() else "a_valider", "format": meta.get("format", x.get("format"))})
         for k in ("telegram_msg", "envoi_utc", "demande", "demande_par"): x.pop(k, None)
         save(P, p)
     transact(apply, f"validation: {a.post} retouché"); out({"ok": a.post})
