@@ -2876,6 +2876,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T11:33:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Étoiles annonce la sortie de sa prochaine vidéo entre 9 et 14 mois, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MoldySpikyDinosaurBibleThump--Q9lqqbWCUuD7gbv",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CarefulAmusedMonitorChefFrank-CJva-3NMX-jl3GCN",
+      "streamer": "chesscomfr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/galino/clip/PleasantBrightPangolinCoolCat-CFR63tj-AZxxW4TB",
+      "streamer": "galino",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/MoldySpikyDinosaurBibleThump--Q9lqqbWCUuD7gbv",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "sûr que c'est lui ? oui je suis sûre ! C'est lui qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'on prend ?"
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Mais à ces endroits-là, non, incroyable. bien, trop, trop bien, merci beaucoup. Et ta prochaine vidéo dedans ? Entre 9 et 14 mois. Mais parce que je travaille dur. Parce que là, je prends plus de..."
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CarefulAmusedMonitorChefFrank-CJva-3NMX-jl3GCN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Du Roi prend B7. La Dame va venir en C6. Elle protégera H6 qui protégera tout. Vous voyez, ça y est, elle y arrive sur cette case. Elle va venir en D6. Et il y a Dame B5 mat ! Et bien voilà, mesdames "
+     },
+     {
+      "url": "https://www.twitch.tv/galino/clip/PleasantBrightPangolinCoolCat-CFR63tj-AZxxW4TB",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Si le jeu nous propose une dinguerie, on pivot, je pense. C'est genre pingoléon, un truc comme ça, j'aurais les câbles. Frère, j'ai un super pouvoir. J'invoque littéralement les Pokémon. Je cite un Po"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16184,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
