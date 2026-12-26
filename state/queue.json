@@ -2300,14 +2300,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 385,
     "releve_utc": "2026-12-26T21:04:31Z"
    },
    "live_id": "2967070967",
-   "live_s": 2121
+   "live_s": 2121,
+   "closed_at_utc": "2026-12-26T21:34:12Z"
   },
   {
    "id": "c-20261226-2104-kamet0-dialogues-star-wars-reactions-dir",
@@ -2346,6 +2347,82 @@
    },
    "live_id": "2967070967",
    "live_s": 16684
+  },
+  {
+   "id": "c-20261226-2134-kamet0-dialogues-star-wars-reactions-dir",
+   "added_at_utc": "2026-12-26T21:34:12Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Kamet0 découvre les dialogues de Star Wars et réagit en direct",
+   "topic_key": "kamet0-dialogues-star-wars-reactions-direct-2026-12-24-240311",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
+   "source_time_utc": "2026-12-24T03:11:35Z",
+   "expires_at_utc": "2026-12-25T15:11:35Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
+   "media_repo_path": "",
+   "angle": "Kamet0 commente les dialogues cultes de Star Wars avec son chat en direct.",
+   "titles": [
+    "Quand Kamet0 découvre les dialogues cultes de Star Wars en direct",
+    "Kamet0 analyse les répliques de Star Wars face à son chat"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 345,
+    "releve_utc": "2026-12-26T21:34:09Z"
+   },
+   "live_id": "2967070967",
+   "live_s": 22988
+  },
+  {
+   "id": "c-20261226-2134-locklear-protection-mineurs-chat-direct",
+   "added_at_utc": "2026-12-26T21:34:12Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear craque sur les récompenses de chaînes en direct",
+   "topic_key": "locklear-protection-mineurs-chat-direct-2026-12-24-192221",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/DirtyHonorableVelociraptorLeeroyJenkins-KeARlJ8DZw0337TK",
+   "primary_source": "https://www.twitch.tv/locklear/clip/DirtyHonorableVelociraptorLeeroyJenkins-KeARlJ8DZw0337TK",
+   "source_time_utc": "2026-12-19T22:21:49Z",
+   "expires_at_utc": "2026-12-26T22:21:49Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/DirtyHonorableVelociraptorLeeroyJenkins-KeARlJ8DZw0337TK",
+   "media_repo_path": "",
+   "angle": "Locklear s'agace des récompenses de chaînes de son chat en plein jeu.",
+   "titles": [
+    "Quand Locklear s'agace des récompenses de chaînes de son chat",
+    "Locklear pète un câble sur les alertes de son chat en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 303,
+    "releve_utc": "2026-12-26T21:34:09Z"
+   },
+   "live_id": "2963329027",
+   "live_s": 9558
   }
  ]
 }
