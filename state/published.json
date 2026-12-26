@@ -4297,7 +4297,7 @@
   },
   {
    "id": "0144-26_12_2026-Clips",
-   "status": "a_juger",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Squeezie pète un câble sur Valorant après un call complètement raté",
    "origin": "squeezie",
@@ -4313,11 +4313,11 @@
    "expires_at_utc": "2026-12-26T15:45:09Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-26T03:24:17Z",
-   "titre": "Le *call* de merde | qui rend Squeezie fou",
-   "legende": "Squeezie craque complètement en live après une annonce ratée. C'est quoi le pire call qu'on t'ait jamais fait ?\n\nClip : twitch.tv/squeezie\n\n#squeezie #valorant #twitchfr #rage #gameplay",
+   "titre": "Squeezie craque|sur un *call* foiré|devant Gentle Mates",
+   "legende": "« C'est un vrai call de merde » : Squeezie n'a pas du tout aimé l'action en pleine demi-finale Gentle Mates contre Team Liquid. Tu l'aurais tenté, toi ?\n\nClip : twitch.tv/squeezie\n\n#squeezie #gentlemates #valorant #vct #twitchfr",
    "titres_alt": [
-    "Squeezie s'emporte après | un *call* catastrophique",
-    "Squeezie pète un câble | sur un *call* foiré"
+    "Le *call* de merde | qui rend Squeezie fou",
+    "Squeezie s'emporte après | un *call* catastrophique"
    ],
    "judge_score": "6/10",
    "format": "16:9",
@@ -4334,7 +4334,14 @@
     },
     "avertissement": "Overlay d'événement VCT/Project Blender pré-incrusté sur la source.",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "ok",
+    "raison": "Clip court et lisible ; Squeezie commente le match (il ne joue pas), titre et légende corrigés dans ce sens.",
+    "note": "",
+    "utc": "2026-12-26T03:42:58Z"
+   },
+   "titre_incruste": "Le *call* de merde | qui rend Squeezie fou"
   }
  ]
 }
