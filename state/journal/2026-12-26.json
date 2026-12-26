@@ -2966,6 +2966,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T12:04:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Une streameuse fait une demande en mariage en direct à Sacha qui lui met un vent monumental, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RudeVenomousPangolinPeteZaroll-agVAAF1am4WpqiSO",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ScaryAgreeableMarrowPRChase-0nSDxK2rkxwrpZ9t",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/LongLachrymoseBorkTheRinger-2oyoAEwlvHkC_47N",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/GentlePopularFennelPMSTwin-E4OIKT-A0o0f_kO3",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/SuccessfulHyperPterodactylPunchTrees-jltSjbsENgfVM65q",
+      "streamer": "annlins",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ImpossibleBlightedRadicchioOneHand-2FZpsrufxs-H-Fwd",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "gars j'ai le maître qui fait Genre à quoi ça Genre pourquoi elle la met ici j'ai compris C'est bon les gars C'est le zgeg qui gonfle Non les gars j'avoue que celle-ci je l'ai inventé J'suis désolé les"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RudeVenomousPangolinPeteZaroll-agVAAF1am4WpqiSO",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Oulah oula, ça va pas là ? C'est quoi ? Qu'est-ce qu'il se passe ? Qu'est-ce qu'il se passe ? Je fais une crise d'amour, je fais une crise d'amour ! J'en ai vu des gens fous mais... Mais des comptons,"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ScaryAgreeableMarrowPRChase-0nSDxK2rkxwrpZ9t",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "switch ! Samy, ne sache pas de vous arrêter les gars ! Samy ! Samy ! Samy ! Je ne peux pas faire ça ! Tu m'avais bloqué mon ski ! Arrête ! Samy ! Arrête ! Arrête ! Samy tu bloques mon ski ! mis en pai"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/SuccessfulHyperPterodactylPunchTrees-jltSjbsENgfVM65q",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Mais non ! Ah si vas-y, vas-y, mais mets-toi, attends. Attends, t'inquiète, c'est pour une photo. Mets-toi là, Doudou, pour qu'on ait la vue sur ça. fils pour les 5 subs ! T'inquiètes... T'inquiètes, "
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/GentlePopularFennelPMSTwin-E4OIKT-A0o0f_kO3",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Je vais vous montrer c'est le bazar moi j'aime bien avoir envie de vivre dans les confettis Moi je suis une meuf, j'ai envie de vivre dans les confettis c'est bien parce qu'on a des tains de BEV Moi j"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/LongLachrymoseBorkTheRinger-2oyoAEwlvHkC_47N",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "on peut la baisser c'est pour ça Tu vas me faire tout casser Mais là c'est bien Ok pour les edits de bras, pas de chocolat Tu l'as ou pas ? Enferme les edits en gros là C'est bon Assa pas le gars qui "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17146,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
