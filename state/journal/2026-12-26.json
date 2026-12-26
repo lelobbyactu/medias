@@ -3193,6 +3193,202 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T14:04:44Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Chowh1 s'enflamme et perd complètement le contrôle après un déluge de subs en plein live GTA 6, 8)\nNon ajoutés à la file : chowh1-deluge-subs-gta6-2026-12-26 : déjà ecarte\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SpicyRudeBadgerBatChest-LKDYxlVzRFzQ_WKl",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/DelightfulThirstyHornetTBCheesePull-Bf7EyhhdOBpH-Es6",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/GlamorousDeadPuddingRiPepperonis-b9mxqP_QmwyVyKiH",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/GlamorousDeadPuddingRiPepperonis-b9mxqP_QmwyVyKiH",
+      "note": 8,
+      "rire_s": 1.9,
+      "parole": "Remettre de l'embauche au puisse jouer au jeu. Pas de problème, je m'en occupe. Merci. Et commence à mettre 200 000 sur les numéros parce que je vais m'énerver. Désolé, je faisais le radar ! Wouhouhou"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SpicyRudeBadgerBatChest-LKDYxlVzRFzQ_WKl",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "ou résionné hein, tu résionné ça, ça c'est très chiant. c'est très chiant. Ok. Non. Oh non ! Oh c'était si close d'Emerez. Bah il bat. En vrai aucun soucis, il y a eu un petit flash de Kale qui nous a"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mais j'ai pas de quoi là ! mais ils mettent du bacon partout ! Faut demander, faut attendre là je crois ! Ah non y'a pas ! Ils mettent du bacon partout ! Magnifique ! Ah bah non ! Vous voulez qu'on se"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/DelightfulThirstyHornetTBCheesePull-Bf7EyhhdOBpH-Es6",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "le plus jeune, c'est ma pelle. Qu'est-ce a ma gueule ? va arrêter sur vos deux ma gueule, là. Envoyer le du loin. Ok, j'envoie le cas du loin. Arrête ! Arrête ! reste 45 secondes."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "chowh1-deluge-subs-gta6-2026-12-26 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16825,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
