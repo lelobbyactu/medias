@@ -222,6 +222,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T17:33:07Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/aneyaris_/clip/TangentialBeautifulRadicchioTooSpicy-rrHpl5xsNj_CRant",
+      "streamer": "aneyaris_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/proteam/clip/TenderProductiveMarrowDatBoi-xlxSWyrL6a8tf8mY",
+      "streamer": "proteam",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/punkill/clip/AntediluvianRamshackleTeaSmoocherZ-YcO1bNIeMA5BNM7m",
+      "streamer": "punkill",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/aneyaris_/clip/TangentialBeautifulRadicchioTooSpicy-rrHpl5xsNj_CRant",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "s'est même pas arrêté pour me donner son staff, il m'a juste fait ça, non, vas-y, en fait, la tête d'homme, je veux intermettre parce qu'il avait un beau visage, j'ai failli glisser, je lui ai dit, il"
+     },
+     {
+      "url": "https://www.twitch.tv/proteam/clip/TenderProductiveMarrowDatBoi-xlxSWyrL6a8tf8mY",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Ça ferait combien de... Ça ferait... 3 000 milliards ? Ah si, si, je crois, si. Il n'a pas 3 000 milliards encore. Il a dépassé les 1 000 milliards, je crois. Si on compte mes 30 milliards de valeur. "
+     },
+     {
+      "url": "https://www.twitch.tv/punkill/clip/AntediluvianRamshackleTeaSmoocherZ-YcO1bNIeMA5BNM7m",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Moi je dirais en bas à gauche, vers l'eau là. Ah il y a les deux en bas. Oh dans le dos. 2v1. Le teammate il est au top. Il va jouer la zone. On est tombé avec un Ils sont top en fait. Vous êtes 2v1. "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16060,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
