@@ -4347,13 +4347,31 @@
   },
   {
    "id": "0145-26_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Michou découvre un PNJ sosie d'Emmanuel Macron dans GTA 6",
    "origin": "michou",
    "source_tweet": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
    "queue_id": "c-20261225-2206-michou-macron-gta6-decouverte-2026-12-20",
-   "reserved_at_utc": "2026-12-26T07:14:52Z"
+   "reserved_at_utc": "2026-12-26T07:14:52Z",
+   "clip": {
+    "url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "michou-macron-gta6-decouverte-2026-12-20",
+   "expires_at_utc": "2026-12-27T14:07:41Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-26T07:15:38Z",
+   "titre": "Michou trouve le *sosie*|de Macron sur GTA 6",
+   "legende": "Michou est tombé sur une carte de collection très familière dans GTA 6. Tu trouves aussi qu'il y a un air ?\n\nClip : twitch.tv/michou\n\n#michou #gta6 #gtavi #twitchfr #jeuxvideo",
+   "titres_alt": [
+    "Michou découvre *Macron*|caché dans GTA 6",
+    "La reconversion secrète|de *Macron* sur GTA 6"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
