@@ -1486,6 +1486,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T23:33:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga s'emporte et tente un flank risqué sur ses coéquipiers en plein direct, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/PoorIronicSwanOhMyDog-elmz1fCc6bRIh7rz",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nikos/clip/TenaciousSpineyCaterpillarPJSugar-Ce6JFf_sCwB5QGCx",
+      "streamer": "nikos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SassyFreezingDelicataPipeHype-HMFpRY_2LuGJzOiH",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SassyFreezingDelicataPipeHype-HMFpRY_2LuGJzOiH",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "En défense tu choisis qui ? Alors en défense, je sais pas comment je change de perso, F2, non ? En défense c'est simple, ce chibouli de noeud ! Donc en fait en défense, pareil, on court tout le temps,"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/PoorIronicSwanOhMyDog-elmz1fCc6bRIh7rz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Le grand immeuble là. C'est quoi le jeu ? C'est un jeu fait full IA. C'est son navigateur les gars, c'est un truc navigateur, je vous l'enverrai après si vous voulez. Je vais juste voir ça en fait. Oh"
+     },
+     {
+      "url": "https://www.twitch.tv/nikos/clip/TenaciousSpineyCaterpillarPJSugar-Ce6JFf_sCwB5QGCx",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Retour de grosses assiettes bien pour le sport merde, je fais un petit mat les gars, je vois rien Waouh me surprendra toujours Imaginez un airplay qui devra faire des big accidents comme ça sera oblig"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16603,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
