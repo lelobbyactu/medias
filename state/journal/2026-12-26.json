@@ -3111,6 +3111,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-26T13:04:03Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : ZeratoR réagit en direct aux critiques d'Alpha sur World of Warcraft, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/RespectfulPuzzledPterodactylTakeNRG-TZH8q9s8kfBd_p8W",
+      "streamer": "zerator",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/RespectfulPuzzledPterodactylTakeNRG-TZH8q9s8kfBd_p8W",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Peut-être. Peut-être, tu vois. C'est ça qu'il faudrait faire. Après temps de critique d'Alpha sur le jeu, disant qu'il était temps que ça s'arrête, j'en reviens pas. Quoi ? Mais non. Non, mais Alpha, "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15327,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
