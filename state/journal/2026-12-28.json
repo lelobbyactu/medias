@@ -788,6 +788,77 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T20:03:11Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : KandiCabri provoque un petit accident sur GTA 6 en lâchant un chill chill just vibing, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/UnusualAmusedWallabyJonCarnage-m8N5X6mXtxr1wEfI",
+      "streamer": "qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/atowwwww/clip/ShinyArtisticVultureJKanStyle-dLtrHmjNumSawyRV",
+      "streamer": "atowwwww",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/RudeTenaciousDuckDxCat-It5qiHCi3Lo_AdtD",
+      "streamer": "kandicabri",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Clips Twitch de fin d'année et détente sur GTA 6",
+      "tweets": 0,
+      "reactions": 3,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/UnusualAmusedWallabyJonCarnage-m8N5X6mXtxr1wEfI",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "m'a attrapé ? Non ! Qui m'a attrapé comme ça ? Je l'assistine ! Je l'assistine dans la boule ! Ecartez-vous ! Ecartez-vous ! Ecartez-vous ! couper sur moi ! Merci ! Attends ! Dis-moi quand ? Dis-moi q"
+     },
+     {
+      "url": "https://www.twitch.tv/atowwwww/clip/ShinyArtisticVultureJKanStyle-dLtrHmjNumSawyRV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/RudeTenaciousDuckDxCat-It5qiHCi3Lo_AdtD",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Oh ! Oh pardon, petit accident. Mais chill chill, just vibing."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17035,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
