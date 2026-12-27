@@ -2,78 +2,6 @@
  "_doc": "Sujets repérés hors X par scripts/sources.py (GitHub Actions, toutes les 30 min). Lu par la veille via `python3 scripts/lobby.py sources`. Ne pas éditer à la main. hint = pré-note mécanique /10.",
  "items": [
   {
-   "id": "twitch-clip-GoldenObliquePterodactylCoolCat-g-_uD0pp5hndpXtw",
-   "kind": "twitch_clip",
-   "created_utc": "2026-12-17T23:15:44Z",
-   "title": "bonjour enchanté",
-   "url": "https://www.twitch.tv/tatiana_tv/clip/GoldenObliquePterodactylCoolCat-g-_uD0pp5hndpXtw",
-   "media_url": "https://www.twitch.tv/tatiana_tv/clip/GoldenObliquePterodactylCoolCat-g-_uD0pp5hndpXtw",
-   "channel": "tatiana_tv",
-   "lang": "fr",
-   "metrics": {
-    "views": 563,
-    "views_per_h": 3,
-    "duration_s": 30,
-    "game": "",
-    "streamer": "Tatiana_TV",
-    "suivi": false,
-    "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.0,
-    "clips_chaine": 7
-   },
-   "hint": 5,
-   "first_seen_utc": "2026-12-23T19:31:30Z",
-   "updated_utc": "2026-12-24T04:01:23Z"
-  },
-  {
-   "id": "twitch-clip-HealthyModernHippoTwitchRPG-q6ppX-BxKzL9_Woh",
-   "kind": "twitch_clip",
-   "created_utc": "2026-12-18T22:16:46Z",
-   "title": "ça va oui",
-   "url": "https://www.twitch.tv/tatiana_tv/clip/HealthyModernHippoTwitchRPG-q6ppX-BxKzL9_Woh",
-   "media_url": "https://www.twitch.tv/tatiana_tv/clip/HealthyModernHippoTwitchRPG-q6ppX-BxKzL9_Woh",
-   "channel": "tatiana_tv",
-   "lang": "fr",
-   "metrics": {
-    "views": 560,
-    "views_per_h": 4,
-    "duration_s": 15,
-    "game": "",
-    "streamer": "Tatiana_TV",
-    "suivi": false,
-    "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.0,
-    "clips_chaine": 7
-   },
-   "hint": 4,
-   "first_seen_utc": "2026-12-23T19:31:30Z",
-   "updated_utc": "2026-12-24T04:01:23Z"
-  },
-  {
-   "id": "twitch-clip-HyperBovineAirGuitarTheRinger-gKTd9YhhZ999sGsv",
-   "kind": "twitch_clip",
-   "created_utc": "2026-12-17T21:54:47Z",
-   "title": "PAM PAM PALAM PAM PAM",
-   "url": "https://www.twitch.tv/antoinedaniel/clip/HyperBovineAirGuitarTheRinger-gKTd9YhhZ999sGsv",
-   "media_url": "https://www.twitch.tv/antoinedaniel/clip/HyperBovineAirGuitarTheRinger-gKTd9YhhZ999sGsv",
-   "channel": "antoinedaniel",
-   "lang": "fr",
-   "metrics": {
-    "views": 463,
-    "views_per_h": 2,
-    "duration_s": 28.4,
-    "game": "Just Chatting",
-    "streamer": "AntoineDaniel",
-    "suivi": true,
-    "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 0.8,
-    "clips_chaine": 7
-   },
-   "hint": 5,
-   "first_seen_utc": "2026-12-23T20:01:27Z",
-   "updated_utc": "2026-12-24T21:31:22Z"
-  },
-  {
    "id": "twitch-clip-AmericanMistyPterodactylYee-4-Z2-EogN7m4i5zA",
    "kind": "twitch_clip",
    "created_utc": "2026-12-16T20:00:54Z",
@@ -113,14 +41,14 @@
     "streamer": "Mastu",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 0.6,
+    "vs_norme_chaine": 0.5,
     "clips_chaine": 10,
     "live_id": "2966861998",
     "live_s": 7258
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T20:01:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TriangularSourChickenCopyThis-m9QTMIeAmBEjg2jq",
@@ -282,7 +210,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 371,
+    "views": 373,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "",
@@ -296,7 +224,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T20:31:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DepressedSolidMoonNononoCat-GOI8CnYUXN3-Muz-",
@@ -774,7 +702,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 842,
+    "views": 848,
     "views_per_h": 7,
     "duration_s": 36.1,
     "game": "ROB RUN",
@@ -788,7 +716,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T21:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CreativeChillyDootPastaThat-eRz7VwCg7fEEijZ1",
@@ -826,7 +754,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 766,
+    "views": 771,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "",
@@ -840,7 +768,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T21:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MoldyHotBearPlanking-iZqDvmyyp5Ia19I5",
@@ -852,7 +780,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 1011,
+    "views": 1013,
     "views_per_h": 8,
     "duration_s": 24.6,
     "game": "Just Chatting",
@@ -866,7 +794,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T21:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
@@ -878,8 +806,8 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 1368,
-    "views_per_h": 14,
+    "views": 1379,
+    "views_per_h": 15,
     "duration_s": 30,
     "game": "",
     "streamer": "Mastu",
@@ -892,7 +820,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T21:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EncouragingManlySamosaOpieOP-IDcxAYDfhjYCSEaP",
@@ -904,7 +832,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 556,
+    "views": 558,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "",
@@ -918,7 +846,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T21:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FriendlySuavePepperDxCat-fdyQjN18qQ9JQkRs",
@@ -1178,7 +1106,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 326,
+    "views": 330,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "",
@@ -1192,7 +1120,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T22:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ThankfulDeafShrimpMingLee-kl8ls4aGHGAxTzmD",
@@ -1204,7 +1132,7 @@
    "channel": "ponce",
    "lang": "fr",
    "metrics": {
-    "views": 407,
+    "views": 409,
     "views_per_h": 4,
     "duration_s": 24.7,
     "game": "Just Chatting",
@@ -1218,7 +1146,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T22:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FamousSparklingDragonfruitPraiseIt-_chkIe__m4DZNo8a",
@@ -1406,7 +1334,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 616,
+    "views": 618,
     "views_per_h": 4,
     "duration_s": 48.8,
     "game": "Just Chatting",
@@ -1420,7 +1348,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T22:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-OriginalSparklingStrawberryPRChase--KyhEaA336SYVIdk",
@@ -1482,7 +1410,7 @@
    "channel": "locklear",
    "lang": "fr",
    "metrics": {
-    "views": 738,
+    "views": 740,
     "views_per_h": 5,
     "duration_s": 35.9,
     "game": "Just Chatting",
@@ -1496,7 +1424,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T22:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SquareManlyChickenAliens-lAq05DSkyrQsry9L",
@@ -1716,7 +1644,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 742,
+    "views": 743,
     "views_per_h": 6,
     "duration_s": 59.9,
     "game": "",
@@ -1730,7 +1658,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-23T22:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HedonisticFunStarlingBabyRage-808nCe5jdp47zIKQ",
@@ -1830,7 +1758,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-23T22:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CuteFancyClamSquadGoals-HpxsG9dZDQuRRN_P",
@@ -2243,21 +2171,21 @@
    "channel": "fugu_fps",
    "lang": "fr",
    "metrics": {
-    "views": 1776,
+    "views": 1783,
     "views_per_h": 10,
     "duration_s": 29.3,
     "game": "VALORANT",
     "streamer": "fugu_fps",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 2.7,
+    "vs_norme_chaine": 2.6,
     "clips_chaine": 3,
     "live_id": "2964198122",
     "live_s": 5062
    },
-   "hint": 6,
+   "hint": 7,
    "first_seen_utc": "2026-12-24T00:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-IronicArtisticTrayEagleEye-fXtqf-cZyvtB3q7X",
@@ -2269,7 +2197,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 607,
+    "views": 609,
     "views_per_h": 5,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -2283,7 +2211,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T00:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LittleUnusualMarjoramTriHard-tOGP6kcWy-USUul1",
@@ -2347,21 +2275,21 @@
    "channel": "squeezie",
    "lang": "fr",
    "metrics": {
-    "views": 2965,
+    "views": 3030,
     "views_per_h": 32,
     "duration_s": 49.5,
     "game": "",
     "streamer": "Squeezie",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 5.3,
-    "clips_chaine": 5,
+    "vs_norme_chaine": 1.7,
+    "clips_chaine": 4,
     "live_id": "2967033037",
     "live_s": 2347
    },
-   "hint": 8,
+   "hint": 7,
    "first_seen_utc": "2026-12-24T00:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MushyChillySowPeteZarollTie-dp-3AHIrXEjlHCZl",
@@ -2410,7 +2338,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T01:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HeartlessUninterestedPicklesFutureMan-VOdOSksO64cL8g4f",
@@ -2472,7 +2400,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 1338,
+    "views": 1343,
     "views_per_h": 9,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -2486,7 +2414,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-24T02:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EnticingEnthusiasticSwallowSeemsGood-iCtpRkbicpyI3esX",
@@ -2522,8 +2450,8 @@
    "channel": "locklear",
    "lang": "fr",
    "metrics": {
-    "views": 1833,
-    "views_per_h": 19,
+    "views": 1847,
+    "views_per_h": 20,
     "duration_s": 60,
     "game": "",
     "streamer": "Locklear",
@@ -2536,7 +2464,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-24T05:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CrackyHealthyCattleDatBoi-GqHK5qYf5k4Qs1K5",
@@ -2548,7 +2476,7 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 947,
+    "views": 950,
     "views_per_h": 6,
     "duration_s": 12.3,
     "game": "Just Chatting",
@@ -2562,7 +2490,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T06:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FancyTransparentGoblinTwitchRPG-1y-vYICv78I7r1dU",
@@ -2588,7 +2516,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-24T07:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BadKawaiiClipsmomKappa-iW5UtaduGihevQQL",
@@ -2804,7 +2732,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 792,
+    "views": 794,
     "views_per_h": 9,
     "duration_s": 30,
     "game": "",
@@ -2818,7 +2746,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-24T08:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-InspiringSmoggyHamburgerDancingBaby-yLosHjWUx2V8UlTc",
@@ -2856,7 +2784,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 520,
+    "views": 521,
     "views_per_h": 4,
     "duration_s": 45,
     "game": "",
@@ -2870,7 +2798,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T09:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ArtsyPiercingRingTBTacoLeft-qur7UST6hVmFXUta",
@@ -2882,7 +2810,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 775,
+    "views": 778,
     "views_per_h": 9,
     "duration_s": 30,
     "game": "",
@@ -2896,7 +2824,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-24T09:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ManlyExpensiveOstrichSmoocherZ-YJQQUD3BF83wdvMW",
@@ -3022,7 +2950,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T10:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
@@ -3277,7 +3205,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 399,
+    "views": 401,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "",
@@ -3291,7 +3219,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T11:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-InventiveDistinctWaterMikeHogu-uxA8bVZ7aIZDrcqF",
@@ -3353,7 +3281,7 @@
    "channel": "skyyart",
    "lang": "fr",
    "metrics": {
-    "views": 1476,
+    "views": 1479,
     "views_per_h": 8,
     "duration_s": 30,
     "game": "League of Legends",
@@ -3361,13 +3289,13 @@
     "suivi": false,
     "clippeurs_meme_moment": 1,
     "vs_norme_chaine": 1.0,
-    "clips_chaine": 2,
+    "clips_chaine": 1,
     "live_id": "2964112516",
     "live_s": 3404
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T11:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BoredInnocentStapleDoritosChip-8MGSyrTyohGSRZnM",
@@ -3379,7 +3307,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 790,
+    "views": 792,
     "views_per_h": 10,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -3393,7 +3321,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T12:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
@@ -3405,8 +3333,8 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 11929,
-    "views_per_h": 83,
+    "views": 11939,
+    "views_per_h": 82,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
     "streamer": "MasterSnakou",
@@ -3419,7 +3347,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-24T12:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-GleamingCreativeFerretBloodTrail-OAzNtc6-cy1VEBNo",
@@ -3679,7 +3607,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 860,
+    "views": 863,
     "views_per_h": 9,
     "duration_s": 60,
     "game": "",
@@ -3693,7 +3621,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T15:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
@@ -3705,7 +3633,7 @@
    "channel": "wankilstudio",
    "lang": "fr",
    "metrics": {
-    "views": 1149,
+    "views": 1162,
     "views_per_h": 12,
     "duration_s": 29.9,
     "game": "",
@@ -3719,7 +3647,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T15:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ExuberantResilientHedgehogCoolStoryBob--ehHBPacEPEcgcXl",
@@ -3731,7 +3659,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 574,
+    "views": 577,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "",
@@ -3745,7 +3673,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T15:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CrowdedFunnyPlumKlappa-y3levESC3Tm2WLzx",
@@ -4174,7 +4102,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 912,
+    "views": 918,
     "views_per_h": 12,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -4188,7 +4116,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T18:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SwissBlueApeOSfrog-PV5I7oIs-Um29rih",
@@ -4314,7 +4242,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T18:31:17Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SolidFrozenAmazonRiPepperonis-oFSTfuXG_oTULnwv",
@@ -4522,7 +4450,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 1207,
+    "views": 1219,
     "views_per_h": 12,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -4536,7 +4464,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T19:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BeautifulBillowingBurritoPeoplesChamp-JG65g3_rcDegK7yq",
@@ -4648,7 +4576,7 @@
    "channel": "aenot",
    "lang": "fr",
    "metrics": {
-    "views": 890,
+    "views": 1009,
     "views_per_h": 8,
     "duration_s": 60,
     "game": "",
@@ -4662,7 +4590,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T20:01:23Z",
-   "updated_utc": "2026-12-27T02:01:30Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ScrumptiousAmazingElkPeteZaroll-LHbTeTTPx33JFx12",
@@ -4752,7 +4680,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 501,
+    "views": 504,
     "views_per_h": 3,
     "duration_s": 48.1,
     "game": "",
@@ -4766,7 +4694,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T20:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RealPlayfulTermiteSuperVinlin-WUJmWNUAHTiv2EoB",
@@ -4852,21 +4780,21 @@
    "channel": "squeezie",
    "lang": "fr",
    "metrics": {
-    "views": 1702,
+    "views": 1746,
     "views_per_h": 19,
     "duration_s": 35.7,
     "game": "",
     "streamer": "Squeezie",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 3.0,
-    "clips_chaine": 5,
+    "vs_norme_chaine": 1.0,
+    "clips_chaine": 4,
     "live_id": "2967033037",
     "live_s": 12398
    },
-   "hint": 7,
+   "hint": 6,
    "first_seen_utc": "2026-12-24T21:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ObservantTastySandstormTBTacoLeft-us4j8CFFGNJ8-yCP",
@@ -4926,7 +4854,7 @@
    "channel": "mickalow",
    "lang": "fr",
    "metrics": {
-    "views": 2159,
+    "views": 2180,
     "views_per_h": 15,
     "duration_s": 20.8,
     "game": "ROB RUN",
@@ -4940,7 +4868,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T21:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PlumpPoliteDonkeyCoolStoryBob-BxomOJvV6p34pfaZ",
@@ -5004,7 +4932,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 2106,
+    "views": 2108,
     "views_per_h": 12,
     "duration_s": 10.1,
     "game": "",
@@ -5018,7 +4946,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-24T21:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TsundereYummyPigeonMVGame-fz4W8W_yokiMUacZ",
@@ -5096,7 +5024,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T21:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ShortFurtiveDillBlargNaut-A7-jIA7VOeshYdyN",
@@ -5108,21 +5036,21 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 1752,
+    "views": 1760,
     "views_per_h": 23,
     "duration_s": 59.5,
     "game": "Just Chatting",
     "streamer": "Domingo",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.4,
+    "vs_norme_chaine": 1.3,
     "clips_chaine": 11,
     "live_id": "2967609452",
     "live_s": 2806
    },
    "hint": 6,
    "first_seen_utc": "2026-12-24T21:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-KawaiiMistyStinkbugOhMyDog-49t7rdfsRaV0elSL",
@@ -5595,7 +5523,7 @@
    "channel": "byilhann",
    "lang": "fr",
    "metrics": {
-    "views": 502,
+    "views": 503,
     "views_per_h": 7,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -5609,7 +5537,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-24T23:31:32Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MoistCloudyStarKappaRoss-k822IxF6juDW-TQs",
@@ -5647,21 +5575,21 @@
    "channel": "moman",
    "lang": "fr",
    "metrics": {
-    "views": 901,
+    "views": 1051,
     "views_per_h": 6,
     "duration_s": 10.6,
     "game": "",
     "streamer": "MoMaN",
     "suivi": false,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.0,
-    "clips_chaine": 2,
+    "vs_norme_chaine": 1.3,
+    "clips_chaine": 3,
     "live_id": "2964464533",
     "live_s": 9448
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T00:31:21Z",
-   "updated_utc": "2026-12-27T05:01:18Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ColorfulRamshackleShrewMoreCowbell-aAcUNfok53IOv8Vg",
@@ -5699,7 +5627,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 351,
+    "views": 353,
     "views_per_h": 4,
     "duration_s": 27,
     "game": "League of Legends",
@@ -5713,7 +5641,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T01:01:28Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LazyTangibleSnoodShadyLulu-i0fGexGpFDlkG2df",
@@ -5751,7 +5679,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 4923,
+    "views": 4937,
     "views_per_h": 30,
     "duration_s": 60,
     "game": "",
@@ -5765,7 +5693,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-25T01:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BreakableFrailPassionfruitJebaited-GuU1WCHZrbc_yzE4",
@@ -5827,21 +5755,21 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 10904,
+    "views": 10981,
     "views_per_h": 65,
     "duration_s": 60,
     "game": "Fortnite",
     "streamer": "NickEh30",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 13.7,
+    "vs_norme_chaine": 13.6,
     "clips_chaine": 9,
     "live_id": "2964069221",
     "live_s": 9726
    },
    "hint": 9,
    "first_seen_utc": "2026-12-25T02:01:19Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ExquisiteRamshackleTortoiseBrainSlug-RIgAVqYrbqpItxhZ",
@@ -6077,7 +6005,7 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 797,
+    "views": 805,
     "views_per_h": 5,
     "duration_s": 30,
     "game": "Fortnite",
@@ -6091,7 +6019,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T04:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ImpartialSlipperyAppleAllenHuhu-e1Q2Db1pQeuQp76S",
@@ -6103,7 +6031,7 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 2003,
+    "views": 2023,
     "views_per_h": 29,
     "duration_s": 38.9,
     "game": "Just Chatting",
@@ -6117,7 +6045,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-25T04:01:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SourCrunchyManateeLitty-qkE5c4dW4H-bYrzZ",
@@ -6129,7 +6057,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 775,
+    "views": 776,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -6143,7 +6071,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T04:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-StrangeEmpathicTildeKreygasm-rndVr06g7ouz7psy",
@@ -6181,7 +6109,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 441,
+    "views": 442,
     "views_per_h": 3,
     "duration_s": 18.5,
     "game": "Just Chatting",
@@ -6195,7 +6123,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T04:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SincereAlertSushiBatChest-Gu-sxgAuIYQkW5Gp",
@@ -6207,7 +6135,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 491,
+    "views": 492,
     "views_per_h": 7,
     "duration_s": 60,
     "game": "",
@@ -6221,7 +6149,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T04:31:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
@@ -6233,21 +6161,21 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 1427,
+    "views": 1436,
     "views_per_h": 20,
     "duration_s": 60,
     "game": "ROB RUN",
     "streamer": "chowh1",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.8,
+    "vs_norme_chaine": 1.9,
     "clips_chaine": 11,
     "live_id": "2967778212",
     "live_s": 6480
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T05:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
@@ -6285,7 +6213,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 366,
+    "views": 367,
     "views_per_h": 2,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -6299,7 +6227,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T05:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-OriginalFilthyTardigradeLitFam-u95FwEnX6tnYvu0O",
@@ -6325,7 +6253,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T06:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
@@ -6337,7 +6265,7 @@
    "channel": "kaatsup",
    "lang": "fr",
    "metrics": {
-    "views": 496,
+    "views": 500,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -6351,7 +6279,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T06:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ThirstyTsundereCheesecakeRaccAttack-hdU9HuTHzL19FG8c",
@@ -6363,7 +6291,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 3848,
+    "views": 3878,
     "views_per_h": 59,
     "duration_s": 26.5,
     "game": "",
@@ -6377,7 +6305,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-25T06:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-WittySillyCheetahANELE-xJXSITBlsFqse_Di",
@@ -6441,7 +6369,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 531,
+    "views": 533,
     "views_per_h": 8,
     "duration_s": 60,
     "game": "",
@@ -6455,7 +6383,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T11:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PowerfulThirstyLEDWTRuck-9op393ym2birjUM5",
@@ -6467,7 +6395,7 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 1309,
+    "views": 1329,
     "views_per_h": 14,
     "duration_s": 30,
     "game": "Rocket League",
@@ -6481,7 +6409,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T11:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LachrymoseTsundereLatteYouDontSay-3750hKEQ_rIdYJ4f",
@@ -6623,7 +6551,7 @@
    "channel": "twiks",
    "lang": "fr",
    "metrics": {
-    "views": 901,
+    "views": 905,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "ROB RUN",
@@ -6637,7 +6565,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T13:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-JollyAmusedGoshawkPupper-bz02EpTURWWbNnI8",
@@ -6649,7 +6577,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 361,
+    "views": 363,
     "views_per_h": 2,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -6663,7 +6591,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T14:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MushyMoistLocustWutFace-MZfS3JP8f2M7Gy49",
@@ -6753,7 +6681,7 @@
    "channel": "manatylol",
    "lang": "fr",
    "metrics": {
-    "views": 1944,
+    "views": 1972,
     "views_per_h": 16,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -6767,7 +6695,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T14:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BraveInquisitiveJaguarImGlitch-VzOwVfKLFC0c5nTv",
@@ -6831,8 +6759,8 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 559,
-    "views_per_h": 3,
+    "views": 566,
+    "views_per_h": 4,
     "duration_s": 20,
     "game": "Fortnite",
     "streamer": "Gotaga",
@@ -6843,9 +6771,9 @@
     "live_id": "2965142017",
     "live_s": 3270
    },
-   "hint": 5,
+   "hint": 6,
    "first_seen_utc": "2026-12-25T15:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HelplessSplendidChamoisDoritosChip-wA7HpMzF7jhuHBrs",
@@ -6883,7 +6811,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 736,
+    "views": 738,
     "views_per_h": 9,
     "duration_s": 43.6,
     "game": "League of Legends",
@@ -6897,7 +6825,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T16:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-IncredulousSweetBobaFloof-o7VtDpCM8KSLgs17",
@@ -7013,7 +6941,7 @@
    "channel": "aloonea",
    "lang": "fr",
    "metrics": {
-    "views": 700,
+    "views": 701,
     "views_per_h": 4,
     "duration_s": 8.3,
     "game": "Just Chatting",
@@ -7027,7 +6955,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T16:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AverageDoubtfulDolphinTwitchRaid-5ZnEs1lDekQWscMR",
@@ -7039,21 +6967,21 @@
    "channel": "squeezie",
    "lang": "fr",
    "metrics": {
-    "views": 482,
+    "views": 483,
     "views_per_h": 5,
     "duration_s": 13.6,
     "game": "Just Chatting",
     "streamer": "Squeezie",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 0.9,
-    "clips_chaine": 5,
+    "vs_norme_chaine": 0.3,
+    "clips_chaine": 4,
     "live_id": "2967033037",
     "live_s": 549
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T17:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SillyBumblingEelDAESuppy-R5ndGjbXa7AaiHB_",
@@ -7091,7 +7019,7 @@
    "channel": "zetfartv",
    "lang": "fr",
    "metrics": {
-    "views": 2698,
+    "views": 2734,
     "views_per_h": 18,
     "duration_s": 18.8,
     "game": "Fortnite",
@@ -7105,7 +7033,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T17:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AcceptableOutstandingTarsierBloodTrail-Z8FYtob4s-dtbsTq",
@@ -7220,8 +7148,8 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 2850,
-    "views_per_h": 17,
+    "views": 2923,
+    "views_per_h": 18,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
     "streamer": "NickEh30",
@@ -7234,7 +7162,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-25T18:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RepleteCoyLampBibleThump-FCflWv0w8W2nCmCu",
@@ -7570,7 +7498,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T19:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-InnocentSavoryMelonGrammarKing-h8g68UTl9Ozx8q6l",
@@ -7582,21 +7510,21 @@
    "channel": "moman",
    "lang": "fr",
    "metrics": {
-    "views": 723,
+    "views": 790,
     "views_per_h": 6,
     "duration_s": 24.3,
     "game": "",
     "streamer": "MoMaN",
     "suivi": false,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 0.8,
-    "clips_chaine": 2,
+    "vs_norme_chaine": 1.0,
+    "clips_chaine": 3,
     "live_id": "2965741650",
     "live_s": 7427
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T19:31:16Z",
-   "updated_utc": "2026-12-27T05:01:18Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-WrongPerfectMangetoutDerp-rXxGiZcw5QfV42H4",
@@ -7674,7 +7602,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T20:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TriangularBigSnakeRiPepperonis-TRZN4HT24F95zDl_",
@@ -7686,7 +7614,7 @@
    "channel": "nisqyy",
    "lang": "fr",
    "metrics": {
-    "views": 864,
+    "views": 874,
     "views_per_h": 8,
     "duration_s": 52.3,
     "game": "ROB RUN",
@@ -7700,7 +7628,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T20:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HyperAbstrusePrariedogPanicVis-SKvTJxyJtojhWj39",
@@ -7738,7 +7666,7 @@
    "channel": "rayakuzaa",
    "lang": "fr",
    "metrics": {
-    "views": 1433,
+    "views": 1447,
     "views_per_h": 13,
     "duration_s": 39.9,
     "game": "VALORANT",
@@ -7752,7 +7680,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T20:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-StupidRefinedLarkRuleFive-f1gyNWO8Www4UN5J",
@@ -7764,7 +7692,7 @@
    "channel": "rayakuzaa",
    "lang": "fr",
    "metrics": {
-    "views": 1329,
+    "views": 1338,
     "views_per_h": 14,
     "duration_s": 37,
     "game": "VALORANT",
@@ -7778,7 +7706,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T20:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AltruisticShyGrasshopperDBstyle-D9FeKenT0R0x8RXE",
@@ -7790,7 +7718,7 @@
    "channel": "rayakuzaa",
    "lang": "fr",
    "metrics": {
-    "views": 1170,
+    "views": 1180,
     "views_per_h": 8,
     "duration_s": 29.7,
     "game": "VALORANT",
@@ -7804,7 +7732,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T20:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CrowdedBenevolentBasenjiPrimeMe-IXbzAAlToOsTBIpf",
@@ -7972,7 +7900,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 555,
+    "views": 558,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -7986,7 +7914,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T20:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CrypticCaringFrogBibleThump-DZ2fKYD2lacTApZ-",
@@ -8180,7 +8108,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 712,
+    "views": 715,
     "views_per_h": 6,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
@@ -8194,7 +8122,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T20:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RacyToughShinglePartyTime-UJUY9c-IGS9iBnO2",
@@ -8284,7 +8212,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 673,
+    "views": 688,
     "views_per_h": 4,
     "duration_s": 52,
     "game": "",
@@ -8298,7 +8226,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T21:01:34Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MuddyResilientNeanderthalFUNgineer-LQWGi4cf2vl7SKBd",
@@ -8672,7 +8600,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 2045,
+    "views": 2046,
     "views_per_h": 14,
     "duration_s": 15.1,
     "game": "Fortnite",
@@ -8686,7 +8614,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-25T21:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BlueProtectiveGaragePunchTrees-SQv0pn_G75rZdp4m",
@@ -8958,7 +8886,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 3357,
+    "views": 3372,
     "views_per_h": 23,
     "duration_s": 22,
     "game": "Just Chatting",
@@ -8972,7 +8900,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-25T22:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ScrumptiousSoftQuailTwitchRPG-wYQbj4QYA-QjOXn1",
@@ -9218,7 +9146,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 2058,
+    "views": 2082,
     "views_per_h": 14,
     "duration_s": 31.1,
     "game": "ROB RUN",
@@ -9232,7 +9160,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-GorgeousHungryGarlicDuDudu-W9QWPTRtexZWuOt7",
@@ -9244,7 +9172,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 951,
+    "views": 953,
     "views_per_h": 6,
     "duration_s": 11.4,
     "game": "Fortnite",
@@ -9258,7 +9186,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AgileProductiveSproutCurseLit-JF0rywkxDpA2NWV4",
@@ -9270,8 +9198,8 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 7202,
-    "views_per_h": 43,
+    "views": 7289,
+    "views_per_h": 44,
     "duration_s": 60,
     "game": "VALORANT",
     "streamer": "itachi",
@@ -9284,7 +9212,7 @@
    },
    "hint": 9,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-KindFunnyWatermelonShadyLulu-L8unD_YbyXJRB5QI",
@@ -9296,8 +9224,8 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 3566,
-    "views_per_h": 25,
+    "views": 3598,
+    "views_per_h": 26,
     "duration_s": 30,
     "game": "Rocket League",
     "streamer": "Kaydop",
@@ -9310,7 +9238,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TalentedCharmingCroissantNotLikeThis-33QGtc1xSw05PRso",
@@ -9322,7 +9250,7 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 2045,
+    "views": 2072,
     "views_per_h": 12,
     "duration_s": 15.9,
     "game": "Rocket League",
@@ -9336,7 +9264,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ObliqueInterestingOrangeBigBrother-6Yfkce66fvXg9_h9",
@@ -9348,21 +9276,21 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 1138,
-    "views_per_h": 6,
+    "views": 1148,
+    "views_per_h": 7,
     "duration_s": 19.4,
     "game": "Rocket League",
     "streamer": "Kaydop",
     "suivi": false,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.3,
+    "vs_norme_chaine": 1.4,
     "clips_chaine": 8,
     "live_id": "2964353539",
     "live_s": 1958
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T22:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AgitatedHumbleSageLitFam-xO23_S4h6CHAPKow",
@@ -9466,7 +9394,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-25T23:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BashfulAdventurousParrotStrawBeary-kGpB2RjtN3gOVDpd",
@@ -9478,7 +9406,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 1362,
+    "views": 1367,
     "views_per_h": 9,
     "duration_s": 47.4,
     "game": "Just Chatting",
@@ -9492,7 +9420,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T23:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BlightedNastyDiscNerfBlueBlaster-iTqMN4hDziD6WW-Q",
@@ -9530,7 +9458,7 @@
    "channel": "wankilstudio",
    "lang": "fr",
    "metrics": {
-    "views": 1650,
+    "views": 1662,
     "views_per_h": 10,
     "duration_s": 44.9,
     "game": "",
@@ -9544,7 +9472,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-25T23:01:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AbnegateMiniatureDelicataBatChest-RILe1meUl8HhDJBR",
@@ -9556,7 +9484,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 498,
+    "views": 501,
     "views_per_h": 6,
     "duration_s": 37.4,
     "game": "League of Legends",
@@ -9570,7 +9498,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-25T23:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AlertBetterAsparagusHoneyBadger-ISQZA1quKyfEMKjC",
@@ -9608,7 +9536,7 @@
    "channel": "etoiles",
    "lang": "fr",
    "metrics": {
-    "views": 2971,
+    "views": 3007,
     "views_per_h": 18,
     "duration_s": 31,
     "game": "Just Chatting",
@@ -9622,7 +9550,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T00:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ResourcefulFunnyPartridgeBabyRage-bC_U9ln-bqN7H1lX",
@@ -9685,7 +9613,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 14420,
+    "views": 14422,
     "views_per_h": 100,
     "duration_s": 49.9,
     "game": "Grand Theft Auto VI",
@@ -9699,7 +9627,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T01:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HealthySlickSnoodAMPTropPunch-KT7-1-Pk95yWRaXP",
@@ -9814,7 +9742,7 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 713,
+    "views": 729,
     "views_per_h": 4,
     "duration_s": 29.9,
     "game": "Fortnite",
@@ -9828,7 +9756,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T03:31:17Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-GloriousLovelyAppleTooSpicy-2mig-LUTdOKv3cCs",
@@ -9880,7 +9808,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T05:31:26Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ObeseKawaiiFishChocolateRain-yIkIb1nEU33-kDw1",
@@ -9892,7 +9820,7 @@
    "channel": "joueur_du_grenier",
    "lang": "fr",
    "metrics": {
-    "views": 490,
+    "views": 505,
     "views_per_h": 3,
     "duration_s": 41.5,
     "game": "",
@@ -9906,7 +9834,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T06:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PluckySmoggyPieArsonNoSexy-zbNDZq1gR6wtLVVC",
@@ -9944,7 +9872,7 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 495,
+    "views": 500,
     "views_per_h": 11,
     "duration_s": 16.3,
     "game": "VALORANT",
@@ -9958,7 +9886,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T08:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PlainOriginalLobsterNotATK-Qsg2SCdvc1gxxkLt",
@@ -9996,7 +9924,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 1291,
+    "views": 1305,
     "views_per_h": 9,
     "duration_s": 49.2,
     "game": "Just Chatting",
@@ -10010,7 +9938,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T08:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-GoldenArborealYakSSSsss-A14kQ1r-Qn9E-Prc",
@@ -10022,7 +9950,7 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 2066,
+    "views": 2069,
     "views_per_h": 14,
     "duration_s": 59.9,
     "game": "Fortnite",
@@ -10036,7 +9964,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T09:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-KindColorfulStrawberryDAESuppy-o-FagP-sbnIl_HBQ",
@@ -10048,7 +9976,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 417,
+    "views": 418,
     "views_per_h": 5,
     "duration_s": 37.8,
     "game": "League of Legends",
@@ -10062,7 +9990,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T09:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SarcasticCrowdedCourgettePipeHype-1Epfne_SuO3XfYGt",
@@ -10126,7 +10054,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 6272,
+    "views": 6287,
     "views_per_h": 45,
     "duration_s": 7.6,
     "game": "",
@@ -10140,7 +10068,7 @@
    },
    "hint": 10,
    "first_seen_utc": "2026-12-26T11:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FineOddTigerKevinTurtle-1LdqTmjDV9y3C4L0",
@@ -10152,7 +10080,7 @@
    "channel": "etoiles",
    "lang": "fr",
    "metrics": {
-    "views": 666,
+    "views": 680,
     "views_per_h": 4,
     "duration_s": 10.2,
     "game": "Just Chatting",
@@ -10166,7 +10094,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T11:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MoldySpikyDinosaurBibleThump--Q9lqqbWCUuD7gbv",
@@ -10178,7 +10106,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 2726,
+    "views": 2732,
     "views_per_h": 19,
     "duration_s": 53.9,
     "game": "",
@@ -10192,7 +10120,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T11:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CarefulAmusedMonitorChefFrank-CJva-3NMX-jl3GCN",
@@ -10386,8 +10314,8 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 22102,
-    "views_per_h": 155,
+    "views": 22113,
+    "views_per_h": 154,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
     "streamer": "MasterSnakou",
@@ -10400,7 +10328,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T12:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AbnegateSquareDurianSoBayed-TvmxnwLrREwk1o-o",
@@ -10412,7 +10340,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 1211,
+    "views": 1215,
     "views_per_h": 8,
     "duration_s": 60,
     "game": "",
@@ -10426,7 +10354,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T12:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RespectfulPuzzledPterodactylTakeNRG-TZH8q9s8kfBd_p8W",
@@ -10452,7 +10380,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T13:01:31Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DarlingSilkyBurritoTBTacoLeft-TYYsDNnOsyNeW1pU",
@@ -10464,7 +10392,7 @@
    "channel": "sundae",
    "lang": "fr",
    "metrics": {
-    "views": 1411,
+    "views": 1415,
     "views_per_h": 8,
     "duration_s": 50.7,
     "game": "",
@@ -10478,7 +10406,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T13:31:22Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-GlamorousDeadPuddingRiPepperonis-b9mxqP_QmwyVyKiH",
@@ -10490,7 +10418,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 369,
+    "views": 370,
     "views_per_h": 2,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -10504,7 +10432,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T14:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SpicyRudeBadgerBatChest-LKDYxlVzRFzQ_WKl",
@@ -10516,7 +10444,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 368,
+    "views": 369,
     "views_per_h": 4,
     "duration_s": 23.9,
     "game": "League of Legends",
@@ -10530,7 +10458,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T14:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
@@ -10542,7 +10470,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 339,
+    "views": 341,
     "views_per_h": 3,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -10556,7 +10484,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T14:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DelightfulThirstyHornetTBCheesePull-Bf7EyhhdOBpH-Es6",
@@ -10568,7 +10496,7 @@
    "channel": "joueur_du_grenier",
    "lang": "fr",
    "metrics": {
-    "views": 424,
+    "views": 433,
     "views_per_h": 3,
     "duration_s": 27.3,
     "game": "",
@@ -10582,7 +10510,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T14:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-OnerousBigCrocodileAliens-5mrNf_Vu85rw6k70",
@@ -10594,7 +10522,7 @@
    "channel": "altair",
    "lang": "fr",
    "metrics": {
-    "views": 1203,
+    "views": 1222,
     "views_per_h": 8,
     "duration_s": 44.9,
     "game": "Grand Theft Auto VI",
@@ -10608,7 +10536,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T14:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FaithfulCarelessWasabiPanicBasket-_i1RUkTqkZAdrq9q",
@@ -10698,7 +10626,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 433,
+    "views": 437,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
@@ -10712,7 +10640,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ApatheticAthleticDoveNomNom-nUPy616oT6yYES3C",
@@ -10724,7 +10652,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 707,
+    "views": 711,
     "views_per_h": 5,
     "duration_s": 11.8,
     "game": "Fortnite",
@@ -10738,7 +10666,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FragileAntsyChickenTheRinger-SZgsjVrifVppMukl",
@@ -10750,7 +10678,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 343,
+    "views": 348,
     "views_per_h": 2,
     "duration_s": 10.8,
     "game": "",
@@ -10764,7 +10692,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AgitatedSolidBulgogiCclamChamp-jjSqxKRlEah3qqMe",
@@ -10776,7 +10704,7 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 2486,
+    "views": 2496,
     "views_per_h": 16,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -10790,7 +10718,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LightBlitheStapleSaltBae-L5ug1an3XxJn3-B8",
@@ -10802,7 +10730,7 @@
    "channel": "redemption",
    "lang": "fr",
    "metrics": {
-    "views": 868,
+    "views": 872,
     "views_per_h": 6,
     "duration_s": 30,
     "game": "",
@@ -10816,7 +10744,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EnticingZealousVanillaChocolateRain-3vLBZAVKeESyg3Q5",
@@ -10854,7 +10782,7 @@
    "channel": "lestwins",
    "lang": "fr",
    "metrics": {
-    "views": 769,
+    "views": 772,
     "views_per_h": 8,
     "duration_s": 45.6,
     "game": "EA Sports FC 27",
@@ -10868,7 +10796,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T15:31:16Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TrustworthyExuberantStarlingRaccAttack-g5fn3sxTUxvReWLO",
@@ -10932,7 +10860,7 @@
    "channel": "mawkzy_",
    "lang": "fr",
    "metrics": {
-    "views": 777,
+    "views": 780,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "Rocket League",
@@ -10946,7 +10874,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HeadstrongVictoriousChowderBCWarrior-xk0G4U_r7Iun0xni",
@@ -11036,7 +10964,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 389,
+    "views": 392,
     "views_per_h": 2,
     "duration_s": 21.1,
     "game": "Fortnite",
@@ -11050,7 +10978,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T16:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BreakableAggressiveFungusPanicVis-_sp7Zfzat2h16OhK",
@@ -11062,21 +10990,21 @@
    "channel": "joueur_du_grenier",
    "lang": "fr",
    "metrics": {
-    "views": 1498,
+    "views": 1513,
     "views_per_h": 10,
     "duration_s": 16.5,
     "game": "",
     "streamer": "Joueur_du_Grenier",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 3.1,
+    "vs_norme_chaine": 3.0,
     "clips_chaine": 3,
     "live_id": "2965119635",
     "live_s": 9587
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T16:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PrettiestIronicMeerkatNotATK-PtIyD5-UE38fZnO6",
@@ -11088,7 +11016,7 @@
    "channel": "kaatsup",
    "lang": "fr",
    "metrics": {
-    "views": 582,
+    "views": 585,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11102,7 +11030,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T16:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HyperEnticingGaragePartyTime-tFVXdwKf3UsSby3b",
@@ -11140,8 +11068,8 @@
    "channel": "humility",
    "lang": "fr",
    "metrics": {
-    "views": 604,
-    "views_per_h": 4,
+    "views": 608,
+    "views_per_h": 5,
     "duration_s": 56.5,
     "game": "",
     "streamer": "Humility",
@@ -11154,7 +11082,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T16:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CreativeStylishCormorantBudBlast-rAe4rL1nCsWgz2OE",
@@ -11296,7 +11224,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 2976,
+    "views": 2999,
     "views_per_h": 24,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11310,7 +11238,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T18:01:28Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RamshackleBitterHerringAMPEnergy-RVxVIJM3DDcI_vl2",
@@ -11322,7 +11250,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 562,
+    "views": 564,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "Fortnite",
@@ -11334,9 +11262,9 @@
     "live_id": "2965142017",
     "live_s": 2644
    },
-   "hint": 5,
+   "hint": 6,
    "first_seen_utc": "2026-12-26T18:01:28Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MotionlessPunchyTrayPeteZarollTie-RNok5qC8asO1s1Zz",
@@ -11374,7 +11302,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 1119,
+    "views": 1124,
     "views_per_h": 7,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11388,7 +11316,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T18:31:31Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-LongAwkwardGazelleDerp-12gzTpFSVgvDCwGq",
@@ -11400,8 +11328,8 @@
    "channel": "aenot",
    "lang": "fr",
    "metrics": {
-    "views": 762,
-    "views_per_h": 7,
+    "views": 954,
+    "views_per_h": 8,
     "duration_s": 30,
     "game": "",
     "streamer": "Aenot",
@@ -11414,7 +11342,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T18:31:31Z",
-   "updated_utc": "2026-12-27T02:01:30Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HeartlessMistySandstormShadyLulu-O_fmyJB5fj2XOFD1",
@@ -11452,7 +11380,7 @@
    "channel": "melhssn_",
    "lang": "fr",
    "metrics": {
-    "views": 1427,
+    "views": 1443,
     "views_per_h": 16,
     "duration_s": 30,
     "game": "VALORANT",
@@ -11466,7 +11394,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T18:31:31Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FunnyUnsightlyLeopardDancingBaby-qTiWlR7fiCmTJHIi",
@@ -11503,7 +11431,7 @@
    "channel": "melhssn_",
    "lang": "fr",
    "metrics": {
-    "views": 2044,
+    "views": 2054,
     "views_per_h": 14,
     "duration_s": 45.6,
     "game": "VALORANT",
@@ -11517,7 +11445,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T19:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CuriousHyperKangarooHeyGuys-k21DeT6_M-0ZgN4V",
@@ -11529,7 +11457,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 16669,
+    "views": 16671,
     "views_per_h": 117,
     "duration_s": 31.3,
     "game": "Grand Theft Auto VI",
@@ -11543,7 +11471,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T19:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TsundereArtisticGuanacoTwitchRPG-rk2mnlybWQs4eLOq",
@@ -11606,8 +11534,8 @@
    "channel": "le_corbz",
    "lang": "fr",
    "metrics": {
-    "views": 15457,
-    "views_per_h": 135,
+    "views": 15720,
+    "views_per_h": 136,
     "duration_s": 15.1,
     "game": "Just Chatting",
     "streamer": "le_corbz",
@@ -11620,7 +11548,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T19:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CleanPrettiestPandaHeyGirl-U-b0kVCXlRhwqF3w",
@@ -11658,7 +11586,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 537,
+    "views": 543,
     "views_per_h": 8,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11672,7 +11600,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T20:01:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FrozenDarkGerbilOptimizePrime-h12iwNU83VRWVJnk",
@@ -11684,7 +11612,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 357,
+    "views": 359,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11698,7 +11626,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T20:01:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PleasantInspiringOryxDancingBaby-SXROg3CK4nO9u9uh",
@@ -11710,7 +11638,7 @@
    "channel": "fugu_fps",
    "lang": "fr",
    "metrics": {
-    "views": 398,
+    "views": 403,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "VALORANT",
@@ -11724,7 +11652,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T20:01:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CautiousMoistPorcupineAliens-iMzY4z8yX0ulqgh7",
@@ -11840,7 +11768,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 1333,
+    "views": 1340,
     "views_per_h": 10,
     "duration_s": 30,
     "game": "ROB RUN",
@@ -11854,7 +11782,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T20:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BelovedWimpyBadgerTheThing-spQrH8Aj6E9Zc61I",
@@ -11892,7 +11820,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 20626,
+    "views": 20700,
     "views_per_h": 149,
     "duration_s": 35.4,
     "game": "Grand Theft Auto VI",
@@ -11906,7 +11834,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T20:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AttractiveManlyEndiveTwitchRaid-pJ11tN4wwBAs_civ",
@@ -11918,7 +11846,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 413,
+    "views": 414,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -11932,7 +11860,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T21:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
@@ -11944,7 +11872,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 408,
+    "views": 409,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "",
@@ -11958,7 +11886,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T21:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-WanderingApatheticButterHoneyBadger-cUDzpoLj-VvspFxe",
@@ -12022,7 +11950,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 806,
+    "views": 815,
     "views_per_h": 7,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -12036,7 +11964,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T21:01:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AltruisticFuriousCormorantWTRuck-wyAg10nHjkwgNhY5",
@@ -12126,7 +12054,7 @@
    "channel": "chowh1",
    "lang": "fr",
    "metrics": {
-    "views": 356,
+    "views": 357,
     "views_per_h": 3,
     "duration_s": 26.4,
     "game": "ROB RUN",
@@ -12140,7 +12068,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T21:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HedonisticVibrantPineappleSuperVinlin-vK23TAF3y0NdeNW-",
@@ -12152,7 +12080,7 @@
    "channel": "etoiles",
    "lang": "fr",
    "metrics": {
-    "views": 802,
+    "views": 807,
     "views_per_h": 5,
     "duration_s": 9.2,
     "game": "Just Chatting",
@@ -12166,7 +12094,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T21:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ResilientTacitCardBleedPurple-p9PO8_Q876CzrLl7",
@@ -12230,8 +12158,8 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 2570,
-    "views_per_h": 17,
+    "views": 2607,
+    "views_per_h": 18,
     "duration_s": 29.9,
     "game": "Fortnite",
     "streamer": "NickEh30",
@@ -12244,7 +12172,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T21:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SuaveTangiblePorcupineHeyGirl-RluYGXk1eGqIUkTy",
@@ -12256,7 +12184,7 @@
    "channel": "ravusssss",
    "lang": "fr",
    "metrics": {
-    "views": 1119,
+    "views": 1124,
     "views_per_h": 7,
     "duration_s": 60,
     "game": "EA Sports FC 27",
@@ -12270,7 +12198,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T21:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HonestHilariousDelicataKappaPride-JyYffaJcMAlvmcoc",
@@ -12308,7 +12236,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 1657,
+    "views": 1662,
     "views_per_h": 14,
     "duration_s": 30,
     "game": "",
@@ -12322,7 +12250,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TenaciousRelentlessDaikonPJSalt-AbS_FWvJIKuUHXi3",
@@ -12334,7 +12262,7 @@
    "channel": "ponce",
    "lang": "fr",
    "metrics": {
-    "views": 1359,
+    "views": 1370,
     "views_per_h": 11,
     "duration_s": 36.6,
     "game": "",
@@ -12348,7 +12276,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DistinctAggressiveZucchiniAllenHuhu-ecRdArom3lLX99C6",
@@ -12360,7 +12288,7 @@
    "channel": "ponce",
    "lang": "fr",
    "metrics": {
-    "views": 559,
+    "views": 566,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "",
@@ -12372,9 +12300,9 @@
     "live_id": "2965730499",
     "live_s": 14931
    },
-   "hint": 5,
+   "hint": 6,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MagnificentGoodPheasantArsonNoSexy-9ZsFUpXgnivEPYi2",
@@ -12386,7 +12314,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 2042,
+    "views": 2046,
     "views_per_h": 17,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -12400,7 +12328,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BombasticAlluringHabaneroCharlietheUnicorn-Q-Gfy5fKI-vKZxRj",
@@ -12412,8 +12340,8 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 3522,
-    "views_per_h": 29,
+    "views": 3566,
+    "views_per_h": 30,
     "duration_s": 34.2,
     "game": "Fortnite",
     "streamer": "NickEh30",
@@ -12426,7 +12354,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BlazingColdChamoisAMPEnergyCherry-XiAoXTx864GAphfa",
@@ -12490,7 +12418,7 @@
    "channel": "theguill84",
    "lang": "fr",
    "metrics": {
-    "views": 1255,
+    "views": 1269,
     "views_per_h": 7,
     "duration_s": 30,
     "game": "Minecraft",
@@ -12504,7 +12432,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T22:01:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HealthyColorfulPlumageArsonNoSexy-CplzL8FuO9S5fteb",
@@ -12542,7 +12470,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 1851,
+    "views": 1865,
     "views_per_h": 16,
     "duration_s": 17.4,
     "game": "Grand Theft Auto VI",
@@ -12556,7 +12484,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T22:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DepressedPolishedKuduBibleThump-H2OHWoLY6Qq9xnsh",
@@ -12568,8 +12496,8 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 5182,
-    "views_per_h": 44,
+    "views": 5264,
+    "views_per_h": 45,
     "duration_s": 18,
     "game": "Just Chatting",
     "streamer": "Anyme023",
@@ -12582,7 +12510,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T22:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ReliableNastyLampUncleNox-FVvnQAsiN3j1cDL4",
@@ -12594,7 +12522,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 358,
+    "views": 361,
     "views_per_h": 2,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -12608,7 +12536,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T22:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EnthusiasticMoistPeppermintYee-FHXCWUHIMSmYz_9m",
@@ -12672,7 +12600,7 @@
    "channel": "sylvainlyve",
    "lang": "fr",
    "metrics": {
-    "views": 9344,
+    "views": 9412,
     "views_per_h": 56,
     "duration_s": 12.2,
     "game": "Just Chatting",
@@ -12686,7 +12614,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-26T22:31:14Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-VenomousBelovedBillMVGame-VCPRqCzzo8CWpWu4",
@@ -12698,7 +12626,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 733,
+    "views": 735,
     "views_per_h": 6,
     "duration_s": 6,
     "game": "Grand Theft Auto VI",
@@ -12712,7 +12640,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T23:01:30Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ProudRefinedMouseCclamChamp-uv738R4x0nvDgUxB",
@@ -12724,7 +12652,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 315,
+    "views": 316,
     "views_per_h": 2,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -12738,7 +12666,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-26T23:01:30Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DifferentMiniatureHeronSSSsss-qJT_Cme4YWgx6iAY",
@@ -12750,7 +12678,7 @@
    "channel": "alcapoutee",
    "lang": "fr",
    "metrics": {
-    "views": 2462,
+    "views": 2463,
     "views_per_h": 15,
     "duration_s": 28.1,
     "game": "Grand Theft Auto VI",
@@ -12764,7 +12692,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-26T23:01:30Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SassyFreezingDelicataPipeHype-HMFpRY_2LuGJzOiH",
@@ -12776,7 +12704,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 1976,
+    "views": 1982,
     "views_per_h": 16,
     "duration_s": 60,
     "game": "",
@@ -12790,7 +12718,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-26T23:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PoorIronicSwanOhMyDog-elmz1fCc6bRIh7rz",
@@ -12853,7 +12781,7 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 695,
+    "views": 697,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -12867,7 +12795,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T00:01:27Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PreciousStylishDurianWTRuck-jSAT5IUp99_2T1ZO",
@@ -12879,7 +12807,7 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 525,
+    "views": 529,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -12893,7 +12821,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T00:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BelovedColdTermiteTinyFace-0QZUGfUftstpVTNk",
@@ -12905,7 +12833,7 @@
    "channel": "hortyunderscore",
    "lang": "fr",
    "metrics": {
-    "views": 1612,
+    "views": 1619,
     "views_per_h": 14,
     "duration_s": 30,
     "game": "Grand Theft Auto VI",
@@ -12919,7 +12847,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T00:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML",
@@ -12931,7 +12859,7 @@
    "channel": "anyme023",
    "lang": "fr",
    "metrics": {
-    "views": 462,
+    "views": 470,
     "views_per_h": 6,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -12945,7 +12873,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T01:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
@@ -12957,7 +12885,7 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 11562,
+    "views": 11613,
     "views_per_h": 110,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -12971,7 +12899,7 @@
    },
    "hint": 9,
    "first_seen_utc": "2026-12-27T01:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
@@ -12983,7 +12911,7 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 5562,
+    "views": 5587,
     "views_per_h": 53,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -12997,7 +12925,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-27T01:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TallSmoothCrowUncleNox-8c9n5mmO67dUaT1L",
@@ -13034,7 +12962,7 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 348,
+    "views": 352,
     "views_per_h": 2,
     "duration_s": 30,
     "game": "VALORANT",
@@ -13048,7 +12976,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T01:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
@@ -13060,8 +12988,8 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 4362,
-    "views_per_h": 41,
+    "views": 4435,
+    "views_per_h": 42,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
     "streamer": "Michou",
@@ -13074,7 +13002,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-27T01:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF",
@@ -13086,7 +13014,7 @@
    "channel": "michou",
    "lang": "fr",
    "metrics": {
-    "views": 2124,
+    "views": 2129,
     "views_per_h": 20,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -13100,7 +13028,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-27T01:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SillyHelplessHorseradishPartyTime-RdzKvNxFN4AFkYpJ",
@@ -13112,7 +13040,7 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 332,
+    "views": 336,
     "views_per_h": 2,
     "duration_s": 29.9,
     "game": "Fortnite",
@@ -13126,7 +13054,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T01:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RepletePlausibleHedgehogTheRinger-jOBRv__eI5l0IQ31",
@@ -13164,7 +13092,7 @@
    "channel": "antoinedaniel",
    "lang": "fr",
    "metrics": {
-    "views": 347,
+    "views": 352,
     "views_per_h": 2,
     "duration_s": 47.5,
     "game": "",
@@ -13178,7 +13106,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T02:01:30Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ModernConsideratePangolinFailFish-sE6Kl6AcQBzYg8Cb",
@@ -13216,8 +13144,8 @@
    "channel": "twiks",
    "lang": "fr",
    "metrics": {
-    "views": 552,
-    "views_per_h": 4,
+    "views": 553,
+    "views_per_h": 3,
     "duration_s": 30,
     "game": "ROB RUN",
     "streamer": "twiks",
@@ -13230,7 +13158,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T02:01:30Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-RoughAmazonianWalrusGrammarKing-EDaoYfj-I5-5RjE-",
@@ -13268,7 +13196,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 407,
+    "views": 414,
     "views_per_h": 12,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -13282,7 +13210,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T05:31:36Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TenuousPrettyCatJKanStyle-jmtP7sJ0Li2xhkJz",
@@ -13294,21 +13222,21 @@
    "channel": "squeezie",
    "lang": "fr",
    "metrics": {
-    "views": 564,
+    "views": 566,
     "views_per_h": 3,
     "duration_s": 60,
     "game": "VALORANT",
     "streamer": "Squeezie",
     "suivi": true,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.0,
-    "clips_chaine": 5,
+    "vs_norme_chaine": 0.3,
+    "clips_chaine": 4,
     "live_id": "2964079399",
     "live_s": 13561
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T06:01:15Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PeacefulInterestingMosquitoNomNom-hH0CP5h30F72cCtP",
@@ -13320,7 +13248,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 165,
+    "views": 168,
     "views_per_h": 9,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -13334,7 +13262,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T07:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TangentialRoundRutabagaTooSpicy-LuX7hG6EecDLQ9YM",
@@ -13372,8 +13300,8 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 914,
-    "views_per_h": 50,
+    "views": 962,
+    "views_per_h": 51,
     "duration_s": 60,
     "game": "Just Chatting",
     "streamer": "Kamet0",
@@ -13386,7 +13314,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-27T07:31:25Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DrabHelplessRaisinHeyGuys-JeYk_ZQqrkD_oo2b",
@@ -13398,7 +13326,7 @@
    "channel": "samueletienne",
    "lang": "fr",
    "metrics": {
-    "views": 320,
+    "views": 322,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "",
@@ -13412,7 +13340,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T08:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PoisedDifficultShrimpTheTarFu-gHT5LY-EHJd6-XzN",
@@ -13450,7 +13378,7 @@
    "channel": "etoiles",
    "lang": "fr",
    "metrics": {
-    "views": 321,
+    "views": 322,
     "views_per_h": 2,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -13464,7 +13392,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T08:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TsundereImpartialAnteaterTheTarFu-LuHld_FE8mhLw9pE",
@@ -13528,7 +13456,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 345,
+    "views": 349,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "Just Chatting",
@@ -13542,7 +13470,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T09:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ExquisiteSplendidMochaAMPTropPunch-BYhffkFjIBKAQTJc",
@@ -13554,7 +13482,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 921,
+    "views": 923,
     "views_per_h": 7,
     "duration_s": 30,
     "game": "Just Chatting",
@@ -13568,7 +13496,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T09:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TangibleAliveKangarooDancingBanana-NhYDFmlWkIsivenw",
@@ -13580,7 +13508,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 405,
+    "views": 423,
     "views_per_h": 22,
     "duration_s": 32.2,
     "game": "Just Chatting",
@@ -13594,7 +13522,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T09:01:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-InspiringTenaciousCrowPeteZaroll-za47TcEmcxq_sNY_",
@@ -13606,7 +13534,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 880,
+    "views": 883,
     "views_per_h": 7,
     "duration_s": 33.8,
     "game": "Just Chatting",
@@ -13620,7 +13548,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T09:31:29Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EasyAthleticLionKAPOW-U6Ycs42YrqtPUNdy",
@@ -13632,7 +13560,7 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 319,
+    "views": 327,
     "views_per_h": 1,
     "duration_s": 60,
     "game": "Fortnite",
@@ -13646,7 +13574,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T10:01:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CreativeThankfulTigerTwitchRPG-w0ukjhbULx0RsfSy",
@@ -13762,7 +13690,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 4257,
+    "views": 4317,
     "views_per_h": 36,
     "duration_s": 20.3,
     "game": "Just Chatting",
@@ -13776,7 +13704,7 @@
    },
    "hint": 8,
    "first_seen_utc": "2026-12-27T11:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
@@ -13788,7 +13716,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 530,
+    "views": 532,
     "views_per_h": 3,
     "duration_s": 58.1,
     "game": "League of Legends",
@@ -13802,7 +13730,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T11:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ComfortableSpinelessGrouseAMPEnergyCherry-B8VZEWWfHLpP-X2L",
@@ -13968,7 +13896,7 @@
    "channel": "zerator",
    "lang": "fr",
    "metrics": {
-    "views": 1118,
+    "views": 1120,
     "views_per_h": 9,
     "duration_s": 30,
     "game": "",
@@ -13982,7 +13910,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T11:31:21Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ShyGracefulMeatloafBigBrother-IzQsLICMZumpHk50",
@@ -14046,7 +13974,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 519,
+    "views": 524,
     "views_per_h": 4,
     "duration_s": 60,
     "game": "",
@@ -14060,7 +13988,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T12:01:32Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BitterCourteousArugulaThunBeast-_IbelwARxDLw6i8i",
@@ -14124,7 +14052,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 561,
+    "views": 562,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "",
@@ -14138,7 +14066,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T12:01:32Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CautiousBetterSushiTTours-PytF4wQCfG9Sqp-w",
@@ -14150,7 +14078,7 @@
    "channel": "ragevl_",
    "lang": "fr",
    "metrics": {
-    "views": 820,
+    "views": 831,
     "views_per_h": 5,
     "duration_s": 38.9,
     "game": "VALORANT",
@@ -14164,7 +14092,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T12:01:32Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-BetterFurryLemurRickroll-8-r2wSA8h4WpLjlL",
@@ -14176,7 +14104,7 @@
    "channel": "gotaga",
    "lang": "fr",
    "metrics": {
-    "views": 427,
+    "views": 431,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "",
@@ -14190,7 +14118,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T12:31:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ObservantJazzyDurianKappa-KQONvJlp1P4rfgnD",
@@ -14252,7 +14180,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 416,
+    "views": 417,
     "views_per_h": 2,
     "duration_s": 30,
     "game": "",
@@ -14266,7 +14194,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T13:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ToughKawaiiClipzTooSpicy-STvyMqz5-EvhpFcW",
@@ -14278,7 +14206,7 @@
    "channel": "mastu",
    "lang": "fr",
    "metrics": {
-    "views": 394,
+    "views": 395,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "",
@@ -14292,7 +14220,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T13:01:23Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SpotlessBoldTofuNononoCat-osqehV4KM4WhIMbK",
@@ -14330,7 +14258,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 1489,
+    "views": 1502,
     "views_per_h": 10,
     "duration_s": 51.2,
     "game": "",
@@ -14344,7 +14272,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T13:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
@@ -14382,7 +14310,7 @@
    "channel": "lapi",
    "lang": "fr",
    "metrics": {
-    "views": 655,
+    "views": 666,
     "views_per_h": 4,
     "duration_s": 15.8,
     "game": "",
@@ -14396,7 +14324,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T13:31:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-DeadThankfulTortoiseSoonerLater-5B202OiTK6rUt8f-",
@@ -14408,7 +14336,7 @@
    "channel": "grimkujow",
    "lang": "fr",
    "metrics": {
-    "views": 545,
+    "views": 548,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -14422,7 +14350,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T14:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ReliableAmazonianPuppyWutFace-nB744L_t0s0OUeoR",
@@ -14434,7 +14362,7 @@
    "channel": "hiro_llol",
    "lang": "fr",
    "metrics": {
-    "views": 836,
+    "views": 840,
     "views_per_h": 5,
     "duration_s": 31.6,
     "game": "League of Legends",
@@ -14448,7 +14376,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PlacidSwissPheasantKevinTurtle-RFajHBwc-twJr4DC",
@@ -14460,7 +14388,7 @@
    "channel": "altair",
    "lang": "fr",
    "metrics": {
-    "views": 628,
+    "views": 632,
     "views_per_h": 8,
     "duration_s": 18.7,
     "game": "Just Chatting",
@@ -14474,7 +14402,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SparklyConfidentTortoiseAliens-cwe4rVe-lOqsr1ha",
@@ -14486,7 +14414,7 @@
    "channel": "marex",
    "lang": "fr",
    "metrics": {
-    "views": 564,
+    "views": 569,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "",
@@ -14500,7 +14428,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-InventiveAggressiveFinchRaccAttack-Kj50A3HgvBhtO75f",
@@ -14512,7 +14440,7 @@
    "channel": "itachi",
    "lang": "fr",
    "metrics": {
-    "views": 1022,
+    "views": 1025,
     "views_per_h": 7,
     "duration_s": 30,
     "game": "Rocket League",
@@ -14526,7 +14454,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AggressiveFastJellyfishSoonerLater-E5CuIAsfc6ZV-wRy",
@@ -14538,7 +14466,7 @@
    "channel": "mawkzy_",
    "lang": "fr",
    "metrics": {
-    "views": 900,
+    "views": 905,
     "views_per_h": 9,
     "duration_s": 30,
     "game": "Rocket League",
@@ -14552,7 +14480,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SneakyOilyChoughNerfRedBlaster-M5C1cA0GQKPB6FMq",
@@ -14564,21 +14492,21 @@
    "channel": "mawkzy_",
    "lang": "fr",
    "metrics": {
-    "views": 933,
+    "views": 969,
     "views_per_h": 39,
     "duration_s": 29.5,
     "game": "Rocket League",
     "streamer": "Mawkzy_",
     "suivi": false,
     "clippeurs_meme_moment": 1,
-    "vs_norme_chaine": 1.0,
+    "vs_norme_chaine": 1.1,
     "clips_chaine": 3,
     "live_id": "",
     "live_s": null
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
@@ -14590,8 +14518,8 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 1171,
-    "views_per_h": 76,
+    "views": 1177,
+    "views_per_h": 74,
     "duration_s": 38.4,
     "game": "",
     "streamer": "MasterSnakou",
@@ -14604,7 +14532,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MoistSpookyDogeSaltBae-63jDIAPlQkBZI9yK",
@@ -14616,8 +14544,8 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 1071,
-    "views_per_h": 62,
+    "views": 1075,
+    "views_per_h": 61,
     "duration_s": 39.8,
     "game": "",
     "streamer": "MasterSnakou",
@@ -14630,7 +14558,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ResourcefulAlertSpindleM4xHeh-MTlWByStFxXuqTLt",
@@ -14642,7 +14570,7 @@
    "channel": "mastersnakou",
    "lang": "fr",
    "metrics": {
-    "views": 567,
+    "views": 568,
     "views_per_h": 5,
     "duration_s": 48.1,
     "game": "Grand Theft Auto VI",
@@ -14656,7 +14584,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FurryTrappedLardPartyTime-sh9SxyrIfowQOxsm",
@@ -14693,7 +14621,7 @@
    "channel": "avamind",
    "lang": "fr",
    "metrics": {
-    "views": 736,
+    "views": 740,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -14707,7 +14635,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AlertAwkwardSalamanderMoreCowbell-c45jmi1zuU4CKJk-",
@@ -14719,7 +14647,7 @@
    "channel": "avamind",
    "lang": "fr",
    "metrics": {
-    "views": 746,
+    "views": 754,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -14733,7 +14661,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AntsyRacyBatDatSheffy-NFES-qyDowHU7Gj8",
@@ -14823,7 +14751,7 @@
    "channel": "theguill84",
    "lang": "fr",
    "metrics": {
-    "views": 1141,
+    "views": 1158,
     "views_per_h": 10,
     "duration_s": 20,
     "game": "Minecraft",
@@ -14837,7 +14765,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-HeadstrongPoisedMeerkatSoonerLater-rgh_aU27lhyGFZlx",
@@ -14849,7 +14777,7 @@
    "channel": "hortyunderscore",
    "lang": "fr",
    "metrics": {
-    "views": 1582,
+    "views": 1606,
     "views_per_h": 11,
     "duration_s": 18.9,
     "game": "Grand Theft Auto VI",
@@ -14863,7 +14791,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T14:31:13Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TriumphantObliqueYogurtHoneyBadger-TGZm5H1uCUNSC8tb",
@@ -14875,7 +14803,7 @@
    "channel": "jltomy",
    "lang": "fr",
    "metrics": {
-    "views": 565,
+    "views": 571,
     "views_per_h": 5,
     "duration_s": 60,
     "game": "Just Chatting",
@@ -14889,7 +14817,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-TenaciousSquareGarageKevinTurtle-ndsjj1-DXc2yRsdB",
@@ -14901,7 +14829,7 @@
    "channel": "nickeh30",
    "lang": "en",
    "metrics": {
-    "views": 324,
+    "views": 332,
     "views_per_h": 12,
     "duration_s": 30,
     "game": "Fortnite",
@@ -14915,7 +14843,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ThoughtfulSecretiveGuanacoHoneyBadger-YKKl61zTJ4o4KgTm",
@@ -14927,7 +14855,7 @@
    "channel": "d4ws7n",
    "lang": "fr",
    "metrics": {
-    "views": 533,
+    "views": 534,
     "views_per_h": 10,
     "duration_s": 60,
     "game": "Grand Theft Auto VI",
@@ -14941,7 +14869,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-MoralEsteemedDonkeyPeteZarollTie-HNT-Rlu893JhjURk",
@@ -14953,7 +14881,7 @@
    "channel": "twiks",
    "lang": "fr",
    "metrics": {
-    "views": 512,
+    "views": 514,
     "views_per_h": 5,
     "duration_s": 18.7,
     "game": "ROB RUN",
@@ -14967,7 +14895,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AuspiciousSpicyYakinikuKippa-BYXJt781S9jk7IG1",
@@ -14979,7 +14907,7 @@
    "channel": "niniste",
    "lang": "fr",
    "metrics": {
-    "views": 658,
+    "views": 660,
     "views_per_h": 5,
     "duration_s": 19.5,
     "game": "",
@@ -14993,7 +14921,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-StormyHeadstrongCaribouBatChest-cCp1qzv3f4EeYANc",
@@ -15005,7 +14933,7 @@
    "channel": "r_messaoud",
    "lang": "fr",
    "metrics": {
-    "views": 713,
+    "views": 723,
     "views_per_h": 7,
     "duration_s": 41.2,
     "game": "",
@@ -15019,7 +14947,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-KnottyCuteKiwiStoneLightning-bZAXOAAqtozxz920",
@@ -15031,7 +14959,7 @@
    "channel": "snayzy",
    "lang": "fr",
    "metrics": {
-    "views": 1785,
+    "views": 1798,
     "views_per_h": 10,
     "duration_s": 30,
     "game": "Fortnite",
@@ -15045,7 +14973,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T15:01:12Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-ZanyHotSandwichBigBrother-6Zvl4QloIj4BAYy4",
@@ -15057,7 +14985,7 @@
    "channel": "fugu_fps",
    "lang": "fr",
    "metrics": {
-    "views": 670,
+    "views": 674,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "VALORANT",
@@ -15071,7 +14999,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T15:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-AmericanHappyTapirSeemsGood-i3aDWtOpCTiBNE2H",
@@ -15083,7 +15011,7 @@
    "channel": "hiro_llol",
    "lang": "fr",
    "metrics": {
-    "views": 513,
+    "views": 515,
     "views_per_h": 5,
     "duration_s": 14.9,
     "game": "League of Legends",
@@ -15097,7 +15025,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T15:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FineCleverDonutAllenHuhu-gx_xqUW3mXllYPT_",
@@ -15109,7 +15037,7 @@
    "channel": "kaokor",
    "lang": "fr",
    "metrics": {
-    "views": 1188,
+    "views": 1217,
     "views_per_h": 7,
     "duration_s": 18.2,
     "game": "Rocket League",
@@ -15123,7 +15051,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T15:31:20Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
@@ -15135,7 +15063,7 @@
    "channel": "domingo",
    "lang": "fr",
    "metrics": {
-    "views": 2443,
+    "views": 2456,
     "views_per_h": 24,
     "duration_s": 60,
     "game": "",
@@ -15149,7 +15077,7 @@
    },
    "hint": 7,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FitShyPidgeonTheTarFu-2ZwMl7pYTPxHPh1M",
@@ -15161,7 +15089,7 @@
    "channel": "kamet0",
    "lang": "fr",
    "metrics": {
-    "views": 1335,
+    "views": 1338,
     "views_per_h": 11,
     "duration_s": 51.8,
     "game": "Just Chatting",
@@ -15175,7 +15103,7 @@
    },
    "hint": 6,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-SmoggyFancyEyeballPeanutButterJellyTime-wbDzPGMasQhLJBjt",
@@ -15187,7 +15115,7 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 664,
+    "views": 668,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "Rocket League",
@@ -15201,7 +15129,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-FlaccidEndearingCatBlargNaut-llFgldExnWYGzMIZ",
@@ -15213,7 +15141,7 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 653,
+    "views": 658,
     "views_per_h": 15,
     "duration_s": 30,
     "game": "Rocket League",
@@ -15227,7 +15155,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-UninterestedColorfulJuiceArgieB8-dKPSvqXA6Hxt-uHY",
@@ -15239,7 +15167,7 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 629,
+    "views": 631,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "Rocket League",
@@ -15253,7 +15181,7 @@
    },
    "hint": 5,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-UnsightlyBusyKangarooNinjaGrumpy-wvnshDWFRG7x0D5t",
@@ -15265,7 +15193,7 @@
    "channel": "kaydop",
    "lang": "fr",
    "metrics": {
-    "views": 557,
+    "views": 559,
     "views_per_h": 4,
     "duration_s": 30,
     "game": "Rocket League",
@@ -15279,7 +15207,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-CooperativeAgitatedWrenchBrainSlug-7rj3YOoAEGVQKYv7",
@@ -15291,7 +15219,7 @@
    "channel": "voltariux",
    "lang": "fr",
    "metrics": {
-    "views": 505,
+    "views": 511,
     "views_per_h": 3,
     "duration_s": 37.5,
     "game": "",
@@ -15305,7 +15233,7 @@
    },
    "hint": 4,
    "first_seen_utc": "2026-12-27T16:01:24Z",
-   "updated_utc": "2026-12-27T16:31:22Z"
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-StormyAnnoyingTofuOSsloth-dY59VSDYDoJU6B6Z",
@@ -15317,7 +15245,7 @@
    "channel": "fairypeak",
    "lang": "fr",
    "metrics": {
-    "views": 504,
+    "views": 515,
     "views_per_h": 3,
     "duration_s": 30,
     "game": "Rocket League",
@@ -15330,7 +15258,8 @@
     "live_s": 18982
    },
    "hint": 4,
-   "first_seen_utc": "2026-12-27T16:31:22Z"
+   "first_seen_utc": "2026-12-27T16:31:22Z",
+   "updated_utc": "2026-12-27T17:01:24Z"
   },
   {
    "id": "twitch-clip-NimbleHealthyWitchWOOP-k-RFKC2gk3_nIFKH",
@@ -15342,7 +15271,7 @@
    "channel": "ragevl_",
    "lang": "fr",
    "metrics": {
-    "views": 502,
+    "views": 509,
     "views_per_h": 3,
     "duration_s": 10.9,
     "game": "VALORANT",
@@ -15355,12 +15284,88 @@
     "live_s": 9867
    },
    "hint": 4,
-   "first_seen_utc": "2026-12-27T16:31:22Z"
+   "first_seen_utc": "2026-12-27T16:31:22Z",
+   "updated_utc": "2026-12-27T17:01:24Z"
+  },
+  {
+   "id": "twitch-clip-DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+   "kind": "twitch_clip",
+   "created_utc": "2026-12-23T17:52:30Z",
+   "title": "Vico/Swizzy",
+   "url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+   "media_url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+   "channel": "snayzy",
+   "lang": "fr",
+   "metrics": {
+    "views": 2610,
+    "views_per_h": 27,
+    "duration_s": 49.5,
+    "game": "Fortnite",
+    "streamer": "Snayzy",
+    "suivi": false,
+    "clippeurs_meme_moment": 1,
+    "vs_norme_chaine": 1.0,
+    "clips_chaine": 2,
+    "live_id": "2966908003",
+    "live_s": 835
+   },
+   "hint": 6,
+   "first_seen_utc": "2026-12-27T17:01:24Z"
+  },
+  {
+   "id": "twitch-clip-DependableNastyTurnipThisIsSparta-1BIowA0lm0o534pD",
+   "kind": "twitch_clip",
+   "created_utc": "2026-12-21T17:20:48Z",
+   "title": "Brak a découvert Arda Guler",
+   "url": "https://www.twitch.tv/brucegrannec/clip/DependableNastyTurnipThisIsSparta-1BIowA0lm0o534pD",
+   "media_url": "https://www.twitch.tv/brucegrannec/clip/DependableNastyTurnipThisIsSparta-1BIowA0lm0o534pD",
+   "channel": "brucegrannec",
+   "lang": "fr",
+   "metrics": {
+    "views": 862,
+    "views_per_h": 5,
+    "duration_s": 19.2,
+    "game": "",
+    "streamer": "BruceGrannec",
+    "suivi": false,
+    "clippeurs_meme_moment": 1,
+    "vs_norme_chaine": 1.0,
+    "clips_chaine": 1,
+    "live_id": "2965041460",
+    "live_s": 849
+   },
+   "hint": 5,
+   "first_seen_utc": "2026-12-27T17:01:24Z"
+  },
+  {
+   "id": "twitch-clip-NaiveGentleChoughGingerPower-_9Qi5KOmqC4SU4xR",
+   "kind": "twitch_clip",
+   "created_utc": "2026-12-24T20:15:11Z",
+   "title": "cli pdemandé",
+   "url": "https://www.twitch.tv/moman/clip/NaiveGentleChoughGingerPower-_9Qi5KOmqC4SU4xR",
+   "media_url": "https://www.twitch.tv/moman/clip/NaiveGentleChoughGingerPower-_9Qi5KOmqC4SU4xR",
+   "channel": "moman",
+   "lang": "fr",
+   "metrics": {
+    "views": 511,
+    "views_per_h": 7,
+    "duration_s": 23.9,
+    "game": "",
+    "streamer": "MoMaN",
+    "suivi": false,
+    "clippeurs_meme_moment": 1,
+    "vs_norme_chaine": 0.6,
+    "clips_chaine": 3,
+    "live_id": "2967877668",
+    "live_s": 4134
+   },
+   "hint": 4,
+   "first_seen_utc": "2026-12-27T17:01:24Z"
   }
  ],
- "updated_utc": "2026-12-27T16:31:22Z",
+ "updated_utc": "2026-12-27T17:01:24Z",
  "report": {
-  "twitch": "45 chaînes suivies, 98 lives FR lus, 226 clips retenus",
+  "twitch": "45 chaînes suivies, 98 lives FR lus, 227 clips retenus",
   "reddit": "désactivé (config reddit.on = false, décision d'Alix du 19 déc. 2026)"
  }
 }
