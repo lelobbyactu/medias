@@ -1795,6 +1795,200 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T02:04:08Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ModernConsideratePangolinFailFish-sE6Kl6AcQBzYg8Cb",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AnnoyingPhilanthropicElephantHeyGirl-7USNlmp4Oa3iG2hL",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/RoughAmazonianWalrusGrammarKing-EDaoYfj-I5-5RjE-",
+      "streamer": "zongoled0z0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/PleasantCautiousRadishDxCat-Tu4gTCzxZpDOuDnH",
+      "streamer": "twiks",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ModernConsideratePangolinFailFish-sE6Kl6AcQBzYg8Cb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "un armadier, deux enfants, des chiens. Un mari ? Mais forcément qu'il ira bosser. Ou forcément qu'il ira balader les chiens. Toi t'attendras dans les buissons, t'es dans les bûches comme ça. Armand me"
+     },
+     {
+      "url": "https://www.twitch.tv/zongoled0z0/clip/RoughAmazonianWalrusGrammarKing-EDaoYfj-I5-5RjE-",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Dans ce Wesh ! Encentre-moi ! Et celui-là ! la deuxième ! Je vais bien ! Encentre-moi peut-être ? Je crois que ce soit un exasca."
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/AnnoyingPhilanthropicElephantHeyGirl-7USNlmp4Oa3iG2hL",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Si jamais vous êtes coincé, appuyez sur le table cherchez l'arbre le plus proche Comment ça, j'appuie sur le table ça Je garde calme, je garde calme Ok nickel, vas-y Hop là, tellement simple Mais j'ét"
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/PleasantCautiousRadishDxCat-Tu4gTCzxZpDOuDnH",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "la lambeau je pense que c'est le meilleur conduis tu sais où toi tu réchauffeur voit un des deux juste rester chez lui avec ton virus et c'est bon attend laisse moi tourner un peu quand même envie de "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16810,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
