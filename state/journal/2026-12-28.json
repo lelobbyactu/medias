@@ -561,6 +561,85 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T18:33:02Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SucculentAbstruseWormTriHard-cHtVct5cnphB-Mdz",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/BlatantSneakyMacaroniNomNom-GQ_ShvBD_a8EwLyL",
+      "streamer": "shisheyu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/ColorfulCrowdedPlumageBigBrother-ycG6UWDPmh3cXY1h",
+      "streamer": "shisheyu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/DepressedWrongHerringFunRun-5fnpQK8EM4ldjTsW",
+      "streamer": "shisheyu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CheerfulWrongChimpanzeeShazBotstix-Lpi3TATkCltGi2oi",
+      "streamer": "alphacast",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CheerfulWrongChimpanzeeShazBotstix-Lpi3TATkCltGi2oi",
+      "note": 5,
+      "rire_s": 7.3,
+      "parole": "Comme ça on lance quand même un dé bah vas-y Il va faire double 1 Si je fais double 6 Si je fais double 6 Je fais un fifou pokémon Allez J'en sais pas Oh merde Est-ce que c'est maintenant ? Tu l'as vr"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SucculentAbstruseWormTriHard-cHtVct5cnphB-Mdz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "plus de j'ai plus de perte de couilles Et si jamais c'est ASRO ? Ah putain oui c'est branché sur les du cul ? Sur l'anglais putain eu peur ! T'inquiète pas, tout ce qui est traduit qu'on laisse à la m"
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/DepressedWrongHerringFunRun-5fnpQK8EM4ldjTsW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "puis celle-là, elle est safe en plus. joué. Bien joué. Nettoyage terminé à 100%. Grimper la tour de déchet. Scanner le satellite pour lancer la séquence. Ça allait vite la fin. Attends, mais la fin es"
+     },
+     {
+      "url": "https://www.twitch.tv/shisheyu/clip/ColorfulCrowdedPlumageBigBrother-ycG6UWDPmh3cXY1h",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Ah, j'ai croqué dans un poivre, si je suis adé. Ah ! Tu ne les as pas moulus, les poivres, si je suis adé, là. Ils sont entiers, non ? Non, flemme ! Ah ouais ! Ah, je suis chez le dentiste, là. C'est "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17764,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
