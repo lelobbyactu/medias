@@ -222,6 +222,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T17:33:14Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/GleamingLittleJayTBCheesePull-EIxjg-PcaGF0dGXK",
+      "streamer": "sakiexz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/EnchantingArtisticTriangleRickroll-hZKF7MGt4hKW5Eq_",
+      "streamer": "sakiexz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/BigFancyKangarooRickroll-1J3q6QavBDcBSxGF",
+      "streamer": "manatylol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/PhilanthropicColdLatteDatSheffy-x95GtVDoKJtV02-V",
+      "streamer": "sakiexz",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/EnchantingArtisticTriangleRickroll-hZKF7MGt4hKW5Eq_",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Mais ça s'arrête jamais ! Ça s'arrête jamais ! Attends, t'as pas montré T'as pas montré Limots à 3K en même temps ? Non ! Non ! Ok ? Ok ?"
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/GleamingLittleJayTBCheesePull-EIxjg-PcaGF0dGXK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "montre nous attendez c'est une blague ou quoi les gars les gars allo les gars peux nous montrer rasé le shuriken arène de feu s'il te plaît on a envie de vérifier un truc rasé shuriken après c'est pas"
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/BigFancyKangarooRickroll-1J3q6QavBDcBSxGF",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fais gaffe viens on slide hein moi je suis mort frère, faut que tu m'aides arrive derrière Fais gaffe Je vais mourir mais c'est pas très grave Si toi t'es fine ça va, si toi t'es fine ça va J'ai pas t"
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/PhilanthropicColdLatteDatSheffy-x95GtVDoKJtV02-V",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Le Sniper hum hum hum hum hum il rigole tout celui des fous Il sort des dunes Qu'est ce qu'il a ? Quoi cette coagoule là ? Qu'est ce qu'il a ? L'ermite nerf Oh le spoil de fou ! j'ai Kenjutsu Nooon No"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17353,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
