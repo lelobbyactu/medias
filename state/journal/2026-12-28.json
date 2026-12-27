@@ -859,6 +859,93 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T20:33:15Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Chowh1 découvre une chambre BDSM lunaire avec un god géant dans un jeu en direct, 6)\nAjoutés à un sujet déjà en file : c-20261224-1232-mastersnakou-saut-rate-lucia-gta6-2026-1\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DelightfulDistinctSmoothieMau5-AgrqggVXSOFIOFp7",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/ColorfulSillyClipzAMPEnergyCherry-H6iHe7_lEmnyFRTp",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/ApatheticDignifiedYamEagleEye-1KbhUe1WFAGQklRX",
+      "streamer": "sura",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AmorphousZanyMeatloafJebaited-TZj_BKKebEjwj2cM",
+      "streamer": "chowh1",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/PowerfulArborealSnailPrimeMe-kJgJeXsHw9WztyD7",
+      "streamer": "hortyunderscore",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/AmorphousZanyMeatloafJebaited-TZj_BKKebEjwj2cM",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "suis jamais rentré là-dedans plus de clés de civils bah tiens Regarde la chambre BDSM Oh mec Paremment t'as un god pour toi sur le lobby Ah ouais mec Tout ce qu'il y a gros Mais c'est quoi fait mec c'"
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/DelightfulDistinctSmoothieMau5-AgrqggVXSOFIOFp7",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ont fait un rush plat ensemble, etc. joué trois fois au jeu. Je ne sais pas ça donne ça. Je cherche un joueur. Ce que je veux dire par là, c'est que je suis dans la team de Haki. tu n'es pas dans ma t"
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/ColorfulSillyClipzAMPEnergyCherry-H6iHe7_lEmnyFRTp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai un flash, j'ai un Z Oh c'est dommage parce que j'ai pas de mana pour Kuspel"
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/ApatheticDignifiedYamEagleEye-1KbhUe1WFAGQklRX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "merci c'est bien sachez que j'ai voulu vous envoyer à hibou mais que celui ci s'est fait abattre par madame brumelune attendait c'est libre je ne voulais pas qu'ils vous chaussettes, il faut prévenir."
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/PowerfulArborealSnailPrimeMe-kJgJeXsHw9WztyD7",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "On peut pas s'amuser Lucia ? Lucia ? Lucia ? Lucia ? Vous savez quoi la misoise finie ? Je comprends Putain !"
+     }
+    ],
+    "file_fusions": [
+     "c-20261224-1232-mastersnakou-saut-rate-lucia-gta6-2026-1"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18055,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
