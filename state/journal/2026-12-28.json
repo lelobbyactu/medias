@@ -1340,6 +1340,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T23:03:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Itachi pète un câble sur Rocket League et jure qu'il n'est pas du tout énervé, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/ThankfulDeafShrimpMingLee-kl8ls4aGHGAxTzmD",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/MildAnnoyingAlbatrossHumbleLife-drTz-Y1nED_44HPe",
+      "streamer": "byilhann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/ColorfulSparklyBibimbapPMSTwin-dCjOvFUypYgmi6p3",
+      "streamer": "twincytv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PoorAnnoyingClintChefFrank-sHhqj5xZIbiIDx6n",
+      "streamer": "itachi",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Mais les gars, tu préfères Walid ou Samia ? Vous êtes con ou quoi ? Walid mi-fois Mais la question elle est trop débile C'est comme si on me dit tu préfères ta soeur ou Nono ? Tu préfères Nono ou Thom"
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/MildAnnoyingAlbatrossHumbleLife-drTz-Y1nED_44HPe",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "les petites embrouilles la droite à gauche la ski you les gars ça rien de parler qui est parler sur le ring tout simplement d'accord gardez un oeil ouvert sur débat le gong arrive bientôt"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PoorAnnoyingClintChefFrank-sHhqj5xZIbiIDx6n",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "les gars, un mec qui a des quick shots comme ça, il peut pas être fort au jeu. Sortez-moi de là en vrai. Qu'est-ce qu'il est nul, mais qu'est-ce qu'il est... ta grand-mère, Franck, on l'a. T'es ta gra"
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/ThankfulDeafShrimpMingLee-kl8ls4aGHGAxTzmD",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "sais pas c'est vrai que c'est vrai que je sais pas trop pourquoi mais non non je savais pas que j'ai merci beaucoup pense non non mais merci à toi je suis trop con je ne sais pas pourquoi j'y ai pas p"
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/ColorfulSparklyBibimbapPMSTwin-dCjOvFUypYgmi6p3",
+      "note": 3,
+      "rire_s": 7.3,
+      "parole": "conseils bonsoir tout le monde peux être fier de toi Choto, je te jure mon tonton Oui vous inquiétez pas, je vais donner les directives à Contactez-le, je vais vous expliquer un petit peu Je suis au d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18175,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
