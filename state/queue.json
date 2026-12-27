@@ -1395,12 +1395,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 950,
     "releve_utc": "2026-12-26T10:32:47Z"
-   }
+   },
+   "closed_at_utc": "2026-12-27T13:32:51Z"
   },
   {
    "id": "c-20261226-1133-etoiles-video-sortie-9-14-mois-2026-12-2",
@@ -2390,14 +2391,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 699,
     "releve_utc": "2026-12-27T11:33:14Z"
    },
    "live_id": "2963853016",
-   "live_s": 15186
+   "live_s": 15186,
+   "closed_at_utc": "2026-12-27T13:32:51Z"
   },
   {
    "id": "c-20261227-1133-zerator-recadre-chat-direct-2026-12-22",
@@ -2474,6 +2476,82 @@
    },
    "live_id": "2966063291",
    "live_s": 3166
+  },
+  {
+   "id": "c-20261227-1332-domingo-code-trois-chiffres-au-pif-2026",
+   "added_at_utc": "2026-12-27T13:32:51Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Domingo trouve un code à trois chiffres du premier coup au pif",
+   "topic_key": "domingo-code-trois-chiffres-au-pif-2026-12-21",
+   "origin": "domingo",
+   "source_tweet": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+   "primary_source": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+   "source_time_utc": "2026-12-21T20:50:21Z",
+   "expires_at_utc": "2026-12-28T20:50:21Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "domingo"
+   ],
+   "media_url": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+   "media_repo_path": "",
+   "angle": "Domingo sort une estimation complètement au hasard sur un code à trois chiffres et débloque la situation instantanément, provoquant l'incrédulité générale.",
+   "titles": [
+    "Domingo trouve le code au pif total",
+    "Quand tu réussis un truc impossible par pure chance"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1416,
+    "releve_utc": "2026-12-27T13:32:48Z"
+   },
+   "live_id": "2965147275",
+   "live_s": 5958
+  },
+  {
+   "id": "c-20261227-1332-mastu-embrouille-direct-theo-samy-2026-1",
+   "added_at_utc": "2026-12-27T13:32:51Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "Mastu s'embrouille en direct avec Théo et Samy sur un manque de respect",
+   "topic_key": "mastu-embrouille-direct-theo-samy-2026-12-20",
+   "origin": "mastu",
+   "source_tweet": "https://www.twitch.tv/mastu/clip/FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
+   "primary_source": "https://www.twitch.tv/mastu/clip/FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
+   "source_time_utc": "2026-12-20T14:18:54Z",
+   "expires_at_utc": "2026-12-22T02:18:54Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "mastu"
+   ],
+   "media_url": "https://www.twitch.tv/mastu/clip/FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
+   "media_repo_path": "",
+   "angle": "Mastu s'emporte vertement contre Théo et Samy en direct, leur reprochant de se laisser manquer de respect en souriant.",
+   "titles": [
+    "Mastu recadre sèchement Théo et Samy en direct",
+    "L'embrouille éclate en plein live entre Mastu et ses potes"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 302,
+    "releve_utc": "2026-12-27T13:32:48Z"
+   },
+   "live_id": "2963853016",
+   "live_s": 18924
   }
  ]
 }
