@@ -204,6 +204,7 @@
    "fiabilite": "🟢",
    "score": 6,
    "mentions": [
+    "hortyunderscore",
     "mastersnakou"
    ],
    "media_url": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
@@ -980,14 +981,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1528,
     "releve_utc": "2026-12-26T00:02:39Z"
    },
    "live_id": "2964265995",
-   "live_s": 3139
+   "live_s": 3139,
+   "closed_at_utc": "2026-12-27T20:33:10Z"
   },
   {
    "id": "c-20261226-0132-anyme023-cadeaux-noel-parents-argent-per",
@@ -2905,6 +2907,44 @@
    },
    "live_id": "2965166219",
    "live_s": 3991
+  },
+  {
+   "id": "c-20261227-2033-chowh1-chambre-bdsm-god-geant-2026-12-22",
+   "added_at_utc": "2026-12-27T20:33:10Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Chowh1 découvre une chambre BDSM lunaire avec un god géant dans un jeu en direct",
+   "topic_key": "chowh1-chambre-bdsm-god-geant-2026-12-22",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/AmorphousZanyMeatloafJebaited-TZj_BKKebEjwj2cM",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/AmorphousZanyMeatloafJebaited-TZj_BKKebEjwj2cM",
+   "source_time_utc": "2026-12-22T20:07:23Z",
+   "expires_at_utc": "2026-12-29T20:07:23Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/AmorphousZanyMeatloafJebaited-TZj_BKKebEjwj2cM",
+   "media_repo_path": "",
+   "angle": "Chowh1 tombe sur une pièce insolite en direct et lâche une réaction cash.",
+   "titles": [
+    "Chowh1 découvre une chambre BDSM surréaliste en plein live",
+    "Quand Chowh1 tombe sur l'objet le plus lunaire du jeu"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 901,
+    "releve_utc": "2026-12-27T20:33:03Z"
+   },
+   "live_id": "2965901423",
+   "live_s": 15270
   }
  ]
 }
