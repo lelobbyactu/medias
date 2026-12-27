@@ -1425,6 +1425,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T23:33:14Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent sur le salaire minimum requis pour vivre en France, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/idater/clip/PeacefulManlyGazelleRuleFive-QwX5lh56zdY0nKIu",
+      "streamer": "idater",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ExpensiveResilientStrawberryTebowing-RBgOWxkBoKroUCb7",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Brawl Stars et attention je vais surtout relancer Brawl Stars les gars j'ai décidé j'ai décidé de reprendre le jeu alors attendez vous allez voir ok je vous mets le jeu les mecs game c'est parti vous "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ExpensiveResilientStrawberryTebowing-RBgOWxkBoKroUCb7",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Moi je pense pour bien vivre en France, genre si t'es seul, t'habites seul frérot, t'as ton petit appart et tout, minimum tu prends 2300. Et là ça va genre, tu peux te faire des petits kiffes, peut-êt"
+     },
+     {
+      "url": "https://www.twitch.tv/idater/clip/PeacefulManlyGazelleRuleFive-QwX5lh56zdY0nKIu",
+      "note": 4,
+      "rire_s": 5.4,
+      "parole": "Très fier de toi. c'est mon tonton. Très fier de toi. Choteau ! T'es devenu une petite balle toi, maintenant ! Ils sont passés où, tes cheveux ? Elle est passée où, ta coupe de cheveux ? Faut que tu s"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17533,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
