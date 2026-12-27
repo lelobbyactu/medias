@@ -107,6 +107,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T16:32:29Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/StormyAnnoyingTofuOSsloth-dY59VSDYDoJU6B6Z",
+      "streamer": "fairypeak",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/NimbleHealthyWitchWOOP-k-RFKC2gk3_nIFKH",
+      "streamer": "ragevl_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/NimbleHealthyWitchWOOP-k-RFKC2gk3_nIFKH",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est parti ! C'est parti !"
+     },
+     {
+      "url": "https://www.twitch.tv/fairypeak/clip/StormyAnnoyingTofuOSsloth-dY59VSDYDoJU6B6Z",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "tirer et le plus suivi après physique et nop c'est ce qu'on peut sauter et et comme plus de joueurs globalement quoi ok on le bain à le même fait pas mal le bain mais solide ça joue bien les bruitages"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16390,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
