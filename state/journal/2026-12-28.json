@@ -1255,6 +1255,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T22:34:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +3 (dont 0 à sourcer ; meilleur : Squeezie réagit en direct à un message alarmant de la copine de Doigby, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/CarefulTallDaikonFunRun-YxgyUAYDutHZY08n",
+      "streamer": "ldsleyzyx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/QuaintEmpathicLionBleedPurple-oIv8ID3Aru3IsdSw",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SmokyAmorphousTardigradeTheTarFu-hrsaqdw02dgcKkTw",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/SlickAverageArugulaAsianGlow-OlFWjKIKGkjRwIpI",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/TenderJollyChimpanzeeTheRinger-BeQOGS8PorvI6C8s",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/TenderJollyChimpanzeeTheRinger-BeQOGS8PorvI6C8s",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "jure j'étais en mode ok faut que je parte frérots ils me snappaient le mec qui conduisait il me snappait alors déjà bah téléphone au volant le mec qui conduisait il me snappait et frérot je voyais il "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/QuaintEmpathicLionBleedPurple-oIv8ID3Aru3IsdSw",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "Magasin de suriosité je peux avoir une offre Skin aléatoire Ah mais je peux acheter les deux Allez hop on prend le skin PSG les gars C'est incroyable Tout ça pour le prix de Et merci Brawl Stars Brawl"
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/CarefulTallDaikonFunRun-YxgyUAYDutHZY08n",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "En fait, on dirait que c'est... Oh ! Oh ! Elles m'ont chauffé. Elles m'ont chauffé, ouais. Oh, allez."
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SmokyAmorphousTardigradeTheTarFu-hrsaqdw02dgcKkTw",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "Est-ce que t'es puceau ? Non ! Non ! Alors tu as tort, regarde, moi j'ai accès à ton historique et vu la gueule de tes recherches capte bien que t'es encore puceau je lis l'historique dans la barre de"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/SlickAverageArugulaAsianGlow-OlFWjKIKGkjRwIpI",
+      "note": 8,
+      "rire_s": 0.5,
+      "parole": "les mecs c'est très grave non on est raisonnable on est raisonnable on est raisonnable hein toi t'es raisonnable toi ouais on est raisonnable très beau je dois te dire un truc c'est que j'ai reçu un m"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18295,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
