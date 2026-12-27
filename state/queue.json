@@ -365,12 +365,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 3240,
     "releve_utc": "2026-12-24T19:33:24Z"
-   }
+   },
+   "closed_at_utc": "2026-12-27T14:34:03Z"
   },
   {
    "id": "c-20261225-1032-kamet0-hurle-rage-star-wars-battlefront",
@@ -2554,6 +2555,82 @@
    "live_id": "2963853016",
    "live_s": 18924,
    "closed_at_utc": "2026-12-27T14:03:42Z"
+  },
+  {
+   "id": "c-20261227-1434-itachi-photo-messi-direct-2026-12-21",
+   "added_at_utc": "2026-12-27T14:34:03Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Itachi s'enflamme en direct et demande s'il peut obtenir une photo avec Messi",
+   "topic_key": "itachi-photo-messi-direct-2026-12-21",
+   "origin": "itachi",
+   "source_tweet": "https://www.twitch.tv/itachi/clip/InventiveAggressiveFinchRaccAttack-Kj50A3HgvBhtO75f",
+   "primary_source": "https://www.twitch.tv/itachi/clip/InventiveAggressiveFinchRaccAttack-Kj50A3HgvBhtO75f",
+   "source_time_utc": "2026-12-21T20:40:49Z",
+   "expires_at_utc": "2026-12-28T20:40:49Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "itachi"
+   ],
+   "media_url": "https://www.twitch.tv/itachi/clip/InventiveAggressiveFinchRaccAttack-Kj50A3HgvBhtO75f",
+   "media_repo_path": "",
+   "angle": "Itachi s'emballe en direct sur Lionel Messi en se demandant s'il peut avoir une photo puisque Gotaga en a une",
+   "titles": [
+    "Il s'enflamme en direct pour avoir une photo avec Messi",
+    "Itachi veut absolument sa photo avec Messi"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 995,
+    "releve_utc": "2026-12-27T14:33:58Z"
+   },
+   "live_id": "2965116408",
+   "live_s": 7484
+  },
+  {
+   "id": "c-20261227-1434-mastersnakou-ferme-yeux-choix-2026-12-27",
+   "added_at_utc": "2026-12-27T14:34:03Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "MasterSnakou ferme les yeux sur un choix crucial en direct",
+   "topic_key": "mastersnakou-ferme-yeux-choix-2026-12-27",
+   "origin": "mastersnakou",
+   "source_tweet": "https://www.twitch.tv/mastersnakou/clip/EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
+   "primary_source": "https://www.twitch.tv/mastersnakou/clip/EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
+   "source_time_utc": "2026-12-27T01:12:19Z",
+   "expires_at_utc": "2027-01-03T01:12:19Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "mastersnakou"
+   ],
+   "media_url": "https://www.twitch.tv/mastersnakou/clip/EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
+   "media_repo_path": "",
+   "angle": "MasterSnakou appuie sur le bouton en fermant les yeux et explose de joie en découvrant le montant",
+   "titles": [
+    "Il ferme les yeux pour appuyer sur le bouton et explose",
+    "MasterSnakou ne veut pas regarder avant de valider"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1160,
+    "releve_utc": "2026-12-27T14:33:58Z"
+   },
+   "live_id": "2969604692",
+   "live_s": 16829
   }
  ]
 }
