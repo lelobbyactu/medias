@@ -3093,14 +3093,91 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 306,
     "releve_utc": "2026-12-27T23:02:50Z"
    },
    "live_id": "2969117089",
-   "live_s": 7838
+   "live_s": 7838,
+   "closed_at_utc": "2026-12-27T23:33:11Z"
+  },
+  {
+   "id": "c-20261227-2333-jltomy-salaire-minimum-vivre-france-2026",
+   "added_at_utc": "2026-12-27T23:33:11Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JL Tomy et son équipe s'embrouillent sur le salaire minimum requis pour vivre en France",
+   "topic_key": "jltomy-salaire-minimum-vivre-france-2026-12-22",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/ExpensiveResilientStrawberryTebowing-RBgOWxkBoKroUCb7",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/ExpensiveResilientStrawberryTebowing-RBgOWxkBoKroUCb7",
+   "source_time_utc": "2026-12-22T07:43:35Z",
+   "expires_at_utc": "2026-12-23T19:43:35Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/ExpensiveResilientStrawberryTebowing-RBgOWxkBoKroUCb7",
+   "media_repo_path": "",
+   "angle": "JL Tomy et son équipe débattent du montant nécessaire pour vivre seul en France, entre 2300 et 4000 euros",
+   "titles": [
+    "JL Tomy balance le salaire qu'il faut pour vivre en France et choque son équipe",
+    "Combien faut-il pour vivre en France ? JL Tomy et son équipe en plein débat"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 638,
+    "releve_utc": "2026-12-27T23:33:07Z"
+   },
+   "live_id": "2965645667",
+   "live_s": 3394
+  },
+  {
+   "id": "c-20261227-2333-michou-reprend-brawl-stars-zero-2026-12",
+   "added_at_utc": "2026-12-27T23:33:11Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Michou annonce reprendre Brawl Stars à zéro en direct",
+   "topic_key": "michou-reprend-brawl-stars-zero-2026-12-27",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "primary_source": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "source_time_utc": "2026-12-27T22:47:44Z",
+   "expires_at_utc": "2026-12-29T10:47:44Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "media_repo_path": "",
+   "angle": "Michou annonce en direct reprendre Brawl Stars depuis le début sur un nouveau compte pour éviter les joueurs trop forts",
+   "titles": [
+    "Michou annonce reprendre Brawl Stars à zéro en plein live",
+    "Pourquoi Michou a décidé de tout recommencer sur Brawl Stars"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 122,
+    "releve_utc": "2026-12-27T23:33:07Z"
+   },
+   "live_id": "2970471952",
+   "live_s": 741
   }
  ]
 }
