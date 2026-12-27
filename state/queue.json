@@ -2133,14 +2133,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 306,
     "releve_utc": "2026-12-27T05:32:50Z"
    },
    "live_id": "2969117089",
-   "live_s": 6964
+   "live_s": 6964,
+   "closed_at_utc": "2026-12-27T21:33:10Z"
   },
   {
    "id": "c-20261227-0602-squeezie-victoire-tournoi-valorant-2026",
@@ -2975,14 +2976,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1037,
     "releve_utc": "2026-12-27T21:03:04Z"
    },
    "live_id": "2966043167",
-   "live_s": 3029
+   "live_s": 3029,
+   "closed_at_utc": "2026-12-27T21:33:10Z"
   },
   {
    "id": "c-20261227-2103-mastu-embrouille-direct-jeu-soiree-2026",
@@ -3021,6 +3023,44 @@
    },
    "live_id": "2966861998",
    "live_s": 16387
+  },
+  {
+   "id": "c-20261227-2133-itachi-win-trade-rocket-league-2026",
+   "added_at_utc": "2026-12-27T21:33:10Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Itachi s'emporte sur Rocket League en évoquant les joueurs boostés et le win trade",
+   "topic_key": "itachi-win-trade-rocket-league-2026",
+   "origin": "itachi",
+   "source_tweet": "https://www.twitch.tv/itachi/clip/EnergeticEagerStarWutFace-jJg2GKMpK0ezsOjL",
+   "primary_source": "https://www.twitch.tv/itachi/clip/EnergeticEagerStarWutFace-jJg2GKMpK0ezsOjL",
+   "source_time_utc": "2026-12-24T00:07:43Z",
+   "expires_at_utc": "2026-12-31T00:07:43Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "itachi"
+   ],
+   "media_url": "https://www.twitch.tv/itachi/clip/EnergeticEagerStarWutFace-jJg2GKMpK0ezsOjL",
+   "media_repo_path": "",
+   "angle": "Itachi balance cash sur Rocket League qu'il déteste le concept de monter SSL en se faisant booster avec du win trade.",
+   "titles": [
+    "Itachi s'emporte sur le win trade et les joueurs boostés",
+    "Itachi balance cash sur Rocket League en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 308,
+    "releve_utc": "2026-12-27T21:33:06Z"
+   },
+   "live_id": "2966935245",
+   "live_s": 21389
   }
  ]
 }
