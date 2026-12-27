@@ -2289,6 +2289,49 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T07:32:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte en direct sur l'ordre de visionnage des films Star Wars, 7)\nAjoutés à un sujet déjà en file : c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SpinelessRoughEelPRChase-3aI_BdMebiP9nroW",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SpinelessRoughEelPRChase-3aI_BdMebiP9nroW",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Thor a été écrit en sachant que Rogue One existe. Obi-Wan a été écrit en sachant que la saga existe. En fait, ça ne marche pas. Ça ne marche pas de regarder dans l'ordre chronologique des événements d"
+     }
+    ],
+    "file_fusions": [
+     "c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15975,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
