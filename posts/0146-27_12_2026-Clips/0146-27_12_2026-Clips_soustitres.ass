@@ -1,0 +1,81 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.32,0:00:01.48,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TERMES{\c&HFFFFFF&} DE LEXIQUE
+Dialogue: 0,0:00:01.48,0:00:01.56,Sub,,0,0,0,,{\pos(540,1428)}TERMES {\c&H3DFFF2&}DE{\c&HFFFFFF&} LEXIQUE
+Dialogue: 0,0:00:01.56,0:00:02.12,Sub,,0,0,0,,{\pos(540,1428)}TERMES DE {\c&H3DFFF2&}LEXIQUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.12,0:00:02.62,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FRÉROT,{\c&HFFFFFF&} IL N'Y EN A
+Dialogue: 0,0:00:02.62,0:00:02.62,Sub,,0,0,0,,{\pos(540,1428)}FRÉROT, {\c&H3DFFF2&}IL{\c&HFFFFFF&} N'Y EN A
+Dialogue: 0,0:00:02.62,0:00:02.66,Sub,,0,0,0,,{\pos(540,1428)}FRÉROT, IL {\c&H3DFFF2&}N'Y{\c&HFFFFFF&} EN A
+Dialogue: 0,0:00:02.66,0:00:02.74,Sub,,0,0,0,,{\pos(540,1428)}FRÉROT, IL N'Y {\c&H3DFFF2&}EN{\c&HFFFFFF&} A
+Dialogue: 0,0:00:02.74,0:00:02.78,Sub,,0,0,0,,{\pos(540,1428)}FRÉROT, IL N'Y EN {\c&H3DFFF2&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.78,0:00:02.94,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} UN QUI M'ARRIVE
+Dialogue: 0,0:00:02.94,0:00:03.12,Sub,,0,0,0,,{\pos(540,1428)}PAS {\c&H3DFFF2&}UN{\c&HFFFFFF&} QUI M'ARRIVE
+Dialogue: 0,0:00:03.12,0:00:03.22,Sub,,0,0,0,,{\pos(540,1428)}PAS UN {\c&H3DFFF2&}QUI{\c&HFFFFFF&} M'ARRIVE
+Dialogue: 0,0:00:03.22,0:00:03.74,Sub,,0,0,0,,{\pos(540,1428)}PAS UN QUI {\c&H3DFFF2&}M'ARRIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.74,0:00:03.84,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DÉJÀ{\c&HFFFFFF&} IL A DIT
+Dialogue: 0,0:00:03.84,0:00:03.94,Sub,,0,0,0,,{\pos(540,1428)}DÉJÀ {\c&H3DFFF2&}IL{\c&HFFFFFF&} A DIT
+Dialogue: 0,0:00:03.94,0:00:03.96,Sub,,0,0,0,,{\pos(540,1428)}DÉJÀ IL {\c&H3DFFF2&}A{\c&HFFFFFF&} DIT
+Dialogue: 0,0:00:03.96,0:00:04.04,Sub,,0,0,0,,{\pos(540,1428)}DÉJÀ IL A {\c&H3DFFF2&}DIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.04,0:00:04.12,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} MOT LEXIQUE, C'EST
+Dialogue: 0,0:00:04.12,0:00:04.18,Sub,,0,0,0,,{\pos(540,1428)}LE {\c&H3DFFF2&}MOT{\c&HFFFFFF&} LEXIQUE, C'EST
+Dialogue: 0,0:00:04.18,0:00:04.54,Sub,,0,0,0,,{\pos(540,1428)}LE MOT {\c&H3DFFF2&}LEXIQUE,{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:04.54,0:00:04.58,Sub,,0,0,0,,{\pos(540,1428)}LE MOT LEXIQUE, {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.58,0:00:04.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}PAS{\c&HFFFFFF&} MAL.
+Dialogue: 0,0:00:04.66,0:00:05.38,Sub,,0,0,0,,{\pos(540,1428)}PAS {\c&H3DFFF2&}MAL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.64,0:00:05.84,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} QUOI LE LEXIQUE,
+Dialogue: 0,0:00:05.84,0:00:05.98,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}QUOI{\c&HFFFFFF&} LE LEXIQUE,
+Dialogue: 0,0:00:05.98,0:00:06.08,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI {\c&H3DFFF2&}LE{\c&HFFFFFF&} LEXIQUE,
+Dialogue: 0,0:00:06.08,0:00:06.74,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI LE {\c&H3DFFF2&}LEXIQUE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.74,0:00:08.62,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}WALID ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.80,0:00:09.08,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} LEXIQUE PEU
+Dialogue: 0,0:00:09.08,0:00:09.50,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}LEXIQUE{\c&HFFFFFF&} PEU
+Dialogue: 0,0:00:09.50,0:00:10.24,Sub,,0,0,0,,{\pos(540,1428)}UN LEXIQUE {\c&H3DFFF2&}PEU{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.46,0:00:10.90,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} DES MOTS
+Dialogue: 0,0:00:10.90,0:00:11.14,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}DES{\c&HFFFFFF&} MOTS
+Dialogue: 0,0:00:11.14,0:00:11.40,Sub,,0,0,0,,{\pos(540,1428)}C'EST DES {\c&H3DFFF2&}MOTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.40,0:00:12.00,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EMPLOYÉS{\c&HFFFFFF&} PAR
+Dialogue: 0,0:00:12.00,0:00:12.18,Sub,,0,0,0,,{\pos(540,1428)}EMPLOYÉS {\c&H3DFFF2&}PAR{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.18,0:00:12.30,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LA{\c&HFFFFFF&} PERSONNE.
+Dialogue: 0,0:00:12.30,0:00:13.22,Sub,,0,0,0,,{\pos(540,1428)}LA {\c&H3DFFF2&}PERSONNE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.76,0:00:14.86,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} C'EST
+Dialogue: 0,0:00:14.86,0:00:15.60,Sub,,0,0,0,,{\pos(540,1428)}ET {\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.78,0:00:15.96,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}AVIS{\c&HFFFFFF&} T'ES FOU.
+Dialogue: 0,0:00:15.96,0:00:16.20,Sub,,0,0,0,,{\pos(540,1428)}AVIS {\c&H3DFFF2&}T'ES{\c&HFFFFFF&} FOU.
+Dialogue: 0,0:00:16.20,0:00:16.48,Sub,,0,0,0,,{\pos(540,1428)}AVIS T'ES {\c&H3DFFF2&}FOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.48,0:00:16.70,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} QUOI UN LEXIQUE ?
+Dialogue: 0,0:00:16.70,0:00:16.78,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}QUOI{\c&HFFFFFF&} UN LEXIQUE ?
+Dialogue: 0,0:00:16.78,0:00:16.96,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI {\c&H3DFFF2&}UN{\c&HFFFFFF&} LEXIQUE ?
+Dialogue: 0,0:00:16.96,0:00:17.24,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI UN {\c&H3DFFF2&}LEXIQUE ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.24,0:00:17.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} QUOI UN CHAMP
+Dialogue: 0,0:00:17.42,0:00:17.48,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}QUOI{\c&HFFFFFF&} UN CHAMP
+Dialogue: 0,0:00:17.48,0:00:17.58,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI {\c&H3DFFF2&}UN{\c&HFFFFFF&} CHAMP
+Dialogue: 0,0:00:17.58,0:00:17.62,Sub,,0,0,0,,{\pos(540,1428)}C'EST QUOI UN {\c&H3DFFF2&}CHAMP{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.62,0:00:18.18,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LEXICAL ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.18,0:00:18.30,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} CHAMP LEXICAL.
+Dialogue: 0,0:00:18.30,0:00:18.46,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}CHAMP{\c&HFFFFFF&} LEXICAL.
+Dialogue: 0,0:00:18.46,0:00:19.22,Sub,,0,0,0,,{\pos(540,1428)}UN CHAMP {\c&H3DFFF2&}LEXICAL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.22,0:00:19.32,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} CHAMP LEXICAL ?
+Dialogue: 0,0:00:19.32,0:00:19.46,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}CHAMP{\c&HFFFFFF&} LEXICAL ?
+Dialogue: 0,0:00:19.46,0:00:19.98,Sub,,0,0,0,,{\pos(540,1428)}UN CHAMP {\c&H3DFFF2&}LEXICAL ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.98,0:00:20.04,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TU{\c&HFFFFFF&} VAS VOIR C'EST QUOI
+Dialogue: 0,0:00:20.04,0:00:20.12,Sub,,0,0,0,,{\pos(540,1428)}TU {\c&H3DFFF2&}VAS{\c&HFFFFFF&} VOIR C'EST QUOI
+Dialogue: 0,0:00:20.12,0:00:20.24,Sub,,0,0,0,,{\pos(540,1428)}TU VAS {\c&H3DFFF2&}VOIR{\c&HFFFFFF&} C'EST QUOI
+Dialogue: 0,0:00:20.24,0:00:20.40,Sub,,0,0,0,,{\pos(540,1428)}TU VAS VOIR {\c&H3DFFF2&}C'EST{\c&HFFFFFF&} QUOI
+Dialogue: 0,0:00:20.40,0:00:20.46,Sub,,0,0,0,,{\pos(540,1428)}TU VAS VOIR C'EST {\c&H3DFFF2&}QUOI{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.46,0:00:20.54,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} CHAMP LEXICAL ?
+Dialogue: 0,0:00:20.54,0:00:20.64,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}CHAMP{\c&HFFFFFF&} LEXICAL ?
+Dialogue: 0,0:00:20.64,0:00:21.50,Sub,,0,0,0,,{\pos(540,1428)}UN CHAMP {\c&H3DFFF2&}LEXICAL ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.50,0:00:22.60,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.36,0:00:27.72,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}J'AI{\c&HFFFFFF&} TROUVÉ.
+Dialogue: 0,0:00:27.72,0:00:28.00,Sub,,0,0,0,,{\pos(540,1428)}J'AI {\c&H3DFFF2&}TROUVÉ.{\c&HFFFFFF&}
