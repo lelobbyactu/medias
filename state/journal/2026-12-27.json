@@ -3434,6 +3434,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T15:04:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe paniquent et galèrent sur un vélo à plusieurs en direct de Miami, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/niniste/clip/AuspiciousSpicyYakinikuKippa-BYXJt781S9jk7IG1",
+      "streamer": "niniste",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/r_messaoud/clip/StormyHeadstrongCaribouBatChest-cCp1qzv3f4EeYANc",
+      "streamer": "r_messaoud",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/KnottyCuteKiwiStoneLightning-bZAXOAAqtozxz920",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/ThoughtfulSecretiveGuanacoHoneyBadger-YKKl61zTJ4o4KgTm",
+      "streamer": "d4ws7n",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/MoralEsteemedDonkeyPeteZarollTie-HNT-Rlu893JhjURk",
+      "streamer": "twiks",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TriumphantObliqueYogurtHoneyBadger-TGZm5H1uCUNSC8tb",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TenaciousSquareGarageKevinTurtle-ndsjj1-DXc2yRsdB",
+      "streamer": "nickeh30",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TenaciousSquareGarageKevinTurtle-ndsjj1-DXc2yRsdB",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Robin honestly this feels really weird for a kid's game feels really weird It sells My English teacher told me a long time ago Sex sells In advertising my god Every skin is just like naked"
+     },
+     {
+      "url": "https://www.twitch.tv/r_messaoud/clip/StormyHeadstrongCaribouBatChest-cCp1qzv3f4EeYANc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ah c'est dur la spécialité, bon c'est dur. Oh la vache !"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/TriumphantObliqueYogurtHoneyBadger-TGZm5H1uCUNSC8tb",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Vas-y pédale, pédale Allez des droits de gauche, je vais te faire tomber ça Wesh attends la speed là bon la chien Attends on va l'écraser arrête quête je peux freiner Wesh je suis allé vite là Allez S"
+     },
+     {
+      "url": "https://www.twitch.tv/niniste/clip/AuspiciousSpicyYakinikuKippa-BYXJt781S9jk7IG1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Est-ce que de là je vois quelque chose ? Mince ! Non mais Roro ! Mais où es-tu ? Où es-tu Roro ?"
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/KnottyCuteKiwiStoneLightning-bZAXOAAqtozxz920",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est vraiment cri bah là si les gagnent les gars il y aura pas de débat sera le meilleur trio Le meilleur dieu du monde Et je vais Là en vrai je répondais à une question là s'il vous plait ne mettez "
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/ThoughtfulSecretiveGuanacoHoneyBadger-YKKl61zTJ4o4KgTm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "L4 le platine sur un scooter mon rêve allez allez ouais une longue route et le platine de GTA 6 c'est le prix de Vice City le platine de GTA 6 qui tombe mesdames et messieurs sur un scooter et un gran"
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/MoralEsteemedDonkeyPeteZarollTie-HNT-Rlu893JhjURk",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "Il va sortir de l'as moi que se gâte ! C'est esclave récolteur lui !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18831,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
