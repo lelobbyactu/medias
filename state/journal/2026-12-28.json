@@ -946,6 +946,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T21:03:11Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 pète un câble en direct et refuse de faire quoi que ce soit demandé par son chat, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/QuaintHedonisticTrayTebowing-1Y1HtWzhohZYVFzK",
+      "streamer": "bisouuuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/EncouragingManlySamosaOpieOP-IDcxAYDfhjYCSEaP",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/OpenDrabChamoisOMGScoots-cERNcrbAueOLdnf8",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SpikyPlausibleJamWow-qbMkITnPqSclmVD2",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/MoldyHotBearPlanking-iZqDvmyyp5Ia19I5",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SpikyPlausibleJamWow-qbMkITnPqSclmVD2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ai baisé ? Oh my god. lui ! Cops ! It's me, cops ! Alors, mec, l'histoire se souviendra de la sienne se passer. Moi, je suis totalement d'accord avec ça."
+     },
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/QuaintHedonisticTrayTebowing-1Y1HtWzhohZYVFzK",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Attends genre là vas-y Attends j'enlève le film mes poches prends backshot gros repoubette bizarre"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "paye Mario Party on se prend des piments après on se les prend après t'es en train de niquer ma soirée t'es en train de tout niquer ah ouais prends ton merdier va dans ta chambre calme-toi je rigole j"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/EncouragingManlySamosaOpieOP-IDcxAYDfhjYCSEaP",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "bien. Belle voix, ouais. c'est d'y croire t'es in, t'es in à fond Ma tête c'est un croquis un fax J'ai le charme d'un prof J'me branle au J'suis un choc de soleil Dans ton verre de pulco J'suis maxi p"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/MoldyHotBearPlanking-iZqDvmyyp5Ia19I5",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Voilà, je n'ai plus envie. Quelqu'un veut regarder quelque chose ? Quelqu'un veut regarder quelque chose ? Quelqu'un veut que je joue à quelque chose ? Quelqu'un veut que je réacte ? Vous voulez que j"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/OpenDrabChamoisOMGScoots-cERNcrbAueOLdnf8",
+      "note": 5,
+      "rire_s": 0.5,
+      "parole": "fais pas ça Qu'est ce qu'il fait Qu'est ce qu'il fait fais rien y a un agresseur Agresseur J'suis mort Alors messieurs messieurs Qu'est ce qu'on fait messieurs Alors ah ah ah ah ah ah ah ah ah ah ah a"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18581,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
