@@ -2538,6 +2538,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T10:02:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EasyAthleticLionKAPOW-U6Ycs42YrqtPUNdy",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/CreativeThankfulTigerTwitchRPG-w0ukjhbULx0RsfSy",
+      "streamer": "anaismrn",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EasyAthleticLionKAPOW-U6Ycs42YrqtPUNdy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "nous pas donc nous devons juste right, I'm right up here. Oh my god, I went to doom. That's crazy Okay, so Bobby, I'll get you like right in the middle on the X. I think that's gonna look pretty tough"
+     },
+     {
+      "url": "https://www.twitch.tv/anaismrn/clip/CreativeThankfulTigerTwitchRPG-w0ukjhbULx0RsfSy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "bonjour au chat Vivi bonjour au chat Attends On enlève le plastique Parce que ça Tu m'aides ? Allez chope Allez chope Allez chope a En fait elle a roté Et elle avait la bouche ouverte En même temps Ou"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16162,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
