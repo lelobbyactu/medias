@@ -4409,13 +4409,31 @@
   },
   {
    "id": "0146-27_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "JL Tomy et son équipe s'embrouillent sur la définition d'un champ lexical en direct de Miami",
    "origin": "jltomy",
    "source_tweet": "https://www.twitch.tv/jltomy/clip/RepletePlausibleHedgehogTheRinger-jOBRv__eI5l0IQ31",
    "queue_id": "c-20261227-0134-jltomy-jlmiami-champ-lexical-2026-12-27",
-   "reserved_at_utc": "2026-12-27T07:20:46Z"
+   "reserved_at_utc": "2026-12-27T07:20:46Z",
+   "clip": {
+    "url": "https://www.twitch.tv/jltomy/clip/RepletePlausibleHedgehogTheRinger-jOBRv__eI5l0IQ31",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "jltomy-jlmiami-champ-lexical-2026-12-27",
+   "expires_at_utc": "2026-12-28T12:17:34Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-27T07:21:40Z",
+   "titre": "Nono se fait *tremper* | en plein live",
+   "legende": "Nono pensait donner une leçon de français à Miami, mais la fin est humide. Tu connaissais cette définition du champ lexical ?\n\nClip : twitch.tv/jltomy\n\n#jltomy #nono #subathon #miami #twitchfr",
+   "titres_alt": [
+    "Le « champ lexical » | finit en *douche*",
+    "JL Tomy : un *débat* | qui finit mal"
+   ],
+   "judge_score": "9/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
