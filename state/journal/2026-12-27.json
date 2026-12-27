@@ -2384,6 +2384,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T08:33:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/AmazonianFriendlyCougarSmoocherZ-DOCpY9hl17Vs3-ui",
+      "streamer": "etoiles",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/TsundereImpartialAnteaterTheTarFu-LuHld_FE8mhLw9pE",
+      "streamer": "stizo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/LongTangibleMallardNinjaGrumpy-sl5VK-0WX8yr-KLb",
+      "streamer": "stizo_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/TsundereImpartialAnteaterTheTarFu-LuHld_FE8mhLw9pE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non, non, derrière le mèche, derrière le mèche, derrière le mèche, mets derrière le mèche Go, golly grip, golly grip, golly grip, c'est le seul duo Frente Il est craque, il est craque Je monte au dess"
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/LongTangibleMallardNinjaGrumpy-sl5VK-0WX8yr-KLb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ouais vas-y casse les couilles Regarde il va Edith il va arriver il va vouloir picaxe 40 hop Foulicoune là je fais une petite danse Hop il panique hop les... et là tu vois ça se passe comme ça avec le"
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/AmazonianFriendlyCougarSmoocherZ-DOCpY9hl17Vs3-ui",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mais c'est l'émote d'angle droit. En gros, c'est une émoticône d'une streameuse, une amie à nous. Mais attends, mais c'est qui qui a fait... vais lui envoyer ça. Non mais attends, mais qu'est-ce que c"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16665,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
