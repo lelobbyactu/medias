@@ -2653,6 +2653,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T11:02:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte et recadre son chat qui le traite d'aigri parce qu'il ne comprend pas un délire, 8)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/UninterestedHealthyBottleUncleNox-Eh9br1iWYrPqDfOl",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ComfortableSpinelessGrouseAMPEnergyCherry-B8VZEWWfHLpP-X2L",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/FurryResoluteEchidnaDxAbomb-sg8HriCFH64uZVzv",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/EagerWealthyEggPogChamp-j4yidKUpQxVXAiGp",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/UninterestedHealthyBottleUncleNox-Eh9br1iWYrPqDfOl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est bien Skydive ou pas les gars, j'ai eu le test ça par contre. Je mettra une Nia à ta place un jour, non ? Je mettrai mon fils moi aussi, je suis vraiment fan, tch'Allah. Merci Emre Kofit. C'est p"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/FurryResoluteEchidnaDxAbomb-sg8HriCFH64uZVzv",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "peur de quoi ? il engueille un petit peu pour aller à droite super, redresse-toi Ok ? passé ? Là, on laisse dérouler là Là, on déroule ? Là, tu déroules ? Ah ouais, on raf... Ouais ? Ouais, attention "
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/EagerWealthyEggPogChamp-j4yidKUpQxVXAiGp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Faudrait peut-être de m'envoyer de la neige dans la gueule. Samy, il est trop décontractif. Ça va ou quoi ? Ça arrache Samy ou quoi ? Quoi de neuf sur les réseaux là ? Ça branche un peu ça ? Tu veux d"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ComfortableSpinelessGrouseAMPEnergyCherry-B8VZEWWfHLpP-X2L",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Lui, tu ne sais pas ? je ne sais pas, arrête jamais dents ont claqué voulais retirer les dents Désolé, On va te faire un petit exo"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThoughtfulCrunchyHornetMcaT-TZ4lzoHyLMJInqY8",
+      "note": 8,
+      "rire_s": 2.9,
+      "parole": "Ça me spam un délire que je ne comprends pas, que je ne connais pas. Je n'ai même pas le temps de voir. Du coup, ça ne me fait pas rire de base. Et après, ça me dit que je suis aigri. Mais si je n'ai "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17809,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
