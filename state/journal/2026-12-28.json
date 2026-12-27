@@ -640,6 +640,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T19:03:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gotaga éclate de rire en direct en découvrant Mel galérer sur un rappel en plein jeu, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/yoona/clip/TriumphantCheerfulBearFUNgineer-s3Cp-eEndjUeNVHC",
+      "streamer": "yoona",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/SpicyFlaccidLlamaOpieOP-O8d2WMD0ofdHoHIa",
+      "streamer": "twincytv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SoftPiliableClamAsianGlow-w5dxLkRmQEQRDX8o",
+      "streamer": "gotaga",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/SoftPiliableClamAsianGlow-w5dxLkRmQEQRDX8o",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "Dommage, j'ai bien aimé le tir croisé, cam. C'est pas mal. Il est bloqué, là. Il est dans la fenêtre à droite. Il est toujours sur la fenêtre. C'est quoi ? Je garde la cam, si vous voulez. Et je ping."
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/TriumphantCheerfulBearFUNgineer-s3Cp-eEndjUeNVHC",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Monsieur je peux aller aux toilettes je me sens mal s'il vous plaît c'est pas normal de traiter ses élèves comme ça c'est de la violence"
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/SpicyFlaccidLlamaOpieOP-O8d2WMD0ofdHoHIa",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "veux quelle vitesse pour le renvoi ? On a avancé à droite Y'a un camion qui arrive sur une balle, y'a Bouge pas, on a pas d'armes ! Baisse ton arme ! Baisse ton arme ! Baisse ton arme ! est en train d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17172,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
