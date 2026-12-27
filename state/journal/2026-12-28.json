@@ -1,0 +1,112 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-27T16:04:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo s'emporte en direct en s'embrouillant sur Emmanuel Petit et la Coupe du Monde 98, 7)\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FitShyPidgeonTheTarFu-2ZwMl7pYTPxHPh1M",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/SmoggyFancyEyeballPeanutButterJellyTime-wbDzPGMasQhLJBjt",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/FlaccidEndearingCatBlargNaut-llFgldExnWYGzMIZ",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/UninterestedColorfulJuiceArgieB8-dKPSvqXA6Hxt-uHY",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/UnsightlyBusyKangarooNinjaGrumpy-wvnshDWFRG7x0D5t",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/CooperativeAgitatedWrenchBrainSlug-7rj3YOoAEGVQKYv7",
+      "streamer": "voltariux",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/PrettiestConfidentDragonKeepo-8blQP_OiOwmdPdbr",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Tu m'expliques ? Petit ? connais pas un petit ? T'es en train de te branler sur moi là connais pas un petit genre Tu parles de culture, tu connais pas un petit genre La France Bah non Genre Emmanuel P"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FitShyPidgeonTheTarFu-2ZwMl7pYTPxHPh1M",
+      "note": 5,
+      "rire_s": 0.5,
+      "parole": "Et Huss Laforel a dû regarder Narcos ou un truc comme ça. Il y avait un Carlos Gambinos dedans qui baisait tout. Il s'est dit, c'est moi Carlos Gambinos, je vais faire un son dessus. Et du coup, ce me"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/FlaccidEndearingCatBlargNaut-llFgldExnWYGzMIZ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "hold le psycho de noël non non le psycho de noël il était cadré j'ai juré putain je vais le rentrer hold la vache j'ai le démon pris le marché second"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/UninterestedColorfulJuiceArgieB8-dKPSvqXA6Hxt-uHY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non mais non mais putain mais pourquoi genre"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/SmoggyFancyEyeballPeanutButterJellyTime-wbDzPGMasQhLJBjt",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ouf... le contrôle... Quoique... Quoique... Quoique... C'est pas dégueulasse non plus... Ah ! Ok... Ok... Ok... Ok... Mais c'est quoi le délire là ? Je ne comprends pas ! Je ne comprends pas ce qu'il "
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/UnsightlyBusyKangarooNinjaGrumpy-wvnshDWFRG7x0D5t",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Putain comment je fais pour en reculer ? Sans déconner comment je fais pour en reculer ? Je peux pas reculer ? peux pas reculer ? Putain c'est chiant de pas Faut applaudir la perte de Ashley vraiment "
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/CooperativeAgitatedWrenchBrainSlug-7rj3YOoAEGVQKYv7",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18655,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
