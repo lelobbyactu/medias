@@ -3015,6 +3015,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T13:32:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Domingo trouve un code à trois chiffres du premier coup au pif, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/lapi/clip/SpineyUnsightlyAlfalfaMingLee-Ut5he0Do2e5t4YoN",
+      "streamer": "lapi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+      "streamer": "domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CarefulSnappyFlamingoDancingBanana-3sd7eTErR5LcB6Hl",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Non mais, c'est du jamais vu ce qu'il propose. Ah merde, on n'a que le 8. Ah si c'est 3 chiffres, ça va être 0, 8, 2. Arrête. Arrête, j'ai dit au pif et je suis rentré ? Mais c'est exceptionnel ce qui"
+     },
+     {
+      "url": "https://www.twitch.tv/lapi/clip/SpineyUnsightlyAlfalfaMingLee-Ut5he0Do2e5t4YoN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'espère qu'on raid pas mercredi après bon, on verra. De toute façon j'ai dit, si on raid je suis là. Moi je raid. Tant pis. Tant pis pour ma mère et tout le monde. Ils sont fous ou quoi ?"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/FrozenVictoriousOkapiUWot-vnixEkkBWAgHrO_F",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "déclenche pas la guerre Théo, je suis Non Théo ! Il t'a fait ça ? Théo, t'as pas honte ? En fait Samy, t'es le genre de mec, tu te fais manquer de respect et tu souris, tu disais tout ! quoi vos amis "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17153,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
