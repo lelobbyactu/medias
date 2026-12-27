@@ -2738,6 +2738,92 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T11:33:22Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Mastu s'emporte et panique en plein hors-piste en direct, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mayucca/clip/TalentedEnjoyableLegAllenHuhu-mZk4HfER209ELeo1",
+      "streamer": "mayucca",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/ShyGracefulMeatloafBigBrother-IzQsLICMZumpHk50",
+      "streamer": "oraxe",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RoundPunchyStingrayPunchTrees-75WKJsnYlyEaDwQR",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/LaconicChillyCardPanicVis-4WVra2h15XJ31rL4",
+      "streamer": "zerator",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/LaconicChillyCardPanicVis-4WVra2h15XJ31rL4",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Donc voilà. Bon soyez, ma haine est le noctif là. Vous vous êtes cru sur un channel Allez hop. Dis donc là. Ça va ? On vous dérange pas ? On vous dérange pas là ? Est-ce que c'était boulot ?"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RoundPunchyStingrayPunchTrees-75WKJsnYlyEaDwQR",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, touche, "
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/CooperativePeacefulHabaneroFailFish-0WOVqCAR0VjHGD6n",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "se lèche ? bah vas-y ouais en vrai il y a un truc, dommage je t'ai pas tenu j'ai eu peur de te foncer à aller trop vite vrai je t'ai mal placé un peu ça va ? ouais c'est bon ouais ok"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/RelentlessWildJayBrainSlug-um29AJhWTOO3kcOC",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "en vrai je suis trop à l'aise, je vais vous dire, je vous dire carrément Louis, je passe devant. je vois que tu me dépasses. Mais en fait, ça y est, je suis à l'aise. Je suis juste à l'aise là. Hop, l"
+     },
+     {
+      "url": "https://www.twitch.tv/mayucca/clip/TalentedEnjoyableLegAllenHuhu-mZk4HfER209ELeo1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot J'ai cru que c'était un bot voulais Oh mais y'a rien qui"
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/ShyGracefulMeatloafBigBrother-IzQsLICMZumpHk50",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "question ok salut messieurs ok xorion bonjour bonjour bonjour à tous mes amis je vous écoute xorion vas-y stuff égale connexion égale un vient je te pèse ta mère ça leur problème tu vois moi je suis l"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17932,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
