@@ -3078,6 +3078,200 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T14:03:48Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/hiro_llol/clip/ReliableAmazonianPuppyWutFace-nB744L_t0s0OUeoR",
+      "streamer": "hiro_llol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/PlacidSwissPheasantKevinTurtle-RFajHBwc-twJr4DC",
+      "streamer": "altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/grimkujow/clip/DeadThankfulTortoiseSoonerLater-5B202OiTK6rUt8f-",
+      "streamer": "grimkujow",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/SparklyConfidentTortoiseAliens-cwe4rVe-lOqsr1ha",
+      "streamer": "marex",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/PlacidSwissPheasantKevinTurtle-RFajHBwc-twJr4DC",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/hiro_llol/clip/ReliableAmazonianPuppyWutFace-nB744L_t0s0OUeoR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai été stun par quoi ? Par quoi le ma stun ? Le cocon, non, le cocon ma stun puis le Q-de-Board Par quoi le Q-de-Board ma stun ? Le cocon puis le sur"
+     },
+     {
+      "url": "https://www.twitch.tv/grimkujow/clip/DeadThankfulTortoiseSoonerLater-5B202OiTK6rUt8f-",
+      "note": 4,
+      "rire_s": 4.4,
+      "parole": "l'intérieur, c'est de la honte Être un acteur formule personne ne le sait Les rêves Adéloroès, vas-y va te faire foutre Oh putain, ça c'est C'est un bon thème la question de trop ça Le rêve niche, en "
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/SparklyConfidentTortoiseAliens-cwe4rVe-lOqsr1ha",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ils sont nombreux encore C'est dégoûtant là faut pas être choc Je vais d'os sinon je vais mourir je le sens J'en ai marre les gars j'en ai plein le cul Je dois revenir à pied Et j'ai plus envie de jou"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17291,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
