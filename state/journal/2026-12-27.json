@@ -2590,6 +2590,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T10:33:04Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/RepleteBrightBunnySuperVinlin-bVbDgUvxUpwP37yr",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/TenuousGenerousSkirretFailFish-GDBu0V83bS6k1297",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/costacheu/clip/LightBitterGooseSMOrc-ovT0gFabNXWlmCSv",
+      "streamer": "costacheu",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/RepleteBrightBunnySuperVinlin-bVbDgUvxUpwP37yr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Comment ça t'es platine ? Tu fais un move et... Ah de lire le focus la game. Ouais je focus, mais je sais pas pourquoi Sosso il me demande ça là, c'est bizarre. même, même. Tu l'as ? Nice, excellent. "
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/TenuousGenerousSkirretFailFish-GDBu0V83bS6k1297",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Attends, t'as juste la dasha dans la balle, c'est bien joué. Allez go win à partir de maintenant, go full win. Vas-y, vas-y, tu vas ? Ben, ben. Ah ouais, non... Allez, s'il te plaît, t'as un joueur, j"
+     },
+     {
+      "url": "https://www.twitch.tv/costacheu/clip/LightBitterGooseSMOrc-ovT0gFabNXWlmCSv",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "paramètre vidéographique, les cartes skins sont plus détaillées que les miens, mais j'ai pas l'impression que t'es en full non. C'est grâce aux 400 Hz ça."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16654,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
