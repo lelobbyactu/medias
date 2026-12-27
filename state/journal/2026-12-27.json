@@ -2838,6 +2838,60 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-27T12:06:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 0,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/BitterCourteousArugulaThunBeast-_IbelwARxDLw6i8i",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/MoralLivelyPuffinVoteNay-aEUj1Id_YaWu7YFp",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/BraveEncouragingDinosaurWutFace-nUhYQJBME9rGbxCQ",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/CooperativeAwkwardGoldfishUWot-U2ypaOPw5MIgQUII",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/CautiousBetterSushiTTours-PytF4wQCfG9Sqp-w",
+      "streamer": "ragevl_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17124,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
