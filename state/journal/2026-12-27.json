@@ -1642,6 +1642,77 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T01:03:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou décroche les 100% et le platine de GTA 6 après un marathon de près de 30 heures, 9)\nNon ajoutés à la file : michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/momsyfnv2/clip/TallSmoothCrowUncleNox-8c9n5mmO67dUaT1L",
+      "streamer": "momsyfnv2",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/CrypticHandsomeLlamaPeteZarollTie-1eZnC98bIxcUAYmI",
+      "note": 9,
+      "rire_s": 0.0,
+      "parole": "banque légal à ça va aller vite 1 on va arriver à mille ports il va y avoir le trophée en or du 100% qui va s'afficher le trophée du platine qui va s'afficher juste en même temps après une sacrée nuit"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/HomelyAuspiciousKuduSeemsGood-tEQWl6U_QVdgopQ-",
+      "note": 9,
+      "rire_s": 1.9,
+      "parole": "Non pas chargé chargé Les gars C'est la première fois qu'on va le voir 100% J'ai 100% le jeu Il est là Je vois même plus vois même plus les trophées Je vois même plus les trophées Comment je vois mon "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/DependableReliableCocoaShadyLulu-A4wxy_NLSkghI3ML",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Réveillon Noël tous ensemble comme l'année dernière Comme les autres années on avait pu faire aussi sur TikTok Voilà pour toutes les personnes déjà Il y en a plein qui ne fêtent pas Noël Donc c'est hi"
+     },
+     {
+      "url": "https://www.twitch.tv/momsyfnv2/clip/TallSmoothCrowUncleNox-8c9n5mmO67dUaT1L",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "y a beaucoup de gens qui meurent que Wow, Crocodile il arrive en bâchant."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17071,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
