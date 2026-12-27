@@ -703,6 +703,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T19:34:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Tatiana_TV éclate de rire en direct en réalisant une bourde lunaire sur sa mère décédée, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/OddAttractiveEyeballPMSTwin-vrBNIA9OkQh3OIO1",
+      "streamer": "sylvainlyve",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/AwkwardTameSowDoggo-mNApWWRS-BUDAuff",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/KindStylishDragonflyRuleFive-biW_RbXKpVkttCCX",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/CuriousAlluringPoultryRaccAttack-8NHW-YkSBnbvjBn_",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+      "note": 6,
+      "rire_s": 10.7,
+      "parole": "peux voir qui m'appelle avec le numéro, tu peux voir où elle se situe dans la ville oui alors Et sur la photo tu peux voir un autre ? Bah y'a une caméra Ah oui y'a une caméra Mais je l'ai déjà utilisé"
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/OddAttractiveEyeballPMSTwin-vrBNIA9OkQh3OIO1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai compris J'ai compris Ok j'ai compris J'ai compris C'est bon je l'ai Je l'ai je l'ai Enfin merci mon dieu Oui bon bah ça va Moi j'ai un stream à animer Vous êtes combien ? Vous êtes plus de 10 000"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/AwkwardTameSowDoggo-mNApWWRS-BUDAuff",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "Oula ! Retour dedans ! Qu'est-ce que je... Qu'est-ce que je fais Radio 2-3 moi ? Hayden 18 bonsoir à tous ! va et toi ? Viens là !"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/CuriousAlluringPoultryRaccAttack-8NHW-YkSBnbvjBn_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "L'année dernière, pour Renaud Valence, je suis partie chez ma meilleure amie qui est Confession Musulmane sa famille, elle ne l'est pas. Je sais qu'on avait fait deux repas à part. C'est abusif. Tu fa"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/KindStylishDragonflyRuleFive-biW_RbXKpVkttCCX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "j'ai pas eu l'occasion du coup vous avez l'air incroyable c'est quoi ce soir en patrouille ensemble naoya c'est bon tu m'as choisi le tableau c'est une blague la photo en bas en fait"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18123,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
