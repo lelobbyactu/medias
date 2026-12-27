@@ -518,14 +518,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-25T14:02:55Z"
    },
    "live_id": "2964093454",
-   "live_s": 12740
+   "live_s": 12740,
+   "closed_at_utc": "2026-12-27T19:34:03Z"
   },
   {
    "id": "c-20261225-1502-squeezie-flic-bugue-valorant-2026-12-20",
@@ -2168,14 +2169,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 551,
     "releve_utc": "2026-12-27T06:02:27Z"
    },
    "live_id": "2964079399",
-   "live_s": 13561
+   "live_s": 13561,
+   "closed_at_utc": "2026-12-27T19:34:03Z"
   },
   {
    "id": "c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026",
@@ -2827,6 +2829,44 @@
    },
    "live_id": "2966063291",
    "live_s": 3800
+  },
+  {
+   "id": "c-20261227-1934-tatiana-tv-bourde-mere-decedee-cabine-20",
+   "added_at_utc": "2026-12-27T19:34:03Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Tatiana_TV éclate de rire en direct en réalisant une bourde lunaire sur sa mère décédée",
+   "topic_key": "tatiana-tv-bourde-mere-decedee-cabine-2026-12-22",
+   "origin": "tatiana_tv",
+   "source_tweet": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+   "primary_source": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+   "source_time_utc": "2026-12-22T00:26:43Z",
+   "expires_at_utc": "2026-12-29T00:26:43Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "tatiana_tv"
+   ],
+   "media_url": "https://www.twitch.tv/tatiana_tv/clip/LachrymoseBlindingCormorantKevinTurtle--NpDGXjPI7w8lspj",
+   "media_repo_path": "",
+   "angle": "La streameuse Tatiana_TV s'enfonce dans une cabine téléphonique avant de lâcher un fou rire en évoquant sa mère.",
+   "titles": [
+    "Quand tu te rends compte de ta bourde lunaire en plein live",
+    "Elle pète un câble en direct après une phrase sur sa mère"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2355,
+    "releve_utc": "2026-12-27T19:34:01Z"
+   },
+   "live_id": "2965150398",
+   "live_s": 18728
   }
  ]
 }
