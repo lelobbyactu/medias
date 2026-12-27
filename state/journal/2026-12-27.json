@@ -3541,6 +3541,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T15:33:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/ZanyHotSandwichBigBrother-6Zvl4QloIj4BAYy4",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaokor/clip/FineCleverDonutAllenHuhu-gx_xqUW3mXllYPT_",
+      "streamer": "kaokor",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hiro_llol/clip/AmericanHappyTapirSeemsGood-i3aDWtOpCTiBNE2H",
+      "streamer": "hiro_llol",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/ZanyHotSandwichBigBrother-6Zvl4QloIj4BAYy4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tristesse de nombreux soins j'ai dû mentir ou me mettre dans la peau d'un autre de kilomètres la parole est l'acte les paroles petit jeu d'acte mais laisse moi je peux tout expliquer des fois je fais "
+     },
+     {
+      "url": "https://www.twitch.tv/kaokor/clip/FineCleverDonutAllenHuhu-gx_xqUW3mXllYPT_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non comment je l'ai pas me suis fait voler en direct en direct les gars en direct je me fais voler là Il me rend vraiment fou ton wave dash kick off pourquoi"
+     },
+     {
+      "url": "https://www.twitch.tv/hiro_llol/clip/AmericanHappyTapirSeemsGood-i3aDWtOpCTiBNE2H",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16737,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
