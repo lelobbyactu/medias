@@ -296,6 +296,271 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T18:04:31Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 11 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Mastu teste un nouveau casque audio qui isole tellement bien qu'il panique en direct, 6)\nÉcartés journalisés : 9",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 11,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PoliteObedientHornetUncleNox-ht6QaRaaDpuqAsNe",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AlertCrazyWaterBrokeBack-uPzIPzqLWPurDV52",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyProtectiveMomFreakinStinkin-DYeJmcXMwS3HPlBA",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melyoh/clip/GiantStormyAnacondaBlargNaut-GIi_PEbXn1B2hE_h",
+      "streamer": "melyoh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/WildEndearingNightingaleTinyFace-3By9nXZWFjO6TWvz",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/GoldenConcernedTeaPicoMause-Wx_pCP43kR494o4k",
+      "streamer": "furl3x",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/areliann/clip/MildDeadLocustBabyRage-bn5YO2M38x7Srl1D",
+      "streamer": "areliann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/niasenn9/clip/CaringLuckyKuduTheTarFu-RnkzZFBbVeXdQQF3",
+      "streamer": "niasenn9",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/ObeseObedientGoatArgieB8-oihLXB8GZR7J4pM1",
+      "streamer": "khadim",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AmorphousDeadChickpeaNerfBlueBlaster-WsWoFcikX7ISj-FP",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/TenaciousArbitraryAlbatrossHotPokket-IQMIQBKazjmzxW5U",
+      "streamer": "etostark__",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyProtectiveMomFreakinStinkin-DYeJmcXMwS3HPlBA",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas mal après Mais moi j'aime bien la Guy Après moi je sais pas Moi je sais pas je trouve que je sais pas J'aime bien la vibes de la Guy Enfin la vibes flow quoi Comment il pose Peut-être que j'ai 15 "
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/AmorphousDeadChickpeaNerfBlueBlaster-WsWoFcikX7ISj-FP",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "C'est cool, ça fait plaisir ça tue Je te le laisse Non, j'entends pas très bien Le casque, il l'isole trop bien Tu sais quoi ? Pour le moment, je te le confie Je te laisse dans la chambre, au pire Vas"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AlertCrazyWaterBrokeBack-uPzIPzqLWPurDV52",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "tu vas où tu vas où alors toi tu vas où alors toi vas-y vas-y comment ça"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PoliteObedientHornetUncleNox-ht6QaRaaDpuqAsNe",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "me dites pas vous me streamacte là tout ça là Oh fils de truite C'est encore pire qu'en ranker 2 Mais wesh Mais là je sais pas pourquoi il me cut Mais la tête de venez là vous allez En fait il faut qu"
+     },
+     {
+      "url": "https://www.twitch.tv/areliann/clip/MildDeadLocustBabyRage-bn5YO2M38x7Srl1D",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Je sors comme le baiser de pouce Ah c'est l'année 2026 trop bien, je me répète J'en ai eu partout Wouhou Santé"
+     },
+     {
+      "url": "https://www.twitch.tv/niasenn9/clip/CaringLuckyKuduTheTarFu-RnkzZFBbVeXdQQF3",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Je suis peut-être mort. Passe à gauche, passe à gauche."
+     },
+     {
+      "url": "https://www.twitch.tv/etostark__/clip/TenaciousArbitraryAlbatrossHotPokket-IQMIQBKazjmzxW5U",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "ils rentrent dedans et ils jouent et t'as un stade rempli qui crie qui explose je vois ça et ça fait gling dans ma tête je me dis ah c'est ça que je veux faire c'est la première fois qu'on vous voit ç"
+     },
+     {
+      "url": "https://www.twitch.tv/melyoh/clip/GiantStormyAnacondaBlargNaut-GIi_PEbXn1B2hE_h",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "Arrêtez de faire votre drama queen. Drama queen ? Qu'est-ce que c'est que ça ? c'est un instant, vous comprenez également que par marre de la dédiction, nous entretiendrons un lien tout particulier. J"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/WildEndearingNightingaleTinyFace-3By9nXZWFjO6TWvz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "il ya un maximum de gg pour moi et la reina vous plaît on a tout fait ensemble c'était elle et moi là contre la vapeur on a win elle a les kills moi j'ai diffusé le spike un maximum de gg travail d'éq"
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/ObeseObedientGoatArgieB8-oihLXB8GZR7J4pM1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est moi je suis fou c'est moi c'est moi qui a incompris c'est moi je suis fou oui j'accepte c'est moi patrick finalement"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20192,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
