@@ -2218,6 +2218,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-27T07:02:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte sur ceux qui conseillent de regarder Obi-Wan, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/citronviolet/clip/TangentialRoundRutabagaTooSpicy-LuX7hG6EecDLQ9YM",
+      "streamer": "citronviolet",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PeacefulInterestingMosquitoNomNom-hH0CP5h30F72cCtP",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PeacefulInterestingMosquitoNomNom-hH0CP5h30F72cCtP",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Est-ce que tu tiens ? Est-ce que t'as le cardio pour tenir ? Est-ce que t'as le cardio pour tenir ? Là, tu lances le 4. Est-ce que tu tombes amoureux, sachant que t'as jamais rien regardé, de l'univer"
+     },
+     {
+      "url": "https://www.twitch.tv/citronviolet/clip/TangentialRoundRutabagaTooSpicy-LuX7hG6EecDLQ9YM",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "quoi va-t-il ressembler ? Donne-moi ton argent sinon je t'électro-cute ! y a un clip à faire là ! Avec le rouge à lèvres là ! C'est terrible ! Attends, j'entends toi ? Fais des équipe de rap américain"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16370,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
