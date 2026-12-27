@@ -1713,6 +1713,88 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T01:34:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou décroche enfin le platine de GTA 6 après 24 heures de live intense, 9)\nNon ajoutés à la file : michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SparklingSuccessfulScallionFunRun-hAa14EbmvNrRtrVs",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SillyHelplessHorseradishPartyTime-RdzKvNxFN4AFkYpJ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
+      "streamer": "michou",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/RepletePlausibleHedgehogTheRinger-jOBRv__eI5l0IQ31",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/RepletePlausibleHedgehogTheRinger-jOBRv__eI5l0IQ31",
+      "note": 8,
+      "rire_s": 3.4,
+      "parole": "moi. Tu as dit quoi toi ? Mais frérot toi t'es payé pour parler ou t'es payé pour faire à manger ? Donc dépêche toi de faire à manger. En plus pourquoi tu crées les patates ? Prends pas des patates no"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/DeadWildSpiderBrainSlug-MkIcXk8QwJ90G3Lp",
+      "note": 9,
+      "rire_s": 1.0,
+      "parole": "Ouais de merde, c'est exceptionnel Après 129 et 50 minutes de live Il est là Qu'est-ce qu'il est beau, bordel de merde Qu'est-ce qu'il est beau Oh là là, et moi j'en peux plus les mecs J'en peux plus "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ExquisitePolitePenguinSpicyBoy-6rkVhmducqEf9OAF",
+      "note": 9,
+      "rire_s": 6.3,
+      "parole": "pas bien là les gars on est pas bien là les gars mon casque arrête de me faire des tiennes putain mon casque il a fusionné avec la chaise à prétendeur voilà voilà les gars merci aussi à oui qu'à spons"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SillyHelplessHorseradishPartyTime-RdzKvNxFN4AFkYpJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "infinity continues. The infinity always continues. Vault right here. Infinite arrival. We got our gold, right? Wait, what's that gold thing? Oh, that's Post Malone, isn't it? Oh my god, nice."
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SparklingSuccessfulScallionFunRun-hAa14EbmvNrRtrVs",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ah dommage dommage Ils sont low les gars Ah a deux accroupiers C'est dommage tu mets pas ta cam miss C'est très dommage Tu veux quand même mettre ta cam stat Ah ouais son op est ralala Pas mal T'es un"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "michou-platine-gta-6-marathon-30h-2026-12-23 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17791,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
