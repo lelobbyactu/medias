@@ -2332,6 +2332,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T08:02:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Samuel Étienne plaisante sur un raid de sa communauté vers la chaîne du Rassemblement National en pleine revue de presse, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/PoisedDifficultShrimpTheTarFu-gHT5LY-EHJd6-XzN",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/DrabHelplessRaisinHeyGuys-JeYk_ZQqrkD_oo2b",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/DrabHelplessRaisinHeyGuys-JeYk_ZQqrkD_oo2b",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "à RAID, nous. On aime soutenir les petits créateurs de contenu. Donc, elle est où la chaîne du RN ? Imaginez, fin de revue de presse. Bon, les gars, on fait un petit RAID ? Qu'est-ce qu'il y a comme n"
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/PoisedDifficultShrimpTheTarFu-gHT5LY-EHJd6-XzN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le gentil, oh le g"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16283,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
