@@ -1590,6 +1590,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T00:32:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PreciousStylishDurianWTRuck-jSAT5IUp99_2T1ZO",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/BelovedColdTermiteTinyFace-0QZUGfUftstpVTNk",
+      "streamer": "hortyunderscore",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/BelovedColdTermiteTinyFace-0QZUGfUftstpVTNk",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "est la coquette des dix faire un coup avec billy vas-y on va faire ça c'est rigolo on va aller dans le on va aller faire du commerce triangulaire quoi non attendez non pyramidal une pyramide"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PreciousStylishDurianWTRuck-jSAT5IUp99_2T1ZO",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "put the pot the simon là-bas ! Non mais c'est bon, quand tu prends des Italiens, ils ne prend le rien les mecs ! Tu prends des Italiens, les mecs ils ne prend le rien sur le Faut pas les couper ça ? M"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15928,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
