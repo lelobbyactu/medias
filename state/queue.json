@@ -2939,14 +2939,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 380,
     "releve_utc": "2026-12-27T22:34:01Z"
    },
    "live_id": "2966861998",
-   "live_s": 16712
+   "live_s": 16712,
+   "closed_at_utc": "2026-12-27T23:02:54Z"
   },
   {
    "id": "c-20261227-2234-squeezie-message-copine-doigby-inquietud",
@@ -2977,14 +2978,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 303,
     "releve_utc": "2026-12-27T22:34:01Z"
    },
    "live_id": "2967033037",
-   "live_s": 1184
+   "live_s": 1184,
+   "closed_at_utc": "2026-12-27T23:02:54Z"
   },
   {
    "id": "c-20261227-2234-michou-accident-voiture-snap-temoin-2026",
@@ -3023,6 +3025,82 @@
    },
    "live_id": "2970471952",
    "live_s": 535
+  },
+  {
+   "id": "c-20261227-2302-itachi-pete-cable-rocket-league-pas-nerf",
+   "added_at_utc": "2026-12-27T23:02:54Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Itachi pète un câble sur Rocket League et jure qu'il n'est pas du tout énervé",
+   "topic_key": "itachi-pete-cable-rocket-league-pas-nerf-2026-12-24",
+   "origin": "itachi",
+   "source_tweet": "https://www.twitch.tv/itachi/clip/PoorAnnoyingClintChefFrank-sHhqj5xZIbiIDx6n",
+   "primary_source": "https://www.twitch.tv/itachi/clip/PoorAnnoyingClintChefFrank-sHhqj5xZIbiIDx6n",
+   "source_time_utc": "2026-12-24T02:38:33Z",
+   "expires_at_utc": "2026-12-31T02:38:33Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "itachi"
+   ],
+   "media_url": "https://www.twitch.tv/itachi/clip/PoorAnnoyingClintChefFrank-sHhqj5xZIbiIDx6n",
+   "media_repo_path": "",
+   "angle": "Itachi s'emporte en plein match sur Rocket League en hurlant qu'il garde son calme alors qu'il est au bout de sa vie",
+   "titles": [
+    "Il jure qu'il n'est pas énervé mais termine en insultant son adversaire en direct",
+    "Itachi pète complètement un cable sur Rocket League"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 303,
+    "releve_utc": "2026-12-27T23:02:50Z"
+   },
+   "live_id": "2966935245",
+   "live_s": 30498
+  },
+  {
+   "id": "c-20261227-2302-jltomy-embrouille-choix-impossible-miami",
+   "added_at_utc": "2026-12-27T23:02:54Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JL Tomy et son équipe s'embrouillent en direct sur un choix impossible",
+   "topic_key": "jltomy-embrouille-choix-impossible-miami-2026-12-26",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+   "source_time_utc": "2026-12-26T09:19:38Z",
+   "expires_at_utc": "2026-12-27T21:19:38Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+   "media_repo_path": "",
+   "angle": "JL Tomy et ses proches s'embrouillent en direct avec une question lunaire sur des choix de proches lors du subathon à Miami",
+   "titles": [
+    "Embrouille totale en plein live à Miami sur un choix impossible",
+    "JL Tomy et son équipe pètent un câble sur un débat lunaire"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 306,
+    "releve_utc": "2026-12-27T23:02:50Z"
+   },
+   "live_id": "2969117089",
+   "live_s": 7838
   }
  ]
 }
