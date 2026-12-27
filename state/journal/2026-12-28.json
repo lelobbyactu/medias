@@ -159,6 +159,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T17:02:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/brucegrannec/clip/DependableNastyTurnipThisIsSparta-1BIowA0lm0o534pD",
+      "streamer": "brucegrannec",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/NaiveGentleChoughGingerPower-_9Qi5KOmqC4SU4xR",
+      "streamer": "moman",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/DifferentPricklyMangoAMPEnergy-BUn8mS2OMsKCM_YR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "de Vico que tu veux que je te dise sur Vico ? il s'est fait drop par Axe Malibuka le frérot il est en revenge arc parce qu'il est dégoûté il va jouer avec Focus et ça va être un très bon tri aussi et "
+     },
+     {
+      "url": "https://www.twitch.tv/brucegrannec/clip/DependableNastyTurnipThisIsSparta-1BIowA0lm0o534pD",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "je vois que Braque il a mis Ardagulaire je suis bien heureux de le découvrir je vais t'expliquer j'ai hâte de voir Ardagulaire pense qu'ils ont du coup d'œil le réel j'avais même pas percuté encore do"
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/NaiveGentleChoughGingerPower-_9Qi5KOmqC4SU4xR",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "Est-ce que quelqu'un peut cliquer là ?"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16977,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
