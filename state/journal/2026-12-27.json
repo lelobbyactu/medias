@@ -2156,6 +2156,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T06:02:54Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie célèbre la victoire de son équipe sur Valorant en fin de tournoi de pré-saison, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenuousPrettyCatJKanStyle-jmtP7sJ0Li2xhkJz",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TenuousPrettyCatJKanStyle-jmtP7sJ0Li2xhkJz",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "sont faits en plus, c'est magnifique. Après, je t'ai trop confiant, je te montre pas, là, c'est trop bien. eux, ils ont deux zéros de flûte, attention. Il y a des gens, ils ne connaissent peut-être pa"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 15937,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
