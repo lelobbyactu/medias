@@ -2933,6 +2933,88 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-27T13:03:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Mastu chute lourdement en direct à cause de Samy, 6)\nAjoutés à un sujet déjà en file : c-20261222-1901-hctuan-chute-lourde-direct-2026-12-22\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SpineyBoxyDurianRlyTho-fpxtTocgnksHiu-g",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ToughKawaiiClipzTooSpicy-STvyMqz5-EvhpFcW",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/SpotlessBoldTofuNononoCat-osqehV4KM4WhIMbK",
+      "streamer": "sir_thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/DrabPiliableGoat4Head-RYDfEwyYhpvDj67b",
+      "streamer": "mastu",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ObservantJazzyDurianKappa-KQONvJlp1P4rfgnD",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "que je te montre Regarde bien, c'est comme ça que ça se passe la cool Et là regarde C'est pas normal ça dégueulasse, j'ai entendu dans le retour Mais bien sûr Oh l'enfoiré"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/DrabPiliableGoat4Head-RYDfEwyYhpvDj67b",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "Samy ! Samy ! où ? tellement saut la chute Samy ! Samy, c'est tout à cause de Samy ça ? Mais oui ! Ça va ? Ça va et toi ? Ouais, ça va."
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ToughKawaiiClipzTooSpicy-STvyMqz5-EvhpFcW",
+      "note": 4,
+      "rire_s": 4.9,
+      "parole": "Ça va Brice ? Mon gars Brice. On l'a fait là vite ? On l'a fait là, va vite ! Allez, qu'on en finisse ! Et après on joue à de tennis ! Et je vous encule ! Non, dans l'autre sens ! Dans l'autre sens ! "
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/SpineyBoxyDurianRlyTho-fpxtTocgnksHiu-g",
+      "note": 4,
+      "rire_s": 19.0,
+      "parole": "Attends, c'est pas mal, là c'est pas mal c'est devenu parfait clue, ma clue il y a même mes locks gars, attends Thomas avance-toi gars, je suis gars, je suis presque suis presque cernu gars, je suis p"
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/SpotlessBoldTofuNononoCat-osqehV4KM4WhIMbK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Attends, attends, attends, attends, attends, attends, attends, euh, je te le fais au 9 mm, ou avec une grenade, avec une grenade, je te fais péter la bouteille avec une grenade, vas-y, chiche. Non, no"
+     }
+    ],
+    "file_fusions": [
+     "c-20261222-1901-hctuan-chute-lourde-direct-2026-12-22"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17806,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
