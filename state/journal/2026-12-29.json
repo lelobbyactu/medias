@@ -85,6 +85,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T16:33:54Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/wazz/clip/EncouragingRamshackleKangarooANELE-qwPAZkZ8N2tvWOQ2",
+      "streamer": "wazz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/FlaccidAffluentBearPermaSmug-yekgDu3-s94Sd2M4",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MiniatureSuspiciousButterRickroll-U-Bvvwr2fkPv11yg",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mathpellerin/clip/BlushingWiseBaconNinjaGrumpy-dgWYEyH5oSvI3eiF",
+      "streamer": "mathpellerin",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lelivreurentrott/clip/ArtisticBitterGoatOMGScoots-X-dj0yEVno45_j08",
+      "streamer": "lelivreurentrott",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/EnergeticSpunkyChinchillaOMGScoots-MzkxeEy-LQK36fEh",
+      "streamer": "kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MiniatureSuspiciousButterRickroll-U-Bvvwr2fkPv11yg",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "Non, putain."
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/EnergeticSpunkyChinchillaOMGScoots-MzkxeEy-LQK36fEh",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Après, bon, faut faire un... Oh non, non, non, non, non, non, suis déjà, je suis pas chaud et j'aimerais bien que Yuba fasse un effort, non, non, non, non, non, non, non, non, non, non, non, non, non,"
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/EncouragingRamshackleKangarooANELE-qwPAZkZ8N2tvWOQ2",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "le dm pas peur a peu pas touché il pas de matelas n'a pas de matelas je crois 80 80 mais 50 je matelas moi j'ai mis des dégâts de fou à gauche il essaye de nous viser que 88 88 craque"
+     },
+     {
+      "url": "https://www.twitch.tv/mathpellerin/clip/BlushingWiseBaconNinjaGrumpy-dgWYEyH5oSvI3eiF",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "c'est beau. me secasse les coulants le fond de l'eau."
+     },
+     {
+      "url": "https://www.twitch.tv/lelivreurentrott/clip/ArtisticBitterGoatOMGScoots-X-dj0yEVno45_j08",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "de voitures, trop de piétons. ouais, bah, moi ça va, c'est plus le vélo, là. Ah, putain. Il s'est passé quoi ? Putain, ça va, je suis même pas tombé. Oh, ça m'a fait bader. Ah, mais c'est le trottoir "
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/FlaccidAffluentBearPermaSmug-yekgDu3-s94Sd2M4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Allez, le lift-off qui va partir, je le sens. Elle aérole la fusée. Ouais, ça décolle, ça décolle. Il n'y en a jamais une qui a explosé au sol, quand même, SpaceX. Ça, c'est fort. Oh, la vache. Pour l"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18233,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
