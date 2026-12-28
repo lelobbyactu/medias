@@ -3107,6 +3107,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T15:04:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Chowh1 s'emporte et s'indigne après s'être fait découpé en direct, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/TentativeBetterButterflyGrammarKing-oqDGuSH1N8seO43H",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/HelplessWittyCobraJKanStyle-UBlrWxp_MqBTVOqA",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ArborealCourteousAnteaterAsianGlow-PtnKlZDeEe2Q7D6x",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/VainYummySnoodStrawBeary-Ttoa6sU9TfAU-k20",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/VainYummySnoodStrawBeary-Ttoa6sU9TfAU-k20",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Attention, attention, il y a les mecs devant toi y a la LMG La LMG, soit il soit il est très fort les gars Il chite la LMG gros Attends, attends Mec, c'est légit ça me suis fait découper Yes Mec, atte"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/TentativeBetterButterflyGrammarKing-oqDGuSH1N8seO43H",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "toasters a lot? I don't know if French people use them a lot. Qui a des toasters? Auchan ça doit être moins cher mais j'ai pas d'Auchan à goûter. Good good Valadienne. Clavier sourire et j'ai pas eu m"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ArborealCourteousAnteaterAsianGlow-PtnKlZDeEe2Q7D6x",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "aussi je pense que c'est un peu ça je pas contacter avant mais je suis trainée pour pouvoir contacter"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/HelplessWittyCobraJKanStyle-UBlrWxp_MqBTVOqA",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Et je m'en fous que ce soit bijou, parce que sa blague n'est pas drôle, pourquoi je vais rigoler ? Pour moi, c'est des trucs comme ça, tu vois, les codes comme ça, pour moi ça n'a pas de sens. Moi ça "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17567,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
