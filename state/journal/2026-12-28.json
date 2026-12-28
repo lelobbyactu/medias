@@ -2627,6 +2627,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T11:33:07Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie dénonce des joueurs qui se cachent en se faisant passer pour des pigeons sur Valorant, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TolerantBeautifulSpiderRuleFive-a1LVDcl-_msOIYFW",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FaintObliqueWrenDeIlluminati-dzwNq53QiCmCfQ66",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/CloudyPrettiestPigDatSheffy-T1wYaG0b2pJ_nwVH",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ismaaalol/clip/ResourcefulBlindingTitanCopyThis-Qd3e_jbtzRnlf1aj",
+      "streamer": "ismaaalol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Les gars qui est où là parce que là tout le monde cache bien son jeu là Les gars, les gars, les gars, il y a un bon qu'un pigeon là Ça y est vous jouez enfin au jeu j'ai l'impression Messieurs, l'un b"
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TolerantBeautifulSpiderRuleFive-a1LVDcl-_msOIYFW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tempête tout en se protégeant avec un bouclier de mana ah oui alors attendez deux secondes je réalise un truc je reviens j'arrive"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/CloudyPrettiestPigDatSheffy-T1wYaG0b2pJ_nwVH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je suis Maxi-fun ! du fun d'embarre chez moi ici. Tire la langue pour voir si t'es fun ? Avec le bruitage et tout ! Il est giga-fun ! Qui s'est amusé ? Toujours !"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/FaintObliqueWrenDeIlluminati-dzwNq53QiCmCfQ66",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est édant."
+     },
+     {
+      "url": "https://www.twitch.tv/ismaaalol/clip/ResourcefulBlindingTitanCopyThis-Qd3e_jbtzRnlf1aj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ouais, je sais pas ce que je suis en train de faire là. Qu'est-ce que je suis en train de faire gars ? Sorry, plus FF15 hein !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17711,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
