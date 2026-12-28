@@ -1551,6 +1551,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T00:32:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou s'enflamme et se prend pour Mbappé en marquant un but sur Brawl Stars en direct, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/InquisitiveAdorableIcecreamArsonNoSexy-ia1YU8acjBetYGrb",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SmoothShyOcelotBuddhaBar-7T4N5XPVOD_gDHT2",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/SmoothShyOcelotBuddhaBar-7T4N5XPVOD_gDHT2",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Il n'y a pas de problème. Et bim ! Heureusement que je suis là pour enchaîner les buts. Merci Ekio pour ton sub. Bienvenue mon frérot. C'est un club, c'est 1000 pièces. Ne vous inquiétez pas les gars,"
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/InquisitiveAdorableIcecreamArsonNoSexy-ia1YU8acjBetYGrb",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "C'est long, Mélenchon. Pourquoi ? Ah, c'est mon téléphone qui est en espagnol. Ton vieux point à la fin, là. Mais en fait, vous voulez juste me roast. Je ne vais pas regarder le chat, ça va m'énerver."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16916,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
