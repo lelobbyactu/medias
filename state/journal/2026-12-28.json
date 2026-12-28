@@ -1603,6 +1603,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T01:02:38Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou s'enflamme en direct après avoir débloqué le Brawl Pass plus tôt que prévu grâce à une astuce de trophées, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/ResilientGleamingFiddleheadsWOOP-GZYWA9SRYJADJQ5S",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/ResilientGleamingFiddleheadsWOOP-GZYWA9SRYJADJQ5S",
+      "note": 7,
+      "rire_s": 3.9,
+      "parole": "Comment je t'exclus de la chance que je sais pas exclure T'as de la chance Il a dit non je déconne Il s'est rattrapé Il s'est rattrapé tout de suite Ah je suis mort Hum Ok Oh Les gars Vous le voyez At"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16429,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
