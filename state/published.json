@@ -4465,7 +4465,7 @@
   },
   {
    "id": "0147-28_12_2026-Clips",
-   "status": "a_juger",
+   "status": "a_valider",
    "type": "reel",
    "topic": "Kamet0 s'emporte et recadre son chat qui le traite d'aigri parce qu'il ne comprend pas un délire",
    "origin": "kamet0",
@@ -4481,11 +4481,11 @@
    "expires_at_utc": "2026-12-28T21:02:51Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-28T07:22:08Z",
-   "titre": "Kameto craque : | « J'ai *31 ans* ! »",
-   "legende": "Le CEO de la KCorp ne supporte plus les remarques de son chat. « J'ai 31 ans, je m'en bats les couilles ! ». Est-ce que le chat va trop loin parfois ?\n\nClip : twitch.tv/kamet0\n#kameto #kcorp #twitchfr #clash #humour",
+   "titre": "Kameto craque :|« Je suis pas|*aigri* ! »",
+   "legende": "Son chat le traite d'aigri parce qu'il ne rigole pas à des photos Hinge qu'il n'a même pas vues 😭 Il a raison de s'énerver ou pas ?\n\nClip : twitch.tv/kamet0\n\n#kameto #kcorp #twitchfr #humour #streamer",
    "titres_alt": [
-    "Kameto recadre son *chat* | en plein live",
-    "Kameto refuse de faire | *l'acteur* en live"
+    "Kameto craque : | « J'ai *31 ans* ! »",
+    "Kameto recadre son *chat* | en plein live"
    ],
    "judge_score": "8/10",
    "format": "16:9",
@@ -4502,7 +4502,14 @@
     },
     "avertissement": "",
     "raison_169": "pas de place pour un cadre 4:3 hors de la webcam → secours make_reel.py (16:9, Instagram + TikTok)"
-   }
+   },
+   "juge_claude": {
+    "verdict": "ok",
+    "raison": "Gros streamer FR, coup de gueule drôle et clair dès la 1re phrase, image et sous-titres propres ; titre recentré sur la chute",
+    "note": "",
+    "utc": "2026-12-28T12:45:30Z"
+   },
+   "titre_incruste": "Kameto craque : | « J'ai *31 ans* ! »"
   },
   {
    "id": "0148-28_12_2026-Clips",
