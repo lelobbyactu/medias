@@ -1981,6 +1981,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T04:02:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy s'embrouille en direct et lâche un craquage fatigué face à son équipe, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/BlatantHelpfulGoshawkHassanChop-MHGQoam0Q-3gWaQn",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ZanySpineyStrawberryPunchTrees-iZRH7uf6mkgVI0gs",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ZanySpineyStrawberryPunchTrees-iZRH7uf6mkgVI0gs",
+      "note": 7,
+      "rire_s": 20.0,
+      "parole": "Ah j'ai un problème là. Ah là j'ai un problème. Tu le connais ? Tu le connais ? C'est quoi le problème ? Il ne peut pas se lever. Pourquoi ? Attends pourquoi ? Il a mal aux gens. cartons-lui les borde"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/BlatantHelpfulGoshawkHassanChop-MHGQoam0Q-3gWaQn",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "machine, le mec. Oh non, j'en ai un à vous enlève. Il faut assumer. Il n'y a aucun problème avec ça. Ne vous inquiétez pas. On est dans la sume. On est dans l'assumance. Je vais mettre mes chaussures."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16897,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
