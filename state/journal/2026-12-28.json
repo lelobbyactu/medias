@@ -2230,6 +2230,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T07:32:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy recadre sèchement son équipe sur la cuvette des toilettes en direct de Miami, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GrossOnerousSalsifyNononoCat-szaYbPY1QU7Z5Vm0",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Après je vais dormir, et demain, à partir de demain, je vais reprendre le sport. Je vais boire du pré-workout. T'as vu la prochaine fois que tu utilises ma salle de bain ? Oui. Là je suis, on m'a déne"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GrossOnerousSalsifyNononoCat-szaYbPY1QU7Z5Vm0",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Blablabla Mais qu'est-ce que... Pour avant Noël"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16673,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
