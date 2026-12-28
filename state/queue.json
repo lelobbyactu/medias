@@ -721,14 +721,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-26T05:32:24Z"
    },
    "live_id": "2965142017",
-   "live_s": 7809
+   "live_s": 7809,
+   "closed_at_utc": "2026-12-28T21:34:11Z"
   },
   {
    "id": "c-20261226-0602-joueur-du-grenier-chien-bugue-attaque-20",
@@ -1225,14 +1226,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1332,
     "releve_utc": "2026-12-26T16:33:38Z"
    },
    "live_id": "2965119635",
-   "live_s": 9587
+   "live_s": 9587,
+   "closed_at_utc": "2026-12-28T21:34:11Z"
   },
   {
    "id": "c-20261226-1804-domingo-bloque-calcul-7-fois-6-2026-12-2",
@@ -3459,6 +3461,44 @@
    },
    "live_id": "2970471952",
    "live_s": 1371
+  },
+  {
+   "id": "c-20261228-2134-squeezie-valorant-action-pete-cable-2026",
+   "added_at_utc": "2026-12-28T21:34:11Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Squeezie pète un câble sur Valorant en hurlant sur son coéquipier qu'il traite d'ouvert",
+   "topic_key": "squeezie-valorant-action-pete-cable-2026-12-23",
+   "origin": "squeezie",
+   "source_tweet": "https://www.twitch.tv/squeezie/clip/TiredExquisiteMetalSquadGoals-oLvD2ENk-x4cIxw8",
+   "primary_source": "https://www.twitch.tv/squeezie/clip/TiredExquisiteMetalSquadGoals-oLvD2ENk-x4cIxw8",
+   "source_time_utc": "2026-12-23T23:33:03Z",
+   "expires_at_utc": "2026-12-30T23:33:03Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "squeezie"
+   ],
+   "media_url": "https://www.twitch.tv/squeezie/clip/TiredExquisiteMetalSquadGoals-oLvD2ENk-x4cIxw8",
+   "media_repo_path": "",
+   "angle": "Squeezie s'emporte complètement en direct sur Valorant et hurle de désespoir face à un coéquipier.",
+   "titles": [
+    "Squeezie pète un câble sur Valorant et hurle en direct face à son coéquipier",
+    "Quand Squeezie perd totalement patience en pleine partie de Valorant"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 7211,
+    "releve_utc": "2026-12-28T21:34:07Z"
+   },
+   "live_id": "2967033037",
+   "live_s": 12398
   }
  ]
 }
