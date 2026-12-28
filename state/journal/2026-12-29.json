@@ -1,0 +1,90 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-28T16:02:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte en direct en parlant d'Anakin et de Star Wars, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SuccessfulEasyMosquitoKippa-gOMSJ6cKCBSPqky8",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/UnsightlyAggressiveMoonGingerPower-2R0s_0jAAV89-b9Q",
+      "streamer": "voltariux",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/DullObedientRadishLitFam-eDKOVDSv_4WLgS-9",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/GorgeousFrailChipmunkSaltBae-lsf2IMrCfX-k3I8j",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyPiercingRingTBTacoLeft-qur7UST6hVmFXUta",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ArtsyPiercingRingTBTacoLeft-qur7UST6hVmFXUta",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Comme des frères ! Aimez Anakin !"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SuccessfulEasyMosquitoKippa-gOMSJ6cKCBSPqky8",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "à trois heures du mat frérot j'ai encore des toiles à tisser moi la peter parker zinck"
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/UnsightlyAggressiveMoonGingerPower-2R0s_0jAAV89-b9Q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "me semble que toutes les options vènent à Bodyguard, en fait. Bodyguard... Pas de Bodyguard... Bodyguard Training... Et... Je suis un garde du corps, en fait, j'ai compris. Bodyguard, là aussi... Mais"
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/GorgeousFrailChipmunkSaltBae-lsf2IMrCfX-k3I8j",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Eh bien écoutez, on est reparti. Et où Jason, là ? Oh, dis-moi qu'il est en avion, par pitié."
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/DullObedientRadishLitFam-eDKOVDSv_4WLgS-9",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17592,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
