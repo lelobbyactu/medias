@@ -2303,6 +2303,52 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-28T08:32:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Joueur du Grenier s'emporte et s'emmêle les pinceaux en direct en découvrant un jeu, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator_247/clip/LachrymoseResoluteGerbilRalpherZ-IZBmBt5MIDqybi3Z",
+      "streamer": "zerator_247",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EntertainingTardyElephantDancingBanana-niQWbT-75aiSKSax",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EntertainingTardyElephantDancingBanana-niQWbT-75aiSKSax",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Y'en a un qui est devant ! Y'en a un qui est devant ! Bientôt à la ZILAN ! Oh c'est incroyable ! Ce jeu à la ZILAN !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16620,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
