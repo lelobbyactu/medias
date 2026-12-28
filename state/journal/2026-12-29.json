@@ -1021,6 +1021,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T20:03:06Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou galère sur Brawl Stars en direct en réalisant qu'il n'a pas encore débloqué le pass brawl, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/IncredulousBovineTrollHassanChop-hqX8V-NDxH2lavlj",
+      "streamer": "hortyunderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/scoot1994/clip/OilyEnergeticBurritoBrokeBack-JHyjyjkRToj6w4Xa",
+      "streamer": "scoot1994",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/scoot1994/clip/AffluentVibrantTrollWTRuck-Q_CTxQEsWVrgvjXu",
+      "streamer": "scoot1994",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/DifferentHeartlessPelicanGingerPower-AhA43Kd9AmUZY8ly",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ExuberantAnimatedBorkMVGame--OqEmoTR0ZIbMV4s",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/ExuberantAnimatedBorkMVGame--OqEmoTR0ZIbMV4s",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Donc ça c'est dans le pass gratuit les gars Et en même temps Juste en haut Il y a le pass plus Obtenez le pass brawl pour débloquer des récompenses premium Donc normalement Putain j'ai toujours pas J'"
+     },
+     {
+      "url": "https://www.twitch.tv/scoot1994/clip/AffluentVibrantTrollWTRuck-Q_CTxQEsWVrgvjXu",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Moi je m'en fous, j'ai des poils au cul, ça me tient chaud l'hiver, les thés, je me les fais couper pour mieux respirer. Oh putain, ça va ? Tu m'as parlé ? Non rien, j'ai rien dit, t'inquiète. T'as di"
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/IncredulousBovineTrollHassanChop-hqX8V-NDxH2lavlj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas la ponte. Ça va ?"
+     },
+     {
+      "url": "https://www.twitch.tv/scoot1994/clip/OilyEnergeticBurritoBrokeBack-JHyjyjkRToj6w4Xa",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "bord je suis pas où des boissons oui du gros accusation alors là qu'est"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/DifferentHeartlessPelicanGingerPower-AhA43Kd9AmUZY8ly",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "oui et moi je te dis à chaque fois vachement pour toi mais carrosse alors tu sais tu sais comment parler ma belle prend exemple chéri prend exemple mais arrête ça arrête ça"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17899,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
