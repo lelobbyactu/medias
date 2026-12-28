@@ -1596,6 +1596,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T22:32:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CovertPeacefulSandstormBleedPurple-9Y6kE-TXEy-IzE3j",
+      "streamer": "kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CovertPeacefulSandstormBleedPurple-9Y6kE-TXEy-IzE3j",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Et mon teammate il est fort mais que contre moi c'est quoi moi c'est c'est une blague mais qu'est-ce qu'il fait il fait de la salsa dans le putain de but je vais prendre les choses en main"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16217,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
