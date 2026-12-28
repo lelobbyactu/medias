@@ -4571,7 +4571,20 @@
    ],
    "judge_score": "8/10",
    "format": "9:16",
-   "garde_fou": "OK"
+   "garde_fou": "OK",
+   "gemini": {
+    "comprehension": "Michou annonce en live qu'il décide de recommencer Brawl Stars de zéro avec un tout nouveau compte pour éviter de se faire démolir par des joueurs trop forts sur son compte principal.",
+    "raison": "Streamer star de la liste blanche avec une annonce directe et une séquence coupée pile au bon moment (33 s).",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
