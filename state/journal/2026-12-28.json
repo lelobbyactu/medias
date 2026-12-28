@@ -2712,6 +2712,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T12:02:56Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear rage et soupçonne ses coéquipiers de se cacher en se faisant passer pour des pigeons sur Valorant, 7)\nNon ajoutés à la file : chowh1-millions-vibre-direct-2026 : déjà expire\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
+      "streamer": "locklear",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "rangez votre arme les gars, comment vous rangez votre arme ? Les gars qui est où là, parce que là tout le monde cache bien son jeu là Les gars, les gars, les gars, il y a un de vous qui est ce qu'un p"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/RacyLongLardUnSane-0L9GkMZroWejxPAr",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "une ration. Je vibre ! Tu vibres ? Je vibre ! Mec, j'ai passé avec 3 millions, j'en ai 8 !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "chowh1-millions-vibre-direct-2026 : déjà expire"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17029,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
