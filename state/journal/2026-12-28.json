@@ -2766,6 +2766,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T12:15:32Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n✅ Michou recommence Brawl Stars à *zéro* en direct · 9:16 · 8/10 · file · au juge Claude\nFile : {\"en_attente\": 53, \"pris\": 0, \"publie\": 0, \"expire\": 32, \"ecarte\": 1}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 3,
+     "tokens": 18286,
+     "modeles": {
+      "gemini-3.6-flash": 1,
+      "gemini-flash-lite-latest": 2
+     }
+    }
+   }
   }
  ]
 }
