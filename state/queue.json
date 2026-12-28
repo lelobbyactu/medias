@@ -3132,14 +3132,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 638,
     "releve_utc": "2026-12-27T23:33:07Z"
    },
    "live_id": "2965645667",
-   "live_s": 3394
+   "live_s": 3394,
+   "closed_at_utc": "2026-12-28T00:03:02Z"
   },
   {
    "id": "c-20261227-2333-michou-reprend-brawl-stars-zero-2026-12",
@@ -3178,6 +3179,44 @@
    },
    "live_id": "2970471952",
    "live_s": 741
+  },
+  {
+   "id": "c-20261228-0003-locklear-joueurs-wow-guitare-500h-2026-1",
+   "added_at_utc": "2026-12-28T00:03:02Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear compare les joueurs de World of Warcraft à quelqu'un qui gratte une guitare pendant 500 heures",
+   "topic_key": "locklear-joueurs-wow-guitare-500h-2026-12-21",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/ManlyPeacefulCookiePeanutButterJellyTime-pqDYCkTMQL7WcDXL",
+   "primary_source": "https://www.twitch.tv/locklear/clip/ManlyPeacefulCookiePeanutButterJellyTime-pqDYCkTMQL7WcDXL",
+   "source_time_utc": "2026-12-21T20:03:55Z",
+   "expires_at_utc": "2026-12-28T20:03:55Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/ManlyPeacefulCookiePeanutButterJellyTime-pqDYCkTMQL7WcDXL",
+   "media_repo_path": "",
+   "angle": "Locklear lâche une comparaison lunaire sur les joueurs de WOW après 500 heures de jeu",
+   "titles": [
+    "Locklear compare les joueurs de WOW à des mecs qui font de la guitare pendant 500 heures sans s'arrêter",
+    "Quand Locklear résume 500 heures de jeu sur World of Warcraft avec une guitare"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 813,
+    "releve_utc": "2026-12-28T00:02:59Z"
+   },
+   "live_id": "2965173101",
+   "live_s": 1289
   }
  ]
 }
