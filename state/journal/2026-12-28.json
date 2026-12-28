@@ -3181,6 +3181,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T15:33:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 lâche une phrase menaçante et mystérieuse sur ses nouveaux pouvoirs en direct, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/marex/clip/LongLivelyNostrilGrammarKing-LktozAlWsyMaMFAH",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableElegantEaglePRChase-FPRZIjBDVYsPmAnI",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/EntertainingOnerousMosquitoOMGScoots-IrfPjFrsHb3S6bGm",
+      "streamer": "zerator",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableElegantEaglePRChase-FPRZIjBDVYsPmAnI",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "C'est mal connaître mes nouveaux pouvoirs. Ne prends pas ce risque."
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/EntertainingOnerousMosquitoOMGScoots-IrfPjFrsHb3S6bGm",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Ok facile Le problème c'est qu'il suffit d'une seule vague de zone au sol pour que je sois dead que je sois dead Ok rayon C'était sur la phase 1 en fait les zones au sol j'ai l'impression Vu qu'il a d"
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/LongLivelyNostrilGrammarKing-LktozAlWsyMaMFAH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il y a eu le team du bouclier et il m'a mis moins 140. J'ai mon bouclier. Ah non, mon bouclier n'est pas équipé. Ok les gars, j'avais pas vu les gars. J'ai bloqué avec mon poignet. Alors en gros, là j"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17283,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
