@@ -785,6 +785,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T19:03:14Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear rage et soupçonne ses coéquipiers de se cacher en se faisant passer pour des pigeons sur Valorant, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/florence/clip/DullBelovedWolfHassanChop-rtJDBS5AKEElqH0d",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jezu_lol/clip/AmericanInterestingCheetahAllenHuhu-gKrs5h5MCnBi4xGs",
+      "streamer": "jezu_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CautiousSingleSoybeanDxAbomb-RJ1s4rBl2Hhj43QR",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/YummyMildQueleaNomNom-VxvhyQh09P1WtfvY",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/RockyObedientWolverineGOWSkull-5Ma8G9zbCG_iues3",
+      "streamer": "khadim",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/florence/clip/DullBelovedWolfHassanChop-rtJDBS5AKEElqH0d",
+      "note": 4,
+      "rire_s": 5.8,
+      "parole": "J'ai pas écouté c'est quoi le pacte qu'on doit signer que du coup je vais me rattacher à l'idée de finir sa douche à l'eau froide que c'est bien pour le corps, que ça raffermit la peau etc et tout et "
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
+      "note": 7,
+      "rire_s": 1.0,
+      "parole": "Aïe aïe aïe aïe aïe coup ça a donné l'information à Doagby, Doagby qu'il va peut-être pouvoir faire le mouv moi je casse tes couilles je vais le fumer Il va pas te lâcher Il va pas te lâcher lui Il va"
+     },
+     {
+      "url": "https://www.twitch.tv/jezu_lol/clip/AmericanInterestingCheetahAllenHuhu-gKrs5h5MCnBi4xGs",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est mon Penta le dis c'est mon Penta le dis vous me croyez pas les gars J'vous le dis c'est mon Penta"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CautiousSingleSoybeanDxAbomb-RJ1s4rBl2Hhj43QR",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Putain Mais c'est sérieux ça Mais pourquoi faire Mais pourquoi faire Mais va te faire foutre à faire des trucs comme ça Mais il y avait 3 putain Non j'avoue qu'il y avait 3 J'ai cru qu'il y avait 1 my"
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/RockyObedientWolverineGOWSkull-5Ma8G9zbCG_iues3",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Bon, c'est tout. Toutourou. Tchiquipr. C'est moi. Qu'est-ce qu'il dit, Corbon ? T'appelles comment ? Moi, je m'appelle Toutourou. Tchiquipr. Mais il fait le baiser. Mais c'est qui ce MJ ? C'est un MJ."
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/YummyMildQueleaNomNom-VxvhyQh09P1WtfvY",
+      "note": 3,
+      "rire_s": 2.4,
+      "parole": "Oh oh, ça va bien ? Cette fois-ci, je vais prendre le check."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18390,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
