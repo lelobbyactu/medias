@@ -2054,6 +2054,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-28T05:03:10Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'amuse d'une gestion de stamina lunaire et laisse le choix au tchat sur ses prochaines améliorations, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tonton/clip/AntediluvianAliveGarbagePartyTime--NErHN79O4PUO--F",
+      "streamer": "tonton",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KitschyNimbleFriesOMGScoots-zqaxgEf7TRZX8ctI",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KitschyNimbleFriesOMGScoots-zqaxgEf7TRZX8ctI",
+      "note": 7,
+      "rire_s": 4.4,
+      "parole": "fait, le dev est à l'écoute de la communauté. La communauté, c'est lui-même, frérot. Il sait que lui, il fait chier. Je suis un bout de souffle, t'as vu, il y a une vraie gestion de stamina. Claude au"
+     },
+     {
+      "url": "https://www.twitch.tv/tonton/clip/AntediluvianAliveGarbagePartyTime--NErHN79O4PUO--F",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est vrai, peut-être faut que je commence à faire du bait. Peut-être qu'il faut que je commence à faire du bait. Je vais regarder la caméra comme ça, puis je vais faire. Une année après. Est-ce qu'on"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16807,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
