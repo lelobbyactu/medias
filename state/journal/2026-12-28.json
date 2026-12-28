@@ -2564,6 +2564,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T11:03:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/IronicArtisticTrayEagleEye-fXtqf-cZyvtB3q7X",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/AmazingDaintyBatteryDogFace-Hgv4mdQj7Fs4atqm",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CoweringSucculentLeopardBudStar-_Unk1XkPujPiExhs",
+      "streamer": "chesscomfr",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/IronicArtisticTrayEagleEye-fXtqf-cZyvtB3q7X",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "Bah j'en avais plus. Ah bah le rat. Le rat qui a failli nous troll hein. Ah non arrêt. Mec ça a tiré droit. Ça les a canner les flics. vrai que ça a tiré droit. Mais c'est bon là maintenant les gars c"
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CoweringSucculentLeopardBudStar-_Unk1XkPujPiExhs",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "range le fou en B1, tu n'as pas d'attaque, tu n'as rien et c'est avant que tu t'aies raté. Il ne fallait pas sacrifier le pion comme ça. Après, j'ai rien compris à la partie. Magnus qui lui répond vu,"
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/AmazingDaintyBatteryDogFace-Hgv4mdQj7Fs4atqm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "le loup il a fait comme ça et il est allé vers la plage là-haut il est allé vers village ferme et par exemple ton loup il courait après qui à la fin de la nuit ? il courait à la fin de la nuit il étai"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17017,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
