@@ -318,6 +318,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T17:34:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme en direct devant la scène culte de Star Wars et rejoue la réplique d'Anakin, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BoredInnocentStapleDoritosChip-8MGSyrTyohGSRZnM",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/ObliviousSparklyStorkBibleThump-1qdUHZWlkexBHtqm",
+      "streamer": "theguill84",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/LivelyAgitatedCaterpillarPeoplesChamp-1vnMzIWsYCEGEru1",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/HilariousVenomousAnacondaSoonerLater-cCFWPv8612C2CCWR",
+      "streamer": "lestwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/SpineyWanderingSalamanderPlanking-joSqY2OWfCZAZD7O",
+      "streamer": "aloonea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CourteousPunchyDadDxAbomb-_joCw81hOQPnb3FM",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BoredInnocentStapleDoritosChip-8MGSyrTyohGSRZnM",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Merde les gars, j'ai fait un petit peu le ménage, j'arrive. Man en 2008. Dans les films, de quel métal est fait le bouclier de Captain America ? La réponse, Vibranium. C'est le métal extraterrestre du"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CourteousPunchyDadDxAbomb-_joCw81hOQPnb3FM",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Tu sens une grande frayeur en toi, Skywalker. Tu as de la haine. Tu as de la colère. Mais tu ne t'en serres pas. Oui. Oh là là là là. Oh oui, Anakin. Très bien. Élimine-le. Tue-le maintenant. Je ne de"
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/ObliviousSparklyStorkBibleThump-1qdUHZWlkexBHtqm",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Tiens, ça fait 4 coeurs maintenant Sinon on fight comme ça en vrai, il y a un concept hein, regarde C'est un concept de fight comme ça en vrai Attends mais t'as pas d'arc mais attends elle a pas d'arc"
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/SpineyWanderingSalamanderPlanking-joSqY2OWfCZAZD7O",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "te jure que je pense qu'il y a une photo pas mal à prendre genre."
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/LivelyAgitatedCaterpillarPeoplesChamp-1vnMzIWsYCEGEru1",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "parti ! Ils sont forts sont forts les enculés Ils sont forts En fait tu le voyais il était allongé comme ça Tu le voyais par la tranche voyais sa tête il était allongé s'envoyait Les gars ça s'envoie "
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/HilariousVenomousAnacondaSoonerLater-cCFWPv8612C2CCWR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vrai, il y a un truc où je suis fier de fou, c'est que Liam et moi, à l'époque on a commencé les réseaux, pas beaucoup de personnes pensaient qu'on allait réussir dans notre entourage proche, des anci"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18397,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
