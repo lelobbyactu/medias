@@ -2210,6 +2210,26 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-28T07:25:47Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n❌ AntoineDaniel pète un câble en direct en enquêtant sur un PNJ qui lâche un pet sur GTA 6 : 3.0/10, Moment datant de plus de 6 jours (153 h), sans actualité ni demande particulière du public FR, et ne s'agissant pas de GTA 6.\n✅ Kameto craque :   « J'ai *31 ans* ! » · 16:9 · 8/10 · file · au juge Claude\n✅ Michou débloque le *Brawl Pass* plus tôt · 9:16 · 9/10 · file · au juge Claude\nFile : {\"en_attente\": 52, \"pris\": 0, \"publie\": 0, \"expire\": 34, \"ecarte\": 1}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 6,
+     "tokens": 49677,
+     "modeles": {
+      "gemini-3.6-flash": 1,
+      "gemini-3-flash-preview": 2,
+      "gemini-flash-lite-latest": 3
+     }
+    }
+   }
   }
  ]
 }
