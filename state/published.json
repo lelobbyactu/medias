@@ -4547,13 +4547,31 @@
   },
   {
    "id": "0149-28_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Michou annonce reprendre Brawl Stars à zéro en direct",
    "origin": "michou",
    "source_tweet": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
    "queue_id": "c-20261227-2333-michou-reprend-brawl-stars-zero-2026-12",
-   "reserved_at_utc": "2026-12-28T12:12:11Z"
+   "reserved_at_utc": "2026-12-28T12:12:11Z",
+   "clip": {
+    "url": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "michou-reprend-brawl-stars-zero-2026-12-27",
+   "expires_at_utc": "2026-12-29T10:47:44Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-28T12:15:28Z",
+   "titre": "Michou recommence Brawl Stars à *zéro* en direct",
+   "legende": "Michou abandonne son gros compte pour tout recommencer au niveau 1. Tu penses qu'il a raison de recommencer ?\n\nClip : twitch.tv/michou\n\n#michou #brawlstars #twitchfr #gaming #jeuxvideo",
+   "titres_alt": [
+    "Michou abandonne son compte *Brawl Stars* en live",
+    "Pourquoi Michou repart de *zéro* sur Brawl Stars"
+   ],
+   "judge_score": "8/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
