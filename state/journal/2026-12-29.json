@@ -1637,6 +1637,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T23:03:06Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mizitw/clip/HeadstrongAbstruseRadishPMSTwin-_MKkz1ghG8xBs6LB",
+      "streamer": "mizitw",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/demss9k/clip/ObedientLongMetalEagleEye-RsCPnkIuUHKscyd9",
+      "streamer": "demss9k",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mizitw/clip/HeadstrongAbstruseRadishPMSTwin-_MKkz1ghG8xBs6LB",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "peut-être tombe. Euh... Comment faire ? Y'avait des arbres, des poteaux de partout ! Et à gauche, à droite, j'peux pas, y'a le poteau... Ah, mais c'est pas à droite ! Oh, j'espère que je vais faire lé"
+     },
+     {
+      "url": "https://www.twitch.tv/demss9k/clip/ObedientLongMetalEagleEye-RsCPnkIuUHKscyd9",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Cliff Farmer, ouais, je m'en vais aller."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16595,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
