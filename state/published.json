@@ -4489,7 +4489,20 @@
    ],
    "judge_score": "8/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Kameto s'emporte contre son chat qui le traite d'aigri car il ne comprend pas un délire sur des photos Hinge, revendiquant son droit à ne pas simuler de réaction à 31 ans.",
+    "raison": "Moment de tension authentique d'un top streamer de la liste blanche, avec une punchline claire dès le début.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": "pas de place pour un cadre 4:3 hors de la webcam → secours make_reel.py (16:9, Instagram + TikTok)"
+   }
   }
  ]
 }
