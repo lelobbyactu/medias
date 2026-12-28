@@ -414,6 +414,222 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T18:03:54Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/justfunkyy/clip/AdventurousShinyDoveNotLikeThis-yuSU3-eFlZjx21jT",
+      "streamer": "justfunkyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/justfunkyy/clip/DifficultTastyStinkbugFunRun-nX6G0HHdaJhfaOQY",
+      "streamer": "justfunkyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/ComfortableDistinctSangKappaRoss-qe2m_cTXq0IkMpeX",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PlacidInspiringCocoa4Head-jj0b20dDX4Twmk7q",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/VainSmallNarwhalSeemsGood-k9cnTQTKc7CUhz3u",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/TameToughBeaverTheThing-rseuE1Ub0r6t4n8T",
+      "streamer": "clara_doxal",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/justfunkyy/clip/DifficultTastyStinkbugFunRun-nX6G0HHdaJhfaOQY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "En plus je bug tellement fort mais pourquoi ça bug autant ? Il se passe quoi là ? Faises WarTech !"
+     },
+     {
+      "url": "https://www.twitch.tv/justfunkyy/clip/AdventurousShinyDoveNotLikeThis-yuSU3-eFlZjx21jT",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "War Tech ! Dommage c'est pas une tête ça. Il va revenir. Ok les gars, 3, 2, 1... Cartin 59 ! Ah mais j'ai plus de place sur mon PC, ça enregistre pas bordel, j'suis dépité !"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PlacidInspiringCocoa4Head-jj0b20dDX4Twmk7q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Voilà, merci, il existe. Ma petite sœur hier, on lui a fait croire qu'il existait de toute façon. On a déguisé quelqu'un de ma famille en Père Noël. On lui a mis de la mousse à raser. Il s'est habillé"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/ComfortableDistinctSangKappaRoss-qe2m_cTXq0IkMpeX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est bien, vraiment, c'est super. Oh, le bâtard. Oh, non !"
+     },
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/TameToughBeaverTheThing-rseuE1Ub0r6t4n8T",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Au moins c'est calé, au moins c'est calé, voilà, j'ai l'impression, voilà, bon, ça aille, je comprends toujours pas pourquoi il y avait un filtre sur la piste au son, je suis désolée pour ce contre-te"
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/VainSmallNarwhalSeemsGood-k9cnTQTKc7CUhz3u",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Perdez pas hein, sinon on a honte. Ah non mais jamais en paire. Jamais en paire vous êtes fous quoi. Tu les vois ? Je vois rien du tout pour l'instant. Je vois des mecs en dessous mais ils ont le pire"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18036,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
