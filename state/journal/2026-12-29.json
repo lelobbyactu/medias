@@ -1689,6 +1689,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T23:33:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou annonce la sortie de sa map Fortnite en direct, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/DarlingTubularDunlinOpieOP-ojq1IsVITtUc3x4c",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ViscousMistyPizzaWOOP-bYXU5_SHapSCqz4-",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/AstuteBillowingSheepKappaClaus-XaR_Pa6DeKKtaG-b",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/AstuteBillowingSheepKappaClaus-XaR_Pa6DeKKtaG-b",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Ceux qui ne savent pas encore, les amis. Je vais pouvoir enlever le chrono. J'ai sorti une map Fortnite. Minigames pillard. Et les gars, le mode pillard est exceptionnel. Je sais que vous kiffez le mo"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ViscousMistyPizzaWOOP-bYXU5_SHapSCqz4-",
+      "note": 5,
+      "rire_s": 0.5,
+      "parole": "est au tp riven il m'a dit qu'elle est l'eau je être dans ce moment-là ok ça doit une gueule de sais plus et était trop fort il t'a fait sucer ce que je faisais à son balle mais après tu as tu tu es u"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/DarlingTubularDunlinOpieOP-ojq1IsVITtUc3x4c",
+      "note": 5,
+      "rire_s": 1.0,
+      "parole": "Encore dernière. Bien joué, Manu ! n'a rien dit du tout. Continue à jouer avec nous, Lydia. Il a dit que tu étais encore dernière, mais il est juste méchant. Parce qu'il est triste dans sa vie. Non, j"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17505,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
