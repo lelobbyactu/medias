@@ -2411,6 +2411,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-28T10:03:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/InventiveVictoriousAardvarkPanicVis-trbbTT61_QmXXPT1",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/pasdebol_tft/clip/TawdryAgreeableSaladGingerPower-CDvkTt7Jsy1g8Hjb",
+      "streamer": "pasdebol_tft",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/InventiveVictoriousAardvarkPanicVis-trbbTT61_QmXXPT1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je ne sais pas, je trouverais un truc. Dernier live avant le feu d'artifice. Tiwo ? Ah non, il n'y en a pas d'wo, non. Les raids sont clean, il n'y a plus rien à faire sur Wo. C'est fini. Pixel Surviv"
+     },
+     {
+      "url": "https://www.twitch.tv/pasdebol_tft/clip/TawdryAgreeableSaladGingerPower-CDvkTt7Jsy1g8Hjb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fait dans tous les cas j'ai envie de débloquer comment elle s'appelle Thalia en fait donc faut que je la garde et faut que je garde truc d'ailleurs Attends Thalia c'est à quel niveau qu'on peut la déb"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16843,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
