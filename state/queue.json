@@ -833,14 +833,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 984,
     "releve_utc": "2026-12-26T08:32:24Z"
    },
    "live_id": "2965147275",
-   "live_s": 2462
+   "live_s": 2462,
+   "closed_at_utc": "2026-12-28T20:03:02Z"
   },
   {
    "id": "c-20261226-0902-itachi-alliance-skins-inoxtag-fortnite-2",
@@ -3454,6 +3455,44 @@
    },
    "live_id": "2967028140",
    "live_s": 3825
+  },
+  {
+   "id": "c-20261228-2003-michou-brawl-pass-trophees-astuce-2026-1",
+   "added_at_utc": "2026-12-28T20:03:02Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Michou galère sur Brawl Stars en direct en réalisant qu'il n'a pas encore débloqué le pass brawl",
+   "topic_key": "michou-brawl-pass-trophees-astuce-2026-12-27",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/ExuberantAnimatedBorkMVGame--OqEmoTR0ZIbMV4s",
+   "primary_source": "https://www.twitch.tv/michou/clip/ExuberantAnimatedBorkMVGame--OqEmoTR0ZIbMV4s",
+   "source_time_utc": "2026-12-28T09:12:47Z",
+   "expires_at_utc": "2027-01-04T09:12:47Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/ExuberantAnimatedBorkMVGame--OqEmoTR0ZIbMV4s",
+   "media_repo_path": "",
+   "angle": "Michou panique en direct en cherchant l'icône du pass brawl sur Brawl Stars",
+   "titles": [
+    "Michou panique en direct sur Brawl Stars en réalisant qu'il n'a toujours pas le pass brawl",
+    "Quand Michou se trompe sur les récompenses du pass gratuit dans Brawl Stars"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 317,
+    "releve_utc": "2026-12-28T20:02:58Z"
+   },
+   "live_id": "2970471952",
+   "live_s": 1371
   }
  ]
 }
