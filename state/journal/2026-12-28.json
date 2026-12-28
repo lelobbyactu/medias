@@ -2463,6 +2463,107 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T10:33:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PeppyBoredAntSwiftRage-lVL5vtrAdfHJIfLq",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/JoyousLazyDootFailFish-Al2KZnq4iJpp3kNa",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/krl_stream/clip/SullenSavorySnailSSSsss-P7n03No1dAW2XKAV",
+      "streamer": "krl_stream",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/SuperFaithfulFlamingoCoolStoryBro-gdfP_uzJGFJoi2j8",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/SlipperyTangibleFloofNotATK-7SlvSqjmNaU6jl9J",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/PlausibleAmericanPotatoNotATK-GuTMKTrn77Hvov3G",
+      "streamer": "traytonlol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/FineRoughWallabyPogChamp-dbOLwD0wWrKKBt5_",
+      "streamer": "payriixx",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/JoyousLazyDootFailFish-Al2KZnq4iJpp3kNa",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Can't tell who's to well That's unfortunate. I think I've had an airspray things have been different but"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/PeppyBoredAntSwiftRage-lVL5vtrAdfHJIfLq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Avancez ! T'avancez ! Rack avance ! Avancez bordel ! Avancez gros ! Avance ! T'avancez ! Avancez Zappi !"
+     },
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/SlipperyTangibleFloofNotATK-7SlvSqjmNaU6jl9J",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pour mon streamer préféré. Merci Mel pour les 10èb. Préféré. Non. Réponds, live. 2026. Merci Mel pour les 10èb. Voilà ! Connard. tu parles. Super."
+     },
+     {
+      "url": "https://www.twitch.tv/krl_stream/clip/SullenSavorySnailSSSsss-P7n03No1dAW2XKAV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas vrai le dans la boîte aux lettres j'avais le le clavier sony Le clavier sony clavier sony là je vais pouvoir je vais pouvoir donner le qwerty Ils m'ont renvoyé un azarty l'ai renvoyé à cinq mois m"
+     },
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/PlausibleAmericanPotatoNotATK-GuTMKTrn77Hvov3G",
+      "note": 4,
+      "rire_s": 3.9,
+      "parole": "Léonard ? Léonard, pas avec Blitzcrank n'hésite pas ! fait ça ! ne peux pas dire manque Sivir Akchan l'a, il l'a, il l'a Sivir Akchan, lancer Skidshot Oui ? Oui ! C'est qui lui là ? Non c'est qui lui "
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/FineRoughWallabyPogChamp-dbOLwD0wWrKKBt5_",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "vite un malade dégâts mais belles pour toi je pas je peux pas je pas"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18253,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
