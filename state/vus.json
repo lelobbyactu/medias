@@ -2,22 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-21T00:41:06Z",
-   "url": "https://www.twitch.tv/zerator/clip/TentativeSquareHerringDAESuppy-VJU6bpOSOh3uTtl_",
-   "compte": "zerator",
-   "sujet": "Zerator POV imposteur",
-   "raison": "Score trop faible ou moment peu marquant en dehors du stream",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-21T00:41:06Z",
-   "url": "https://www.twitch.tv/wankilstudio/clip/CallousCarefulOryxFloof-pdoYkJxYD-usTrDl",
-   "compte": "wankilstudio",
-   "sujet": "Wankil Studio test publicitaire Silver Palace",
-   "raison": "Exclusion : placement de produit / publicité explicite dans le clip",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-21T02:31:35Z",
    "url": "https://www.twitch.tv/gotaga/clip/YawningBovineDurianFreakinStinkin-zZRG5q_vhiOZ7wr1",
    "compte": "gotaga",
@@ -6008,6 +5992,30 @@
    "sujet": "Loupiote3 lecture chat et fail",
    "raison": "Streameuse non suivie sous le seuil de stats et moment un peu confus sans traction notable.",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-28T02:04:48Z",
+   "url": "https://www.twitch.tv/kylio0o/clip/KawaiiPrettyFriseeNinjaGrumpy-h1ZweCpswvz9Gj0S",
+   "compte": "kylio0o",
+   "sujet": "Kylio0o action GTA V",
+   "raison": "Streamer non connu et stats insuffisantes sur un extrait de gameplay classique",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-28T02:04:48Z",
+   "url": "https://www.twitch.tv/mawkzy_/clip/SmoggyFastTrayPJSalt-7oQ0ovdWlw6k15q7",
+   "compte": "mawkzy_",
+   "sujet": "Mawkzy_ dédicace Rocket League",
+   "raison": "Streamer peu connu et moment sans enjeux majeurs pour le public général",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-28T02:04:48Z",
+   "url": "https://www.twitch.tv/furl3x/clip/RamshackleEasyAxeWow-Er_ZP03DNnhoukg8",
+   "compte": "furl3x",
+   "sujet": "FURL3X modificateurs Escape From Tarkov",
+   "raison": "Streamer inconnu et sujet trop niche (builds Tarkov)",
+   "score": 3
   }
  ]
 }
