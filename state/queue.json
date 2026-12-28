@@ -69,12 +69,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1635,
     "releve_utc": "2026-12-24T12:32:47Z"
-   }
+   },
+   "closed_at_utc": "2026-12-28T17:04:07Z"
   },
   {
    "id": "c-20261224-1404-byilhann-panique-jeu-horreur-roblox-2026",
@@ -1266,45 +1267,6 @@
    },
    "live_id": "2965119635",
    "live_s": 9587
-  },
-  {
-   "id": "c-20261226-1633-humility-faux-viewer-abonnement-vulgarit",
-   "added_at_utc": "2026-12-26T16:33:44Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "Humility recadre violemment un faux viewer qui menace de retirer son abonnement pour vulgarité",
-   "topic_key": "humility-faux-viewer-abonnement-vulgarite-2026-12-22",
-   "origin": "humility",
-   "source_tweet": "https://www.twitch.tv/humility/clip/RelievedPerfectScallionChefFrank-6_cmfn94QQEzW10q",
-   "primary_source": "https://www.twitch.tv/humility/clip/RelievedPerfectScallionChefFrank-6_cmfn94QQEzW10q",
-   "source_time_utc": "2026-12-22T15:31:50Z",
-   "expires_at_utc": "2026-12-24T03:31:50Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "humility"
-   ],
-   "media_url": "https://www.twitch.tv/humility/clip/RelievedPerfectScallionChefFrank-6_cmfn94QQEzW10q",
-   "media_repo_path": "",
-   "angle": "Humility grille un faux viewer qui ment sur son ancienneté et l'envoie balader en direct : « Gros menteur de merde, va te faire foutre »",
-   "titles": [
-    "Il ment sur son abonnement en direct, Humility le grille et le recadre sèchement",
-    "« Tu n'as jamais été sub » : Humility détruit un viewer en plein live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 501,
-    "releve_utc": "2026-12-26T16:33:38Z"
-   },
-   "live_id": "2965759721",
-   "live_s": 13440,
-   "closed_at_utc": "2026-12-26T17:02:38Z"
   },
   {
    "id": "c-20261226-1804-domingo-bloque-calcul-7-fois-6-2026-12-2",
