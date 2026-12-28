@@ -1488,6 +1488,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-28T00:03:06Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear compare les joueurs de World of Warcraft à quelqu'un qui gratte une guitare pendant 500 heures, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/yumapics/clip/EncouragingGrotesqueHornetFUNgineer-CcGPdaCuwT-6T2CH",
+      "streamer": "yumapics",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/TiredBenevolentAniseTakeNRG-n67cPLM3e5E5ySZE",
+      "streamer": "benzaie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/ManlyPeacefulCookiePeanutButterJellyTime-pqDYCkTMQL7WcDXL",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/ManlyPeacefulCookiePeanutButterJellyTime-pqDYCkTMQL7WcDXL",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "je me dis c'est comme un instrument de musique finalement tu peux mettre un instrument de musique dans les mains d'un mec et il va juste faire pendant 500 heures et il kiffe et il a kiffé genre là mec"
+     },
+     {
+      "url": "https://www.twitch.tv/yumapics/clip/EncouragingGrotesqueHornetFUNgineer-CcGPdaCuwT-6T2CH",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Une racaille, mais arrêtez, mes amours, arrêtez, on ne fréquente pas des racailles, ça ne va pas ou quoi, arrêtez, vous croyez quoi, vous croyez quoi, vous croyez, moi je fréquente des racailles, mais"
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/TiredBenevolentAniseTakeNRG-n67cPLM3e5E5ySZE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je vous remercie, mes amis. Vous n'étiez pas arrivés à temps. Ma mort aurait été lente, mais certaine. Je trouve que les films n'ont pas eu les couilles de nous faire ça. Un putain de piaf géant qui f"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17152,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
