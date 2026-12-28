@@ -2806,6 +2806,104 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-28T13:03:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy s'étrangle presque et lâche qu'il est bourré en plein live, 8)\nAjoutés à un sujet déjà en file : c-20261228-0402-jltomy-craquage-fatigue-equipe-direct-20\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpossibleRoundNewtJonCarnage-qz0___faLJxAzeaT",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/StrangeBeautifulCrowUnSane-n8koj8EkmKwZQbMo",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BovineTriumphantKittenEleGiggle-mY9iSYgpSPLGmppR",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/DrabAwkwardPenguinM4xHeh-VgcTgbIN2xY62D5U",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sundae/clip/QuaintAbstemiousYogurtCharlieBitMe-Yu7-KcHks443YoiL",
+      "streamer": "sundae",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AliveAdorablePeafowlNononoCat-9bMtKogL-aBMWKzt",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AliveAdorablePeafowlNononoCat-9bMtKogL-aBMWKzt",
+      "note": 8,
+      "rire_s": 6.3,
+      "parole": "Oh Wallah ! que tu fais ? en train de m'étrangler là Arrête ! Arrête ! Il refait le clip ! putain, en fait il y a truc suis bourré !"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/StrangeBeautifulCrowUnSane-n8koj8EkmKwZQbMo",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "se fight avec les flics. C'était le moment les gars, c'était le moment. Mec, t'imagines même pas, j'ai eu un 100% connect gros. Go loot et on se casse. Bah voilà, tu vois."
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BovineTriumphantKittenEleGiggle-mY9iSYgpSPLGmppR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pourquoi tu ne remplaces pas Qozy pour le kick-off ? J'ai soumis ma candidature à Squeezie et Brox, mais ils n'ont pas dénié la lière. J'ai pris ça comme un infâme manque de respect, mais bon, c'est p"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpossibleRoundNewtJonCarnage-qz0___faLJxAzeaT",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "rase-toi, la barbe non les gars, je suis beau non suis pas beau plaît pas là ? je plais pas là arrêtez je suis magnifique là je suis beau non ? vous aimez pas ? charismatique de ouf en mode en mode ba"
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/DrabAwkwardPenguinM4xHeh-VgcTgbIN2xY62D5U",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Jeu d'horreur parce que Precia est là, la pauvre. Ah oui, In Silence avec Precia. Mon rêve. Mon rêve."
+     },
+     {
+      "url": "https://www.twitch.tv/sundae/clip/QuaintAbstemiousYogurtCharlieBitMe-Yu7-KcHks443YoiL",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "Oui, tu as envoyé la Mario Store, mais je ne comprends pas que ce soit ça. Oui, je te l'ai dit, ça. Il faut qu'on arrive à Régen Mana, les gars, c'est pas mal. Non, je n'ai pas le bon Il faut que j'ar"
+     }
+    ],
+    "file_fusions": [
+     "c-20261228-0402-jltomy-craquage-fatigue-equipe-direct-20"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18317,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
