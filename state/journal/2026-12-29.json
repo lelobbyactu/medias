@@ -2688,6 +2688,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T08:32:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme avoue en direct avoir fait caca dans un seau par erreur et devoir tout nettoyer, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SpeedyBlightedCaterpillarCharlietheUnicorn-R13FHvRVFwMrb4o1",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PreciousGloriousStinkbugNononoCat-UXAToku8oe1VBX1L",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpartialSlipperyAppleAllenHuhu-e1Q2Db1pQeuQp76S",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PreciousGloriousStinkbugNononoCat-UXAToku8oe1VBX1L",
+      "note": 5,
+      "rire_s": 1.5,
+      "parole": "Ça veut dire que ça a explosé de partout, mais mes yeux, a explosé, frère. normal, c'est honnête, avec la cloche, la cloche, elle n'est pas satisfaisante. Je vais les faire modifier. Mais j'aime bien "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/ImpartialSlipperyAppleAllenHuhu-e1Q2Db1pQeuQp76S",
+      "note": 8,
+      "rire_s": 1.5,
+      "parole": "Et donc, il fallait raccorder l'eau, prendre de l'eau, de l'étang pour mettre dans le toilette. Ouais. Et donc, il y avait un seau. Ouais. Et moi, j'ai chié dans le seau. Ça veut dire que tu as posé t"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/SpeedyBlightedCaterpillarCharlietheUnicorn-R13FHvRVFwMrb4o1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh, oui. Oh, oui. Ah, dang it. Oh, mon Dieu, bro. Help."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17352,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
