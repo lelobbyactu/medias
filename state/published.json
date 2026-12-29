@@ -4618,13 +4618,31 @@
   },
   {
    "id": "0150-29_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Joueur du Grenier s'emporte et hurle en direct après une phrase lunaire sur la fertilisation",
    "origin": "joueur_du_grenier",
    "source_tweet": "https://www.twitch.tv/joueur_du_grenier/clip/EnticingAmazonianClipsdadBlargNaut-SgKFR4DXQUdG9HTJ",
    "queue_id": "c-20261229-0133-joueur-du-grenier-fertilisation-hurlemen",
-   "reserved_at_utc": "2026-12-29T07:20:20Z"
+   "reserved_at_utc": "2026-12-29T07:20:20Z",
+   "clip": {
+    "url": "https://www.twitch.tv/joueur_du_grenier/clip/EnticingAmazonianClipsdadBlargNaut-SgKFR4DXQUdG9HTJ",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "joueur-du-grenier-fertilisation-hurlement-direct-2026",
+   "expires_at_utc": "2027-01-03T15:59:11Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-29T07:21:37Z",
+   "titre": "JDG réussit la *course* | ultime de la vie",
+   "legende": "Joueur du Grenier a enfin réussi à fertiliser l'ovule en direct sur Twitch. Tu penses que c'est le jeu le plus absurde de l'année ?\n\nClip : twitch.tv/joueur_du_grenier\n\n#joueurdugrenier #jdg #twitchfr #gaming #humour",
+   "titres_alt": [
+    "JDG féconde un *ovule* | en plein stream Twitch",
+    "JDG pète un *câble* | après sa victoire ultime"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
