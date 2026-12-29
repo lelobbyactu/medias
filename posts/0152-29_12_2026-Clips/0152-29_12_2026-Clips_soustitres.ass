@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.44,0:00:00.88,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BILLY,{\c&HFFFFFF&} BILLY, BILLY, BILLY,
+Dialogue: 0,0:00:00.88,0:00:01.10,Sub,,0,0,0,,{\pos(540,1428)}BILLY, {\c&H3DFFF2&}BILLY,{\c&HFFFFFF&} BILLY, BILLY,
+Dialogue: 0,0:00:01.10,0:00:01.42,Sub,,0,0,0,,{\pos(540,1428)}BILLY, BILLY, {\c&H3DFFF2&}BILLY,{\c&HFFFFFF&} BILLY,
+Dialogue: 0,0:00:01.42,0:00:01.68,Sub,,0,0,0,,{\pos(540,1428)}BILLY, BILLY, BILLY, {\c&H3DFFF2&}BILLY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.68,0:00:02.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ON{\c&HFFFFFF&} JOUE AU MÊME POSTE.
+Dialogue: 0,0:00:02.42,0:00:02.56,Sub,,0,0,0,,{\pos(540,1428)}ON {\c&H3DFFF2&}JOUE{\c&HFFFFFF&} AU MÊME POSTE.
+Dialogue: 0,0:00:02.56,0:00:02.66,Sub,,0,0,0,,{\pos(540,1428)}ON JOUE {\c&H3DFFF2&}AU{\c&HFFFFFF&} MÊME POSTE.
+Dialogue: 0,0:00:02.66,0:00:02.80,Sub,,0,0,0,,{\pos(540,1428)}ON JOUE AU {\c&H3DFFF2&}MÊME{\c&HFFFFFF&} POSTE.
+Dialogue: 0,0:00:02.80,0:00:03.20,Sub,,0,0,0,,{\pos(540,1428)}ON JOUE AU MÊME {\c&H3DFFF2&}POSTE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.20,0:00:03.24,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} METS AU MOINS
+Dialogue: 0,0:00:03.24,0:00:03.36,Sub,,0,0,0,,{\pos(540,1428)}JE {\c&H3DFFF2&}METS{\c&HFFFFFF&} AU MOINS
+Dialogue: 0,0:00:03.36,0:00:03.46,Sub,,0,0,0,,{\pos(540,1428)}JE METS {\c&H3DFFF2&}AU{\c&HFFFFFF&} MOINS
+Dialogue: 0,0:00:03.46,0:00:03.64,Sub,,0,0,0,,{\pos(540,1428)}JE METS AU {\c&H3DFFF2&}MOINS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.64,0:00:03.80,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}UN{\c&HFFFFFF&} BUT PAR MATCH.
+Dialogue: 0,0:00:03.80,0:00:03.94,Sub,,0,0,0,,{\pos(540,1428)}UN {\c&H3DFFF2&}BUT{\c&HFFFFFF&} PAR MATCH.
+Dialogue: 0,0:00:03.94,0:00:04.18,Sub,,0,0,0,,{\pos(540,1428)}UN BUT {\c&H3DFFF2&}PAR{\c&HFFFFFF&} MATCH.
+Dialogue: 0,0:00:04.18,0:00:04.52,Sub,,0,0,0,,{\pos(540,1428)}UN BUT PAR {\c&H3DFFF2&}MATCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.52,0:00:04.66,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} SEUL BUT DU MATCH,
+Dialogue: 0,0:00:04.66,0:00:04.82,Sub,,0,0,0,,{\pos(540,1428)}LE {\c&H3DFFF2&}SEUL{\c&HFFFFFF&} BUT DU MATCH,
+Dialogue: 0,0:00:04.82,0:00:04.96,Sub,,0,0,0,,{\pos(540,1428)}LE SEUL {\c&H3DFFF2&}BUT{\c&HFFFFFF&} DU MATCH,
+Dialogue: 0,0:00:04.96,0:00:05.10,Sub,,0,0,0,,{\pos(540,1428)}LE SEUL BUT {\c&H3DFFF2&}DU{\c&HFFFFFF&} MATCH,
+Dialogue: 0,0:00:05.10,0:00:05.30,Sub,,0,0,0,,{\pos(540,1428)}LE SEUL BUT DU {\c&H3DFFF2&}MATCH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.30,0:00:05.42,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}C'EST{\c&HFFFFFF&} MOI QUI L'AI
+Dialogue: 0,0:00:05.42,0:00:05.48,Sub,,0,0,0,,{\pos(540,1428)}C'EST {\c&H3DFFF2&}MOI{\c&HFFFFFF&} QUI L'AI
+Dialogue: 0,0:00:05.48,0:00:05.62,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI {\c&H3DFFF2&}QUI{\c&HFFFFFF&} L'AI
+Dialogue: 0,0:00:05.62,0:00:05.72,Sub,,0,0,0,,{\pos(540,1428)}C'EST MOI QUI {\c&H3DFFF2&}L'AI{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.72,0:00:06.06,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MARQUÉ.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.06,0:00:06.24,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FERME{\c&HFFFFFF&} TA CHATTE.
+Dialogue: 0,0:00:06.24,0:00:06.44,Sub,,0,0,0,,{\pos(540,1428)}FERME {\c&H3DFFF2&}TA{\c&HFFFFFF&} CHATTE.
+Dialogue: 0,0:00:06.44,0:00:07.40,Sub,,0,0,0,,{\pos(540,1428)}FERME TA {\c&H3DFFF2&}CHATTE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.40,0:00:07.60,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}FERME{\c&HFFFFFF&} UN PEU TA CHATTE,
+Dialogue: 0,0:00:07.60,0:00:07.70,Sub,,0,0,0,,{\pos(540,1428)}FERME {\c&H3DFFF2&}UN{\c&HFFFFFF&} PEU TA CHATTE,
+Dialogue: 0,0:00:07.70,0:00:07.82,Sub,,0,0,0,,{\pos(540,1428)}FERME UN {\c&H3DFFF2&}PEU{\c&HFFFFFF&} TA CHATTE,
+Dialogue: 0,0:00:07.82,0:00:07.94,Sub,,0,0,0,,{\pos(540,1428)}FERME UN PEU {\c&H3DFFF2&}TA{\c&HFFFFFF&} CHATTE,
+Dialogue: 0,0:00:07.94,0:00:08.22,Sub,,0,0,0,,{\pos(540,1428)}FERME UN PEU TA {\c&H3DFFF2&}CHATTE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.22,0:00:08.34,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}GROS{\c&HFFFFFF&} SUCEUR DE TU PEUX
+Dialogue: 0,0:00:08.34,0:00:08.64,Sub,,0,0,0,,{\pos(540,1428)}GROS {\c&H3DFFF2&}SUCEUR{\c&HFFFFFF&} DE TU PEUX
+Dialogue: 0,0:00:08.64,0:00:09.14,Sub,,0,0,0,,{\pos(540,1428)}GROS SUCEUR {\c&H3DFFF2&}DE{\c&HFFFFFF&} TU PEUX
+Dialogue: 0,0:00:09.14,0:00:09.26,Sub,,0,0,0,,{\pos(540,1428)}GROS SUCEUR DE {\c&H3DFFF2&}TU{\c&HFFFFFF&} PEUX
+Dialogue: 0,0:00:09.26,0:00:09.40,Sub,,0,0,0,,{\pos(540,1428)}GROS SUCEUR DE TU {\c&H3DFFF2&}PEUX{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.40,0:00:09.48,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TE{\c&HFFFFFF&} FAIRE
+Dialogue: 0,0:00:09.48,0:00:11.48,Sub,,0,0,0,,{\pos(540,1428)}TE {\c&H3DFFF2&}FAIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.48,0:00:11.96,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RETOURNER{\c&HFFFFFF&} AU CATCH.
+Dialogue: 0,0:00:11.96,0:00:12.08,Sub,,0,0,0,,{\pos(540,1428)}RETOURNER {\c&H3DFFF2&}AU{\c&HFFFFFF&} CATCH.
+Dialogue: 0,0:00:12.08,0:00:12.54,Sub,,0,0,0,,{\pos(540,1428)}RETOURNER AU {\c&H3DFFF2&}CATCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.54,0:00:12.82,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RETOURNE{\c&HFFFFFF&} AU CATCH.
+Dialogue: 0,0:00:12.82,0:00:12.92,Sub,,0,0,0,,{\pos(540,1428)}RETOURNE {\c&H3DFFF2&}AU{\c&HFFFFFF&} CATCH.
+Dialogue: 0,0:00:12.92,0:00:13.78,Sub,,0,0,0,,{\pos(540,1428)}RETOURNE AU {\c&H3DFFF2&}CATCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.86,0:00:15.14,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}RETOURNE{\c&HFFFFFF&} AU CATCH
+Dialogue: 0,0:00:15.14,0:00:15.24,Sub,,0,0,0,,{\pos(540,1428)}RETOURNE {\c&H3DFFF2&}AU{\c&HFFFFFF&} CATCH
+Dialogue: 0,0:00:15.24,0:00:15.36,Sub,,0,0,0,,{\pos(540,1428)}RETOURNE AU {\c&H3DFFF2&}CATCH{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.36,0:00:15.50,Sub,,0,0,0,,{\pos(540,1428)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TOUT{\c&HFFFFFF&} DE SUITE.
+Dialogue: 0,0:00:15.50,0:00:15.56,Sub,,0,0,0,,{\pos(540,1428)}TOUT {\c&H3DFFF2&}DE{\c&HFFFFFF&} SUITE.
+Dialogue: 0,0:00:15.56,0:00:16.32,Sub,,0,0,0,,{\pos(540,1428)}TOUT DE {\c&H3DFFF2&}SUITE.{\c&HFFFFFF&}
