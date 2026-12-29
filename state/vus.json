@@ -2,30 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-22T16:33:44Z",
-   "url": "https://www.twitch.tv/domingo/clip/InspiringFaithfulWalrusDBstyle-TVpc0w6ZhJWE8VEf",
-   "compte": "domingo",
-   "sujet": "Domingo EZ",
-   "raison": "Titre et contenu vides ou peu explicites, stats insuffisantes.",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-22T16:33:44Z",
-   "url": "https://www.twitch.tv/itachi/clip/GoldenArborealYakSSSsss-A14kQ1r-Qn9E-Prc",
-   "compte": "itachi",
-   "sujet": "Itachi Fortnite",
-   "raison": "Clip sans description ni action remarquable évidente, stats faibles.",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-22T16:33:44Z",
-   "url": "https://www.twitch.tv/altair/clip/PlainPowerfulLegAsianGlow-hf8CHwbw51SsXOTl",
-   "compte": "altair",
-   "sujet": "Altair Aion 2 Publicité",
-   "raison": "Exclu : mention explicite de publicité dans le titre du clip.",
-   "score": 1
-  },
-  {
    "vu_utc": "2026-12-22T17:01:27Z",
    "url": "https://www.twitch.tv/zerator/clip/MoldySpikyDinosaurBibleThump--Q9lqqbWCUuD7gbv",
    "compte": "zerator",
@@ -5824,6 +5800,22 @@
    "sujet": "Marex sans mots face à un viewer",
    "raison": "Contexte trop flou et pas assez de matière.",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T16:33:46Z",
+   "url": "https://www.twitch.tv/titoune/clip/SavoryMildCarabeefSmoocherZ-oS5V68X5WNTRmNB5",
+   "compte": "titoune",
+   "sujet": "Titoune s'enflamme sur Valorant",
+   "raison": "Streamer peu connu et statistiques trop faibles pour la file",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T16:33:46Z",
+   "url": "https://www.twitch.tv/lastbaroudeur/clip/MoralRefinedMelonTBCheesePull-2clzCDrwwOVfhjtH",
+   "compte": "lastbaroudeur",
+   "sujet": "Lastbaroudeur calcule ses dégâts sur un jeu",
+   "raison": "Clip technique sans moment fort ni traction suffisante",
+   "score": 3
   }
  ]
 }
