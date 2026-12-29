@@ -1600,6 +1600,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T23:03:23Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Sardoche s'embrouille en direct sur League of Legends en tentant un Nashor risqué, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/RockyArtsyPangolinTheThing-UHnGwDO8DqlrA1O1",
+      "streamer": "stizo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/SuaveCheerfulChipmunkSMOrc-sy73yMlIeHiOub-Y",
+      "streamer": "sardoche",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/GrotesquePricklyWebCoolCat-V7EerJqqNEpJU40E",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/GrotesquePricklyWebCoolCat-V7EerJqqNEpJU40E",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "parce que je pense qu'il y en a pas mal comprenez le truc mais en voyant la tendance avec des petits merci cyberg tout dans le chat vous dites oh là là oh je suis en train de louper le train je l'envo"
+     },
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/RockyArtsyPangolinTheThing-UHnGwDO8DqlrA1O1",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Magneto ! Non arrête ! Bon Astro tu me dis quand t'as remonté ok ? Tu me fais signe quand ça va Astro Ok ? Attends... Aïe... Astro si t'arrives pas à remonter 5 subs impossible suis mort là Là je vais"
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/SuaveCheerfulChipmunkSMOrc-sy73yMlIeHiOub-Y",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Bah pas forcément, si vous le faites vite. Là il y a une notion Nice. Non, peut-être que vous pouvez déf. Peut-être."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17572,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
