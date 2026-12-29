@@ -2385,14 +2385,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 215,
     "releve_utc": "2026-12-27T22:34:01Z"
    },
    "live_id": "2970471952",
-   "live_s": 535
+   "live_s": 535,
+   "closed_at_utc": "2026-12-29T07:32:48Z"
   },
   {
    "id": "c-20261227-2302-itachi-pete-cable-rocket-league-pas-nerf",
@@ -3547,6 +3548,44 @@
    "live_id": "2967943559",
    "live_s": 561,
    "closed_at_utc": "2026-12-29T06:31:26Z"
+  },
+  {
+   "id": "c-20261229-0732-jltomy-equipe-bfm-direct-miami-2026",
+   "added_at_utc": "2026-12-29T07:32:48Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe découvrent qu'ils passent en direct sur BFM en plein live à Miami",
+   "topic_key": "jltomy-equipe-bfm-direct-miami-2026",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/ResilientOpenRabbitKlappa-tWUla2xWYXKAEpMf",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/ResilientOpenRabbitKlappa-tWUla2xWYXKAEpMf",
+   "source_time_utc": "2026-12-28T11:52:05Z",
+   "expires_at_utc": "2026-12-29T23:52:05Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/ResilientOpenRabbitKlappa-tWUla2xWYXKAEpMf",
+   "media_repo_path": "",
+   "angle": "JL Tomy s'aperçoit qu'il est diffusé sur BFM en direct et s'affole devant son équipe.",
+   "titles": [
+    "JL Tomy découvre en direct qu'il passe sur BFM à cause de son live",
+    "Quand JL Tomy réalise qu'il est en direct sur BFM"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 85,
+    "releve_utc": "2026-12-29T07:32:41Z"
+   },
+   "live_id": "2970722020",
+   "live_s": 41381
   }
  ]
 }
