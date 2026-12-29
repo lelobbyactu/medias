@@ -1515,6 +1515,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T22:34:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : ChowH1 panique et s'emporte en direct en découvrant un bordel monstre avec une course-poursuite, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/AbnegateMiniatureDelicataBatChest-RILe1meUl8HhDJBR",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/PatientGentleMangetoutCoolStoryBro-QmWEJN9pCNda7GNH",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/slipix/clip/VibrantPluckyEmuBrokeBack-YW3Iwg8wGcRQzBAi",
+      "streamer": "slipix",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/somioka/clip/TolerantAstuteDoveKappaPride-gyeL3U8vxlGxDY0s",
+      "streamer": "somioka",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ExuberantDepressedFerretEagleEye-9-phXOUN1kokjqTU",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/ExuberantDepressedFerretEagleEye-9-phXOUN1kokjqTU",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "va créer une armée changez vous changez vous changez vous changez vous c'est dedans mais c'est un méchant il ya un bordel monstre là y en a et en train de chaser un van l'ai je l'ai pas du tout dans l"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/AbnegateMiniatureDelicataBatChest-RILe1meUl8HhDJBR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "augmente va parler du Yone de Nito j'ai hâte de le voir il fait son petit boucan ce Yone il essaye mais bon il a un peu steak en diamant du coup c'est déjà bien il s'est fait une place quand même alor"
+     },
+     {
+      "url": "https://www.twitch.tv/somioka/clip/TolerantAstuteDoveKappaPride-gyeL3U8vxlGxDY0s",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "t'es où ? armée ça ? Ah j'aime trop j'ai une armée les gars suis à l'Hokage est à nos frontières Faut que vous reculiez là c'est niéjo ou quoi ça ? Ou au cerisier ? Oui au cerisier C'est ma tornade Re"
+     },
+     {
+      "url": "https://www.twitch.tv/slipix/clip/VibrantPluckyEmuBrokeBack-YW3Iwg8wGcRQzBAi",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "Personne ne s'attend à ce ne soit pas nous, donc ne soit pas nous qu'on a la Ok ? Ok je suis un génie ? Mais je suis un génie ! Et attends, t'as jamais eu un gang comme ça frérot, de ta vie t'as jamai"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/PatientGentleMangetoutCoolStoryBro-QmWEJN9pCNda7GNH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je viens de comprendre ce que c'est un rêve. Et j'ai comme la gorge sèche. J'aurais voulu que ça dure plus longtemps. Bon chien. Je t'aime encore plus que le vrai. Mais il y a un truc qui cloche avec "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18025,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
