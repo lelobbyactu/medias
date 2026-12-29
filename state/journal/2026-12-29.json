@@ -2625,6 +2625,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T08:03:19Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableGoodPandaStrawBeary-XOKALWIk4U8AuIj8",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/FreezingSlickWitchGOWSkull-QshuLH9u8D113Xr_",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/stachzer/clip/TameDeafOcelotAllenHuhu-FgROymk9eR0Ghln6",
+      "streamer": "stachzer",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/FreezingSlickWitchGOWSkull-QshuLH9u8D113Xr_",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Profitez des fêtes Profitez bien Dites nous vos cadeaux de Noël pourris Quand on fera le tweet On regardera ça en entrant Et puis voilà Passez de bonnes fêtes Salut Profitez bien A l'année prochaine A"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ComfortableGoodPandaStrawBeary-XOKALWIk4U8AuIj8",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Genre là, durant ce bâton, j'ai quasiment jamais regardé Tiktok je fais caca frère, même moi vu, c'était en pente On ne voyait pas à quel point ça a freiné de devant Franchement, t'as des vrais réflex"
+     },
+     {
+      "url": "https://www.twitch.tv/stachzer/clip/TameDeafOcelotAllenHuhu-FgROymk9eR0Ghln6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est absolument pas bénissable juste le 2box et 3box qui a été nerf disant Ce qui est un peu aussi Beaucoup de gens qui le font encore Il y a beaucoup de monde là les gars On est combien ? rappelle q"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17148,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
