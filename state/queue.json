@@ -2655,14 +2655,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 89,
     "releve_utc": "2026-12-28T02:03:50Z"
    },
    "live_id": "2970559460",
-   "live_s": 862
+   "live_s": 862,
+   "closed_at_utc": "2026-12-29T09:02:33Z"
   },
   {
    "id": "c-20261228-0402-jltomy-craquage-fatigue-equipe-direct-20",
@@ -3616,14 +3617,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 3055,
     "releve_utc": "2026-12-29T08:32:51Z"
    },
    "live_id": "2967943559",
-   "live_s": 926
+   "live_s": 926,
+   "closed_at_utc": "2026-12-29T09:02:33Z"
+  },
+  {
+   "id": "c-20261229-0902-chowh1-pete-cable-butin-adversaires-2026",
+   "added_at_utc": "2026-12-29T09:02:33Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "ChowH1 pète un câble sur le butin et les adversaires en plein jeu",
+   "topic_key": "chowh1-pete-cable-butin-adversaires-2026-12",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+   "source_time_utc": "2026-12-24T18:31:56Z",
+   "expires_at_utc": "2026-12-31T18:31:56Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+   "media_repo_path": "",
+   "angle": "ChowH1 s'emporte en direct en commentant le temps de loot et l'argent de ses adversaires avec un pic de stats sur sa chaîne (vs_norme_chaine : 3.3).",
+   "titles": [
+    "ChowH1 pète un câble en direct sur le butin et l'argent des joueurs",
+    "Quand ChowH1 s'emporte totalement sur le loot en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1953,
+    "releve_utc": "2026-12-29T09:02:27Z"
+   },
+   "live_id": "2967778212",
+   "live_s": 6480
   }
  ]
 }
