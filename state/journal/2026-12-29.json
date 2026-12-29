@@ -2814,6 +2814,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T09:33:22Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/OriginalFilthyTardigradeLitFam-u95FwEnX6tnYvu0O",
+      "streamer": "locklear",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/normanajari/clip/RacyRespectfulCheesecakeSoonerLater-UVxDUpBcb4Xm14PY",
+      "streamer": "normanajari",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/OriginalFilthyTardigradeLitFam-u95FwEnX6tnYvu0O",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "ah ok ok les mineurs j'aime bien j'aime bien j'aime bien t'as parlé des mineurs j'aime bien effectivement"
+     },
+     {
+      "url": "https://www.twitch.tv/normanajari/clip/RacyRespectfulCheesecakeSoonerLater-UVxDUpBcb4Xm14PY",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "Les gueulards anti-français ? Les professionnels des niclas- qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce qu'est-ce"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16712,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
