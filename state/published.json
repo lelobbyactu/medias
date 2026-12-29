@@ -4618,7 +4618,7 @@
   },
   {
    "id": "0150-29_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Joueur du Grenier s'emporte et hurle en direct après une phrase lunaire sur la fertilisation",
    "origin": "joueur_du_grenier",
@@ -4634,11 +4634,11 @@
    "expires_at_utc": "2027-01-03T15:59:11Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-29T07:21:37Z",
-   "titre": "JDG réussit la *course* | ultime de la vie",
-   "legende": "Joueur du Grenier a enfin réussi à fertiliser l'ovule en direct sur Twitch. Tu penses que c'est le jeu le plus absurde de l'année ?\n\nClip : twitch.tv/joueur_du_grenier\n\n#joueurdugrenier #jdg #twitchfr #gaming #humour",
+   "titre": "JDG féconde|un *ovule*|en plein live",
+   "legende": "Des centaines de spermatozoïdes au départ, un seul gagnant : Joueur du Grenier 😭 C'est le jeu le plus absurde de l'année ou pas ?\n\nClip : twitch.tv/joueur_du_grenier\n\n#joueurdugrenier #jdg #twitchfr #gaming #humour",
    "titres_alt": [
-    "JDG féconde un *ovule* | en plein stream Twitch",
-    "JDG pète un *câble* | après sa victoire ultime"
+    "JDG réussit la *course* | ultime de la vie",
+    "JDG féconde un *ovule* | en plein stream Twitch"
    ],
    "judge_score": "7/10",
    "format": "16:9",
@@ -4655,7 +4655,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Moment absurde et visuel d'un gros streamer, mais la V1 commence après l'arrivée et traîne 20 s après la chute ; titre trop vague",
+    "note": "",
+    "utc": "2026-12-29T12:43:15Z",
+    "consignes": "Début / fin à changer (secondes du clip Twitch d'origine, la V1 allait de 27 à 59) : commencer vers 14 s pour voir la fin de la course avant la victoire, finir vers 37 s, juste après la célébration devant l'écran YOU EXIST. Couper toute la 2e course et le passage webcam plein écran (après 37 s). Garder le format 16:9 et la webcam."
+   },
+   "demande": "Début / fin à changer (secondes du clip Twitch d'origine, la V1 allait de 27 à 59) : commencer vers 14 s pour voir la fin de la course avant la victoire, finir vers 37 s, juste après la célébration devant l'écran YOU EXIST. Couper toute la 2e course et le passage webcam plein écran (après 37 s). Garder le format 16:9 et la webcam.",
+   "demande_par": "juge",
+   "version": 2
   },
   {
    "id": "0151-29_12_2026-Clips",
