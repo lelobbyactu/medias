@@ -340,6 +340,246 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T18:06:29Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 12 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent en direct de Miami sur des champignons et une recette lunaire, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 12,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/StupidRefinedLarkRuleFive-f1gyNWO8Www4UN5J",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/EnticingSlipperyAnteaterPupper-6JxPacOLy0wzGiJy",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/CrowdedHumbleBibimbapHotPokket-eagY4kNsZeGNZTSq",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/paverpapa",
+      "streamer": "paverpapa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OilyWonderfulDoveDancingBanana-Dcgrwdo82KuujVRF",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/BitterSleepyRaccoonHoneyBadger-zxLfWyQyjhOatW68",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/BitterSleepyRaccoonHoneyBadger-zxLfWyQyjhOatW68",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "de vous, on se dit à bientôt pour un prochain live, passez un joyeux réveillon vous souhaite une bonne fin d'année 2026, une bonne année 2027 les frérots, j'espère que cette année 2027 sera la meilleu"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OilyWonderfulDoveDancingBanana-Dcgrwdo82KuujVRF",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "mis la fumigène en bas de l'allume pas chauffé pas chauffer ouais ça dépend les champignons de paris et les champignons de marseille c'est pas les mêmes comme ça il ya des champignons de marseille le "
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/StupidRefinedLarkRuleFive-f1gyNWO8Www4UN5J",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Euh... Ok, si là maintenant il se casse, je vous offre un clavier. Si là maintenant il se casse, je vous offre une souris. Une maison. Oui bah, toujours plus. Dis le PC pour le beau jeu. Vas-y un PC g"
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/TriangularBigSnakeRiPepperonis-TRZN4HT24F95zDl_",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "Oui, bonheur, mon ami ! Merci, vous aussi ! Merci, merci ! Où est-ce que tu es ? Je suis Ok, je suis en Belgique ! Ok ! cool ! il y a des cops derrière toi ! Oui, je sais ! Oh, Bonheur ! suis un peu"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/EnticingSlipperyAnteaterPupper-6JxPacOLy0wzGiJy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On va manger du kebab à Noël ? Je suis arrivé à 19h, j'ai gardé mon manteau pour qu'on comprenne. Alors Isabelle, on mange halal ? Elle m'a répondu Noël Moubarak Papa. A ton âge on savait danser, dans"
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/ShortPolishedHamNerfRedBlaster-mpHzbX65SNfnWK6J",
+      "note": null,
+      "rire_s": 2.4,
+      "parole": "On le turn ? Si il sort ? On le turn, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, attends, "
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/CrowdedHumbleBibimbapHotPokket-eagY4kNsZeGNZTSq",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "je suis à ça les gars je suis à ça mais par contre ça va se faire les gars par contre en gros le live c'est le premier live un peu événement que je vais faire c'est avec un décor un peu comme ce que I"
+     },
+     {
+      "url": "https://www.twitch.tv/kailon/clip/DeafColorfulCiderPunchTrees-VgCV-kL24wCkYzrF",
+      "note": null,
+      "rire_s": 0.5,
+      "parole": "Oh là là y a beaucoup beaucoup de cadeaux vont devoir partir là Il y a beaucoup beaucoup de cadeaux Ça va me coûter très très cher ce Père Noël j'ai l'impression Ça va me coûter très très cher en fron"
+     },
+     {
+      "url": "https://www.twitch.tv/drunge_/clip/RoughGiantSushiHassaanChop-O_D8Ik-dTTF8wDLT",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "deux mécaniques putain en fait c'est parce que tu zigzag moi je suis juste là à titre indicatif en fait genre on va toujours dans la même direction en fait moi je suis juste là pour vous assister en m"
+     },
+     {
+      "url": "https://www.twitch.tv/melyoh/clip/EagerPolishedPineappleFutureMan-mFygnUNZI1VHtNVR",
+      "note": null,
+      "rire_s": 1.5,
+      "parole": "Je ne sais pas de quelle période vous parlez, par contre, maître, mais je vous fais confiance. Vous connaissez plus... Oui. La période selon laquelle nous devons construire un réseau et qui nécessite "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20969,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
