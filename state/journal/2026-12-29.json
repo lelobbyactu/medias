@@ -2450,6 +2450,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T06:03:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme remercie son tchat avec émotion et humour, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/FrigidSuaveGaurPeteZarollTie-ua1SSu05hhO5ySTP",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/AbrasiveLongPancakeSoonerLater-0IXobHCn8yJ0P8fN",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/AbrasiveLongPancakeSoonerLater-0IXobHCn8yJ0P8fN",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "Merci pour ce que tu fais pour les gens seuls ce soir. Et merci à vous d'être seul et d'être présent ce soir pour me faire un match de fric. Et oui, le RPM. Merci, merci, merci à vous d'être là pour m"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/FrigidSuaveGaurPeteZarollTie-ua1SSu05hhO5ySTP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pareil mais je gagne jamais et elle fait ça avec une pote où elles se sont tapées un délire et donc du coup elle s'est chauffée genre la 3 compte Insta donc du coup je me fais spam je suis en mode mai"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16955,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
