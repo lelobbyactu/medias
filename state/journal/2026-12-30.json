@@ -1207,6 +1207,98 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T21:32:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip ni événement exploitable avec un score suffisant n'a été détecté lors de cette collecte hors X. Devons-nous élargir la recherche à d'autres créateurs ? Par défaut : maintien de la file actuelle."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/stray228",
+      "streamer": "stray228",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/WiseBoringWerewolfSoBayed-YOoYOlWZt2aENP4Z",
+      "streamer": "kindalegoat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lupm876/clip/EsteemedStrongDootPeanutButterJellyTime-6GKxTRjAC-bI2sqD",
+      "streamer": "lupm876",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kemist_c10h15n/clip/SwissWealthyRuffKappaWealth-ADWAUwk2pS6QiUgV",
+      "streamer": "kemist_c10h15n",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/BigLivelyCaterpillarKreygasm-tpkNSf2V_WRzlhLf",
+      "streamer": "kindalegoat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/SmoothDullMushroomTBCheesePull--dvy_p9lKo0cpkb8",
+      "streamer": "sura",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/WiseBoringWerewolfSoBayed-YOoYOlWZt2aENP4Z",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/lupm876/clip/EsteemedStrongDootPeanutButterJellyTime-6GKxTRjAC-bI2sqD",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "les gars c'est le moment de se faire plaisir les gars Pousse Kizou sur Twitch ressemble à Shakira vu ? L'autre jour j'ai fait un snap JG les gars je coupe Annie Vainqueur a personne suite ne peux pas "
+     },
+     {
+      "url": "https://www.twitch.tv/kemist_c10h15n/clip/SwissWealthyRuffKappaWealth-ADWAUwk2pS6QiUgV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "La destination préférée dans Elden Ring. Pank, le lac de la putréfaction pour pouvoir tremper mes testicules à l'intérieur."
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/BigLivelyCaterpillarKreygasm-tpkNSf2V_WRzlhLf",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/sura/clip/SmoothDullMushroomTBCheesePull--dvy_p9lKo0cpkb8",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "c'est quand le bal ? Le 3 janvier, madame. Je serai présent. Ah, mais à tout moment, moi, je ne le serai pas, monsieur. Bah si, c'est la fin d'année, donc il faut être là. À tout moment, moi, le 3 jan"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18109,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
