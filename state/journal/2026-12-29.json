@@ -3180,6 +3180,26 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T12:24:57Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n✅ Kamet0 pète   un gros *plomb*   contre Billy · 16:9 · 7/10 · file · au juge Claude\n❌ Kamet0 s'enflamme et célèbre un contre complètement dingue en direct : 5.0/10, Simple but en Clubs Pro dans une session ordinaire sans traction notable ni enjeu compétitif, note en dessous du seuil de 6/10.\n❌ Domingo annonce son nouveau format multi pour l'arc FM en direct : 5.0/10, Simple annonce de planning/format de stream sans chute ni tension visuelle, demande trop faible (note 5/10, sous le seuil de 6/10).\n✅ Domingo hallucine sur les *millions* de MrBeast · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 48, \"pris\": 0, \"publie\": 0, \"expire\": 47, \"ecarte\": 4}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 2,
+    "gemini": {
+     "appels": 6,
+     "tokens": 55303,
+     "modeles": {
+      "gemini-3.7-flash": 2,
+      "gemini-flash-lite-latest": 2,
+      "gemini-3.6-flash": 2
+     }
+    }
+   }
   }
  ]
 }
