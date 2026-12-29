@@ -1109,6 +1109,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T21:03:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip collecté ce tour-ci ne dépasse le seuil de validation ou ne présente des stats suffisantes. Devons-nous élargir les critères de recherche hors liste blanche ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/CredulousAgileLampPeteZaroll-ctzCTedcvpgv49Hq",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/MoralSquareGerbilSeemsGood-2Xsbe_Xe2C-hjyNG",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/TameOptimisticDogeWow-_9BAP-JHv0sEkmgB",
+      "streamer": "wissksrr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/SeductiveBitterLobsterBrokeBack-_TJ_7qIUqKS1zrJt",
+      "streamer": "wissksrr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/YummyInnocentMuleAsianGlow-87lUcEio6iQ8TIo5",
+      "streamer": "hakaiwrld",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/DaintyDistinctSushiRaccAttack-8ECijfuhCLNq7hFQ",
+      "streamer": "ismacook",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/hakaiwrld/clip/YummyInnocentMuleAsianGlow-87lUcEio6iQ8TIo5",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Je compte bien utiliser cette pupille jusqu'à ce qu'elle me rende aveugle de l'œil droit. Laissez-moi un temps et nous nous amuserons sur Genjutsu. Allons-y alors, Isaïa. Viens là, Isaïa, viens là. Bi"
+     },
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/CredulousAgileLampPeteZaroll-ctzCTedcvpgv49Hq",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Je voudrais juste savoir si tu peux aller te faire enculer. Tu réponds quoi ? Je réponds comme ça. Oui ! Oui ! Tu vois, t'as pas vu prédire. Il y a trop de balles en l'air pour mon chien, vraiment. T'"
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/SeductiveBitterLobsterBrokeBack-_TJ_7qIUqKS1zrJt",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "maintenant on fait ton cinéma là, faire tes tiktos voilà, voilà, voilà c'est bon gang, s'il te plaît, t'inquiète Le grand méchant you, tu me passeras le maillot, ça vient d'où je le mets non, non, Oua"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/MoralSquareGerbilSeemsGood-2Xsbe_Xe2C-hjyNG",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "avez cru les clones, ils étaient gratuitement de buts, vous étiez ouf ou quoi les jedi ? le d'un taïf ! Aïe, aïe, aïe, aïe. Rafa la famille. Ah ouais, au sol et tout, y a une screna à l'acharnement. A"
+     },
+     {
+      "url": "https://www.twitch.tv/wissksrr/clip/TameOptimisticDogeWow-_9BAP-JHv0sEkmgB",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "plat, voilà, burpees, burpees, directement pour commencer bien la soirée qu'elle a."
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/DaintyDistinctSushiRaccAttack-8ECijfuhCLNq7hFQ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "te transformes en titan, t'as un cri comme celui des rennes Frère, un rêve niche de potes frère, tu te transformes en titan devant tout le monde Tout le monde est choqué Chose ou pas, chose ou pas ce "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18419,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
