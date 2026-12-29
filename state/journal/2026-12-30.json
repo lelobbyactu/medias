@@ -928,6 +928,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T20:04:11Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme et rejoue une scène dramatique en direct, 6)\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 4,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/florence/clip/SwissLongEggnogUWot-n5fotHjFY6l8ZtMy",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/SillyAmorphousAnacondaFloof-gk4pJCU_Uk7vDCJo",
+      "streamer": "kandicabri",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/GorgeousSneakyBarracudaCurseLit-67VazX3-Iiy6Ixht",
+      "streamer": "kandicabri",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SteamyRelentlessBaguetteBudBlast-eRIPqU6vBzHVLANc",
+      "streamer": "florence",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/MotionlessBumblingIguana4Head-e5CG4NzbQzF8LNAo",
+      "streamer": "aenot",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/barnabestpasouf/clip/TameThankfulOstrichMau5-POK-dWCpAcNH8XO2",
+      "streamer": "barnabestpasouf",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/GorgeousSneakyBarracudaCurseLit-67VazX3-Iiy6Ixht",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pardon, excusez-moi, ça me fait trop rire je suis désolé, mais ça me fait trop rire Attendez, juste, excusez-moi Non, mais c'est archi drôle vrai nom ou pas ? Je suis désolé Attends, viens, je m'excus"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Annie, tu es magnifique, mon fils, mon beau garçon, comme je suis fière de toi. Tu m'as moqué. Maintenant, je suis comblée. va mourir. Je t'aime. Reste avec moi, maman. Tout va. Je t'aime. a la tête l"
+     },
+     {
+      "url": "https://www.twitch.tv/kandicabri/clip/SillyAmorphousAnacondaFloof-gk4pJCU_Uk7vDCJo",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Qu'est-ce qu'il se passe ma vie ? Il pleure pas wesh vu j'ai confondu ça avec ça J'ai cru que c'était ça le bouchon Ça veut dire que j'ai bu ici Ah mais on est 1000 en plus J'ai perdu Delora devant 10"
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SwissLongEggnogUWot-n5fotHjFY6l8ZtMy",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "C'est une télé que je veux C'est une télé Pourquoi est-ce que je dois me justifier De vouloir une télé"
+     },
+     {
+      "url": "https://www.twitch.tv/florence/clip/SteamyRelentlessBaguetteBudBlast-eRIPqU6vBzHVLANc",
+      "note": 4,
+      "rire_s": 7.8,
+      "parole": "À qui ? À qui ? À qui, Tokel ? À qui tu proposes le week-end ensemble ? À ton ex ? Ou à la meuf ? À ma collègue ? Tokel ! tentation étant très grande, j'ai eu la très bonne idée de lui proposer un wee"
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/MotionlessBumblingIguana4Head-e5CG4NzbQzF8LNAo",
+      "note": 3,
+      "rire_s": 2.4,
+      "parole": "dortoir, les garçons font toujours ça, ils vont dans les chambres des filles Annabelle, Annabelle, vous ne le connaissiez va pas, quoi ? C'était passé quoi, là ? as entendu un murmure de la pierre ? Ç"
+     },
+     {
+      "url": "https://www.twitch.tv/barnabestpasouf/clip/TameThankfulOstrichMau5-POK-dWCpAcNH8XO2",
+      "note": 3,
+      "rire_s": 3.9,
+      "parole": "elle est supportée ! Combre plus, mais..."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19058,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
