@@ -2076,14 +2076,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 2355,
     "releve_utc": "2026-12-27T19:34:01Z"
    },
    "live_id": "2965150398",
-   "live_s": 18728
+   "live_s": 18728,
+   "closed_at_utc": "2026-12-29T00:33:39Z"
   },
   {
    "id": "c-20261227-2003-kandicabri-petit-accident-chill-gta6-202",
@@ -3386,6 +3387,44 @@
    },
    "live_id": "2971423231",
    "live_s": 4716
+  },
+  {
+   "id": "c-20261229-0033-squeezie-parodie-discours-officiel-guild",
+   "added_at_utc": "2026-12-29T00:33:39Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Squeezie parodie un discours officiel sur les guildes et les aventures humaines en direct",
+   "topic_key": "squeezie-parodie-discours-officiel-guilde-2026-12-23",
+   "origin": "squeezie",
+   "source_tweet": "https://www.twitch.tv/squeezie/clip/GentleArtisticOpossumWholeWheat-WaNjDDeK3lS7a93Z",
+   "primary_source": "https://www.twitch.tv/squeezie/clip/GentleArtisticOpossumWholeWheat-WaNjDDeK3lS7a93Z",
+   "source_time_utc": "2026-12-23T20:29:22Z",
+   "expires_at_utc": "2026-12-25T08:29:22Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "squeezie"
+   ],
+   "media_url": "https://www.twitch.tv/squeezie/clip/GentleArtisticOpossumWholeWheat-WaNjDDeK3lS7a93Z",
+   "media_repo_path": "",
+   "angle": "Squeezie se prend au jeu d'un discours lunaire sur les aventures humaines en guilde.",
+   "titles": [
+    "Squeezie se prend pour Emmanuel Macron en plein live",
+    "Quand Squeezie improvise un discours sur les guildes et les aventures humaines"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 302,
+    "releve_utc": "2026-12-29T00:33:36Z"
+   },
+   "live_id": "2967033037",
+   "live_s": 1524
   }
  ]
 }
