@@ -85,6 +85,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T16:33:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Samuel Étienne s'emporte en direct en recevant un prétendu appel de François Hollande, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/titoune/clip/SavoryMildCarabeefSmoocherZ-oS5V68X5WNTRmNB5",
+      "streamer": "titoune",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lastbaroudeur/clip/MoralRefinedMelonTBCheesePull-2clzCDrwwOVfhjtH",
+      "streamer": "lastbaroudeur",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/UnusualArbitraryOwlLitFam-8lkGvKN3fa-7cIPN",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/UnusualArbitraryOwlLitFam-8lkGvKN3fa-7cIPN",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "Mais je sais... Oh, il demande mon numéro de téléphone ! Oh, putz ! Va te faire foutre, François Hollande ! Râle-cul ! Allez, on le regarde pas ! Rien à foutre ! Allez ! T'as vu mon numéro de téléphon"
+     },
+     {
+      "url": "https://www.twitch.tv/lastbaroudeur/clip/MoralRefinedMelonTBCheesePull-2clzCDrwwOVfhjtH",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Ça monte jusqu'à 7500 sur toute la map Royaume des ombres 4000 sur tout le monde Là c'est sur des mobs qui ont 38% de raise Et il me reste 3 PA Et là j'ai juste à faire Discord ici Et ça fait du moins"
+     },
+     {
+      "url": "https://www.twitch.tv/titoune/clip/SavoryMildCarabeefSmoocherZ-oS5V68X5WNTRmNB5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Crack them down écouté mon tranquille veux vas-y J'ai un Laisse moi Clove 140 Sauve 1 HP, Clove 1 HP Non attends laisse moi, laisse me kill Laisse kill, laisse me kill Laisse moi dékill, laisse moi ki"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17364,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
