@@ -2866,6 +2866,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T10:04:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +3 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme et célèbre un contre complètement dingue en direct, 8)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThirstyTsundereCheesecakeRaccAttack-hdU9HuTHzL19FG8c",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CredulousCrypticHummingbirdCopyThis-C50v56CHBpilxPb9",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SquareBenevolentWhaleDeIlluminati-zfJgzZd3ywiw4t3M",
+      "streamer": "domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
+      "streamer": "kaatsup",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CredulousCrypticHummingbirdCopyThis-C50v56CHBpilxPb9",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "tenir, il ne t'avait pas vu. Ok, parfait, les amis, on y va. La relance dingue, la relance dingue. C'est le contre d'une vie. Oui, Kamel. Oui, Kamel. Lourde l'équipe. Tu es un frère. Voilà, l'équipe. "
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SquareBenevolentWhaleDeIlluminati-zfJgzZd3ywiw4t3M",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "février du coup non en gros l'arc FM ça sera une semaine compact et on va se faire un truc un peu nouveau et j'ai trouvé une bête une bête de pro enfin une bête d'idées bon vous verrez moi en tout cas"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ThirstyTsundereCheesecakeRaccAttack-hdU9HuTHzL19FG8c",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas avoir un mot d'EFS ? Mais oui mon gars ! êtes une unité dévoyante ! J'ai dit pas ça hein ! grave j'en ai pris 3 la famille !"
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "On a le loup d'intermarché ! On a le loup d'intermarché ! On a Zaphil, on a la petite abeille avec son pull. Non, c'est exceptionnel. On a le loup d'intermarché ! Oh, waouh ! Ah non, mais là, c'est ex"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18046,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
