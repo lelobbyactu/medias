@@ -244,6 +244,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T17:33:37Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Ponce panique en direct après un bug complet sur sa configuration en plein live, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GrotesqueFurryCookieCopyThis-F_JEu-qd2AHA1qux",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/EnjoyableCovertDootCurseLit-9nCnA9M6tcu4-HLr",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/SilkyExcitedWombatDeIlluminati-XEn9Iduf_ThHrVyL",
+      "streamer": "hortyunderscore",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/podasai/clip/RepleteHandsomeWolfMikeHogu-7eMolB6awVRHz00M",
+      "streamer": "podasai",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/ApatheticGenerousAdminPastaThat-E5B8m2to7CqVAacF",
+      "streamer": "zetfartv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/AffluentFuriousHippoTwitchRaid-nVLyYq_3wwwpO1nU",
+      "streamer": "ponce",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/AffluentFuriousHippoTwitchRaid-nVLyYq_3wwwpO1nU",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "quoi mon bouton ? Mais j'ai essayé d'envoyer mes trucs, ils sont pas partis. J'ai fait clic gauche, clic droit. Ah, c'était A. Non, ça devait être A."
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/GrotesqueFurryCookieCopyThis-F_JEu-qd2AHA1qux",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "2006, je suis Eric, le détective, doit enquêter la mort du président."
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/EnjoyableCovertDootCurseLit-9nCnA9M6tcu4-HLr",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est bon. Alors, full win ou full..."
+     },
+     {
+      "url": "https://www.twitch.tv/zetfartv/clip/ApatheticGenerousAdminPastaThat-E5B8m2to7CqVAacF",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "êtes des lions attendez jour de noël le 25 vous avez été 1261 vous avez été quasiment autant qu'un jour de nouvelle saison dites vous en temps normal on fait environ 400 soutiens par jour ce qui est d"
+     },
+     {
+      "url": "https://www.twitch.tv/podasai/clip/RepleteHandsomeWolfMikeHogu-7eMolB6awVRHz00M",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, viens, vien"
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/SilkyExcitedWombatDeIlluminati-XEn9Iduf_ThHrVyL",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "travaille en fait là je fais un truc je suis en train de bosser il m'empêche de bosser donc en fait on va avoir un problème là c'est bon il ya plus de problème il ya plus de souci malade lui"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18382,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
