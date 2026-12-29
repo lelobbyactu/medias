@@ -2751,6 +2751,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T09:02:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : ChowH1 pète un câble sur le butin et les adversaires en plein jeu, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PunchyShortMooseResidentSleeper-clyyAAkd3FvFwosk",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SincereAlertSushiBatChest-Gu-sxgAuIYQkW5Gp",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousEagerMonkeyJonCarnage-yQ8CofVH0rjs74Dg",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Après la bonne nouvelle c'est que plus ils mettent du temps ils loot donc plus ils loot ils mettent du temps Plus ils sont riches donc plus ils sont riches mieux c'est et mieux c'est I'm suce ma You l"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SincereAlertSushiBatChest-Gu-sxgAuIYQkW5Gp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "quoi ton cauchemar ? cauchemar de fou les gars j'ai vraiment fait un cauchemar fait un cauchemar de Star Wars frère tu l'as regardé June il faut que je regarde June je suis en mode cinéma en ce moment"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PunchyShortMooseResidentSleeper-clyyAAkd3FvFwosk",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Déjà premièrement savez qu'actuellement nous avons le record de France Oui, une nouvelle fois Et si je vous disais 70 000 n'étaient pas si loin OMG"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17270,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
