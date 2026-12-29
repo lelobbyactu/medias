@@ -3648,6 +3648,94 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T15:05:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : MasterSnakou explose de rire en direct en découvrant un texte délirant sur ChatGPT, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CrackyFragileWheelRalpherZ-RWu3CCY6bSUQfzLE",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/FairCaringLardStrawBeary-4F1SvpTpIF9JKcO_",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dealjb/clip/TenuousCulturedTaroVoteNay-UbjTzxQiROFv8vun",
+      "streamer": "dealjb",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CogentGrotesqueSquidDoritosChip-XVXl6dtUoY100uSC",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "MasterSnakou ChatGPT texte délirant",
+      "tweets": 1,
+      "reactions": 3,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CrackyFragileWheelRalpherZ-RWu3CCY6bSUQfzLE",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "quand vous aurez le temps. Jidark, shérif du comté. Mais qu'est-ce qui s'est passé du coup ? Si on recoupe les documents, Samuel avait une infection traitable. Pendant une prétendue guérison religieus"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/CogentGrotesqueSquidDoritosChip-XVXl6dtUoY100uSC",
+      "note": 7,
+      "rire_s": 4.9,
+      "parole": "Mais quel père tuerait son fils ? Un père pris dans une logique fanatique où sa certitude religieuse passe avant la vie de son enfant. Non, dis les termes. Je veux que tu dises les termes. Un fils de "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SeductiveSucculentHerringTBCheesePull-Te9LXPmSUGa64PeE",
+      "note": null,
+      "rire_s": 0.0,
+      "parole": "Yo la team Michio Rediff j'espère que vous allez bien On est actuellement 21h28 j'ai dit Que j'allais envoyer une petite annonce Que j'allais annoncer quelque chose Je suis actuellement en live Il y a"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/FairCaringLardStrawBeary-4F1SvpTpIF9JKcO_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "bon petit garçon le petit garçon maman ça fera la forme oh oui et on le dira pas à papa n'est ce pas attend mais t'as dit quoi à la fin j'ai rien compris ouais je t'ai parlé chinois à la fin t'as dit "
+     },
+     {
+      "url": "https://www.twitch.tv/dealjb/clip/TenuousCulturedTaroVoteNay-UbjTzxQiROFv8vun",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Rousse-moi ! 9ers, c'est gaffe, ça. Il en reste 1, ça veut dire, je crois. Non, non, il en reste 2. 2, ouais, j'aurais juste mis une balle. Vous voulez vous mettre ici ? Ouais. Après, j'ai peur que..."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18934,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
