@@ -4659,13 +4659,31 @@
   },
   {
    "id": "0151-29_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "MasterSnakou panique en direct en découvrant un texte complètement délirant généré par ChatGPT",
    "origin": "mastersnakou",
    "source_tweet": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
    "queue_id": "c-20261229-0133-mastersnakou-chatgpt-texte-delirant-dire",
-   "reserved_at_utc": "2026-12-29T07:22:31Z"
+   "reserved_at_utc": "2026-12-29T07:22:31Z",
+   "clip": {
+    "url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "mastersnakou-chatgpt-texte-delirant-direct-2026",
+   "expires_at_utc": "2027-01-04T23:08:35Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-29T07:23:26Z",
+   "titre": "MasterSnakou explose de rire | devant ce *délire* ChatGPT",
+   "legende": "MasterSnakou a totalement perdu le contrôle en plein live en lisant ce texte généré par l'IA. Tu aurais réussi à garder ton calme ?\n\nClip : twitch.tv/mastersnakou\n\n#mastersnakou #chatgpt #twitchfr #humour #jeuxvideo",
+   "titres_alt": [
+    "MasterSnakou part en *fou* | rire incontrôlable en live",
+    "MasterSnakou frôle l'étouffement | après ce *texte* lunaire"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
