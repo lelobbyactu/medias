@@ -1,0 +1,90 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-29T16:03:34Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent en direct de Miami sur une scène surréaliste avec un homicide volontaire et des rires, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fildrong/clip/ImportantTentativeBunnyTBTacoLeft-FoHMYl4VLPzDQfEr",
+      "streamer": "fildrong",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benoitdx9/clip/SingleJazzyCougarKeyboardCat-Ts3WaJBOUIi5RDAS",
+      "streamer": "benoitdx9",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/ImpossibleCourageousWormOSfrog--B4bPR_WYEZEtK0v",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HonorableSplendidArugulaFunRun-UKUs1wkxEd1y_ZHt",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/EsteemedObservantBaconDxAbomb-V6_YenNz5EFk5si0",
+      "streamer": "ravusssss",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HonorableSplendidArugulaFunRun-UKUs1wkxEd1y_ZHt",
+      "note": 7,
+      "rire_s": 8.8,
+      "parole": "va prendre les précautions là pour les petits quand même on va pas boire là revoir allez viens je te relève revoir je kill je suis les fous les gars je t'aime bien ouais je t'aime bien wesh les gars e"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/EsteemedObservantBaconDxAbomb-V6_YenNz5EFk5si0",
+      "note": 6,
+      "rire_s": 4.4,
+      "parole": "Terramas I forgot Nosotros no cambiamos venganza por dinero Oh shit Merde ma mère That's right Ah j'ai pas tué ma mère Oh bah ça va Elle est pas faute ma Bah elle est où ma mère ? c'était l'autre ma m"
+     },
+     {
+      "url": "https://www.twitch.tv/fildrong/clip/ImportantTentativeBunnyTBTacoLeft-FoHMYl4VLPzDQfEr",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "super efficace. Ectoplasma, il fait mal avec séisme. C'est horrible, ça. Non. Non ! Ça m'était jamais arrivé ! C'est la première fois que ça m'arrive ! Ok, officiellement, on a pris..."
+     },
+     {
+      "url": "https://www.twitch.tv/benoitdx9/clip/SingleJazzyCougarKeyboardCat-Ts3WaJBOUIi5RDAS",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/ImpossibleCourageousWormOSfrog--B4bPR_WYEZEtK0v",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mais c'est un viewer bro Quoi il tire ? Mais c'est trop grave genre mais les gars je n'ai juste pas les mots en fait de Marex"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18163,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
