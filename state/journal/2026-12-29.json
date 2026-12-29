@@ -1941,6 +1941,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T01:33:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Joueur du Grenier s'emporte et hurle en direct après une phrase lunaire sur la fertilisation, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/ScrumptiousDirtyArugulaFrankerZ-Vf4OJmIab-Iwj1cf",
+      "streamer": "byilhann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/hayzaa/clip/SpineyWonderfulLousePogChamp-uP_1zdxboanBvlDn",
+      "streamer": "hayzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EnticingAmazonianClipsdadBlargNaut-SgKFR4DXQUdG9HTJ",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EnticingAmazonianClipsdadBlargNaut-SgKFR4DXQUdG9HTJ",
+      "note": 8,
+      "rire_s": 0.5,
+      "parole": "Oh, vous pourriez dire que vous y étiez ! Vous pourriez dire que quand j'ai déjà fertilisé un ovule, vous y étiez ! Ah oui ! Au bout ! Au bout ! Waaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+      "note": 7,
+      "rire_s": 3.4,
+      "parole": "une prétendue guérison le fils de pute à étrangler ensuite les anciens ont bloqué l'adjuvant le shérif le décès a été maquillé en fièvre mais le journaliste et les pauvres qu'est-ce qu'il est arrivé f"
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/ScrumptiousDirtyArugulaFrankerZ-Vf4OJmIab-Iwj1cf",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "paquet de pop-corn, il faut le faire. Tu sais quoi ? Je vais regarder. Et les gars, en fait, quand elle marchait, elle se tenait au bord. Donc, vraiment, elle longeait les bords, tu vois. Et boum, ell"
+     },
+     {
+      "url": "https://www.twitch.tv/hayzaa/clip/SpineyWonderfulLousePogChamp-uP_1zdxboanBvlDn",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "vu a mon deuxième véhicule, il est suivi ton bison, il est rentré et je viens, c'est tout ! Mais personne n'a suivi ici, même la moto, je l'a chassé cousin ! j'ai pas continué de chasser la moto, qu'e"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18249,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
