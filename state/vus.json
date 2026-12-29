@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-22T02:31:23Z",
-   "url": "https://www.twitch.tv/tatiana_tv/clip/MoralSuspiciousGuanacoRickroll-1lcskNlI9VgAIa7p",
-   "compte": "tatiana_tv",
-   "sujet": "tatiana_tv cinéma clip faible",
-   "raison": "Clip sous le seuil de stats (501 vues, 3 vues/h) et titre trop vague sans contexte clair",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-22T03:01:28Z",
    "url": "https://www.twitch.tv/mehditdonc247/clip/ResilientInterestingHumanStoneLightning-vBPj0I7SGS2UZ5JG",
    "compte": "mehditdonc247",
@@ -5984,6 +5976,14 @@
    "sujet": "Aenot sur un jeu Hogwarts",
    "raison": "Streamer inconnu sans stats de traction suffisantes et extrait banal",
    "score": 3
+  },
+  {
+   "vu_utc": "2026-12-29T02:32:31Z",
+   "url": "https://www.twitch.tv/noto_off/clip/PlainStormyFriseeTwitchRaid-vdT8eQcdJYP-KIa2",
+   "compte": "noto_off",
+   "sujet": "Noto_Off viré un civil",
+   "raison": "Streamer inconnu du grand public et hors liste blanche, stats insuffisantes et propos déplacés hors contexte",
+   "score": 4
   }
  ]
 }
