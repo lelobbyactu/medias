@@ -3337,6 +3337,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T13:33:14Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Chowh1 s'emporte et hurle sur des joueurs après s'être fait insulter de nul en direct, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/SpineyDelightfulFiddleheadsRaccAttack-wQELN6k5vkY_BV6u",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/EndearingSingleNigiriDxCat--4wxQLT98AyGxto-",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/ResilientRockyGiraffeAllenHuhu-aUJk9anBW1xAfgr1",
+      "streamer": "mollahski",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/DaintyInnocentCroissantUncleNox-CJBS_fKcL8mqHmz9",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/DaintyInnocentCroissantUncleNox-CJBS_fKcL8mqHmz9",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "l'ai beat Aidez moi les gars, je leur beat Ok ok ok T'es trop nul T'es trop nul T'es trop nul trop nul"
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/SpineyDelightfulFiddleheadsRaccAttack-wQELN6k5vkY_BV6u",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "quel âge parce que t'as J'suis une fille. Ah t'es une fille ? Ouais. Ok. Donc t'es comorienne du coup ? Euh même pas. Tu m'as dit que t'étais comorienne et du coup t'es comorienne ? Euh je vais se tro"
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/EndearingSingleNigiriDxCat--4wxQLT98AyGxto-",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Attends, sorry, sorry, sorry. Gutenacht, ich bin Ryan. Habla Spagnol. Habla Spagnol? Claro. Mi amor, Ryan, qu'est-ce que tu nombré?"
+     },
+     {
+      "url": "https://www.twitch.tv/mollahski/clip/ResilientRockyGiraffeAllenHuhu-aUJk9anBW1xAfgr1",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17741,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
