@@ -2015,6 +2015,222 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T02:04:17Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Chowh1 s'emporte et hurle sur des adversaires avant d'exploser de joie en direct, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CourageousObliqueMochaTheThing-gIlTRyhJTN53AR17",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/FriendlyNastyWaspSpicyBoy-m-l746WJKR2PeUwg",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/FriendlyJollyBurritoPMSTwin-WbEOwodVa2htrRgJ",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CovertPhilanthropicJellyfishBrainSlug-vI_F1nFwJbQ1UVD3",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/EvilAlluringPancakeWoofer-5UjX9mS1j8W0hWiJ",
+      "streamer": "aenot",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousCourageousGuanacoVoteYea-vhRh8XTc8rktKcRc",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousCourageousGuanacoVoteYea-vhRh8XTc8rktKcRc",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Tu les fight ? On les fight ou pas ? J'ai Les deux craques ! Suck my dick bitch ! Excuse-moi t'es où ? Putain de merde bien joué les gars !"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CourageousObliqueMochaTheThing-gIlTRyhJTN53AR17",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Smarties, on va tirer au sort en premier pour Smarties Smarties Alors Ok Smarties Il nous reste 5 clons Smarties qui gagne la play Smarties félicitations Putain c'est le brum C'est pas celui qui a le "
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/FriendlyJollyBurritoPMSTwin-WbEOwodVa2htrRgJ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CovertPhilanthropicJellyfishBrainSlug-vI_F1nFwJbQ1UVD3",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Is bro good? Oh my god"
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/FriendlyNastyWaspSpicyBoy-m-l746WJKR2PeUwg",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Dans leur conversation sur Discord, c'est fou Internet, ça rapproche, les deux adolescents évoquent l'idée de mitrailler des Arabes, merci le Minotaur, et des Juifs, à la Kalash."
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/EvilAlluringPancakeWoofer-5UjX9mS1j8W0hWiJ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "la maison pas pour nous il faut que tu trouves l'endroit là où est ce qu'on peut acheter les trucs pour faire planter nous même les fleurs pour pas a besoin d'aller serre il ya une table qui est fait "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18141,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
