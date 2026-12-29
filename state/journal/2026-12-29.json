@@ -2564,6 +2564,26 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T07:23:30Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n❌ Michou annonce la sortie de sa map Fortnite en direct : 4.0/10, Note très en dessous du seuil (4/10), simple auto-promo sans chute ni traction, avec sous-titres tiers incrustés.\n✅ JDG réussit la *course*   ultime de la vie · 16:9 · 7/10 · file · au juge Claude\n✅ MasterSnakou explose de rire   devant ce *délire* ChatGPT · 16:9 · 7/10 · file · au juge Claude\nFile : {\"en_attente\": 48, \"pris\": 0, \"publie\": 0, \"expire\": 42, \"ecarte\": 2}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 1,
+    "gemini": {
+     "appels": 5,
+     "tokens": 41727,
+     "modeles": {
+      "gemini-flash-latest": 1,
+      "gemini-3.5-flash": 2,
+      "gemini-flash-lite-latest": 2
+     }
+    }
+   }
   }
  ]
 }
