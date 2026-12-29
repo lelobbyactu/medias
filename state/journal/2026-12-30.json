@@ -1299,6 +1299,222 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T22:04:03Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie découvre Michou dans GTA 6 et s'enflamme sur son son YouTubeur, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/xari/clip/HealthyCulturedUdonCeilingCat-PRagsvIXspwIl8de",
+      "streamer": "xari",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CourageousCourageousPterodactylTTours-6SDAx0PG_Xy10zTn",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AmazingAverageAntelopeFrankerZ-HLx7FUqM8Hrjx7Hi",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/GentleMushyChowderDxAbomb-Tz_ZKcMC2UgqPTGK",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dfg/clip/SmoothThirstyKathyCclamChamp-cxoQgLRgGBDJeA2u",
+      "streamer": "dfg",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/AffluentBelovedLobsterTakeNRG-tMva_oJvPWDSUnOV",
+      "note": 7,
+      "rire_s": 3.9,
+      "parole": "Quoi ? je vous ai donc le normal Moitié d'entre vous je le jure qui était en mode quoi ? Quoi mais y'a Michou ? Mais y'a Michou dans The Vault ? Je le jure les gars ! Tellement ma transition elle étai"
+     },
+     {
+      "url": "https://www.twitch.tv/xari/clip/HealthyCulturedUdonCeilingCat-PRagsvIXspwIl8de",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est quoi ça ? Une énorme bite ? C'est quoi ce bonbon ? C'est un bonbon bite ? Qu'est-ce que c'est que ça, Haribo ? Qu'est-ce que vous nous faites là ? Un bonbon surprise ?"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CourageousCourageousPterodactylTTours-6SDAx0PG_Xy10zTn",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "est en GC1 ou quoi ? Mais c'est quoi ce délire ? Merci Nico pour les... Un autre sub. Ouais bah ouais, bah j'achète les gars. Lourd, t'es Non mais attends, c'est incroyable ! Il a raté tous ces kick-o"
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/GentleMushyChowderDxAbomb-Tz_ZKcMC2UgqPTGK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "perte. Hop, je te pitte, je te tue. Vas-y, tue. beaucoup en plus. Sors de la map, tu vois. Ah, j'aurai plus de voiture. Ah, dommage, j'aurai des cargazos. Oh, putain. Oh non, cargazos. Attends, mais s"
+     },
+     {
+      "url": "https://www.twitch.tv/dfg/clip/SmoothThirstyKathyCclamChamp-cxoQgLRgGBDJeA2u",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "On reviendra plus tard, d'accord ? Clint Eastwood est mort, oui mais c'est pas le sujet là, Clint Eastwood est mort ! Peut-être, mais Gran, qu'est-ce qu'on fait ? Gran Torino ! Oh ! Alors là ? Alors l"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AmazingAverageAntelopeFrankerZ-HLx7FUqM8Hrjx7Hi",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "T2 max, non non mais là c'est pas SSL ça, c'est sûr à 100% ou SSL ouais, cross-platform quoi le putain là, et il tire, ah ouais, ah ouais ouais, non mais là c'est, ouais, il y a quelque chose là, mais"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18545,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
