@@ -3574,6 +3574,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T14:32:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Altair éclate de rire en direct après un crash inattendu dans un ravin, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SillyBumblingEelDAESuppy-R5ndGjbXa7AaiHB_",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/FancyInexpensiveTildeJebaited-uzcgKH2G1Wv3lOY5",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/CrepuscularInventiveMomWholeWheat-l_TSAj1lr1bHp-1g",
+      "streamer": "sir_thomas_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/KindUninterestedEggnogRalpherZ-Vpstr7Ex5B7qLYrv",
+      "streamer": "altair",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SillyBumblingEelDAESuppy-R5ndGjbXa7AaiHB_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est parti, c'est parti."
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/FancyInexpensiveTildeJebaited-uzcgKH2G1Wv3lOY5",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pardon pardon me dis pas que c'est les hontards encore mais pardon c'est pas possible fin ah c'est le boss"
+     },
+     {
+      "url": "https://www.twitch.tv/sir_thomas_/clip/CrepuscularInventiveMomWholeWheat-l_TSAj1lr1bHp-1g",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "donc alors que là je bénéficiais d'une route en merveilleux état mais parce que les trous du cul Regarde trou du cul !"
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/KindUninterestedEggnogRalpherZ-Vpstr7Ex5B7qLYrv",
+      "note": 6,
+      "rire_s": 7.8,
+      "parole": "Comment tu vas faire pour te relever maintenant ?"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17370,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
