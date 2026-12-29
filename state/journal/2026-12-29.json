@@ -2407,6 +2407,49 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-29T05:02:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou annonce la sortie de sa map Fortnite en direct, 8)\nAjoutés à un sujet déjà en file : c-20261228-2333-michou-annonce-map-fortnite-pillard-2026\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/TawdrySwissStarDatBoi-8AxpZG3kkB4y6Wak",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/TawdrySwissStarDatBoi-8AxpZG3kkB4y6Wak",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "Je vais pouvoir enlever le chrono, j'ai sorti une map Fortnite, mini-games pillard, et les gars le mode pillard est exceptionnel, je sais que vous kiffez le mode pillard, je kiffe le mode pillard auta"
+     }
+    ],
+    "file_fusions": [
+     "c-20261228-2333-michou-annonce-map-fortnite-pillard-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16548,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
