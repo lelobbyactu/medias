@@ -2,22 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-22T09:31:19Z",
-   "url": "https://www.twitch.tv/zerator/clip/RefinedUnusualLorisThisIsSparta-fCjeUIeaLOu7YPai",
-   "compte": "zerator",
-   "sujet": "ZeratoR découvre l'acte V de PoE 2",
-   "raison": "Extrait trop long (60s) et stats un peu faibles pour l'instant",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-22T09:31:19Z",
-   "url": "https://www.twitch.tv/asunasanchi/clip/IntelligentSneakyMarrowImGlitch-w1bDzH5bMOS4fMd4",
-   "compte": "asunasanchi",
-   "sujet": "AsunaSanchi liste de Noël",
-   "raison": "Streamer sous le seuil de stats et vues/h trop basses",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-22T10:01:17Z",
    "url": "https://www.twitch.tv/michou/clip/TameExuberantFennelPMSTwin-TiHoK1Z9scKVAUrg",
    "compte": "michou",
@@ -5920,6 +5904,22 @@
    "sujet": "Kamet0 parle de Star Wars et Dune en live",
    "raison": "Extrait trop décousu sans chute claire par rapport aux autres clips déjà pris",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T09:33:20Z",
+   "url": "https://www.twitch.tv/locklear/clip/OriginalFilthyTardigradeLitFam-u95FwEnX6tnYvu0O",
+   "compte": "locklear",
+   "sujet": "Locklear et une phrase sur les mineurs",
+   "raison": "Exclusion : mineurs / propos ambigus ou inappropriés",
+   "score": 2
+  },
+  {
+   "vu_utc": "2026-12-29T09:33:20Z",
+   "url": "https://www.twitch.tv/normanajari/clip/RacyRespectfulCheesecakeSoonerLater-UVxDUpBcb4Xm14PY",
+   "compte": "normanajari",
+   "sujet": "Norman Ajari propos polémiques",
+   "raison": "Exclusion : politique / sujets sensibles hors stream JV",
+   "score": 2
   }
  ]
 }
