@@ -1663,6 +1663,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T23:33:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kaatsup s'emporte et pète un câble en direct sur ses frères et son chat avant de lancer un concours, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/BreakableGlutenFreeKumquatMcaT-OMdEkj4J_pZ6SUwF",
+      "streamer": "kindalegoat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/GenerousLittleBillNerfRedBlaster-erK2Wj-_db-REZEo",
+      "streamer": "kaatsup",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaatsup/clip/GenerousLittleBillNerfRedBlaster-erK2Wj-_db-REZEo",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "rococo nananana Allez vous faire foutre Mes frères vous êtes tous connectés du cerveau ou quoi ? Vous avez tous connectés vos cerveaux en même temps Je suis d'humeur rococo Non je suis d'humeur gentil"
+     },
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/BreakableGlutenFreeKumquatMcaT-OMdEkj4J_pZ6SUwF",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "parce qu'il a 20 ans. vois ma gueule. Ouais, ça Il a... Attends, tu veux passer là ? Tu veux nous passer là. Il a quel âge ? non, non. Tu veux pas, tu veux pas, tu veux pas. De quoi ? De quoi ? De quo"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16977,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
