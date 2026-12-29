@@ -4765,7 +4765,20 @@
    ],
    "judge_score": "7/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Domingo analyse en direct les revenus générés par la vidéo Squid Game de MrBeast et hallucine en découvrant qu'elle a rapporté 3,7 millions de dollars d'AdSense.",
+    "raison": "Moment d'analyse financière et de réact par un streamer top liste blanche (Domingo) sur le sujet populaire de MrBeast.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
