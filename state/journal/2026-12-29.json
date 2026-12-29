@@ -3117,6 +3117,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T12:03:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy s'embrouille en direct sur une histoire de snap bizarre, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/imsofresh/clip/NimbleShinyPuppyRickroll-MHvMdWGglu4aTinj",
+      "streamer": "imsofresh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/SlickTawdryPassionfruitPraiseIt-wLclgV6psrMPsYcq",
+      "streamer": "yann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SoftGloriousPelicanOMGScoots-ZPvcSXtHKsVymz7f",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SoftGloriousPelicanOMGScoots-ZPvcSXtHKsVymz7f",
+      "note": 7,
+      "rire_s": 1.0,
+      "parole": "Attends ma snap est carré moi snap bizarre moi je filmais"
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/SlickTawdryPassionfruitPraiseIt-wLclgV6psrMPsYcq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "l'usine de traitement, dirige-toi vers le petit bâtiment électrique, au sud-est défonce la clôture, appuie sur le bouton A, puis quitte les lieux avant l'arrivée de la police."
+     },
+     {
+      "url": "https://www.twitch.tv/imsofresh/clip/NimbleShinyPuppyRickroll-MHvMdWGglu4aTinj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Merci Sprio pour le Prime, merci Bingo Balisto pour les 26 mois et merci pour le Prime. Ah merci pour tous les Primes c'est un plaisir. C'est Jeff Bezos officiel, arrêtez de Prime. Je crois qu'il a cr"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17018,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
