@@ -2,22 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-22T14:04:53Z",
-   "url": "https://x.com/FrenchRapUS/status/2135337051944075396",
-   "compte": "FrenchRapUS",
-   "sujet": "Programme politique de Mélenchon",
-   "raison": "Exclu politique pure sans créateur de stream",
-   "score": 2
-  },
-  {
-   "vu_utc": "2026-12-22T14:04:53Z",
-   "url": "https://x.com/FrenchRapUS/status/2135295512702320894",
-   "compte": "FrenchRapUS",
-   "sujet": "Nike vire Kevin Durant",
-   "raison": "Actu sport sans lien direct avec le streaming ou le jeu vidéo",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-22T14:32:42Z",
    "url": "https://www.twitch.tv/gotaga/clip/FurtiveGoodCormorantShazBotstix-yysX0fB2YcwhCFCT",
    "compte": "gotaga",
@@ -5840,6 +5824,22 @@
    "sujet": "mollahski rire sous-titres",
    "raison": "Filigrane tiers visible et contenu sans intérêt fort",
    "score": 3
+  },
+  {
+   "vu_utc": "2026-12-29T14:32:40Z",
+   "url": "https://www.twitch.tv/marex/clip/FancyInexpensiveTildeJebaited-uzcgKH2G1Wv3lOY5",
+   "compte": "marex",
+   "sujet": "Marex face à un boss",
+   "raison": "Contexte peu lisible et stats insuffisantes pour un streamer non suivi.",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T14:32:40Z",
+   "url": "https://www.twitch.tv/sir_thomas_/clip/CrepuscularInventiveMomWholeWheat-l_TSAj1lr1bHp-1g",
+   "compte": "sir_thomas_",
+   "sujet": "Sir_Thomas_ s'énerve sur la route",
+   "raison": "Extrait très court de 12 secondes, chute trop faible.",
+   "score": 4
   }
  ]
 }
