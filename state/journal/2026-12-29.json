@@ -1804,6 +1804,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T00:33:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie parodie un discours officiel sur les guildes et les aventures humaines en direct, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FrozenHungryHawkTinyFace-QDoNKr_7i7WhWT6D",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mallow_n21/clip/DeliciousAnnoyingQueleaANELE-n87HPrMH3BV_FvZy",
+      "streamer": "mallow_n21",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/SleepyDaintyPeachPastaThat-Ew_K6v4x5fhJv5la",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/SpookyInterestingKleeNomNom-JPHvifB4-muB3KVu",
+      "streamer": "noahlunsi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/adamchico_/clip/HelpfulVictoriousBatThisIsSparta-tKXjvD1LyPwC5I__",
+      "streamer": "adamchico_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/GentleArtisticOpossumWholeWheat-WaNjDDeK3lS7a93Z",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/SleepyDaintyPeachPastaThat-Ew_K6v4x5fhJv5la",
+      "note": 4,
+      "rire_s": 3.9,
+      "parole": "que les fulgurances on connaît il y a Wharton il y a le mec du sporting mais il y a aussi Yamal il y a aussi Pina il y a aussi Viti s'il te plaît un petit cadeau de Noël viens à l'amour la minou c'est"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/GentleArtisticOpossumWholeWheat-WaNjDDeK3lS7a93Z",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "indépendant. Donc, en tant qu'indépendant, je ne vis que pour la vérité. Et donc, je cherchais à savoir, est-ce qu'il se passait quelque chose d'autre au sein de ce recrutement un peu agressif ? Alors"
+     },
+     {
+      "url": "https://www.twitch.tv/mallow_n21/clip/DeliciousAnnoyingQueleaANELE-n87HPrMH3BV_FvZy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ouuuuh, DRC X01 DRC X01 ? Ouais ! X01 ? X01 Elle est belle là Ah ça faisait longtemps que j'ai pas eu une DRC Elle est dans le coffre-fort Ah ouais d'accord"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/FrozenHungryHawkTinyFace-QDoNKr_7i7WhWT6D",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Sous-titres par Jérémy Diaz"
+     },
+     {
+      "url": "https://www.twitch.tv/adamchico_/clip/HelpfulVictoriousBatThisIsSparta-tKXjvD1LyPwC5I__",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "que c'est eux non ? Ils ont un wallack pendant 30 secondes. Wesh, Aura... Ah non, il est vraiment trop flotté ce clan. Ok... Ah ça c'est stylé par contre hein ! Ah par contre il est stylé les clans ! "
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/SpookyInterestingKleeNomNom-JPHvifB4-muB3KVu",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Tu as mélangé R9 avec Rafinha ? Tu as mélangé R9 avec Rafinha ? T'es sûr ? T'es sûr ? Est-ce que R9 a déjà fini le meilleur buteur de la Ligue des champions ? Vas-y, c'est bon. Réfonds ma question. Ra"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18446,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
