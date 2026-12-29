@@ -3819,14 +3819,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 312,
     "releve_utc": "2026-12-29T17:03:32Z"
    },
    "live_id": "2970722020",
-   "live_s": 1846
+   "live_s": 1846,
+   "closed_at_utc": "2026-12-29T17:33:31Z"
+  },
+  {
+   "id": "c-20261229-1733-ponce-bug-bouton-panique-direct-2026-12",
+   "added_at_utc": "2026-12-29T17:33:31Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Ponce panique en direct après un bug complet sur sa configuration en plein live",
+   "topic_key": "ponce-bug-bouton-panique-direct-2026-12",
+   "origin": "ponce",
+   "source_tweet": "https://www.twitch.tv/ponce/clip/AffluentFuriousHippoTwitchRaid-nVLyYq_3wwwpO1nU",
+   "primary_source": "https://www.twitch.tv/ponce/clip/AffluentFuriousHippoTwitchRaid-nVLyYq_3wwwpO1nU",
+   "source_time_utc": "2026-12-29T14:27:23Z",
+   "expires_at_utc": "2027-01-05T14:27:23Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "ponce"
+   ],
+   "media_url": "https://www.twitch.tv/ponce/clip/AffluentFuriousHippoTwitchRaid-nVLyYq_3wwwpO1nU",
+   "media_repo_path": "",
+   "angle": "Ponce s'emmêle les pinceaux en direct avec ses boutons et lâche une panique totale sous les rires du tchat",
+   "titles": [
+    "Ponce panique complètement en direct à cause d'un bug de bouton",
+    "Quand Ponce s'embrouille en direct avec son propre setup"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 94,
+    "releve_utc": "2026-12-29T17:33:02Z"
+   },
+   "live_id": "2972038493",
+   "live_s": 14419
   }
  ]
 }
