@@ -832,6 +832,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T19:35:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 stoppe tout en direct en réalisant qu'il a été le joueur le plus bête de l'histoire, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/SucculentCorrectNewtFeelsBadMan-Cn04eer5L3vcuelm",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/HonestHotChowderKappa-zhIY1QrIrbqWFna4",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CleanHappyNostrilItsBoshyTime-98R7p39lKNufkYbW",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ShinyExcitedTeaNotATK-9f0cFjOb0uWVitA2",
+      "streamer": "tatiana_tv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/TangibleStupidPlumTinyFace-vTM_j6cyECByh5wY",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/SucculentCorrectNewtFeelsBadMan-Cn04eer5L3vcuelm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "voilà je vais faire une suggestion, au nom d'Allah, au nom d'Allah ! Non voilà je vais faire une suggestion, le devant le bastion. ouais devant le bastion, je suis dans fléfage. Recuperé, je suis à cô"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/HonestHotChowderKappa-zhIY1QrIrbqWFna4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'était après le roast beef. Après le rôti de bœuf, ok ? son prince, il se lavé, bam. Et là, on m'a dit... Putain, Moumoune ! Je crois que le père Noël est arrivé. Incroyable ! En plus, j'ai pas eu le"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "vous deviendrez, désormais, vous répondrez au nom de Dark, C'était dingues Attends, je suis obligé de mettre pause, parce que je crois que j'ai été le mec le plus con de l'histoire depuis le début en "
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/CleanHappyNostrilItsBoshyTime-98R7p39lKNufkYbW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "you wipe, tomorrow you're done de p***, tomorrow you're done, 50 people at your f***ing house, 50 ! rose, et alors ? 5 kilos ça joue le pot et je baisse ta grand-mère la p*** aussi. Attendez les gars,"
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/TangibleStupidPlumTinyFace-vTM_j6cyECByh5wY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Regardez les gars qui m'a touché Qui m'a touché Qui m'a touché Qui m'a touché Qui m'a hit Qui m'a hit Comment il m'a mis un pied de l'aube Avec toutes ces personnes frère ouais j'suis sur la ligne là "
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ShinyExcitedTeaNotATK-9f0cFjOb0uWVitA2",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "contente ? Pas contente ? Parce qu'on s'est mis un réveil avec Gabriela pour que je fasse réviser un peu les 10h20 à 20h30 Et alors ? veux des réveils ? De quoi ? mais y'a pas de soucis Heureusement o"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18929,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
