@@ -1752,6 +1752,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T00:03:15Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TemperedObservantTildePunchTrees-6GoJbceJnQuNFAkc",
+      "streamer": "gotaga",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/blaize/clip/SassyImpossibleWheelFrankerZ-DgBZ3Hbpke9v-AwJ",
+      "streamer": "blaize",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/gotaga/clip/TemperedObservantTildePunchTrees-6GoJbceJnQuNFAkc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Encore un, encore un, j'en ai mis deux à terre, nice Il y en a un à l'extérieur Il rentre maintenant, qui devant toi ? Ok ok ok, je suis bien, je suis bien Devant toi mais derrière des murs je pense I"
+     },
+     {
+      "url": "https://www.twitch.tv/blaize/clip/SassyImpossibleWheelFrankerZ-DgBZ3Hbpke9v-AwJ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Là, il y aura mon Big Néon DVM. Là, c'est en gros, là, c'est le projet. Il y aura le Big Néon DVM et autour, on va mettre des trucs. Et je vais changer mon objectif aussi parce qu'il est trop grand an"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16652,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
