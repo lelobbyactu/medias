@@ -2940,6 +2940,79 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T10:33:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Itachi pète un câble sur Rocket League et s'enflamme sur son propre talent en parlant tout seul, 6)\nAjoutés à un sujet déjà en file : c-20261225-1132-itachi-pete-cable-talent-rocket-league-2\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/HelplessTalentedAnteaterStrawBeary-3lpysLn8cTL7inK6",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PowerfulThirstyLEDWTRuck-9op393ym2birjUM5",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Krabick bat un record mondial de viewers sur Twitch",
+      "tweets": 1,
+      "reactions": 414556,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone (monde) sans clip marquant direct en français"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/PowerfulThirstyLEDWTRuck-9op393ym2birjUM5",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Rendez-vous compte de mon métier depuis tout à l'heure Là je joue Rocket League En parlant tout seul devant une Et personne trouve ça bizarre C'est ça streamer en 2026 Je rappelle Ça me crispe carréme"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non c'est un autre ok je me disais Wesh c'est ma mine dinguerie frère avez juste jeu date de 2017 a dit la force échec Et ils font que de sauter frère Vise pour te protécter oui j'avais oublié pouvez "
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/HelplessTalentedAnteaterStrawBeary-3lpysLn8cTL7inK6",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Je l'ai volé ! Est-ce que le jeu... Alors attendez ! Est-ce que le jeu est bien ? Oh ! J'en demandais pas tant !"
+     }
+    ],
+    "file_fusions": [
+     "c-20261225-1132-itachi-pete-cable-talent-rocket-league-2"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17383,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
