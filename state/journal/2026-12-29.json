@@ -2272,6 +2272,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T03:02:28Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/dreiiya/clip/FancyImportantCattleBleedPurple-Dzagb5973b4IujN2",
+      "streamer": "dreiiya",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dreiiya/clip/DifferentSpookyFriseeBigBrother-GYHezoo7uST-Pz2m",
+      "streamer": "dreiiya",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/dreiiya/clip/FancyImportantCattleBleedPurple-Dzagb5973b4IujN2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Allez, allez, une dernière, une dernière. cible neutralisée, je répète, cible neutralisée. Cible neutralisée, je répète, je répète, cible neutralisée. Excellent. 20 sur 20, j'aboue. 20 sur 20, t'es qu"
+     },
+     {
+      "url": "https://www.twitch.tv/dreiiya/clip/DifferentSpookyFriseeBigBrother-GYHezoo7uST-Pz2m",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "woooow y'en a vous avais pris tellement là je suis vraiment sur le vous voyez la montée vers le hameau y'a quelqu'un qui juste un petit son j'arrive j'ai j'ai j'ai je bouge pas et je parle juste un c'"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16573,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
