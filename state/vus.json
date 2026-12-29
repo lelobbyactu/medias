@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-22T10:31:23Z",
-   "url": "https://www.twitch.tv/nickeh30/clip/SpunkyVibrantGarageYouDontSay-0K_s7Bb4PoVs-J9d",
-   "compte": "nickeh30",
-   "sujet": "NickEh30 sur GTA 6",
-   "raison": "Clips de NickEh30 sous le seuil de stats (1 vue/h, 301 vues totales) et clip ancien de plus de 7 jours.",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-22T11:01:41Z",
    "url": "https://www.twitch.tv/michou/clip/FuriousFriendlyGarageBatChest-aQ69zaz1lG3HZPNo",
    "compte": "michou",
@@ -5912,6 +5904,22 @@
    "sujet": "Kamet0 s'emporte sur un échange incompréhensible en direct",
    "raison": "Clip trop décousu et parole confuse sans chute claire pour un format court",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T10:33:22Z",
+   "url": "https://www.twitch.tv/kamet0/clip/PluckyPlausibleVanillaArgieB8-fJCZpbIUqY1-wLed",
+   "compte": "kamet0",
+   "sujet": "Kamet0 s'enflamme sur Star Wars en direct",
+   "raison": "Déjà traité dans de multiples sujets récents sur Kamet0 et Star Wars en file",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-29T10:33:22Z",
+   "url": "https://www.twitch.tv/mynthos/clip/HelplessTalentedAnteaterStrawBeary-3lpysLn8cTL7inK6",
+   "compte": "mynthos",
+   "sujet": "Mynthos vole un objet en jeu",
+   "raison": "Streamer sous le seuil de stats et moment trop faible",
+   "score": 3
   }
  ]
 }
