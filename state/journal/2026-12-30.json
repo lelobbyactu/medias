@@ -725,6 +725,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T19:03:14Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo réagit en direct à une rediffusion de Cristiano Ronaldo et se moque des tweets putaclics, 6)\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/ColdbloodedGloriousBisonTBCheesePull-b68IjIs0ZZc0dODq",
+      "streamer": "littlebigwhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/TangibleAcceptableCookieDerp-N1fY0ufUuHKgbrf4",
+      "streamer": "ragevl_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/RenownedTrappedMooseSeemsGood-Jt21btTyaUoWm8Rt",
+      "streamer": "littlebigwhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SmilingStormyPterodactylPogChamp--oIfqGhFW6eDkg9A",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/StrongAffluentApeTwitchRPG-dca5-JReZQmaHkC9",
+      "streamer": "moman",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/attachingboy/clip/LitigiousBombasticBananaAllenHuhu-phOAFyjVbq-fEzMn",
+      "streamer": "attachingboy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ThoughtfulKathishTurtleMau5-5ib6H344txb1fwtB",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/ThoughtfulKathishTurtleMau5-5ib6H344txb1fwtB",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "il en est où des buts là ? en vrai parce qu'on est d'accord qu'il l'a mis là parce que parfois tu te fais bait ou c'est genre c'est genre un truc un peu republication en vrai il est dans un quand même"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SmilingStormyPterodactylPogChamp--oIfqGhFW6eDkg9A",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "est tombé que sur des gens cools. On l'en sent vraiment. Ok, ça dépop. Il commence à galérer un peu. Le Brand, il kite bien quand même. qu'Eco, il fait tellement de dégâts. Ouais, mais Belvette là, en"
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/ColdbloodedGloriousBisonTBCheesePull-b68IjIs0ZZc0dODq",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Alors, bâtard ! Tu n'as pas eu le temps de report ! Oh, le bâtard ! Oh, je suis abasourdie par ce qui vient de se passer. Oh, je suis abasourdie par ce qui vient de se passer. Je ne sais pas qui m'a t"
+     },
+     {
+      "url": "https://www.twitch.tv/ragevl_/clip/TangibleAcceptableCookieDerp-N1fY0ufUuHKgbrf4",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "maintenant c'est mal, mal, c'est mal ! Marche bien !"
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/RenownedTrappedMooseSeemsGood-Jt21btTyaUoWm8Rt",
+      "note": 4,
+      "rire_s": 8.8,
+      "parole": "Est-ce que j'ai fini mes tâches ? Oh pétard, il y en a une autre à labo ! C'est quoi, je fais un marathon, là ? Il y a Mister JD, Léno et Bribri qui sont morts. Oh purée ! Oh non ! Oh putain ! Oh, le "
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/StrongAffluentApeTwitchRPG-dca5-JReZQmaHkC9",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non ! Oh la vache ! Qu'est-ce qu'il fait ? Dépêche-moi ! Non, c'est pas possible ce qui vient de se placer. Non, vas-y ! Non, non ! Pas comme ça ! Non, mais c'est pas possible ce qui vient de se place"
+     },
+     {
+      "url": "https://www.twitch.tv/attachingboy/clip/LitigiousBombasticBananaAllenHuhu-phOAFyjVbq-fEzMn",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "de dire quelque chose, écoute-moi, je ne sais pas la paquette de ma femme, franchement ça m'énerve, je suis très sale, je suis très sale, on me voit comme ça mais je suis très sale."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18876,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
