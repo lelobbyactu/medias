@@ -3013,6 +3013,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T11:02:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo réagit en direct aux millions générés par la vidéo Squid Game de MrBeast, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/IncredulousTardyCakeTooSpicy-P4wb2E1-EAgVuAQ_",
+      "streamer": "traytonlol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/TentativeEagerLaptopOSsloth-yx912H1rCVo2G7C2",
+      "streamer": "alderiate",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "en plus on va se le mater ensemble Squid Game le truc, c'est un peu l'idée d'ailleurs je crois que son épisode Squid Game Youtube, il a fait un milliard de vues, je crois que crois que ça a fait un mi"
+     },
+     {
+      "url": "https://www.twitch.tv/traytonlol/clip/IncredulousTardyCakeTooSpicy-P4wb2E1-EAgVuAQ_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/TentativeEagerLaptopOSsloth-yx912H1rCVo2G7C2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Omni me dit très bien, va devenir légal d'un dieu quand il aura le post-divine Non mais les gars, quand je vais lâcher mes TOUT lâcher, quand je vais lâcher toutes mes divines partout là, ça va être u"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17191,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
