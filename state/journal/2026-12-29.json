@@ -3200,6 +3200,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T12:34:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Étoiles raconte comment sa sœur a failli lui jeter une carte au visage après une devinette sur le Portugal, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/SourAnimatedPoultryTheThing-2rHetuXfYSOEFkej",
+      "streamer": "manatylol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyShinyPizzaTakeNRG-Bfj4ZdRAyx6pK6Ay",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ViscousGentleParrotBibleThump-op26EpImRzhK6RTy",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/ColdbloodedRealMarrowCclamChamp-vhBSSZnvzo-SeIwm",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lydia__am/clip/RepleteKindCougarTooSpicy-QrGSdzHubgRU-viY",
+      "streamer": "lydia__am",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/CrispyLivelyCheeseArgieB8-9aqrva6pDxjcsgt4",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ViscousGentleParrotBibleThump-op26EpImRzhK6RTy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "la la vie c'est trop pourquoi tu fais la passe ici parce que je fais ça il avait le temps il a mis une heure à mettre la main pas le botte là"
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/CrispyLivelyCheeseArgieB8-9aqrva6pDxjcsgt4",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "Et ma sœur, elle me pose la question. Et j'étais en équipe avec ma mère à ce moment-là. Et ma sœur, elle dit« Ryan, révolte ou fleur ?» Et je dis à ma sœur, je dis« Bah, je pense qu'on va prendre révo"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SneakyShinyPizzaTakeNRG-Bfj4ZdRAyx6pK6Ay",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "je suis encore dans le tutoriel les gars On va garder Shelly non ? On prend Nita ou on garde Shelly ? Non vas-y on va prendre Nita Vas-y je vais jouer à Brawl Ball Il te faut d'abord Les 400 trophées "
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/SourAnimatedPoultryTheThing-2rHetuXfYSOEFkej",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tuer le keuf et les autres ok on appuie sur f et là on essaie de tuer le mec vous voyez le mec il est là je sors le flic y'a un mec go tuer tuer y'a un mec dans le buisson aussi j'ai plus je suis mort"
+     },
+     {
+      "url": "https://www.twitch.tv/lydia__am/clip/RepleteKindCougarTooSpicy-QrGSdzHubgRU-viY",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "horrible le... les meufs là dans la salle vu ? Qu'est-ce qu'il lui a fait ? Mais qu'est-ce qu'il vient de faire ? Il a pété ! Mais quoi ? Il l'a pété je comprends pas ! Il vient vraiment de péter ? Il"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/ColdbloodedRealMarrowCclamChamp-vhBSSZnvzo-SeIwm",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "comme un de Balucano"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18429,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
