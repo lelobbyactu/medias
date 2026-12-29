@@ -2584,6 +2584,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T07:32:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe découvrent qu'ils passent en direct sur BFM en plein live à Miami, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ResilientOpenRabbitKlappa-tWUla2xWYXKAEpMf",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ResilientOpenRabbitKlappa-tWUla2xWYXKAEpMf",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Attends je regarde, tu veux pas repasser devant, sur la face, il est cool, t'inquiète, t'es allé, t'es allé bien, là t'es devant là normalement, t'es en plein oh putain elle a tourné la cave, elle a t"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16605,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
