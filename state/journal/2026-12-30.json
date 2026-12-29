@@ -1035,6 +1035,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T20:33:33Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/dumbo_ttv69/clip/RefinedRelatedMonitorAMPEnergyCherry-HZRUrMi4dwxw955x",
+      "streamer": "dumbo_ttv69",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kurama_203/clip/BeautifulAmazonianSpaghettiCharlietheUnicorn--pOwW-gCPu2L8T4W",
+      "streamer": "kurama_203",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/TallSleepyLorisSuperVinlin-am6FI1dnP-yB1CQV",
+      "streamer": "moumousx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/PeppySmilingDiscHeyGirl-mow4ziWFQiN9tx6b",
+      "streamer": "mehdoche",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kurama_203/clip/BeautifulAmazonianSpaghettiCharlietheUnicorn--pOwW-gCPu2L8T4W",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "quelle heure les prac ? Là ça va on a fini suis un peu de death il se clipper pas dans le chat chill va pas dans un net parce qu'il y a ta tête et tout Ca veut pas aller dans un air net"
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/TallSleepyLorisSuperVinlin-am6FI1dnP-yB1CQV",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Mais toutes les secondes, elle s'excusent, mais elle est malade, elle. Elle, c'est de la maladie pure et dure. Oh, Daisy, tu nous fais serrer, hein. ça, oui. ça, oui. ça, oui. C'est ça, oui."
+     },
+     {
+      "url": "https://www.twitch.tv/dumbo_ttv69/clip/RefinedRelatedMonitorAMPEnergyCherry-HZRUrMi4dwxw955x",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "et aussi faire des choses de vous même à partir de maintenant on est dans la cour des grands on n'est plus dans la cour des petits on n'est plus les petits gangsters qui prennent comptes maintenant on"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/PeppySmilingDiscHeyGirl-mow4ziWFQiN9tx6b",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Kéran, pour moi, c'est un excellent MCD. Il ne faut pas qu'il perde cette place-là. Et pour moi, après, sur les profils qui restent, c'est des gens qui peuvent s'accrocher à une place de leader. Parce"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17699,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
