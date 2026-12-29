@@ -4741,13 +4741,31 @@
   },
   {
    "id": "0153-29_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Domingo réagit en direct aux millions générés par la vidéo Squid Game de MrBeast",
    "origin": "domingo",
    "source_tweet": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
    "queue_id": "c-20261229-1102-domingo-reagit-millions-video-squid-game",
-   "reserved_at_utc": "2026-12-29T12:23:53Z"
+   "reserved_at_utc": "2026-12-29T12:23:53Z",
+   "clip": {
+    "url": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "domingo-reagit-millions-video-squid-game-mrbeast-2026-12",
+   "expires_at_utc": "2026-12-30T08:19:32Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2026-12-29T12:24:54Z",
+   "titre": "Domingo hallucine sur les *millions* de MrBeast",
+   "legende": "Domingo a découvert la somme générée par la vidéo Squid Game de MrBeast. Tu pensais que ça rapportait autant ?\n\nClip : twitch.tv/domingo\n\n#domingo #mrbeast #squidgame #twitchfr #youtube",
+   "titres_alt": [
+    "MrBeast gagne des *millions* selon Domingo",
+    "Domingo découvre le *salaire* Squid Game MrBeast"
+   ],
+   "judge_score": "7/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
