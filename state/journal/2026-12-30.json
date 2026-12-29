@@ -148,6 +148,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T17:03:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy raconte une histoire surréaliste avec un génie, une Clio 4 et une Lamborghini en direct de Miami, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/avamind/clip/SuaveDirtyHerbsDoubleRainbow-ywmVptgT9uNLEs4N",
+      "streamer": "avamind",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/UgliestRichBaboonCorgiDerp-TQwTo-bn1xVxD7Gs",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/adrienkefta/clip/GentleArtsyBaguettePrimeMe--mxYjXsofHB91s5R",
+      "streamer": "adrienkefta",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/DepressedWealthyPepperoniRaccAttack-1n5Mb_yYq8X-1yzV",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/AthleticSquareShrimpPastaThat-DQNc-xrFTIV4e0Cp",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/LightFantasticWallabySquadGoals-ke9izu8YqIbxb7Ku",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/LightFantasticWallabySquadGoals-ke9izu8YqIbxb7Ku",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "vrai génie il dit au gars de la clio écoute viens voir dans ma lamborghini ce que le génie peut faire non non c'est l'inverse le génie était dans la clio 4 et la lamborghini c'était l'autre ok donc le"
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/SuaveDirtyHerbsDoubleRainbow-ywmVptgT9uNLEs4N",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "Bonjour ! Putain, qu'est-ce que je fous ? Qu'est-ce que j'ai sorti là ? Mais j'ai sorti mon arme, c'est pas du tout ce que je veux faire ! Voilà ! Oh ! Wesh ! Wesh ! Wesh ! Wesh !"
+     },
+     {
+      "url": "https://www.twitch.tv/adrienkefta/clip/GentleArtsyBaguettePrimeMe--mxYjXsofHB91s5R",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Le frérot, il joue 6000 persos. Encore eux qui mettent un voice mode parce que, vas-y frérot, on en a marre de le voir sur tous tes casquets différents. Mais t'es une gaine, en fait, il y a des..."
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/AthleticSquareShrimpPastaThat-DQNc-xrFTIV4e0Cp",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "rien de rien non ça c'est juste pour leur montrer que je suis pas là pour blaguer je voulais même pas marqué rushkin 1 c'était juste pour leur montrer que tu es"
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/DepressedWealthyPepperoniRaccAttack-1n5Mb_yYq8X-1yzV",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "C'est difficile mais j'aime bien Par contre si je veux en invain c'est pour envoyer une full win Pas pour trier les figs C'est très fluide ça Les gars c'était très très fluide Vraiment Les gars c'étai"
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/UgliestRichBaboonCorgiDerp-TQwTo-bn1xVxD7Gs",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "terrible histoire cette arène qui malheureusement nous coûte très cher nous porte malheur allez il faut qu'on arrive à cette sur le premier pokémon c'est important c'est important oh non c'est quoi so"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18542,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
