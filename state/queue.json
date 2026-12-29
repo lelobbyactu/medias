@@ -1310,14 +1310,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 415,
     "releve_utc": "2026-12-27T12:32:13Z"
    },
    "live_id": "2966063291",
-   "live_s": 3166
+   "live_s": 3166,
+   "closed_at_utc": "2026-12-29T20:04:06Z"
   },
   {
    "id": "c-20261227-1332-domingo-code-trois-chiffres-au-pif-2026",
@@ -3903,6 +3904,44 @@
    },
    "live_id": "2967070967",
    "live_s": 19033
+  },
+  {
+   "id": "c-20261229-2004-kamet0-annie-magnifique-direct-2026-12",
+   "added_at_utc": "2026-12-29T20:04:06Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'enflamme et rejoue une scène dramatique en direct",
+   "topic_key": "kamet0-annie-magnifique-direct-2026-12",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+   "source_time_utc": "2026-12-23T23:29:57Z",
+   "expires_at_utc": "2026-12-30T23:29:57Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/AgitatedConcernedShallotOSkomodo-YAnHGCIPCq0yAWWr",
+   "media_repo_path": "",
+   "angle": "Kamet0 se prend au jeu et s'enflamme avec une réplique théâtrale en direct devant son tchat",
+   "titles": [
+    "Kamet0 s'enflamme et rejoue une scène dramatique en plein live",
+    "Quand Kamet0 se prend pour un acteur dramatique en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 367,
+    "releve_utc": "2026-12-29T20:03:59Z"
+   },
+   "live_id": "2967070967",
+   "live_s": 9690
   }
  ]
 }
