@@ -3736,6 +3736,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-29T15:33:19Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/marex/clip/DoubtfulVictoriousKathySmoocherZ-xK6Tkpj7wfM_h4bf",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/FastSoftRingBibleThump-mDJ72FdNon1yIVie",
+      "streamer": "furl3x",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/marex/clip/DoubtfulVictoriousKathySmoocherZ-xK6Tkpj7wfM_h4bf",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Du coup j'ai pris les debuffs de nourriture et d'hydratation, chargeur qui tombe de temps en temps, pas de repair chez les traders, allergique, on verra ce qu'on a, et deadline, et de l'autre côté un "
+     },
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/FastSoftRingBibleThump-mDJ72FdNon1yIVie",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Merci."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16734,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
