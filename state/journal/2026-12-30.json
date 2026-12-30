@@ -2615,6 +2615,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T08:33:37Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Joueur du Grenier compare la magie de Harry Potter dans les vieux films et la nouvelle série, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SpicyRudeBadgerBatChest-LKDYxlVzRFzQ_WKl",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/PoorStupidTruffleFutureMan-XSMntgfRhQRzEC_-",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/PlausibleSquareWoodcockRaccAttack-tTQLk7JX2ZRkhXOz",
+      "streamer": "joueur_du_grenier",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/PlausibleSquareWoodcockRaccAttack-tTQLk7JX2ZRkhXOz",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "c'est vrai que j'ai vu des comparatives mais je prends juste un extrait que j'ai vu par exemple c'est l'extrait de quand ils vont dans le chemin de traverse qui tapent avec le parapluie dans les vieux"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/SpicyRudeBadgerBatChest-LKDYxlVzRFzQ_WKl",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ou résionné hein, tu résionné ça, ça c'est très chiant. c'est très chiant. Ok. Non. Oh non ! Oh c'était si close d'Emerez. Bah il bat. En vrai aucun soucis, il y a eu un petit flash de Kale qui nous a"
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/PoorStupidTruffleFutureMan-XSMntgfRhQRzEC_-",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "n'arrive pas à trouver d'autres mots. Putain, je me fais lécher les oreilles quoi. En plus le son il est fort, vous vous l'avez même pas bande de fou ? DMZ par ici, DMZ par là. Regarde, je suis une sa"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17406,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
