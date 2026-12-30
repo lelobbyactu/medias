@@ -41,44 +41,6 @@
    "closed_at_utc": "2026-12-29T10:33:18Z"
   },
   {
-   "id": "c-20261224-1232-mastersnakou-saut-rate-lucia-gta6-2026-1",
-   "added_at_utc": "2026-12-24T12:32:50Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "MasterSnakou pète un câble sur un saut raté de Lucia dans GTA 6",
-   "topic_key": "mastersnakou-saut-rate-lucia-gta6-2026-12-21",
-   "origin": "mastersnakou",
-   "source_tweet": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
-   "primary_source": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
-   "source_time_utc": "2026-12-21T17:03:58Z",
-   "expires_at_utc": "2026-12-28T17:03:58Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "hortyunderscore",
-    "mastersnakou"
-   ],
-   "media_url": "https://www.twitch.tv/mastersnakou/clip/ImportantGracefulHamPeteZaroll-BFCy7uV-sGseeJNb",
-   "media_repo_path": "",
-   "angle": "MasterSnakou pète un câble en direct en voyant Lucia rater son saut de baiser dans GTA 6.",
-   "titles": [
-    "Quand tu rates ton saut de baiser sur GTA 6",
-    "MasterSnakou choqué par la chute de Lucia"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1635,
-    "releve_utc": "2026-12-24T12:32:47Z"
-   },
-   "closed_at_utc": "2026-12-28T17:04:07Z"
-  },
-  {
    "id": "c-20261225-1032-kamet0-hurle-rage-star-wars-battlefront",
    "added_at_utc": "2026-12-25T10:32:17Z",
    "found_by": "sources:twitch_clip",
@@ -3011,14 +2973,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 524,
     "releve_utc": "2026-12-29T14:32:32Z"
    },
    "live_id": "2966774601",
-   "live_s": 9356
+   "live_s": 9356,
+   "closed_at_utc": "2026-12-30T17:05:17Z"
   },
   {
    "id": "c-20261229-1505-mastersnakou-chatgpt-texte-delirant-dire",
@@ -4392,6 +4355,44 @@
    },
    "live_id": "2973152348",
    "live_s": 992
+  },
+  {
+   "id": "c-20261230-1705-domingo-league-legends-panique-direct-20",
+   "added_at_utc": "2026-12-30T17:05:17Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Domingo panique en direct sur League of Legends en réalisant que la situation est perdue",
+   "topic_key": "domingo-league-legends-panique-direct-2026-12",
+   "origin": "domingo",
+   "source_tweet": "https://www.twitch.tv/domingo/clip/HilariousBoxyHornetVoteNay-5cqk67kw9hhBqx20",
+   "primary_source": "https://www.twitch.tv/domingo/clip/HilariousBoxyHornetVoteNay-5cqk67kw9hhBqx20",
+   "source_time_utc": "2026-12-29T15:44:58Z",
+   "expires_at_utc": "2027-01-05T15:44:58Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "domingo"
+   ],
+   "media_url": "https://www.twitch.tv/domingo/clip/HilariousBoxyHornetVoteNay-5cqk67kw9hhBqx20",
+   "media_repo_path": "",
+   "angle": "Domingo lâche un gros 'on est foutus' paniqué en plein teamfight sur LoL.",
+   "titles": [
+    "Domingo panique complètement en direct sur League of Legends",
+    "Quand Domingo réalise en plein live que sa game est perdue"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2026-12-30T17:04:06Z"
+   },
+   "live_id": "2972127065",
+   "live_s": 7596
   }
  ]
 }
