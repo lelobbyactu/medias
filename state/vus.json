@@ -2,22 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-23T16:06:25Z",
-   "url": "https://www.twitch.tv/moman/clip/HonestFitTurtleTwitchRaid-TwYEdOXWx7b1_nbb",
-   "compte": "moman",
-   "sujet": "MoMaN rate son tir de roquette",
-   "raison": "Stats trop faibles et moment peu marquant par rapport aux critères du format.",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-23T16:32:52Z",
-   "url": "https://www.twitch.tv/adamchico_/clip/WiseViscousPanCopyThis-0qcVrqkHRw3dr6n3",
-   "compte": "adamchico_",
-   "sujet": "AdamChico_ réagit à une action",
-   "raison": "Streamer inconnu, stats faibles (532 vues, 3 vues/h), clip hors seuil de pertinence.",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-23T17:04:35Z",
    "url": "https://www.twitch.tv/mawkzy_/clip/IronicCalmGorillaGingerPower-SKKOMQEj6MU6VU_6",
    "compte": "mawkzy_",
@@ -5632,6 +5616,14 @@
    "sujet": "Marex ragequit Escape from Tarkov",
    "raison": "Rage générique sans moment fort mémorable pour le public",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-30T16:32:58Z",
+   "url": "https://www.twitch.tv/voltariux/clip/BrightPhilanthropicSpaghettiBudBlast-fu1V2bNpm8O_AB-e",
+   "compte": "voltariux",
+   "sujet": "Voltariux incompréhensible sur Pandora",
+   "raison": "Contexte illisible, pas de phrase forte ni de chute claire",
+   "score": 3
   }
  ]
 }
