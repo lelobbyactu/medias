@@ -340,6 +340,222 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T18:04:25Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Lawisse_ s'emporte en direct sur le débat lunaire entre Walker et Hakimi qui enflamme Twitter, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/dfg/clip/PricklyDirtySandpiperMVGame-27LLGIr-zVnBKNBS",
+      "streamer": "dfg",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cmoiamar/clip/SuaveKitschyHeronItsBoshyTime-KD6cQVDQKE9u61zb",
+      "streamer": "cmoiamar",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/atowwwww/clip/PunchyPeacefulNikudonAMPEnergyCherry-mrgFd_UeJwt8TA2N",
+      "streamer": "atowwwww",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/BetterApatheticWalrusStoneLightning-Ewl0kpEfFnIXcT0l",
+      "streamer": "d4ws7n",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/LitigiousFineBananaTBTacoLeft--o_8n-3i2YHLjUxt",
+      "streamer": "lawisse_",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/ShakingPatientVanillaStoneLightning-lPUv6U70iQXQ8O1J",
+      "streamer": "trinity",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/dfg/clip/PricklyDirtySandpiperMVGame-27LLGIr-zVnBKNBS",
+      "note": 4,
+      "rire_s": 4.9,
+      "parole": "Quoi ? Ah ! Elle aime pas ! Merde ! Mais pourquoi elle aime pas ? Re-commence ! Tu devrais recommencer, non ? Mais je peux pas ! Je peux pas ! Oh merde, elle est morte ! Ah bon ? Allez ! de l'arc peti"
+     },
+     {
+      "url": "https://www.twitch.tv/atowwwww/clip/PunchyPeacefulNikudonAMPEnergyCherry-mrgFd_UeJwt8TA2N",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "peu ça."
+     },
+     {
+      "url": "https://www.twitch.tv/cmoiamar/clip/SuaveKitschyHeronItsBoshyTime-KD6cQVDQKE9u61zb",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "les éponges, c'est un moi... Mais tu te baves dessus, arrête, arrête ! Mais je me bave pas dessus ! Mais je te jure, arrête, je te bave dessus, je te jure, je te bave dessus ! Mais si je me bave dessu"
+     },
+     {
+      "url": "https://www.twitch.tv/d4ws7n/clip/BetterApatheticWalrusStoneLightning-Ewl0kpEfFnIXcT0l",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je sais pas où il est"
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/LitigiousFineBananaTBTacoLeft--o_8n-3i2YHLjUxt",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "va comprendre pourquoi il y a débat entre Walker et Hakimi, vous voyez ou pas ? Tendance Twitter, ça a foutu Walker en 2026, tendance Twitter, après un live avec deux fous, au nom il y a débat, vas-y,"
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/ShakingPatientVanillaStoneLightning-lPUv6U70iQXQ8O1J",
+      "note": 6,
+      "rire_s": 3.4,
+      "parole": "Elle est trop belle. Non, mais... J'en ai marre que tu m'humilies, maman. J'en peux plus des humiliations. Chaque jour, devant des centaines, des centaines, des milliers de personnes, tous les jours, "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18595,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
