@@ -1584,6 +1584,108 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T22:34:10Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte et recadre son chat en direct sur la Haute République et Star Wars, 7)\nAjoutés à un sujet déjà en file : c-20261227-0903-kamet0-fou-regarder-star-wars-enfants-20\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableMuddyVampireKappaClaus-N_jW1mcK9iCbWPAu",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/WanderingCourageousAlbatrossNotATK-F8A4uDAJS_mfdiTS",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/youss2ko/clip/BlazingColdChamoisAMPEnergyCherry-XiAoXTx864GAphfa",
+      "streamer": "youss2ko",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TangibleAliveKangarooDancingBanana-NhYDFmlWkIsivenw",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/warzox_wzx/clip/DelightfulMotionlessCakeTebowing-dHTM2im7gxxgoJQu",
+      "streamer": "warzox_wzx",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Kamet0 - Débat Star Wars en live",
+      "tweets": 1,
+      "reactions": 150,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "Warzox_WZX - Crash et bug sur GTA/Jeu",
+      "tweets": 1,
+      "reactions": 120,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TangibleAliveKangarooDancingBanana-NhYDFmlWkIsivenw",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Haute République à la même période mais à une date Ah non, on va pas regarder ça, voilà Les petits Jedi Non mais frérot, tranquille, voilà Non mais voilà Non mais c'est bon, on aime bien Je suis piqué"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/HonorableMuddyVampireKappaClaus-N_jW1mcK9iCbWPAu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Qu'est-ce que tu fais ? Remets, remets, wesh ! Sale ! Ah mon..."
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/WanderingCourageousAlbatrossNotATK-F8A4uDAJS_mfdiTS",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/youss2ko/clip/BlazingColdChamoisAMPEnergyCherry-XiAoXTx864GAphfa",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Là, si vous voulez, wesh, prenez la skip, wesh. Oh, non, t'as là, c'est trop. Oh, non, t'as là, c'est trop. Oh, non, t'as là, c'est trop cette application."
+     },
+     {
+      "url": "https://www.twitch.tv/warzox_wzx/clip/DelightfulMotionlessCakeTebowing-dHTM2im7gxxgoJQu",
+      "note": 6,
+      "rire_s": 6.8,
+      "parole": "mais la flèche elle est là ! Comment ça me fous de ta gueule putain ça t'as pas eu une égratignure ? J'ai failli crever là putain mais bon personne pour m'aider j'ai du me débrouiller tout seul Bah si"
+     }
+    ],
+    "file_fusions": [
+     "c-20261227-0903-kamet0-fou-regarder-star-wars-enfants-20"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18566,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
