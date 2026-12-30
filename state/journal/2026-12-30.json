@@ -2525,6 +2525,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T07:32:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/BetterYummySnakeNinjaGrumpy-e6Y7mjxvM9eql13U",
+      "streamer": "melhssn_",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "qquiety dépasse 500 000 viewers en live (monde)",
+      "tweets": 0,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone (monde) et pas de clip marquant associé"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/BetterYummySnakeNinjaGrumpy-e6Y7mjxvM9eql13U",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pic de viewer simultané, 30 000. C'était pendant un match JGC, ça, les frères. 2 millions d'heures regardées. 2 millions d'heures regardées, les frères. C'est énorme, en vrai. On est dans... On est qu"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16636,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
