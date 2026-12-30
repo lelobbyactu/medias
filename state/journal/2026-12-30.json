@@ -2506,6 +2506,25 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T07:29:43Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n🔧 V2 du juge 0150-29_12_2026-Clips : 16:9\n🔧 V2 du juge 0152-29_12_2026-Clips : 16:9\n✅ Kameto *dézingue* un jeu en direct   et refuse d'y jouer · 16:9 · 9/10 · file · au juge Claude\n✅ Samuel Étienne *insulte* cash François Hollande · 16:9 · 8/10 · file · au juge Claude\nFile : {\"en_attente\": 57, \"pris\": 0, \"publie\": 0, \"expire\": 42, \"ecarte\": 4}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 6,
+     "tokens": 28568,
+     "modeles": {
+      "gemini-flash-lite-latest": 4,
+      "gemini-3.5-flash": 2
+     }
+    }
+   }
   }
  ]
 }
