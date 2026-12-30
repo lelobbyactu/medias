@@ -260,14 +260,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-25T20:03:51Z"
    },
    "live_id": "2966958069",
-   "live_s": 3759
+   "live_s": 3759,
+   "closed_at_utc": "2026-12-30T20:03:34Z"
   },
   {
    "id": "c-20261225-2104-antoinedaniel-poker-face-absolue-direct",
@@ -462,45 +463,6 @@
    },
    "live_id": "2968718052",
    "live_s": 3311
-  },
-  {
-   "id": "c-20261226-0832-domingo-quiz-espagnol-philippe-2026-12-2",
-   "added_at_utc": "2026-12-26T08:32:26Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Domingo s'emporte et s'amuse sur un quiz en direct",
-   "topic_key": "domingo-quiz-espagnol-philippe-2026-12-21",
-   "origin": "domingo",
-   "source_tweet": "https://www.twitch.tv/domingo/clip/InspiringFaithfulWalrusDBstyle-TVpc0w6ZhJWE8VEf",
-   "primary_source": "https://www.twitch.tv/domingo/clip/InspiringFaithfulWalrusDBstyle-TVpc0w6ZhJWE8VEf",
-   "source_time_utc": "2026-12-21T19:56:42Z",
-   "expires_at_utc": "2026-12-28T19:56:42Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "domingo"
-   ],
-   "media_url": "https://www.twitch.tv/domingo/clip/InspiringFaithfulWalrusDBstyle-TVpc0w6ZhJWE8VEf",
-   "media_repo_path": "",
-   "angle": "Domingo enchaîne les questions d'un quiz et interpelle Philippe en plein direct avec beaucoup d'énergie.",
-   "titles": [
-    "Quand Domingo perd patience sur un quiz en direct",
-    "Domingo s'enflamme et interpelle Philippe en plein live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 984,
-    "releve_utc": "2026-12-26T08:32:24Z"
-   },
-   "live_id": "2965147275",
-   "live_s": 2462,
-   "closed_at_utc": "2026-12-28T20:03:02Z"
   },
   {
    "id": "c-20261226-0902-itachi-alliance-skins-inoxtag-fortnite-2",
@@ -4195,14 +4157,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 531,
     "releve_utc": "2026-12-30T15:02:34Z"
    },
    "live_id": "2966766619",
-   "live_s": 18640
+   "live_s": 18640,
+   "closed_at_utc": "2026-12-30T20:03:34Z"
   },
   {
    "id": "c-20261230-1533-jltomy-scene-surrealiste-rue-miami-2026",
@@ -4701,6 +4664,82 @@
    },
    "live_id": "2970475557",
    "live_s": 14952
+  },
+  {
+   "id": "c-20261230-2003-byilhann-cadeaux-noel-chaussures-xxl-202",
+   "added_at_utc": "2026-12-30T20:03:34Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Byilhann s'emporte sur des chaussures XXL et des cadeaux de Noël lunaires en direct",
+   "topic_key": "byilhann-cadeaux-noel-chaussures-xxl-2026-12",
+   "origin": "byilhann",
+   "source_tweet": "https://www.twitch.tv/byilhann/clip/AltruisticDarkMonkeyTBTacoLeft-HVhyhxU5ZnTIl-ox",
+   "primary_source": "https://www.twitch.tv/byilhann/clip/AltruisticDarkMonkeyTBTacoLeft-HVhyhxU5ZnTIl-ox",
+   "source_time_utc": "2026-12-29T20:33:58Z",
+   "expires_at_utc": "2027-01-05T20:33:58Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "byilhann"
+   ],
+   "media_url": "https://www.twitch.tv/byilhann/clip/AltruisticDarkMonkeyTBTacoLeft-HVhyhxU5ZnTIl-ox",
+   "media_repo_path": "",
+   "angle": "Byilhann pète un câble sur des cadeaux de Noël aberrants avec des semelles XXL en direct.",
+   "titles": [
+    "Il pète un câble sur des chaussures XXL en direct",
+    "Le streamer s'emporte sur ses cadeaux de Noël"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 304,
+    "releve_utc": "2026-12-30T20:03:26Z"
+   },
+   "live_id": "2972440560",
+   "live_s": 1183
+  },
+  {
+   "id": "c-20261230-2003-lu-k-accident-voiture-panique-gta6-2026",
+   "added_at_utc": "2026-12-30T20:03:34Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Lu_k s'embrouille en voiture et panique après un accident sur GTA 6",
+   "topic_key": "lu_k-accident-voiture-panique-gta6-2026-12",
+   "origin": "lu_k",
+   "source_tweet": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
+   "primary_source": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
+   "source_time_utc": "2026-12-23T22:14:33Z",
+   "expires_at_utc": "2026-12-30T22:14:33Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "lu_k"
+   ],
+   "media_url": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
+   "media_repo_path": "",
+   "angle": "Lu_k pète un câble et panique en boucle en direct sur GTA 6 après un accrochage sur la route.",
+   "titles": [
+    "Il panique en boucle après un accident sur GTA 6",
+    "Panique totale en voiture sur GTA 6"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 513,
+    "releve_utc": "2026-12-30T20:03:26Z"
+   },
+   "live_id": "2966961720",
+   "live_s": 12605
   }
  ]
 }
