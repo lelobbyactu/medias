@@ -1851,6 +1851,99 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T01:04:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +3 (dont 0 à sourcer ; meilleur : Squeezie annonce le retour d'un gros Major Call of Duty à Paris en février, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/RockyHungryRatAliens-5B4rcM5nwBpqQXbG",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/ImpartialGenerousJackalHotPokket-W0UnuGto6kizzwmO",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/DelightfulFilthyElephantFloof-zsvN2JDxMy0KHDFa",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/TrappedPowerfulNikudonMikeHogu--A6pY6XZravQ21kg",
+      "streamer": "mastu",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CalmBigFriseeSoBayed-xTjFVPPsNnsK46KX",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Subathon JL Tomy Miami",
+      "tweets": 12,
+      "reactions": 450,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/ImpartialGenerousJackalHotPokket-W0UnuGto6kizzwmO",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "il décide de changer d'arrondissement décide de changer d'arrondissement Mais du coup il va perdre sa perruque Oui bah en fait c'est ce que dit le gars Et l'autre gars qui a lancé sa perruque dit non "
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/DelightfulFilthyElephantFloof-zsvN2JDxMy0KHDFa",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "netzirk à l'instant pour ton sixième mois RDV en février avec TGS nous dit-il et oui pour le Major en effet vous pouvez toujours prendre vos places les amis on va refaire un Major Call of Duty pour ce"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CalmBigFriseeSoBayed-xTjFVPPsNnsK46KX",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Wesh, ok. Oh t'es lente frère. Vas-y wesh. Non vas-y ouf, je vais juste prendre la crème s'il te plaît. putain y'a rien. Y'a rien wesh. Wesh, ça a du quoi ? il est éteint. Ça a du quoi, tu dormais ?"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/RockyHungryRatAliens-5B4rcM5nwBpqQXbG",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il faut que je trouve mes parents, cousins et tous les autres On dirait que je dois trouver un moyen de creuser plus bas l'intérieur du bonhomme de neige Utilisons la russe féline C'est vraiment la ru"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/TrappedPowerfulNikudonMikeHogu--A6pY6XZravQ21kg",
+      "note": 6,
+      "rire_s": 7.8,
+      "parole": "craché avec le coulis de framboise en espérant que ça vous plaise hyper beau bonne dégustation vous deux elle est émue vous avez essayé voulais pas en parler dès le premier date parce que c'est hyper "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18669,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
