@@ -3964,14 +3964,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 424,
     "releve_utc": "2026-12-30T09:02:32Z"
    },
    "live_id": "2966678245",
-   "live_s": 13252
+   "live_s": 13252,
+   "closed_at_utc": "2026-12-30T09:32:43Z"
+  },
+  {
+   "id": "c-20261230-0932-kamet0-bug-latence-lague-partie-2026-12",
+   "added_at_utc": "2026-12-30T09:32:43Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'agace en direct d'un gros bug de latence et de lague en pleine partie",
+   "topic_key": "kamet0-bug-latence-lague-partie-2026-12",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/LivelySmokyPheasantFloof-RMMpc_mb0yVKwMQF",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/LivelySmokyPheasantFloof-RMMpc_mb0yVKwMQF",
+   "source_time_utc": "2026-12-29T20:31:29Z",
+   "expires_at_utc": "2027-01-05T20:31:29Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/LivelySmokyPheasantFloof-RMMpc_mb0yVKwMQF",
+   "media_repo_path": "",
+   "angle": "Kamet0 pète un câble sur le lag et la latence en direct, répétant que c'est abusé.",
+   "titles": [
+    "Quand le jeu décide de lâcher Kamet0 en pleine partie",
+    "Kamet0 au bout de sa vie face au lag en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 80,
+    "releve_utc": "2026-12-30T09:32:38Z"
+   },
+   "live_id": "2972347652",
+   "live_s": 7168
   }
  ]
 }
