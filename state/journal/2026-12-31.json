@@ -1044,6 +1044,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T20:33:30Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/BadPlumpFerretTwitchRaid-IXvIAcPsawRhqxQ7",
+      "streamer": "sardoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/DiligentFilthyCaterpillarTheThing-X23HexM46s0Vx1wI",
+      "streamer": "rnboisurtwitch",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/RefinedOptimisticHerringCopyThis-R0KKtkJSNGaSRZ8x",
+      "streamer": "yoona",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/SpinelessCarefulSheepOneHand-2LW2XikJ-iShGMD2",
+      "streamer": "noahlunsi",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/BadPlumpFerretTwitchRaid-IXvIAcPsawRhqxQ7",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Alors, je veux discuter avec toi de l'émergence possible du technocommunisme. Je m'explique. Est-ce que la planification de ressources pourrait, à terme, exister, puisque le grand problème du signal p"
+     },
+     {
+      "url": "https://www.twitch.tv/rnboisurtwitch/clip/DiligentFilthyCaterpillarTheThing-X23HexM46s0Vx1wI",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "que tu branches pour impressionner quelqu'un. Tu vas parler avec le chat GPT DRM. Dis-lui bonjour. Bonjour chat GPT, espèce de tas de codes à la con. T'as capté le concept ou tu veux que je répète plu"
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/RefinedOptimisticHerringCopyThis-R0KKtkJSNGaSRZ8x",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ok, j'ai une entreau de fou. Salut Youtube, on se retrouve pour un nouveau jeu d'horreur qui s'appelle... Trop en avance. Salut Youtube, on se retrouve pour un nouveau jeu d'horreur qui s'appelle... S"
+     },
+     {
+      "url": "https://www.twitch.tv/noahlunsi/clip/SpinelessCarefulSheepOneHand-2LW2XikJ-iShGMD2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Vous savez très bien mon amour pour Hakimi. Hakimi, il est dans le cercle. Vous savez très bien comment je défends Hakimi. Je suis marocain ? Non. Je suis parisien, je suis congolais, frérot. Et Hakim"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17791,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
