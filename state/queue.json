@@ -1264,14 +1264,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 2431,
     "releve_utc": "2026-12-27T16:04:08Z"
    },
    "live_id": "2966724834",
-   "live_s": 3866
+   "live_s": 3866,
+   "closed_at_utc": "2026-12-30T14:32:25Z"
   },
   {
    "id": "c-20261227-1804-mastu-nouveau-casque-isolation-direct-20",
@@ -3125,12 +3126,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1461,
     "releve_utc": "2026-12-29T16:03:24Z"
-   }
+   },
+   "closed_at_utc": "2026-12-30T14:32:25Z"
   },
   {
    "id": "c-20261229-1703-jltomy-histoire-genie-clio-lamborghini-m",
@@ -4192,14 +4194,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 355,
     "releve_utc": "2026-12-30T14:02:46Z"
    },
    "live_id": "2968078350",
-   "live_s": 88865
+   "live_s": 88865,
+   "closed_at_utc": "2026-12-30T14:32:25Z"
+  },
+  {
+   "id": "c-20261230-1432-chowh1-lambo-rob-run-eau-2026-12",
+   "added_at_utc": "2026-12-30T14:32:25Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "ChowH1 frôle la catastrophe en Lamborghini dans Rob Run et manque de tomber dans l'eau",
+   "topic_key": "chowh1-lambo-rob-run-eau-2026-12",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/BenevolentAmusedParrotPraiseIt-AWPsOqB-THq5I25m",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/BenevolentAmusedParrotPraiseIt-AWPsOqB-THq5I25m",
+   "source_time_utc": "2026-12-28T17:37:05Z",
+   "expires_at_utc": "2027-01-04T17:37:05Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/BenevolentAmusedParrotPraiseIt-AWPsOqB-THq5I25m",
+   "media_repo_path": "",
+   "angle": "ChowH1 panique en direct dans Rob Run après avoir frôlé la chute en Lamborghini.",
+   "titles": [
+    "Il manque de tomber dans l'eau en Lamborghini en direct",
+    "ChowH1 frôle la catastrophe en Lamborghini"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 304,
+    "releve_utc": "2026-12-30T14:32:16Z"
+   },
+   "live_id": "2971301100",
+   "live_s": 2695
   }
  ]
 }
