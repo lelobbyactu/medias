@@ -3143,6 +3143,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-30T13:32:40Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/BreakableCrispyToadTTours-f5CZxKoYJiIUCoOx",
+      "streamer": "domingo",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CourteousSarcasticRaisinMoreCowbell-AkxuzdNHtAZTqzlo",
+      "streamer": "chesscomfr",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/BreakableCrispyToadTTours-f5CZxKoYJiIUCoOx",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "tout le monde. A demain. Passez une bonne soirée. Ciao Lamif. Gros bisous."
+     },
+     {
+      "url": "https://www.twitch.tv/chesscomfr/clip/CourteousSarcasticRaisinMoreCowbell-AkxuzdNHtAZTqzlo",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Costaud, Souleymane Lee. Très bien défendu. Très, très, très, très, très bien défendu. Deidine Souleymane Lee qui bloque Magnus. Après, une défense formidable de sa part. Ah ouais, là, il a sorti quel"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16663,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
