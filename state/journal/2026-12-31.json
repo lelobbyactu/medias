@@ -118,6 +118,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T16:33:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/RamshackleInspiringMangetoutRlyTho-hk9saJrEKHy1Q0Ie",
+      "streamer": "melhssn_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/BrightPhilanthropicSpaghettiBudBlast-fu1V2bNpm8O_AB-e",
+      "streamer": "voltariux",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/melhssn_/clip/RamshackleInspiringMangetoutRlyTho-hk9saJrEKHy1Q0Ie",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "5 ? Les gars, sur le chat, tous les 5 sub-gifs, j'envoie un secret sur une personne de votre choix dans le channel. Oh, wow ! Ça vaut pas 5 subs, ça vaut... C'est pas cher pays, non ? Franchement, ça "
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/BrightPhilanthropicSpaghettiBudBlast-fu1V2bNpm8O_AB-e",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Oh compris va retrouver à la main quoi ça sert Pandora si tu veux la trouver à la main ? Je vous demande"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16694,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
