@@ -1757,6 +1757,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T23:33:31Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme et installe un mod Charleroi sur GTA 6 en direct, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/KathishEphemeralMonkeyLitFam-ekL8SuojcJJ6ZT16",
+      "streamer": "bisouuuh",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CogentInexpensiveRuffKappaClaus-5PO_ldzWeJNdVDpP",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/HungryDepressedEmuRiPepperonis-vQkX25qWXEuf5fAg",
+      "streamer": "benzaie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/bisouuuh/clip/KathishEphemeralMonkeyLitFam-ekL8SuojcJJ6ZT16",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "c'est lagging, lagging hard, bro What's up, Bisou? Oh, I have 100 piques can I... Oh, that's because you're in US server Yes, that's why"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CogentInexpensiveRuffKappaClaus-5PO_ldzWeJNdVDpP",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "abusé comment c'est beau. Ouais, je vois des trucs avec des mods, là. Ouais, c'est ça, c'est tout. C'est trop stylé. Il y a un mode Charleroi. Vas-y, j'installe un mode Charleroi. y a le guerrier site"
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/HungryDepressedEmuRiPepperonis-vQkX25qWXEuf5fAg",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Moi, tant que je n'avais rien d'autre de prévu, j'étais là pour streamer. Alors, merci beaucoup, Sondi. Ce qui est marrant, la Jikoon, c'est que moi, je ne savais pas que des familles ouvraient les ca"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17469,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
