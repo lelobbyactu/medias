@@ -4877,7 +4877,20 @@
    ],
    "judge_score": "8/10",
    "format": "16:9",
-   "garde_fou": "SECOURS"
+   "garde_fou": "SECOURS",
+   "gemini": {
+    "comprehension": "Samuel Étienne reçoit une demande de numéro de téléphone prétendument destinée à François Hollande et pète un plomb en direct en l'insultant spontanément.",
+    "raison": "Moment très drôle et viral d'un streamer de la liste blanche en plein dérapage verbal.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 3,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
