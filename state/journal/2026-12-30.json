@@ -2730,6 +2730,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T09:32:48Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'agace en direct d'un gros bug de latence et de lague en pleine partie, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/normanajari/clip/CautiousPoisedVampireKappaClaus-30-dY5zokxK1K9LX",
+      "streamer": "normanajari",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LivelySmokyPheasantFloof-RMMpc_mb0yVKwMQF",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/LivelySmokyPheasantFloof-RMMpc_mb0yVKwMQF",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "merleux. En fait, il y a un peu de délai sur le changement de direction. Ouais, c'est ça en fait. C'est je crois. On fait top 2 encore. C'est abusé. C'est abusé comme ça lague. Ça lague de fou, là, en"
+     },
+     {
+      "url": "https://www.twitch.tv/normanajari/clip/CautiousPoisedVampireKappaClaus-30-dY5zokxK1K9LX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Et de me foutre de la gueule du système, de toutes ces outrances, de toutes ces aberrations, de toutes ces incohérences, de tous ces angles morts. Donc là t'es en train de nous dire que là t'as progra"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16937,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
