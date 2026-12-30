@@ -2443,6 +2443,69 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-30T07:02:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie découvre une situation absurde sur GTA 6 et lâche un gros 'tout ça pour ça', 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WonderfulSarcasticStarlingPMSTwin-RDGE7OD0S3qAgabE",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/DeterminedGorgeousCormorantHotPokket-2A5Pfy2HXGNJWKz6",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/FairSweetHornetSpicyBoy-lHuT3cXaPMxuWvv8",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/WonderfulSarcasticStarlingPMSTwin-RDGE7OD0S3qAgabE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai pas un bureau rangé faudrait, j'ai acheté un nouveau panier à Jumbo Il est exceptionnel les gars, il est très grand Vous le voyez pas carrément Là ça c'est que la moitié du panier Il continue Jum"
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/DeterminedGorgeousCormorantHotPokket-2A5Pfy2HXGNJWKz6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ils ont peur des ténèbres. Ils ont peur de la magie. Ils ont peur de là où je suis née. Il m'a baisé ma game. Il m'a baisé ma game. Qu'est-ce que ça me dégoûte. C'est quoi son OPGG ? Il peut avoir que"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17249,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
