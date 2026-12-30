@@ -4271,12 +4271,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 701,
     "releve_utc": "2026-12-30T15:02:34Z"
-   }
+   },
+   "closed_at_utc": "2026-12-30T15:33:37Z"
   },
   {
    "id": "c-20261230-1502-twiks-pete-cable-stream-hack-2026-12",
@@ -4315,6 +4316,44 @@
    },
    "live_id": "2966766619",
    "live_s": 18640
+  },
+  {
+   "id": "c-20261230-1533-jltomy-scene-surrealiste-rue-miami-2026",
+   "added_at_utc": "2026-12-30T15:33:37Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe s'enflamment et hurlent de rire en direct de Miami après une scène surréaliste dans la rue",
+   "topic_key": "jltomy-scene-surrealiste-rue-miami-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/SuspiciousOptimisticAardvarkThunBeast--9W9v3p-aTWjXJAh",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/SuspiciousOptimisticAardvarkThunBeast--9W9v3p-aTWjXJAh",
+   "source_time_utc": "2026-12-30T15:20:52Z",
+   "expires_at_utc": "2027-01-01T03:20:52Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/SuspiciousOptimisticAardvarkThunBeast--9W9v3p-aTWjXJAh",
+   "media_repo_path": "",
+   "angle": "JL Tomy lâche un fou rire et balance « Je suis obligé de faire une vidéo mémorable » en direct de Miami",
+   "titles": [
+    "JL Tomy hallucine et lâche un fou rire en direct de Miami",
+    "Quand JL Tomy pète un câble devant une scène lunaire à Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 378,
+    "releve_utc": "2026-12-30T15:33:13Z"
+   },
+   "live_id": "2973152348",
+   "live_s": 752
   }
  ]
 }
