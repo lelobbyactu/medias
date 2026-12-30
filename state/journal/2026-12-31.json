@@ -244,6 +244,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T17:33:49Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy s'embrouille et s'affole en direct à Miami sur une histoire de manipulation et de cheveux, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/PleasantInspiringOryxDancingBaby-SXROg3CK4nO9u9uh",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/HonorableNastyKumquatItsBoshyTime-mmx-jD6xBnRzzfp2",
+      "streamer": "theguill84",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/FaithfulKindCarabeef4Head-XUDjdGW53QCpreNC",
+      "streamer": "lestwins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/ObedientScrumptiousClamSaltBae-jbuLXZ48SlyBbtSu",
+      "streamer": "mawkzy_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/DeadTenuousGooseFreakinStinkin-oKpw0Xh_Hj3tCEG4",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FrozenDarkGerbilOptimizePrime-h12iwNU83VRWVJnk",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/DeadTenuousGooseFreakinStinkin-oKpw0Xh_Hj3tCEG4",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "comprends rien, il me manipule comme une marinelle, je comprends archi rien. des Qu'est-ce ? vagues ou quelque chose ? non ! vu que ça ne voit vraiment pas ! pour toi les fous ! Pas ça ne voit vraimen"
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/PleasantInspiringOryxDancingBaby-SXROg3CK4nO9u9uh",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est pour les cadeaux ça, Joyeux Noël ! mal ça c'est pas mal ça pousse ta mère moi on nous dit si on fait des est fou lui ou quoi c'est moi la star boost mon frérot qui s'est montré shower avec ça il"
+     },
+     {
+      "url": "https://www.twitch.tv/theguill84/clip/HonorableNastyKumquatItsBoshyTime-mmx-jD6xBnRzzfp2",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "Tu veux que je dors ? si tu veux vas-y je dors Vas-y si tu veux je dors Ah non votre refuge c'est le campfire accroupi main vide impossible de fermer l'oeil sûr Oui il s'est fait aspirer s'est fait as"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FrozenDarkGerbilOptimizePrime-h12iwNU83VRWVJnk",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Inutile le triangle d'approfait gars. d'ouvrir le coffre, tu sais bien ? mais... dit venez, venez ! Elle va où elle ? est sur une bande, putain ! T'as dit quoi ? Si ou pas, j'ai envie de pleurer, ouvr"
+     },
+     {
+      "url": "https://www.twitch.tv/lestwins/clip/FaithfulKindCarabeef4Head-XUDjdGW53QCpreNC",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Allez les gouttes, il est 19h SBC aura-t-on aujourd'hui en sachant qu'hier il y avait Dumfries ? Dumfries n'y a pas de nouvelle carte l'époque, il y a une nouvelle team Hardwick Antoine Griezmann Doub"
+     },
+     {
+      "url": "https://www.twitch.tv/mawkzy_/clip/ObedientScrumptiousClamSaltBae-jbuLXZ48SlyBbtSu",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Nice, bien wesh, vas-y skin, pas de soucis, je vais y aller, je vais y aller, nice là je fais une belle game là, là tu vois celle-là elle fait plaisir"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18916,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
