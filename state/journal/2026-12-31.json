@@ -170,6 +170,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T17:05:23Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo panique en direct sur League of Legends en réalisant que la situation est perdue, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/CreativeStylishCormorantBudBlast-rAe4rL1nCsWgz2OE",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/AbrasiveRelatedHyenaRedCoat-bovw15VcH53CCPs1",
+      "streamer": "mannyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dal_vlr/clip/PowerfulPlacidAntelopePicoMause-aQZFDG2H-2D2n-CV",
+      "streamer": "dal_vlr",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/HilariousBoxyHornetVoteNay-5cqk67kw9hhBqx20",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/HilariousBoxyHornetVoteNay-5cqk67kw9hhBqx20",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "quand je fais ça ? on est foutus là, on est foutus. Ah Azir il a mis un bon air au début. On est foutus là, on sait euh... Ah ça va être chaud pour la play là. Putain la play là ! pas ce qu'il nous ma"
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/CreativeStylishCormorantBudBlast-rAe4rL1nCsWgz2OE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "trop facile d'être mère et impactant Orne, en vrai Orne je suis d'accord Orne je suis d'accord pense qu'on peut dire Orne On peut dire Oléna aussi La journaliste de Sana Oléna ouais je suis d'accord O"
+     },
+     {
+      "url": "https://www.twitch.tv/mannyy/clip/AbrasiveRelatedHyenaRedCoat-bovw15VcH53CCPs1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'ai l'impression qu'il n'y a plus de GF. GF pas pour rien quoi. Ça GF sur les territoires et c'est tout. Hier les Haïtiens qui font vendre les BPN pour eux sur leur propre terrain, j'étais mort. Ça c"
+     },
+     {
+      "url": "https://www.twitch.tv/dal_vlr/clip/PowerfulPlacidAntelopePicoMause-aQZFDG2H-2D2n-CV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "People B Super Yoro Putain Yoro"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17534,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
