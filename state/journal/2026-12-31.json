@@ -1686,6 +1686,77 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T23:02:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Étoiles réagit à un message lunaire dans le chat pendant un live, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/BlindingDifficultLEDOSkomodo-7RDvog22M1jjn8B1",
+      "streamer": "loupiote3",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/akiiral2/clip/AmazingOptimisticAdminHotPokket-3z183BY9OLm2RZ9h",
+      "streamer": "akiiral2",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HonorableFragileNeanderthalRitzMitz-S6qJuYRc3wL2y6wH",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Fanderr franchit les 500k viewers sur Counter-Strike",
+      "tweets": 1,
+      "reactions": 500000,
+      "meilleur_tweet": "",
+      "resultat": "écarté : palier de viewers pur, pas de clip de stream marquant exploitable directement"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/HonorableFragileNeanderthalRitzMitz-S6qJuYRc3wL2y6wH",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Non mais Alberto va te faire foutre écoute ça Et il y a quelqu'un dans le chat qui dit Toc toc qui frappe à ma porte Parce que knock knock je suis déconcentré"
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/BlindingDifficultLEDOSkomodo-7RDvog22M1jjn8B1",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "mon tour de m'amuser ! Rien à un ! frère, c'est quoi ? Ghostbusters, ils se cachent ! Bats-toi gros ! Viens te battre, Fix ! Changement de side, à la limite c'est important..."
+     },
+     {
+      "url": "https://www.twitch.tv/akiiral2/clip/AmazingOptimisticAdminHotPokket-3z183BY9OLm2RZ9h",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "fait claquer, il l'a pas touché. Tu es fainé. Je me suis fait claquer. Avec tout le respect que je dois invoquer. J'arrive pas mieux. Oh ma... Oh my god. God bless."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17331,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
