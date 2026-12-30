@@ -798,6 +798,156 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T19:36:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 11 lus\nFile : +3 (dont 0 à sourcer ; meilleur : Tatiana_TV panique et hurle de rire en direct sur GTA 6 en menaçant de sauter de la voiture, 6)\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [
+    "Faut-il valider systématiquement les clips de petits streamers s'ils contiennent un fou rire très net comme pour Tatiana_TV ? Par défaut, oui selon la règle du rire."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 11,
+    "collecte_partielle": false,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 5,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mellsher",
+      "streamer": "mellsher",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/AmericanTriumphantSeahorseTriHard-0LEXUhY3ggROXnq3",
+      "streamer": "ldsleyzyx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/RepleteBeautifulMartenTBCheesePull-uJZ9LPgGoi5M0GJ9",
+      "streamer": "ldsleyzyx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/LitigiousEnergeticSamosaPupper-M-nZ41QVk9Ws439i",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/TardyAssiduousKangarooRiPepperonis-NtE74DTei-M_CnVA",
+      "streamer": "ldsleyzyx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/AttractiveBadDogeFutureMan-l3zUldPGqIR20z8a",
+      "streamer": "ldsleyzyx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kinoah2k/clip/SpoopyFaintYakinikuPanicBasket-ClIkXpPdLB-CQcKj",
+      "streamer": "kinoah2k",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/SillyMildBulgogiMcaT-DI9bmJeLGlYQgRT-",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ColdTangibleWaspAMPEnergyCherry-eeWfnKr7apAgM0LW",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
+      "streamer": "hortyunderscore",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "GTA 6 gameplays et réactions de streamers",
+      "tweets": 12,
+      "reactions": 450,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/AmericanTriumphantSeahorseTriHard-0LEXUhY3ggROXnq3",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "Wesh wesh skip skip skip skip Vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y vas y va"
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/RepleteBeautifulMartenTBCheesePull-uJZ9LPgGoi5M0GJ9",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "t'as quel âge ? Moi j'ai 18, et toi ? J'ai 40 Maman ! Yuh il a dit Inch'Allah tu perds, Yuh il a dit Y'a quoi a dit ? On va y clipe, on va y clipe ! va y clipe, on va y clipe ! Yuh c'est la famille, Y"
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/WiseLitigiousBottleSSSsss-b1SpxAL6-37GnVRR",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "En fait j'ai envie de faire une photo pour l'envoyer à Florence aussi en disant gens me disent que mon Jason c'est Laurent Romeshko"
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/AttractiveBadDogeFutureMan-l3zUldPGqIR20z8a",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "Pays-Bas, ouais bah ouais ! pas moi, c'est pas ! monte pas ma tête, moi ! dit quoi ? Eh vous me cherchez, vous êtes tombé sur moi comme ça ! Oh putain, j'ai cherché ! Putain ! Bah t'es un beau, c'est "
+     },
+     {
+      "url": "https://www.twitch.tv/hortyunderscore/clip/CrispySuperTrayTF2John-eAdBRoBcf97JQCxo",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Bah ouais, c'est ça, c'est la cam. Déjà les tests de colorimétrie. Ouais, c'est ça, c'est vraiment la caméra qui est en Oh putain, il y a du vert, il faut que je...»"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/LitigiousEnergeticSamosaPupper-M-nZ41QVk9Ws439i",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/ldsleyzyx/clip/TardyAssiduousKangarooRiPepperonis-NtE74DTei-M_CnVA",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "gros, de toute façon t'es moche, crois même pas que t'es belle, t'es moche. D'accord. Oui, mais c'est une nouvelle. Viens, on lance le jeu s'il te plaît parce que là j'en ai marre un petit peu. J'en f"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/SillyMildBulgogiMcaT-DI9bmJeLGlYQgRT-",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah ah t'es une salope tu sautes t'es une salope tu sautes pas de la voiture ! On va sauter tous les trois !"
+     },
+     {
+      "url": "https://www.twitch.tv/kinoah2k/clip/SpoopyFaintYakinikuPanicBasket-ClIkXpPdLB-CQcKj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Dis lui viens on sort ensemble alors putain la tête frérot et Dariel, t'es sur la victoire je te le dis Bon tu s'appelais Gabriel maintenant ça sera Ok, viens on sort ensemble, allez, allez, allez, al"
+     },
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/ColdTangibleWaspAMPEnergyCherry-eeWfnKr7apAgM0LW",
+      "note": 6,
+      "rire_s": 6.8,
+      "parole": "Gaby j'ai voulu returer 100 dollars Gaby, oui allo Allo ma vie je t'aime trop Appelle l'adjoint Appelle l'adjoint"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20671,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
