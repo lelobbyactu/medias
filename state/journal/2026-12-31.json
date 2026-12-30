@@ -1380,6 +1380,210 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T22:04:43Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 s'emporte et s'embrouille sur l'ordre des films Star Wars en direct, 7)\nAjoutés à un sujet déjà en file : c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/PowerfulAthleticRatThisIsSparta-69Flz0PDu4xagtwR",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/finnyzyy/clip/DeadJazzyMuleWOOP-lca8dv4bEz8SSVJ-",
+      "streamer": "finnyzyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SpinelessRoughEelPRChase-3aI_BdMebiP9nroW",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/OilyObedientWasabiEagleEye-qCP_JJGDDtvfWhDi",
+      "streamer": "rocky_",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "MAARFAA live monde",
+      "tweets": 1,
+      "reactions": 450843,
+      "meilleur_tweet": "",
+      "resultat": "écarté : pas de clip marquant ou d'événement majeur français associé"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/finnyzyy/clip/DeadJazzyMuleWOOP-lca8dv4bEz8SSVJ-",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "Le dernier prédateur, il est... En plus... Ah, est-ce que je peux dire ça ? Est-ce que je peux dire que le policier à l'accueil... Il m'a reconnu, les gars ? W, c'était là. Le policier qui était à l'a"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SpinelessRoughEelPRChase-3aI_BdMebiP9nroW",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Thor a été écrit en sachant que Rogue One existe. Obi-Wan a été écrit en sachant que la saga existe. En fait, ça ne marche pas. Ça ne marche pas de regarder dans l'ordre chronologique des événements d"
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/OilyObedientWasabiEagleEye-qCP_JJGDDtvfWhDi",
+      "note": 6,
+      "rire_s": 1.5,
+      "parole": "Y'a ta faute ! Mais wesh ! C'est quoi cette sortie qu'il a fait le goal ? Mais bonjour, y'a un monde où il est mort là."
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/PowerfulAthleticRatThisIsSparta-69Flz0PDu4xagtwR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Excusez-moi, on a décontracté tout à l'heure, on a la musique, Chinois-et, Chinois-et, mis tout ce que j'ai sur m'a Allez, venez, venez, venez patron, attendez, venez, venez, ouvrez, on boit un chat e"
+     }
+    ],
+    "file_fusions": [
+     "c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18365,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
