@@ -2678,6 +2678,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T09:02:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent à l'entrée d'un restaurant sur le service et les places à Miami, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HeartlessUninterestedPicklesFutureMan-VOdOSksO64cL8g4f",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastu/clip/HeartlessUninterestedPicklesFutureMan-VOdOSksO64cL8g4f",
+      "note": 7,
+      "rire_s": 3.9,
+      "parole": "merci beaucoup ! Super ! Jure ! Samy, t'as ramené une meuf ! T'as ramené une meuf ! ramené une meuf ! t'enculer ! Tu fais la ferme ta gueule ! pas truc super sérieux, donc tu la fermes ta gueule ! Mai"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Mais j'ai pas de quoi là ! Mais ils mettent du bacon partout ! Faut demander, faut attendre là je crois ! Ah non y'a pas ! Ils mettent du bacon partout ! Magnifique ! Ah bah non ! Vous voulez qu'on se"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17240,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
