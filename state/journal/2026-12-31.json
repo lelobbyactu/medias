@@ -1273,6 +1273,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T21:33:20Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent en direct de Miami sur des pieds et une histoire lunaire, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mehditdonc/clip/RacyTentativeArtichokeChefFrank-_HBVcDrqyNJ5lB2b",
+      "streamer": "mehditdonc",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/SpicyEnthusiasticTrollSoBayed-mMfLgcTNQizyeLlK",
+      "streamer": "qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/KnottyNaiveStarlingSeemsGood-VAcoQYRO4fU-a8Ly",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/ExuberantNaiveWallabyOSkomodo-b0MDSxOKs5jROREU",
+      "streamer": "qassimiento",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mathox/clip/RelievedVivaciousPenguinRiPepperonis-n62RTz1tTHegbJgA",
+      "streamer": "mathox",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyExpensiveSageOSsloth-qqZVuZ_98BLffj7G",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SarcasticPeacefulHamburgerAMPTropPunch--e1QGx0OEh6UlIYr",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyExpensiveSageOSsloth-qqZVuZ_98BLffj7G",
+      "note": 7,
+      "rire_s": 1.9,
+      "parole": "peux les pieds ou pas ? Non te plaît Pourquoi faire ? Non C'est bizarre Pour voir si ça sent bon ou pas Mais ça sent bon mais c'est bizarre Mais c'est un peu bizarre Non Je vais juste vérifier ça non "
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/SpicyEnthusiasticTrollSoBayed-mMfLgcTNQizyeLlK",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "C'est pour ça qu'il y a des ninjas arrêtent gars j'ai bien analysé, j'ai bien analysé la carte du monde et on est obligé de passer par Koumo pour revenir ici en fait bon, clair Les gars je suis devant"
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/KnottyNaiveStarlingSeemsGood-VAcoQYRO4fU-a8Ly",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "40c ça 11 minutes alors"
+     },
+     {
+      "url": "https://www.twitch.tv/mehditdonc/clip/RacyTentativeArtichokeChefFrank-_HBVcDrqyNJ5lB2b",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "en faire plein plein plein fait plein de coffre alors qui t'a dit touché à ça ça gagne c'est ma neige c'est pas à toi comme un patron c'est ma neige c'est pas la tienne en paulio c'est gratuit non tra"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SarcasticPeacefulHamburgerAMPTropPunch--e1QGx0OEh6UlIYr",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "J'allais me décongeler 2-3 syllabes, ça va bien se passer. Allez, je l'ai pris le jump, il va c'est bon, je le sais. Voilà, nique ta grand-mère la pute. C'est simple ce jeu ! T'es cru !"
+     },
+     {
+      "url": "https://www.twitch.tv/qassimiento/clip/ExuberantNaiveWallabyOSkomodo-b0MDSxOKs5jROREU",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "trouve déjà le p'tit là Putain Oni sur moi J't'ai enlevé j'ai coupé ils sont trop haut, ils sont possibles"
+     },
+     {
+      "url": "https://www.twitch.tv/mathox/clip/RelievedVivaciousPenguinRiPepperonis-n62RTz1tTHegbJgA",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "parce que normalement, suspicion d'AVC, t'essaies quand même de le faire passer dirais en priorité, non pas que je me charge des excuses pour ruger l'attente, mais c'est vrai que du coup 3 heures d'at"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19186,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
