@@ -1268,14 +1268,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1447,
     "releve_utc": "2026-12-27T21:03:04Z"
    },
    "live_id": "2966861998",
-   "live_s": 16387
+   "live_s": 16387,
+   "closed_at_utc": "2026-12-30T21:33:15Z"
   },
   {
    "id": "c-20261227-2133-itachi-win-trade-rocket-league-2026",
@@ -1459,14 +1460,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-28T02:03:50Z"
    },
    "live_id": "2967033037",
-   "live_s": 4219
+   "live_s": 4219,
+   "closed_at_utc": "2026-12-30T21:33:15Z"
   },
   {
    "id": "c-20261228-0204-kamet0-ordre-visionnage-star-wars-2026-1",
@@ -4391,14 +4393,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 579,
     "releve_utc": "2026-12-30T19:35:24Z"
    },
    "live_id": "2966985104",
-   "live_s": 7084
+   "live_s": 7084,
+   "closed_at_utc": "2026-12-30T21:33:15Z"
   },
   {
    "id": "c-20261230-1936-tatiana-tv-fou-rire-dollars-gta6-2026-12",
@@ -4552,6 +4555,82 @@
    },
    "live_id": "2966961720",
    "live_s": 12605
+  },
+  {
+   "id": "c-20261230-2133-jltomy-embrouille-pieds-miami-2026-12",
+   "added_at_utc": "2026-12-30T21:33:15Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe s'embrouillent en direct de Miami sur des pieds et une histoire lunaire",
+   "topic_key": "jltomy-embrouille-pieds-miami-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/SparklyExpensiveSageOSsloth-qqZVuZ_98BLffj7G",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/SparklyExpensiveSageOSsloth-qqZVuZ_98BLffj7G",
+   "source_time_utc": "2026-12-26T09:05:05Z",
+   "expires_at_utc": "2026-12-27T21:05:05Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/SparklyExpensiveSageOSsloth-qqZVuZ_98BLffj7G",
+   "media_repo_path": "",
+   "angle": "JL Tomy et son équipe s'embrouillent complètement en direct de Miami sur une histoire de pieds et de vérification surréaliste.",
+   "titles": [
+    "JL Tomy pète un câble en direct de Miami sur une vérification de pieds totalement lunaire",
+    "Quand JL Tomy s'embrouille en plein live à Miami sur une histoire de pieds"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1236,
+    "releve_utc": "2026-12-30T21:33:12Z"
+   },
+   "live_id": "2969117089",
+   "live_s": 6964
+  },
+  {
+   "id": "c-20261230-2133-itachi-rocket-league-pete-cable-2026-12",
+   "added_at_utc": "2026-12-30T21:33:15Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Itachi pète un câble en direct sur Rocket League après une action complètement folle",
+   "topic_key": "itachi-rocket-league-pete-cable-2026-12",
+   "origin": "itachi",
+   "source_tweet": "https://www.twitch.tv/itachi/clip/SarcasticPeacefulHamburgerAMPTropPunch--e1QGx0OEh6UlIYr",
+   "primary_source": "https://www.twitch.tv/itachi/clip/SarcasticPeacefulHamburgerAMPTropPunch--e1QGx0OEh6UlIYr",
+   "source_time_utc": "2026-12-26T01:04:21Z",
+   "expires_at_utc": "2027-01-02T01:04:21Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "itachi"
+   ],
+   "media_url": "https://www.twitch.tv/itachi/clip/SarcasticPeacefulHamburgerAMPTropPunch--e1QGx0OEh6UlIYr",
+   "media_repo_path": "",
+   "angle": "Itachi hurle et pète un câble en direct sur Rocket League en lâchant une insulte lunaire.",
+   "titles": [
+    "Itachi explose en direct sur Rocket League après une action complètement folle",
+    "Quand Itachi pète un câble en plein live sur Rocket League"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 302,
+    "releve_utc": "2026-12-30T21:33:12Z"
+   },
+   "live_id": "2968718052",
+   "live_s": 16651
   }
  ]
 }
