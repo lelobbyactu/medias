@@ -1715,6 +1715,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T00:04:01Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Gally découvre Lucia en direct sur GTA 6 et hallucine totalement, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/HelpfulBusyGoblinCharlietheUnicorn-OkRD5qOrs7B3M1LL",
+      "streamer": "miidouw_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TardyGleamingFerretOpieOP-qm8Kaf77RW-A6wPK",
+      "streamer": "squeezie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/ConfidentBlushingPartridgeGingerPower-Dujslddhyld1uuo5",
+      "streamer": "benzaie",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/SpotlessColorfulLampSSSsss-elsfEE4tJRY72vKx",
+      "streamer": "miidouw_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/gally/clip/VivaciousUglyWitchBudBlast-OBvoRDpJn6qFHwHj",
+      "streamer": "gally",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/SpotlessColorfulLampSSSsss-elsfEE4tJRY72vKx",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "peux me soigner s'il te plait ? J'ai mal aux oreilles te plait je te jure je peux pas, je suis pas médecin Demande à quelqu'un, je te jure je bouge pas toute façon tu me gardes sur ton dos Euh... rent"
+     },
+     {
+      "url": "https://www.twitch.tv/miidouw_/clip/HelpfulBusyGoblinCharlietheUnicorn-OkRD5qOrs7B3M1LL",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "où vers la pente ? C'est où vers la pente ? La pente nous là ils vont me capturer Je reviens vers chez nous"
+     },
+     {
+      "url": "https://www.twitch.tv/gally/clip/VivaciousUglyWitchBudBlast-OBvoRDpJn6qFHwHj",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Arrête. Oh non il se passe un truc ! Oh putain c'est pas possible. C'est pas vrai. Attends comment ça y a Lucia là ? Hein ?"
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/TardyGleamingFerretOpieOP-qm8Kaf77RW-A6wPK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fais le drapeau devant toi s'est fait choper les gars moi c'est moi Zouane s'est fait choper nous J'suis la loque La classe A j'crois qu'il y a encore des devoirs dans la classe A Elle est juste à cot"
+     },
+     {
+      "url": "https://www.twitch.tv/benzaie/clip/ConfidentBlushingPartridgeGingerPower-Dujslddhyld1uuo5",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "merde faut atterrir pardon Une fois dilette de Twitch ouais le live sera peut-être Lost Media effectivement déjà de toute façon le son est tellement coupé souvent Profitez-en mais oui c'est pas faux M"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18090,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
