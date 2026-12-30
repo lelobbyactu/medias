@@ -1,0 +1,123 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-30T16:06:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent à nouveau sur une fable de La Fontaine en direct de Miami, 6)\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_ecoutes": 8,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/titoune/clip/HomelyFreezingPotatoJKanStyle-jvlZP923xlFmWgcS",
+      "streamer": "titoune",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/AverageObliviousHerringBCouch-k_tSeGjVOPFAc7_O",
+      "streamer": "littlebigwhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/KathishYummyHeronFunRun-lqEUjPfQm8B_HAV6",
+      "streamer": "littlebigwhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/FrozenSavoryFriesChefFrank-N2W2veQvzitBAslJ",
+      "streamer": "leothecrack",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/SavageGrotesqueDinosaurDancingBanana-O9bkL8GQfjviICPH",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/OutstandingLaconicAlligator4Head-TMrnrL_V1zBsThaN",
+      "streamer": "avamind",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/UnsightlySparklyShallotTheThing-GZYwOjaZYtVPiPUJ",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyAbstemiousCheeseStinkyCheese-P88k2CpKYvAeVbQz",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyAbstemiousCheeseStinkyCheese-P88k2CpKYvAeVbQz",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "fait un cul. Lui il est stock mais c'est une salope. Tiens le corbeau il s'est posé. C'est quoi maître renard et le corbeau ? Tu connais ou pas ? Vas-y récite. Maître corbeau, il avait... Maître corbe"
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/SavageGrotesqueDinosaurDancingBanana-O9bkL8GQfjviICPH",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Un Ntar ? Ou un PMC ? y a un viewer."
+     },
+     {
+      "url": "https://www.twitch.tv/leothecrack/clip/FrozenSavoryFriesChefFrank-N2W2veQvzitBAslJ",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "C'est bon, c'est le fait là."
+     },
+     {
+      "url": "https://www.twitch.tv/titoune/clip/HomelyFreezingPotatoJKanStyle-jvlZP923xlFmWgcS",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "c'est db je crois qu'il y a une fille qu'il y a fille là pas ce qu'il y a fille là pas ce qu'il y a une fille là pas ce qu'il y a une fille là pas ce qu'il y a une fille là pas ce qu'il y a une fille "
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/KathishYummyHeronFunRun-lqEUjPfQm8B_HAV6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "trop de gens là non non c'est quoi ? Attends je suis sûre que j'ai Qu'est ce qui s'est passé là les gars qu'on m'aggrabe ? Pourquoi mon bonhomme il a volé ? je suis décédé Pourquoi j'ai volé ? Ah c'ét"
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/AverageObliviousHerringBCouch-k_tSeGjVOPFAc7_O",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "karma pourrait organiser un karaoké avec Zerathor. Oh non, plus jamais. Oh non, c'est bon. Un karaoké avec Zerathor ? Peut-être que ça n'aura plus jamais lieu. Peut-être. C'est quoi ton casque ?"
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/UnsightlySparklyShallotTheThing-GZYwOjaZYtVPiPUJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non mais pfff... Allez c'est bon ça m'a pété les couilles putain ! J'ai pas les mots ! J'pensais que c'était un scav en plus il a glissé ! Non mais c'est trop grave !"
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/OutstandingLaconicAlligator4Head-TMrnrL_V1zBsThaN",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Attends parce que là... qu'est-ce que tu as fait ? Allez ciao Lucien, bon courage ! Je voulais prendre de l'adrénalise, je voulais pas faire ça !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19029,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
