@@ -4861,7 +4861,7 @@
   },
   {
    "id": "0155-30_12_2026-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Samuel Étienne s'emporte en direct en recevant un prétendu appel de François Hollande",
    "origin": "samueletienne",
@@ -4877,11 +4877,11 @@
    "expires_at_utc": "2027-01-05T10:21:50Z",
    "nature": "gameplay",
    "proposed_at_utc": "2026-12-30T07:29:39Z",
-   "titre": "Samuel Étienne *insulte* cash François Hollande",
-   "legende": "Samuel Étienne a totalement perdu son sang-froid en voyant passer un message concernant l'ancien président. Tu t'attendais à une telle réaction ?\n\nClip : twitch.tv/samueletienne\n\n#samueletienne #twitchfr #francoishollande #humour #jeuxvideo",
+   "titre": "Samuel Étienne|*insulte* Hollande|en plein live",
+   "legende": "Il demande son numéro de téléphone, Samuel Étienne l'envoie balader en direct 😭 Tu lui aurais donné, toi ?\n\nClip : twitch.tv/samueletienne\n\n#samueletienne #twitchfr #francoishollande #humour #streamer",
    "titres_alt": [
-    "Samuel Étienne *pète* un plomb en live",
-    "Sa réaction *lunaire* envers François Hollande"
+    "Samuel Étienne *insulte* cash François Hollande",
+    "Samuel Étienne *pète* un plomb en live"
    ],
    "judge_score": "8/10",
    "format": "16:9",
@@ -4898,7 +4898,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Moment drôle et clair, mais sous-titres en double et titre sur 2 lignes trop long",
+    "note": "",
+    "utc": "2026-12-30T12:44:04Z",
+    "consignes": "Sans sous-titres : le live de Samuel Étienne a déjà les siens incrustés, ils font doublon avec les nôtres. Garder le même début, la même fin et le format 16:9."
+   },
+   "demande": "Sans sous-titres : le live de Samuel Étienne a déjà les siens incrustés, ils font doublon avec les nôtres. Garder le même début, la même fin et le format 16:9.",
+   "demande_par": "juge",
+   "version": 2
   }
  ]
 }
