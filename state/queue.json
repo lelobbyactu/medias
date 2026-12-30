@@ -3925,14 +3925,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 302,
     "releve_utc": "2026-12-30T08:33:09Z"
    },
    "live_id": "2970159045",
-   "live_s": 1658
+   "live_s": 1658,
+   "closed_at_utc": "2026-12-30T09:02:35Z"
+  },
+  {
+   "id": "c-20261230-0902-jltomy-embrouille-restaurant-miami-2026",
+   "added_at_utc": "2026-12-30T09:02:35Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe s'embrouillent à l'entrée d'un restaurant sur le service et les places à Miami",
+   "topic_key": "jltomy-embrouille-restaurant-miami-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+   "source_time_utc": "2026-12-23T15:15:19Z",
+   "expires_at_utc": "2026-12-25T03:15:19Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/HotFancyBurritoKappaRoss-mD1VzBRRvPJdkItd",
+   "media_repo_path": "",
+   "angle": "JL Tomy et sa team galèrent à commander au restaurant à Miami avec une discussion surréaliste sur les places et le service",
+   "titles": [
+    "JL Tomy et son équipe s'embrouillent dans un resto à Miami pour savoir qui va s'asseoir où",
+    "Quand JL Tomy tente de commander à manger à Miami en plein subathon"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 424,
+    "releve_utc": "2026-12-30T09:02:32Z"
+   },
+   "live_id": "2966678245",
+   "live_s": 13252
   }
  ]
 }
