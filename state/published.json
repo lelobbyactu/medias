@@ -4853,13 +4853,31 @@
   },
   {
    "id": "0155-30_12_2026-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "Samuel Étienne s'emporte en direct en recevant un prétendu appel de François Hollande",
    "origin": "samueletienne",
    "source_tweet": "https://www.twitch.tv/samueletienne/clip/UnusualArbitraryOwlLitFam-8lkGvKN3fa-7cIPN",
    "queue_id": "c-20261229-1633-samuel-etienne-appel-francois-hollande-d",
-   "reserved_at_utc": "2026-12-30T07:28:49Z"
+   "reserved_at_utc": "2026-12-30T07:28:49Z",
+   "clip": {
+    "url": "https://www.twitch.tv/samueletienne/clip/UnusualArbitraryOwlLitFam-8lkGvKN3fa-7cIPN",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "samuel-etienne-appel-francois-hollande-direct-2026-12",
+   "expires_at_utc": "2027-01-05T10:21:50Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2026-12-30T07:29:39Z",
+   "titre": "Samuel Étienne *insulte* cash François Hollande",
+   "legende": "Samuel Étienne a totalement perdu son sang-froid en voyant passer un message concernant l'ancien président. Tu t'attendais à une telle réaction ?\n\nClip : twitch.tv/samueletienne\n\n#samueletienne #twitchfr #francoishollande #humour #jeuxvideo",
+   "titres_alt": [
+    "Samuel Étienne *pète* un plomb en live",
+    "Sa réaction *lunaire* envers François Hollande"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
