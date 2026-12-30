@@ -3460,6 +3460,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T15:33:42Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'enflamment et hurlent de rire en direct de Miami après une scène surréaliste dans la rue, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OriginalVastOkapiHassaanChop-Oi3Hc3ySzn6imrqI",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BusyThoughtfulClamFutureMan-QthDgHC9oYyW0_Jf",
+      "streamer": "wankilstudio",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SuspiciousOptimisticAardvarkThunBeast--9W9v3p-aTWjXJAh",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SuspiciousOptimisticAardvarkThunBeast--9W9v3p-aTWjXJAh",
+      "note": 7,
+      "rire_s": 2.9,
+      "parole": "ils se battent et tout, mon sang. Oh, c'est un second, les frères. Eh, je suis mort. Vraiment, c'était un décor qui tue, genre... En mode pilométude, ils ont niqué les gens. Attends, attends. Je suis "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OriginalVastOkapiHassaanChop-Oi3Hc3ySzn6imrqI",
+      "note": 5,
+      "rire_s": 2.4,
+      "parole": "Top 10 moins du sabbaton. Elle est pas folle la pomme. Hum. Elle est pas bonne. Elle est chaude. Tu m'as donné envie de sentir des pieds frère. Toi même tu sais mon gars. Voilà t'as réveillé les deux "
+     },
+     {
+      "url": "https://www.twitch.tv/wankilstudio/clip/BusyThoughtfulClamFutureMan-QthDgHC9oYyW0_Jf",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "gauche ? Je ne sais pas pourquoi. me fait penser à... Comment elle s'appelle ? C'est juste qu'elle a l'air complètement con. En fait, elle a l'air complètement anesthésiée. Morgan Makeup Alors c'est m"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17434,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
