@@ -2141,6 +2141,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T02:32:36Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/KawaiiDistinctWaterOSsloth-EpMbTAZ6dxnymxhj",
+      "streamer": "kaydop",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/KawaiiDistinctWaterOSsloth-EpMbTAZ6dxnymxhj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ça part en freestyle je le savais c'est super la vache moi mais mais quand il a flic comment il peut avoir le contrôle de la fennec aussi rapidement moi ça met trois secondes en délai il ya une possib"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16264,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
