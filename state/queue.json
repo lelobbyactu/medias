@@ -3875,8 +3875,9 @@
    "source_time_utc": "2026-12-25T20:40:08Z",
    "expires_at_utc": "2027-01-01T20:40:08Z",
    "fiabilite": "🟢",
-   "score": 7,
+   "score": 8,
    "mentions": [
+    "antoinedaniel",
     "itachi"
    ],
    "media_url": "https://www.twitch.tv/itachi/clip/DarlingHealthyPeppermintArsonNoSexy-lJIAICjw-dsVzAZD",
@@ -4422,14 +4423,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 507,
     "releve_utc": "2026-12-30T18:03:00Z"
    },
    "live_id": "2967895109",
-   "live_s": 594
+   "live_s": 594,
+   "closed_at_utc": "2026-12-30T18:35:40Z"
   },
   {
    "id": "c-20261230-1804-trinity-humiliation-jeu-arret-direct-202",
@@ -4468,6 +4470,44 @@
    },
    "live_id": "2967838747",
    "live_s": 674
+  },
+  {
+   "id": "c-20261230-1835-chowh1-rob-run-adversaires-dechires-2026",
+   "added_at_utc": "2026-12-30T18:35:40Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "ChowH1 explose de joie et hurle en direct après avoir nettoyé ses adversaires sur Rob Run",
+   "topic_key": "chowh1-rob-run-adversaires-dechires-2026-12-29",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/ModernKindEchidnaTriHard-5wHywIvAp-BOss5t",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/ModernKindEchidnaTriHard-5wHywIvAp-BOss5t",
+   "source_time_utc": "2026-12-29T18:35:22Z",
+   "expires_at_utc": "2027-01-05T18:35:22Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/ModernKindEchidnaTriHard-5wHywIvAp-BOss5t",
+   "media_repo_path": "",
+   "angle": "ChowH1 s'enflamme et hurle de joie après avoir détruit ses adversaires en direct",
+   "titles": [
+    "ChowH1 explose de joie après une action folle sur Rob Run",
+    "ChowH1 hurle et s'enflamme en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 305,
+    "releve_utc": "2026-12-30T18:35:09Z"
+   },
+   "live_id": "2972271294",
+   "live_s": 5708
   }
  ]
 }
