@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-23T02:31:37Z",
-   "url": "https://www.twitch.tv/sardoche/clip/BenevolentDullPelicanBigBrother-DHnF2ECp5n52zz9v",
-   "compte": "sardoche",
-   "sujet": "Sardoche clip Just Chatting",
-   "raison": "Clip sous le seuil de stats (vues par heure trop faibles, titre vide tema)",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-23T03:04:00Z",
    "url": "https://www.twitch.tv/mastu/clip/ToughKawaiiClipzTooSpicy-STvyMqz5-EvhpFcW",
    "compte": "mastu",
@@ -5839,6 +5831,14 @@
    "compte": "ismelisska",
    "sujet": "ismelisska 300k viewers monde",
    "raison": "Pas un post à lui seul : signal d'un événement, aucun clip marquant associé dans cette source.",
+   "score": 4
+  },
+  {
+   "vu_utc": "2026-12-30T02:32:34Z",
+   "url": "https://www.twitch.tv/kaydop/clip/KawaiiDistinctWaterOSsloth-EpMbTAZ6dxnymxhj",
+   "compte": "kaydop",
+   "sujet": "Kaydop analyse un flick sur Rocket League",
+   "raison": "Clip trop technique avec des stats limitées, ne génère pas assez de réaction hors de la niche Rocket League",
    "score": 4
   }
  ]
