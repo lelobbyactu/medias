@@ -2782,6 +2782,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T10:02:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Ponce panique et hurle de rire après un moment de peur sur un jeu en direct, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/KitschyEnthusiasticWatermelonFrankerZ-K0DvvqlcRhdUyky9",
+      "streamer": "ponce",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/KitschyEnthusiasticWatermelonFrankerZ-K0DvvqlcRhdUyky9",
+      "note": 7,
+      "rire_s": 2.9,
+      "parole": "Romane qui m'a mis célérité Exceptionnel Je lui mets l'anje gardien Kalen il lui met le prêtre et tout pense que tu m'as fait tellement peur Parce que je me retourne Je vois ta grosse tête mis célérit"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16490,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
