@@ -2898,6 +2898,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T11:33:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Itachi s'emporte sur Valorant après un échange lunaire en direct avec son chat, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/PatientClearSalamanderFutureMan-JE1Ahgrj9nO9TRv1",
+      "streamer": "kenbogard",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/JoyousPricklyPheasantDxCat-N0HpmwTxSYJXy3vw",
+      "streamer": "kenbogard",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/DarlingHealthyPeppermintArsonNoSexy-lJIAICjw-dsVzAZD",
+      "streamer": "itachi",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/DarlingHealthyPeppermintArsonNoSexy-lJIAICjw-dsVzAZD",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Si je ne dis pas d'ânerie. Le dame me fait chier. Ouais, ouais, ouais, je suis en train de capter. Il y avait un truc qui me faisait chier dans l'air. Je ne savais pas c'était quoi. Mais c'était le de"
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/PatientClearSalamanderFutureMan-JE1Ahgrj9nO9TRv1",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/JoyousPricklyPheasantDxCat-N0HpmwTxSYJXy3vw",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il a deux persos qui sont glitchés. Donc là, vous voyez, on voit les petits glitchs de sprites. Et le deuxième, c'est le joker. Il est moins glitché qu'avant, quand même. À chaque fois, le glitch est "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17334,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
