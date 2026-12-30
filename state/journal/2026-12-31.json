@@ -948,6 +948,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T20:03:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Byilhann s'emporte sur des chaussures XXL et des cadeaux de Noël lunaires en direct, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/BovineConfidentSageFunRun-dnCV5heRd3cU3qKx",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/PlacidCloudyFerretDatSheffy-Pl_tvv6DGryjY9rN",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/strano/clip/VibrantUglyPartridgeFrankerZ-52YvqWWXzVfb1-qW",
+      "streamer": "strano",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/HotHyperShrimpJebaited-mQ8cYlvjD6e4AfcA",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/AltruisticDarkMonkeyTBTacoLeft-HVhyhxU5ZnTIl-ox",
+      "streamer": "byilhann",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
+      "streamer": "lu_k",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/byilhann/clip/AltruisticDarkMonkeyTBTacoLeft-HVhyhxU5ZnTIl-ox",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Non mais les gars, ce n'est pas possible. Vous n'avez pas eu des meilleurs cadeaux ? Les grosses paires, mais tu as les chevilles à Hulk ou quoi, frérot ? C'est quoi cette grosse semelle-là ? C'est un"
+     },
+     {
+      "url": "https://www.twitch.tv/strano/clip/VibrantUglyPartridgeFrankerZ-52YvqWWXzVfb1-qW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Yeah, yeah, yeah, yeah, bitch, hey, le truc ça, ça fait, yeah, yeah, écoute, yo, avec mes potes, on a le Covid, je suis posté comme un humanoïde, tous les jours, j'ai des hémorroïdes, dans mon cul, da"
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/PlacidCloudyFerretDatSheffy-Pl_tvv6DGryjY9rN",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On va aller chercher à droite, enfin à gauche, s'il n'y a pas un magmarizer, on sait jamais. Bon, par contre, il faut vraiment espérer, parce que là, le temps qu'on trouve le magmarizer, potentielleme"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/BovineConfidentSageFunRun-dnCV5heRd3cU3qKx",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "J'ai dit d'entre un film pas très vieux, Grand Torino, et il était Le Bon, la Brute et le Truant. Donc bon, il y en a un qui dure trois heures, bon je sais pas, j'en sais rien. J'en sais rien, je sais"
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/HotHyperShrimpJebaited-mQ8cYlvjD6e4AfcA",
+      "note": 5,
+      "rire_s": 1.0,
+      "parole": "Vas-y viens on joue au jeu des mots pendant qu'on attend connaît le jeu des mots on dit chacun un mot et il faut trouver faut qu'on arrive à dire le même mot ouais j'ai capté t'as capté j'ai un mot on"
+     },
+     {
+      "url": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "ça monsieur. Voilà. Elle veut doubler. Non, elle voulait pas doubler, elle voulait me rentrer dedans. Alors bonjour... Oh, non ! J'ai pas fait exprès ! J'ai pas fait exprès ! J'ai fait exprès ! J'ai f"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19046,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
