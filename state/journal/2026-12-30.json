@@ -3408,6 +3408,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-30T15:02:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Grimkujow s'emporte et balance sur un proche complètement matrixé, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/grimkujow/clip/BloodyAbstruseNarwhalPunchTrees-wbWh01ehHrao6toM",
+      "streamer": "grimkujow",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/ComfortableFragileOrangePipeHype-bBwdCN0eJX6eH9OI",
+      "streamer": "twiks",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/grimkujow/clip/BloodyAbstruseNarwhalPunchTrees-wbWh01ehHrao6toM",
+      "note": 6,
+      "rire_s": 14.6,
+      "parole": "véridique là-bas il nous emmerle lui je l'ai a grandi gars il s'est remis sur pied il s'est remis sur pied il a arrêté le chocolat il a arrêté les a arrêté les milk putain je l'ai fait juste pour lui "
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/ComfortableFragileOrangePipeHype-bBwdCN0eJX6eH9OI",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "le chat, vous choisissez, je prends pas la responsabilité. Les 1 million de taxes, ils vont réponse A à la base, réponse B au casino. Vous êtes sérieux ? Réponse C chez l'ennemi. Attendez, vous allez "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17041,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
