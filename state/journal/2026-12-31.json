@@ -3213,6 +3213,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T13:33:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo balance en direct qu'un de ses proches clique sur tous les spams de phishing et se fait pirater, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SparklyAbstruseOctopusCoolCat-6TRr2SzCt7rsaTpX",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KitschyKathishBulgogiTwitchRPG-6pUEnnzOK5w8dCMy",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/JollyTalentedPuddingUnSane-wXCxcWAQQndf-KkS",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/SparklyAbstruseOctopusCoolCat-6TRr2SzCt7rsaTpX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KitschyKathishBulgogiTwitchRPG-6pUEnnzOK5w8dCMy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "puce ! ne faut pas dire que je aussi, c'est vraiment... Mais qu'est-ce que c'est ? Qu'est-ce qui se parle pour de toi ? Je suis en vainqueur, je ne peux pas voir !"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/JollyTalentedPuddingUnSane-wXCxcWAQQndf-KkS",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Ne cliquez pas sur les mauvais liens. Ah ouais, laisse tomber. Théo, il est quand même beaucoup, enfin pas dans la tech, mais intéressé par tous ces trucs. Si jamais vous voulez faire du phishing sur "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17280,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
