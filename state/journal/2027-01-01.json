@@ -588,6 +588,113 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T19:34:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : RAS\nÉcartés journalisés : 7",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/SmallFrozenWolverineHassaanChop-oAHF1hrybTBVdpTz",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/RefinedEphemeralLorisTinyFace-exPAgNJBQybo9fen",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/BusyResoluteAlbatrossKappa-GU3kp8gKBZG9DRKo",
+      "streamer": "trinity",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AthleticAnnoyingAlmondAMPTropPunch-5GFUkTR4jNc9DV9r",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/SlipperyDaintyBoarKippa-5ZDVz-Y89QooiGCR",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/OilyVictoriousCakeOpieOP-t27WNi1kBt3kD2Qx",
+      "streamer": "moumousx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chef_zhab/clip/RelentlessImpartialMushroomPMSTwin-K_ayXZRzL5opPMP7",
+      "streamer": "chef_zhab",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chef_zhab/clip/RelentlessImpartialMushroomPMSTwin-K_ayXZRzL5opPMP7",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Ouais, ça c'est les éclatants, ça me fait chier de livrer ça. C'est des potentiels T0, donc ça m'embête un peu. Ok, niveau quête, il nous reste les esprits. Ce matin avec les 5, j'ai récupéré mon dama"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/SmallFrozenWolverineHassaanChop-oAHF1hrybTBVdpTz",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Imaginons que Secret Lab porte une nouvelle chaise Sage. Est-ce que tu me donnes la tienne actuelle comme celle de Jets ? Non. Mais s'ils en font une, je dors sur celle où il y a Sage."
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/AthleticAnnoyingAlmondAMPTropPunch-5GFUkTR4jNc9DV9r",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est pas grave, je suis pas énervé Redonnez-moi Sunset La tête d'Oham, s'ils me redonnent pas Sunset Je me mets tout nu Ils vont me redonner Sunset S'ils me redonnent pas Sunset, la tête d'Oham"
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/RefinedEphemeralLorisTinyFace-exPAgNJBQybo9fen",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh non mais what ? C'est quoi ? C'est ce level stratosphérique ? Attends, c'est de l'IA ou quoi ? Et c'est quoi ça ? Shit ! Il a eu un Golden Demon cette année, à l'accord ! Il est sur le Discord, Vin"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/SlipperyDaintyBoarKippa-5ZDVz-Y89QooiGCR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "quoi des mains astra ils sont tous beaux eux c'est que des bg tu sois un gars ou une meuf si tu mets une astra t'es bg et t'es intelligent aussi genre un"
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/OilyVictoriousCakeOpieOP-t27WNi1kBt3kD2Qx",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Vachez vos larmes, c'est pas grave bon vous inquiétez pas je l'ai giflé Faut descendre Faut descendre les ténèbres maintenant ça part en couille êtes au contrat, ils sont heureux."
+     },
+     {
+      "url": "https://www.twitch.tv/trinity/clip/BusyResoluteAlbatrossKappa-GU3kp8gKBZG9DRKo",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "T'as eu plein de choses, mon amour. Ça, elle aime bien. Elle va me la ramener dans le lit, mais elle ne peut pas. Heureusement. Parce qu'en fait, à l'époque, quand elle avait ses oreilles de cochon, i"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18784,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
