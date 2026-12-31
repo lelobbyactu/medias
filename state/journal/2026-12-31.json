@@ -2655,6 +2655,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T08:32:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme en direct et hallucine sur une scène totalement inattendue, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FamousEasyDunlinItsBoshyTime-9tL-Zyb-E6E0ziTd",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FamousEasyDunlinItsBoshyTime-9tL-Zyb-E6E0ziTd",
+      "note": 7,
+      "rire_s": 1.0,
+      "parole": "est fou. Luc il est trop yombe à côté. Vous avez encore beaucoup de choses à apprendre sur les femmes. Wesh ! Wesh ! Wesh ! Wesh ! Wesh ! Wesh ! qu'il se passe dans ce film là ? Genre il déconne là ! "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "C'est exceptionnel, gros ! J'avais aucune idée de comment ça allait finir, Je suis heureux avec eux, les gars ! Est-ce qu'on sera décotés ? Attendez, attendez, concentrez-vous ! mais je laissez-vous !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17240,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
