@@ -4865,7 +4865,7 @@
   },
   {
    "id": "0155-30_12_2026-Clips",
-   "status": "a_juger",
+   "status": "valide",
    "type": "reel",
    "topic": "Samuel Étienne s'emporte en direct en recevant un prétendu appel de François Hollande",
    "origin": "samueletienne",
@@ -4904,13 +4904,14 @@
     "raison_169": ""
    },
    "juge_claude": {
-    "verdict": "v2",
-    "raison": "Moment drôle et clair, mais sous-titres en double et titre sur 2 lignes trop long",
+    "verdict": "ok",
+    "raison": "V2 conforme : plus de sous-titres en double, titre entier et exact (il lance bien « va te faire f*****, François Hollande »), chute claire dès 2 s, 13 s",
     "note": "",
-    "utc": "2026-12-30T12:44:04Z",
-    "consignes": "Sans sous-titres : le live de Samuel Étienne a déjà les siens incrustés, ils font doublon avec les nôtres. Garder le même début, la même fin et le format 16:9."
+    "utc": "2026-12-31T12:44:12Z"
    },
-   "version": 2
+   "version": 2,
+   "validated_at_utc": "2026-12-31T12:44:12Z",
+   "valide_par": "juge"
   },
   {
    "id": "0156-31_12_2026-Clips",
