@@ -2590,6 +2590,71 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-31T08:02:38Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Rhobalas pète un câble en direct après une lecture lunaire sur un chat, 6)\nNon ajoutés à la file : rhobalas-pete-cable-chat-lunaire-2026-12 : déjà ecarte\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/ColdDarlingTigerBlargNaut-Hvt7_oVvwmcQDoXQ",
+      "streamer": "zlayge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kusa/clip/IncredulousRudeOstrichFUNgineer-Jn2UQWzlZhGZRGud",
+      "streamer": "kusa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rhobalas_lol/clip/SourIntelligentMushroomRuleFive-aCRO8BP6yau9xBRB",
+      "streamer": "rhobalas_lol",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rhobalas_lol/clip/SourIntelligentMushroomRuleFive-aCRO8BP6yau9xBRB",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "marie 6 il s'insère des queues d'animaux dans le tronfion enfin ouais vous avez compris je vais pas élaboré je pense on va s'arrêter là je j'ai pas envie de continuer cette pété un câble les gars, j'a"
+     },
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/ColdDarlingTigerBlargNaut-Hvt7_oVvwmcQDoXQ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "08, ceux qui obéissent. y a des pensées dangereuses, Asala. me souviens de qui tu es."
+     },
+     {
+      "url": "https://www.twitch.tv/kusa/clip/IncredulousRudeOstrichFUNgineer-Jn2UQWzlZhGZRGud",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Mec, ça fait deux fois qu'il vient. C'est mon gars préféré. C'est mon gars préféré, lui. Il est pas cher et tout. Il est très fort, lui. Et lui, il est très fort. Ok. C'est quoi cet add-on ? Mais comm"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "rhobalas-pete-cable-chat-lunaire-2026-12 : déjà ecarte"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17218,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
