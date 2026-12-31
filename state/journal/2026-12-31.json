@@ -3276,6 +3276,217 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T14:33:39Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : KenBogard s'emporte et recadre sèchement Antistar en direct sur la Switch 2, 7)\nAjoutés à un sujet déjà en file : c-20261230-1835-chowh1-rob-run-adversaires-dechires-2026\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/PlacidSwissPheasantKevinTurtle-RFajHBwc-twJr4DC",
+      "streamer": "altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/RudeFantasticVanillaNotATK-OVTgukUgteYlf0oJ",
+      "streamer": "sakiexz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/PluckyCogentPangolinPupper-K8pujIca0QhxKSTx",
+      "streamer": "chowh1",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/GiftedJazzyTomatoPanicVis-vnDlD3qUJBEO38Qq",
+      "streamer": "kenbogard",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "ChowH1 - Action tactique et tension en direct",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "KenBogard vs Antistar - Embrouille Switch 2",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/PluckyCogentPangolinPupper-K8pujIca0QhxKSTx",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "un X6 par terre si y'a du rouge du rouge sont montés les gars sais pas pourquoi vous êtes pas descendus les gars Ah mais putain on a déjà changé eux non ? Ouais En fait vous pouvez descendre et les dé"
+     },
+     {
+      "url": "https://www.twitch.tv/sakiexz/clip/RudeFantasticVanillaNotATK-OVTgukUgteYlf0oJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "T'as vu leur mythe Kakuzu ? Ouais j'ai vu il est pas mal va dire que t'as la preuve d'accueil après d'ailleurs"
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/PlacidSwissPheasantKevinTurtle-RFajHBwc-twJr4DC",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/kenbogard/clip/GiftedJazzyTomatoPanicVis-vnDlD3qUJBEO38Qq",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Mais ferme-la, Antistar, t'as fait ton jeu sur Switch 1, qu'est-ce que tu racontes ? Gâche pas mon expérience sur Switch 2, d'accord ? Toi, tout était laid dans ton jeu, tout était laid, tout était pa"
+     }
+    ],
+    "file_fusions": [
+     "c-20261230-1835-chowh1-rob-run-adversaires-dechires-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17996,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
