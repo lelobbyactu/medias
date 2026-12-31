@@ -903,6 +903,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T21:33:22Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : MasterSnakou s'emporte et prend un accent dramatique pour compter ses lavages en direct, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SpikyPlausibleJamWow-qbMkITnPqSclmVD2",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/MoistSpookyDogeSaltBae-63jDIAPlQkBZI9yK",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/QuaintDeterminedPhoneFailFish-WYpIr-BDilvT3hap",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/inespnj/clip/EnticingPunchySaladFUNgineer-hnrahBBv2M5VZEf1",
+      "streamer": "inespnj",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/GloriousHedonisticCurlewShadyLulu-qkBXJxGq0maWWtzx",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/SpikyPlausibleJamWow-qbMkITnPqSclmVD2",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ai baisé ? Oh my god. lui ! Cops ! It's me, cops ! Alors, mec, l'histoire se souviendra de la sienne se passer. Moi, je suis totalement d'accord avec ça."
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/QuaintDeterminedPhoneFailFish-WYpIr-BDilvT3hap",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tellement beau ! Avec ça avec le HDR, ça doit être ouf le HDR. Genre ça, si c'est bien géré en termes de HDR, ça doit être ouf en vrai. Mais vraiment, mais ils ont fait un Godzilla RGB ? Ouais, je cro"
+     },
+     {
+      "url": "https://www.twitch.tv/inespnj/clip/EnticingPunchySaladFUNgineer-hnrahBBv2M5VZEf1",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "bisous trop j'aime trop j'aime trop j'aime trop merci claude merci claude et ouais on va pas on va pas va pas payer des petits artistes pour des trucs de merde comme ça qui prennent trois secondes cla"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/GloriousHedonisticCurlewShadyLulu-qkBXJxGq0maWWtzx",
+      "note": 6,
+      "rire_s": 1.9,
+      "parole": "Je les ai lavé neuf fois maintenant. Neuf. Si Elias veut compter tout ce que je fais, je le compterai lui aussi. Neuf, neuf, neuf, neuf, neuf, neuf, neuf. Lise-le en anglais. Lise-le en anglais. Handw"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/EsteemedSmellyRadicchioPanicVis-XS0ycwsrGBI4xC9t",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Vous savez quoi ? J'appuie sur le bouton et je ferme les yeux, je veux pas voir, je veux pas voir, je veux pas voir les gars. 1, 2, 2 x 2, oui, oui, let's go, en fait tu vois, faut pas regarder, faut "
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/MoistSpookyDogeSaltBae-63jDIAPlQkBZI9yK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On n'est pas sur GTA, les gars, là ! On n'est pas sur GTA, mon gars, là ! Ça va trop vite, c'est une dingue. Ça va trop vite, c'est une dingue. Les gars, c'est le gigaston que c'est une dingue."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18491,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
