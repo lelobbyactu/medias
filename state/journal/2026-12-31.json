@@ -2300,6 +2300,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T04:02:38Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Kamet0 s'enflamme et rejoue une scène dramatique de Star Wars en direct avec son chat, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/OddTallPresidentKappaWealth-Zl-BKUj7FFt2aU9i",
+      "streamer": "kamet0",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/EnticingColdBottleFUNgineer-aBWC1De4VpcmeHt4",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/OddTallPresidentKappaWealth-Zl-BKUj7FFt2aU9i",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Monseigneur, la flotte a dépassé la vitesse lumière, comme Scan a détecté un champ d'énergie qui protège une zone de la sixième planète du système Hoth. Ce champ est assez fort pour dévier tout bombar"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/EnticingColdBottleFUNgineer-aBWC1De4VpcmeHt4",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "qu'il fout ? Je sais pas, je sais pas. Qu'est-ce qu'il fout ? la la, j'ai bien joué. est en train de loot. Qu'est-ce qu'il fout ? ça m'a pas TP ? Ça m'a pas TP, j'ai jeté le dé par terre et ça m'a TP "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17245,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
