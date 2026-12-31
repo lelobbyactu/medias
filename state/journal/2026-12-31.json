@@ -3071,6 +3071,26 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T12:28:32Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n❌ Kamet0 s'enflamme en direct et rejoue une scène culte de Star Wars après avoir détesté la saga pendant 6 ans : 3.0/10, Critère éliminatoire strict sur les extraits de films protégés par le droit d'auteur (Star Wars), couplé à une absence quasi-totale de parole du streamer pendant 50 secondes et une note sous le seuil de 6/10.\n❌ AntoineDaniel réagit en direct à une annonce tant attendue et lâche qu'elle ne sert à rien : 3.0/10, Moment anecdotique sur un jeu de pousse-pièces avec une source à 82 vues sans aucune traction ni demande du public français.\n✅ JL Tomy *braqué*   par 30 mouettes · 16:9 · 8/10 · file · au juge Claude\n❌ Kamet0 pète un plomb et s'emballe totalement sur une version remasterisée : 4.0/10, Critère éliminatoire strict : extrait de film sous copyright (Star Wars / Disney) proscrit par la charte et note largement sous le seuil.\nFile : {\"en_attente\": 53, \"pris\": 0, \"publie\": 0, \"expire\": 64, \"ecarte\": 8}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 5,
+     "tokens": 60864,
+     "modeles": {
+      "gemini-3.8-flash": 3,
+      "gemini-flash-lite-latest": 1,
+      "gemini-3.7-flash": 1
+     }
+    }
+   }
   }
  ]
 }
