@@ -2944,6 +2944,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T11:02:27Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/VivaciousUninterestedPeafowlOSkomodo-9ohRF1v3B0Pn6opO",
+      "streamer": "payriixx",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/VivaciousUninterestedPeafowlOSkomodo-9ohRF1v3B0Pn6opO",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Mais je ne le détecte pas sur live studio malheureusement les gars c'était la fin de ce micro là Donc les gars allez salam Et au nom du jeu les gars après le live la vie de ma mère je vais m'acheter u"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16325,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
