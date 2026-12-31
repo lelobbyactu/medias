@@ -1193,6 +1193,74 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T22:32:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent en direct de Miami sur des choix de proches et de famille, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/egorkreed",
+      "streamer": "egorkreed",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bmsjoel/clip/SwissResilientEndivePupper-dri2flKcoXWINvIV",
+      "streamer": "bmsjoel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/VivaciousBillowingHerdRiPepperonis-vb9TjhGbZNLYJ5B1",
+      "streamer": "samueletienne",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/MushyBlushingArmadilloChefFrank-31HAtb-ULs5jPQ7D",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Mais les gars, tu préfères Walid ou Samia ? Vous êtes con ou quoi ? Walid mi-fois Mais la question elle est trop débile C'est comme si on me dit tu préfères ta soeur ou Nono ? Tu préfères Nono ou Thom"
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/VivaciousBillowingHerdRiPepperonis-vb9TjhGbZNLYJ5B1",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Je me suis retrouvé à me promener pendant deux bonnes heures dans cet espace commercial en extérieur avec des boutiques un peu chics. Même les clients sont un peu chics. Avec une grosse tâche de mouil"
+     },
+     {
+      "url": "https://www.twitch.tv/bmsjoel/clip/SwissResilientEndivePupper-dri2flKcoXWINvIV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pourquoi David s'arroute comme ça ? vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y, vas-y."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17919,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
