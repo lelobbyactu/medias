@@ -999,6 +999,200 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T22:03:56Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Michou balance sur le conducteur qui le filmait au volant en plein trafic et frôlait l'accident, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/QuaintEmpathicLionBleedPurple-oIv8ID3Aru3IsdSw",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/BovineFancyChowderPogChamp-R53gdtSQMmB_uIk7",
+      "streamer": "ismacook",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/PrettyVainJaguarDancingBaby-7_FtfG85GHbF7mlo",
+      "streamer": "ismacook",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/TenderJollyChimpanzeeTheRinger-BeQOGS8PorvI6C8s",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/TenderJollyChimpanzeeTheRinger-BeQOGS8PorvI6C8s",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "jure j'étais en mode ok faut que je parte frérots ils me snappaient, le mec qui conduisait il me snappait, alors déjà téléphone au volant, le mec qui conduisait il me snappait et frérot je voyais il e"
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/BovineFancyChowderPogChamp-R53gdtSQMmB_uIk7",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "une fille ? une fille ou t'es un garçon ? t'es un garçon vas-y bah du coup je niche que Myli et moi Kermap attends mais c'est c'est des gens qui aiment bien Myli ça non mais moi j'ai des comptes fans "
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/QuaintEmpathicLionBleedPurple-oIv8ID3Aru3IsdSw",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Magasin de curiosité je peux avoir une offre Skin aléatoire Ah mais je peux acheter les deux Allez hop on prend le skin PSG les gars C'est incroyable Tout ça pour le prix de Et merci Brawl Stars Brawl"
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/PrettyVainJaguarDancingBaby-7_FtfG85GHbF7mlo",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "malheureusement parce que mon frère il est pas il est pas bien je crois moi t'as des clipeurs t'as des clipeurs non j'ai pas de clipeurs donc pour ceux qui peuvent clipper mes lives ce serait quand mê"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17771,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
