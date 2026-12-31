@@ -3487,6 +3487,91 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T15:03:12Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +2 (dont 0 à sourcer ; meilleur : AntoineDaniel pète un câble et s'emporte contre ses coéquipiers en direct, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/CloudyFrozenPhoneGrammarKing-RXgWQrnsbiFfQw2w",
+      "streamer": "clara_doxal",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/GracefulNimbleCheeseANELE-Shdi_o5oi85mG_wX",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/FaintSuperSageVoteNay-RADcHTKsTJe1UOjn",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/BadUnusualTireBrainSlug-2FrysHKarxytwQ_S",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TallChillyWormTheTarFu-XV7plRvfLuze0KHt",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TallChillyWormTheTarFu-XV7plRvfLuze0KHt",
+      "note": 7,
+      "rire_s": 4.4,
+      "parole": "gars, si je vous dis que je préfère Seyodala que le Yodadamon. C'est un mytho, frère. Je vous le jure, il me touche trop, celui-là. Il te rappelle le schlack dans Machetan, frère, mais... rappelle rie"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/BadUnusualTireBrainSlug-2FrysHKarxytwQ_S",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Faut la mettre dans le trou ! Putain mais c'est vraiment pas... Mais tu te fous de moi ? Oui bien sûr ! Ok ! Allez ! Mais tu te fous de ma gueule ! Elle a voulu se venger puis elle s'est dit et puis m"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/GracefulNimbleCheeseANELE-Shdi_o5oi85mG_wX",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "sont censés être. Faut faire un tuto couper la bouteille sur insta pour booster. Non mais vraiment je vais faire le truc de blé d'art. Moi j'ai acheté la petite brosse 2 ,50 balles et je vais acheter "
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/FaintSuperSageVoteNay-RADcHTKsTJe1UOjn",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "perds tout le temps mes chaussettes Hey Craig! I'm good, what's up? Ça va, ça va. Ah merci beaucoup ma tipeee Vous êtes beaucoup à part en rue mes pauvres Mes pauvres, mes pauvres"
+     },
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/CloudyFrozenPhoneGrammarKing-RXgWQrnsbiFfQw2w",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "J'avance de remords en Mais pourquoi je m'entends double ? Mais pourquoi je m'entends double ? Mais pourquoi je m'entends double ? Mais pourquoi je m'entends double ? Mais ta gueule ! Mais ta gueule !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18550,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
