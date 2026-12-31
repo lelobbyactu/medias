@@ -2352,6 +2352,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T04:32:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Tatiana_TV panique et hurle de rire en essayant de contrôler sa première descente en luge en direct, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/TangentialVivaciousCrabsPupper-pQNsLwchYOO5Wv9-",
+      "streamer": "tatiana_tv",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/tatiana_tv/clip/TangentialVivaciousCrabsPupper-pQNsLwchYOO5Wv9-",
+      "note": 6,
+      "rire_s": 5.4,
+      "parole": "Viens, viens, viens, viens ! C'est bon, je suis là. Ok. Mais c'est quoi, ça ? Ça tourne ou pas ? Oui, ça tourne. Ok. Ok. Ça prend un peu de vitesse. Ça prend un petit peu. Un petit tapis. Ok. Ok. Ok, "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16533,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
