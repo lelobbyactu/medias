@@ -2707,6 +2707,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T09:03:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy panique complètement et s'affole en direct de Miami en voyant des dizaines de mouettes encercler son équipe, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/IronicWiseMetalCharlietheUnicorn-oGqI6xnxrb_00gGQ",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/CovertLitigiousQueleaTooSpicy-P990XP6_Jam0AA7T",
+      "streamer": "sackzi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BashfulArtisticPlumberFUNgineer-z_qEPP3TkMZr_uC-",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/BashfulArtisticPlumberFUNgineer-z_qEPP3TkMZr_uC-",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "sont tous là ! Je suis en train de serrer ! Lève-toi mon troller s'il te plait ! Les gars ils nous ont cerclé les gars ! Je suis en train de serrer ! Wallah il y en a 30 ! Wallah je ne rigole pas les "
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/IronicWiseMetalCharlietheUnicorn-oGqI6xnxrb_00gGQ",
+      "note": 5,
+      "rire_s": 1.0,
+      "parole": "y a tout à fait des trous mais ils se foutent de nous non facile le jeu pas fini c'est pas fini ça en trois manches"
+     },
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/CovertLitigiousQueleaTooSpicy-P990XP6_Jam0AA7T",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pourquoi ? Allez. Moi je le sens bien."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17275,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
