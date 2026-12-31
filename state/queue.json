@@ -2598,14 +2598,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 81,
     "releve_utc": "2026-12-29T18:05:01Z"
    },
    "live_id": "2972198291",
-   "live_s": 4212
+   "live_s": 4212,
+   "closed_at_utc": "2026-12-31T04:32:16Z"
   },
   {
    "id": "c-20261229-1806-michou-annonce-event-fortnite-voeux-2026",
@@ -4796,6 +4797,44 @@
    },
    "live_id": "2973384576",
    "live_s": 5245
+  },
+  {
+   "id": "c-20261231-0432-tatiana-tv-premiere-descente-luge-paniqu",
+   "added_at_utc": "2026-12-31T04:32:16Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Tatiana_TV panique et hurle de rire en essayant de contrôler sa première descente en luge en direct",
+   "topic_key": "tatiana-tv-premiere-descente-luge-panique-2026-12",
+   "origin": "tatiana_tv",
+   "source_tweet": "https://www.twitch.tv/tatiana_tv/clip/TangentialVivaciousCrabsPupper-pQNsLwchYOO5Wv9-",
+   "primary_source": "https://www.twitch.tv/tatiana_tv/clip/TangentialVivaciousCrabsPupper-pQNsLwchYOO5Wv9-",
+   "source_time_utc": "2026-12-27T22:19:02Z",
+   "expires_at_utc": "2027-01-03T22:19:02Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "tatiana_tv"
+   ],
+   "media_url": "https://www.twitch.tv/tatiana_tv/clip/TangentialVivaciousCrabsPupper-pQNsLwchYOO5Wv9-",
+   "media_repo_path": "",
+   "angle": "Tatiana_TV s'affole et rigole nerveusement en tentant de piloter sa luge en direct",
+   "titles": [
+    "Elle teste une descente en luge pour la première fois et perd totalement le contrôle",
+    "Première descente en luge chaotique en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 541,
+    "releve_utc": "2026-12-31T04:32:14Z"
+   },
+   "live_id": "2970489997",
+   "live_s": 10861
   }
  ]
 }
