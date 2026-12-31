@@ -695,6 +695,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T20:03:03Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jamelinho213/clip/DeadSincereYamUnSane-4n5FBF8ijWDWLh6z",
+      "streamer": "jamelinho213",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/SpicyRudePidgeonCmonBruh-QCU8GGTM-WnO5R_Z",
+      "streamer": "khadim",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jamelinho213/clip/DeadSincereYamUnSane-4n5FBF8ijWDWLh6z",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "3 3 3 3 peut-être peut-être"
+     },
+     {
+      "url": "https://www.twitch.tv/khadim/clip/SpicyRudePidgeonCmonBruh-QCU8GGTM-WnO5R_Z",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "c'est compliqué Il fait quoi ? Il fait quoi ?"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16730,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
