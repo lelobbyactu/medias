@@ -416,14 +416,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 368,
     "releve_utc": "2026-12-26T21:04:31Z"
    },
    "live_id": "2967070967",
-   "live_s": 16684
+   "live_s": 16684,
+   "closed_at_utc": "2026-12-31T01:32:56Z"
   },
   {
    "id": "c-20261226-2205-mastu-synchro-prises-de-vue-theo-2026-12",
@@ -4558,6 +4559,44 @@
    },
    "live_id": "2973403398",
    "live_s": 360
+  },
+  {
+   "id": "c-20261231-0132-domingo-but-exceptionnel-121eme-minute-2",
+   "added_at_utc": "2026-12-31T01:32:56Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Domingo hallucine en direct devant un but d'anthologie à la 121ème minute",
+   "topic_key": "domingo-but-exceptionnel-121eme-minute-2026",
+   "origin": "domingo",
+   "source_tweet": "https://www.twitch.tv/domingo/clip/CoyAnnoyingSpaghettiPJSalt-_aDxEg8T-lAPEI6W",
+   "primary_source": "https://www.twitch.tv/domingo/clip/CoyAnnoyingSpaghettiPJSalt-_aDxEg8T-lAPEI6W",
+   "source_time_utc": "2026-12-28T22:07:14Z",
+   "expires_at_utc": "2027-01-04T22:07:14Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "domingo"
+   ],
+   "media_url": "https://www.twitch.tv/domingo/clip/CoyAnnoyingSpaghettiPJSalt-_aDxEg8T-lAPEI6W",
+   "media_repo_path": "",
+   "angle": "Domingo s'enflamme en direct devant un but exceptionnel marqué à la 121e minute qu'il qualifie de 'jamais vu'.",
+   "titles": [
+    "Domingo hallucine devant ce but de zinzin à la 121ème minute",
+    "Le but complètement fou qui choque Domingo en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 301,
+    "releve_utc": "2026-12-31T01:32:54Z"
+   },
+   "live_id": "2971377412",
+   "live_s": 2472
   }
  ]
 }
