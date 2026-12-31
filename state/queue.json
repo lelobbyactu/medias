@@ -5030,14 +5030,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 916,
     "releve_utc": "2026-12-31T22:32:38Z"
    },
    "live_id": "2969117089",
-   "live_s": 7838
+   "live_s": 7838,
+   "closed_at_utc": "2026-12-31T23:02:29Z"
   },
   {
    "id": "c-20261231-2232-samuel-etienne-tache-eau-entrejambe-bala",
@@ -5068,14 +5069,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-31T22:32:38Z"
    },
    "live_id": "2971039099",
-   "live_s": 1641
+   "live_s": 1641,
+   "closed_at_utc": "2026-12-31T23:02:29Z"
+  },
+  {
+   "id": "c-20261231-2302-michou-reprend-brawl-stars-zero-2026-12",
+   "added_at_utc": "2026-12-31T23:02:29Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Michou annonce en direct qu'il reprend Brawl Stars à zéro sur un nouveau compte pour farmer",
+   "topic_key": "michou-reprend-brawl-stars-zero-2026-12",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "primary_source": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "source_time_utc": "2026-12-27T22:47:44Z",
+   "expires_at_utc": "2027-01-03T22:47:44Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/GoodBlitheWhalePeteZaroll-j3Xzi5OdzNNh5E2_",
+   "media_repo_path": "",
+   "angle": "Michou explique qu'il préfère repartir de zéro sur Brawl Stars plutôt que de se faire détruire sur son compte principal.",
+   "titles": [
+    "Michou annonce qu'il reprend Brawl Stars à zéro",
+    "Pourquoi Michou relance un compte Brawl Stars à zéro"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 2369,
+    "releve_utc": "2026-12-31T23:02:27Z"
+   },
+   "live_id": "2970471952",
+   "live_s": 741
   }
  ]
 }
