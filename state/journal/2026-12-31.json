@@ -2985,6 +2985,40 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T11:36:03Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : AntoineDaniel recadre un viewer sur AntoineDaniel, 5)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 0,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/HappyPeppyAardvarkTBTacoLeft-GG23Z0N7-b1-omT8",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16438,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
