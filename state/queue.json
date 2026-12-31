@@ -261,14 +261,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 306,
     "releve_utc": "2026-12-26T09:32:32Z"
    },
    "live_id": "2967609452",
-   "live_s": 7900
+   "live_s": 7900,
+   "closed_at_utc": "2026-12-31T14:33:34Z"
   },
   {
    "id": "c-20261226-1532-lestwins-griezmann-carte-fc27-2026-12-23",
@@ -308,45 +309,6 @@
    "live_id": "2966899514",
    "live_s": 2056,
    "closed_at_utc": "2026-12-30T20:33:26Z"
-  },
-  {
-   "id": "c-20261226-1804-domingo-bloque-calcul-7-fois-6-2026-12-2",
-   "added_at_utc": "2026-12-26T18:04:30Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Domingo bloque lamentablement sur un calcul de base en direct",
-   "topic_key": "domingo-bloque-calcul-7-fois-6-2026-12-22",
-   "origin": "domingo",
-   "source_tweet": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
-   "primary_source": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
-   "source_time_utc": "2026-12-22T14:08:32Z",
-   "expires_at_utc": "2026-12-29T14:08:32Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "domingo"
-   ],
-   "media_url": "https://www.twitch.tv/domingo/clip/WildHeadstrongMelonWow-6LBguZPSD61ylND9",
-   "media_repo_path": "",
-   "angle": "Domingo galère sur un simple 7 x 6 et balance qu'on abrutit la jeunesse.",
-   "titles": [
-    "Domingo bloque totalement sur un calcul de base en direct",
-    "Quand Domingo bug sur une multiplication simple en plein live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 2420,
-    "releve_utc": "2026-12-26T18:03:30Z"
-   },
-   "live_id": "2965807045",
-   "live_s": 769,
-   "closed_at_utc": "2026-12-29T14:32:37Z"
   },
   {
    "id": "c-20261226-2104-kamet0-dialogues-star-wars-reactions-dir",
@@ -4851,6 +4813,44 @@
    },
    "live_id": "2973072477",
    "live_s": 6239
+  },
+  {
+   "id": "c-20261231-1433-kenbogard-s-emporte-antistar-switch2-202",
+   "added_at_utc": "2026-12-31T14:33:34Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "KenBogard s'emporte et recadre sèchement Antistar en direct sur la Switch 2",
+   "topic_key": "kenbogard-s-emporte-antistar-switch2-2026-12",
+   "origin": "kenbogard",
+   "source_tweet": "https://www.twitch.tv/kenbogard/clip/GiftedJazzyTomatoPanicVis-vnDlD3qUJBEO38Qq",
+   "primary_source": "https://www.twitch.tv/kenbogard/clip/GiftedJazzyTomatoPanicVis-vnDlD3qUJBEO38Qq",
+   "source_time_utc": "2026-12-28T08:57:02Z",
+   "expires_at_utc": "2026-12-29T20:57:02Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kenbogard"
+   ],
+   "media_url": "https://www.twitch.tv/kenbogard/clip/GiftedJazzyTomatoPanicVis-vnDlD3qUJBEO38Qq",
+   "media_repo_path": "",
+   "angle": "KenBogard pousse un coup de gueule en direct en lâchant « Mais ferme-la, Antistar... Retourne jouer à ton GTA de merde en 30 FPS ».",
+   "titles": [
+    "« Mais ferme-la » : KenBogard pète un câble contre Antistar en direct",
+    "KenBogard s'emporte violemment en direct à cause d'une remarque sur la Switch 2"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 513,
+    "releve_utc": "2026-12-31T14:32:40Z"
+   },
+   "live_id": "2971021581",
+   "live_s": 3307
   }
  ]
 }
