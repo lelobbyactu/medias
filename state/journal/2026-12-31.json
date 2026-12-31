@@ -1976,6 +1976,66 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T01:33:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Domingo hallucine en direct devant un but d'anthologie à la 121ème minute, 7)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/InterestingDepressedManateePanicVis-6F4k86uBb06rEWk3",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CoyAnnoyingSpaghettiPJSalt-_aDxEg8T-lAPEI6W",
+      "streamer": "domingo",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "But de foot incroyable commenté par Domingo",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/domingo/clip/CoyAnnoyingSpaghettiPJSalt-_aDxEg8T-lAPEI6W",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Non, ça, c'est exceptionnel. 0-0, 121ème minute. Non, mais c'est du... C'est du jamais vu, frère. Non, mais le tir est exceptionnel. Là, c'est genre en mode, mais t'en rêves le soir de marquer un but "
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/InterestingDepressedManateePanicVis-6F4k86uBb06rEWk3",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est à moi les poils sur la tête qu'il est censé faire des cheveux Bon, qu'est-ce que je raconte aux gens ? Jouer Noël ? On dit de 24 Jouer C'est trop tôt ? Les followers sur Twitch, tout le monde s'"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17140,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
