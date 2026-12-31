@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-24T03:02:16Z",
-   "url": "https://www.twitch.tv/tatiana_tv/clip/EnticingEnthusiasticSwallowSeemsGood-iCtpRkbicpyI3esX",
-   "compte": "tatiana_tv",
-   "sujet": "Tatiana_TV discussion suspecte femmes",
-   "raison": "score trop faible (4/10), peu de vues et dialogue sans chute marquante",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-24T07:02:45Z",
    "url": "https://www.twitch.tv/jltomy/clip/BadKawaiiClipsmomKappa-iW5UtaduGihevQQL",
    "compte": "jltomy",
@@ -5312,6 +5304,14 @@
    "sujet": "Samuel Étienne lit les journaux",
    "raison": "Discussion plate sans phrase forte ni chute marquante",
    "score": 4
+  },
+  {
+   "vu_utc": "2026-12-31T05:02:21Z",
+   "url": "https://www.twitch.tv/nickeh30/clip/RenownedBetterNightingaleSoBayed-N1lcnn9sLafzE590",
+   "compte": "nickeh30",
+   "sujet": "NickEh30 boucle sur Fortnite",
+   "raison": "Parole incompréhensible et répétitive en boucle sans intérêt ni chute, ne remplit aucun des 5 critères d'un clip Twitch pertinent.",
+   "score": 3
   }
  ]
 }
