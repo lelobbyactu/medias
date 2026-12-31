@@ -4584,14 +4584,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 508,
     "releve_utc": "2026-12-30T23:32:56Z"
    },
    "live_id": "2967176471",
-   "live_s": 368
+   "live_s": 368,
+   "closed_at_utc": "2026-12-31T00:03:01Z"
+  },
+  {
+   "id": "c-20261231-0003-squeezie-retard-match-flechettes-coupe-d",
+   "added_at_utc": "2026-12-31T00:03:01Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Squeezie s'excuse en direct d'avoir un peu de retard à cause d'un match de fléchettes de la Coupe du monde",
+   "topic_key": "squeezie-retard-match-flechettes-coupe-du-monde-2026-12",
+   "origin": "squeezie",
+   "source_tweet": "https://www.twitch.tv/squeezie/clip/FastDoubtfulPicklesHeyGirl-v-pBte_86__U-f4N",
+   "primary_source": "https://www.twitch.tv/squeezie/clip/FastDoubtfulPicklesHeyGirl-v-pBte_86__U-f4N",
+   "source_time_utc": "2026-12-30T20:21:23Z",
+   "expires_at_utc": "2027-01-01T08:21:23Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "squeezie"
+   ],
+   "media_url": "https://www.twitch.tv/squeezie/clip/FastDoubtfulPicklesHeyGirl-v-pBte_86__U-f4N",
+   "media_repo_path": "",
+   "angle": "Squeezie avoue en direct s'être fait surprendre par un match de fléchettes de la Coupe du monde avant son live",
+   "titles": [
+    "Squeezie en retard à cause d'un match de fléchettes en direct",
+    "Quand Squeezie s'excuse de son retard pour un match de fléchettes"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 150,
+    "releve_utc": "2026-12-31T00:02:57Z"
+   },
+   "live_id": "2973403398",
+   "live_s": 360
   }
  ]
 }
