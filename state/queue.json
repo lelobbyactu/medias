@@ -2,45 +2,6 @@
  "_doc": "File d'attente du Lobby (voir PIPELINE.md §2bis). Les tâches de veille AJOUTENT ici les sujets repérés (clips et actus) au lieu de les perdre ; les tâches « créneau » (8 h, 12 h, 18 h, 21 h Paris) prennent le meilleur sujet encore valable et le publient. Statuts : en_attente | pris (montage en cours) | publie | expire | ecarte. Les entrées closes (publie, expire, ecarte) de plus de 48 h sont supprimées, ainsi que leurs médias dans queue/.",
  "candidates": [
   {
-   "id": "c-20261222-1901-hctuan-chute-lourde-direct-2026-12-22",
-   "added_at_utc": "2026-12-22T19:01:50Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Un streamer chute lourdement en direct",
-   "topic_key": "hctuan-chute-lourde-direct-2026-12-22",
-   "origin": "hctuan",
-   "source_tweet": "https://www.twitch.tv/hctuan/clip/KawaiiEntertainingNightingaleResidentSleeper-QqVfuNimr5hEHJpR",
-   "primary_source": "https://www.twitch.tv/hctuan/clip/KawaiiEntertainingNightingaleResidentSleeper-QqVfuNimr5hEHJpR",
-   "source_time_utc": "2026-12-22T10:29:45Z",
-   "expires_at_utc": "2026-12-29T10:29:45Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "hctuan",
-    "mastu",
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/hctuan/clip/KawaiiEntertainingNightingaleResidentSleeper-QqVfuNimr5hEHJpR",
-   "media_repo_path": "",
-   "angle": "Forte traction avec 174 vues par heure pour un total de près de 1500 vues.",
-   "titles": [
-    "Il rate sa réception et fait la pire chute de sa vie en direct",
-    "Quand tu penses gérer ton set mais que tout s'effondre"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1485,
-    "releve_utc": "2026-12-22T19:01:19Z"
-   },
-   "closed_at_utc": "2026-12-29T10:33:18Z"
-  },
-  {
    "id": "c-20261225-1032-kamet0-hurle-rage-star-wars-battlefront",
    "added_at_utc": "2026-12-25T10:32:17Z",
    "found_by": "sources:twitch_clip",
@@ -1944,45 +1905,6 @@
     "dur": null
    },
    "closed_at_utc": "2026-12-29T12:22:27Z"
-  },
-  {
-   "id": "c-20261229-1004-kaatsup-decouvre-dessin-loup-intermarche",
-   "added_at_utc": "2026-12-29T10:04:15Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Kaatsup découvre un dessin de fou sur le loup d'Intermarché en direct",
-   "topic_key": "kaatsup-decouvre-dessin-loup-intermarche-2026-12-23",
-   "origin": "kaatsup",
-   "source_tweet": "https://www.twitch.tv/kaatsup/clip/SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
-   "primary_source": "https://www.twitch.tv/kaatsup/clip/SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
-   "source_time_utc": "2026-12-23T17:07:56Z",
-   "expires_at_utc": "2026-12-25T05:07:56Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "kaatsup"
-   ],
-   "media_url": "https://www.twitch.tv/kaatsup/clip/SourSuperPeafowlBibleThump-YK7Q_lMxMgdkmUPe",
-   "media_repo_path": "",
-   "angle": "Kaatsup hallucine complètement en découvrant un fanart géant du loup d'Intermarché en direct",
-   "titles": [
-    "Kaatsup perd totalement les pédales en découvrant un dessin géant du loup d'Intermarché",
-    "Quand Kaatsup hallucine face à un fanart lunaire en direct"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 622,
-    "releve_utc": "2026-12-29T10:04:04Z"
-   },
-   "live_id": "2966819203",
-   "live_s": 5379,
-   "closed_at_utc": "2026-12-29T10:33:18Z"
   },
   {
    "id": "c-20261229-1203-jltomy-snap-bizarre-embrouille-direct-20",
@@ -4844,6 +4766,83 @@
    },
    "live_id": "2972445174",
    "live_s": 4331
+  },
+  {
+   "id": "c-20261231-1033-kamet0-star-wars-rejoue-scene-culte-2026",
+   "added_at_utc": "2026-12-31T10:33:20Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Kamet0 s'enflamme en direct et rejoue une scène culte de Star Wars après avoir détesté la saga pendant 6 ans",
+   "topic_key": "kamet0-star-wars-rejoue-scene-culte-2026-12",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
+   "source_time_utc": "2026-12-30T22:50:38Z",
+   "expires_at_utc": "2027-01-01T10:50:38Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "kamet0",
+    "twitch"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
+   "media_repo_path": "",
+   "angle": "Kamet0 avoue avoir passé 6 ans à dire que Star Wars 'puait sa grand-mère' avant de finir par binge-watcher la saga en stream et de s'enflammer complètement, avec plusieurs clippeurs au même moment.",
+   "titles": [
+    "Il a insulté Star Wars pendant 6 ans avant de finir totalement matrixé en direct",
+    "Quand tu passes de 'ça pue' à rejouer les scènes cultes de Star Wars en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 84,
+    "releve_utc": "2026-12-31T10:33:15Z"
+   },
+   "live_id": "2973419057",
+   "live_s": 8240
+  },
+  {
+   "id": "c-20261231-1033-jltomy-embrouille-maquillage-chaise-eau",
+   "added_at_utc": "2026-12-31T10:33:20Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JL Tomy et son équipe s'embrouillent en direct de Miami sur des achats de maquillage et une chaise dans l'eau",
+   "topic_key": "jltomy-embrouille-maquillage-chaise-eau-miami-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/CarelessSolidBasenjiNomNom-1eN-C_ilsGwCw-iJ",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/CarelessSolidBasenjiNomNom-1eN-C_ilsGwCw-iJ",
+   "source_time_utc": "2026-12-27T05:09:52Z",
+   "expires_at_utc": "2026-12-28T17:09:52Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/CarelessSolidBasenjiNomNom-1eN-C_ilsGwCw-iJ",
+   "media_repo_path": "",
+   "angle": "JL Tomy gère un moment surréaliste entre une promesse d'achat de maquillage, une discussion sur les caleçons et une chaise mystérieusement retrouvée dans l'eau à Miami.",
+   "titles": [
+    "JL Tomy pète un câble en direct à Miami en découvrant une chaise dans l'eau",
+    "Entre maquillage et chaise dans l'eau, le live de JL Tomy tourne au sketch"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 436,
+    "releve_utc": "2026-12-31T10:33:15Z"
+   },
+   "live_id": "2969117089",
+   "live_s": 79191
   }
  ]
 }
