@@ -190,6 +190,208 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T18:04:14Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyProtectiveMomFreakinStinkin-DYeJmcXMwS3HPlBA",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/VictoriousBitterBurritoDuDudu-JGexmtHH_QC32mUb",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ekkosuna/clip/RepleteMoistMarjoramShadyLulu-9ovnwO-nOLIeQlbV",
+      "streamer": "ekkosuna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/ThoughtfulSeductiveSowLeeroyJenkins-AsHQNvHkuL9Up1Cu",
+      "streamer": "aloonea",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Mafanyaking dépasse 500 000 viewers en live (monde)",
+      "tweets": 1,
+      "reactions": 0,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone et pas de clip ni d'événement marquant associé"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/VictoriousBitterBurritoDuDudu-JGexmtHH_QC32mUb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "du coup le meilleur pour la fin voilà l'oeuvre qui a été tant critiquée durant tout ce programme et qui pourtant pour moi est le top 1 voilà nous avons le Speeder cochon exactement comme dans les Simp"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SparklyProtectiveMomFreakinStinkin-DYeJmcXMwS3HPlBA",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas mal après Mais moi j'aime bien la Guy Après moi je sais pas Moi je sais pas je trouve que je sais pas J'aime bien la vibes de la Guy Enfin la vibes flow quoi Comment il pose Peut-être que j'ai 15 "
+     },
+     {
+      "url": "https://www.twitch.tv/ekkosuna/clip/RepleteMoistMarjoramShadyLulu-9ovnwO-nOLIeQlbV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh la vache les gars Oh la vache instinct Je crois que c'est ça Virus Il va être fier de moi celui-ci"
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/ThoughtfulSeductiveSowLeeroyJenkins-AsHQNvHkuL9Up1Cu",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Parfaite, je ne sais pas, mais elle est là. Tadam ! Tu vois ? Elle a de la place ou pas ? Oui. On met un peu de farine."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17814,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
