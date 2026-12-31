@@ -2748,14 +2748,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 439,
     "releve_utc": "2026-12-29T19:35:23Z"
    },
    "live_id": "2967070967",
-   "live_s": 19033
+   "live_s": 19033,
+   "closed_at_utc": "2026-12-31T02:32:27Z"
   },
   {
    "id": "c-20261229-2004-kamet0-annie-magnifique-direct-2026-12",
@@ -4635,6 +4636,44 @@
    },
    "live_id": "2973384576",
    "live_s": 8529
+  },
+  {
+   "id": "c-20261231-0232-kamet0-annie-magnifique-direct-2026-12-2",
+   "added_at_utc": "2026-12-31T02:32:27Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'enflamme et rejoue une scène dramatique de Star Wars en direct",
+   "topic_key": "kamet0-annie-magnifique-direct-2026-12-240311-240239",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/AlertBlitheLemurTakeNRG-X4dvfWMRGf3mPUNH",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/AlertBlitheLemurTakeNRG-X4dvfWMRGf3mPUNH",
+   "source_time_utc": "2026-12-24T02:39:35Z",
+   "expires_at_utc": "2026-12-31T02:39:35Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/AlertBlitheLemurTakeNRG-X4dvfWMRGf3mPUNH",
+   "media_repo_path": "",
+   "angle": "Kamet0 s'enflamme en direct et rejoue une scène dramatique de Star Wars en plein live.",
+   "titles": [
+    "Quand tu t'y crois un peu trop en plein live",
+    "Kamet0 rejoue Star Wars en direct et lâche une ref lunaire"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 321,
+    "releve_utc": "2026-12-31T02:32:19Z"
+   },
+   "live_id": "2967070967",
+   "live_s": 21006
   }
  ]
 }
