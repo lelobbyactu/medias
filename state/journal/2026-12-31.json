@@ -1820,6 +1820,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T00:03:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie s'excuse en direct d'avoir un peu de retard à cause d'un match de fléchettes de la Coupe du monde, 7)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/FastDoubtfulPicklesHeyGirl-v-pBte_86__U-f4N",
+      "streamer": "squeezie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/FastDoubtfulPicklesHeyGirl-v-pBte_86__U-f4N",
+      "note": 7,
+      "rire_s": 1.5,
+      "parole": "pile à l'heure annoncée sur le waiting, je suis ravi finit l'année tellement bien ça fait plaisir on a tenu les promesses toute l'année oh mon dieu oh mon dieu les gars, désolé les gars je vous l'ai f"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16575,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
