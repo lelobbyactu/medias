@@ -2476,6 +2476,58 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-31T06:32:55Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +2 (dont 0 à sourcer ; meilleur : AntoineDaniel décroche enfin son lingot d'argent après près de 4 heures d'effort, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/RespectfulGrotesqueGiraffePMSTwin-TTaD0n_Dio7nR1Zy",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/UnusualPlacidMeatloafOneHand-1tAGsjQrIqWJdOJg",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/RespectfulGrotesqueGiraffePMSTwin-TTaD0n_Dio7nR1Zy",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Le pre-shot quand tu disais que ça allait durer 4h16. J'ai dit ça tout à l'heure, c'est vrai. Quand on était à 2h08. J'étais beaucoup plus dans l'esprit positif."
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/UnusualPlacidMeatloafOneHand-1tAGsjQrIqWJdOJg",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "on regarde tout droit l'avance je suis trop con c'était avec Wendy ce jeu, pas avec toi. Bah oui j'ai pas joué merci Furce tu t'en rends compte maintenant J'ai joué à Madisouille. Vas-y reviens Elle e"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17090,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
