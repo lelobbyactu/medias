@@ -4843,14 +4843,91 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 513,
     "releve_utc": "2026-12-31T14:32:40Z"
    },
    "live_id": "2971021581",
-   "live_s": 3307
+   "live_s": 3307,
+   "closed_at_utc": "2026-12-31T15:03:07Z"
+  },
+  {
+   "id": "c-20261231-1503-antoinedaniel-pete-cable-coequipiers-dir",
+   "added_at_utc": "2026-12-31T15:03:07Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "AntoineDaniel pète un câble et s'emporte contre ses coéquipiers en direct",
+   "topic_key": "antoinedaniel-pete-cable-coequipiers-direct-2026-12",
+   "origin": "antoinedaniel",
+   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/BadUnusualTireBrainSlug-2FrysHKarxytwQ_S",
+   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/BadUnusualTireBrainSlug-2FrysHKarxytwQ_S",
+   "source_time_utc": "2026-12-28T21:20:50Z",
+   "expires_at_utc": "2027-01-04T21:20:50Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "antoinedaniel"
+   ],
+   "media_url": "https://www.twitch.tv/antoinedaniel/clip/BadUnusualTireBrainSlug-2FrysHKarxytwQ_S",
+   "media_repo_path": "",
+   "angle": "AntoineDaniel s'emporte totalement en direct et lâche un 'Je te déteste ! Je te hais !' face à des coéquipiers complètement perdus.",
+   "titles": [
+    "AntoineDaniel pète un câble en direct contre ses coéquipiers",
+    "Quand AntoineDaniel craque totalement en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 306,
+    "releve_utc": "2026-12-31T15:03:02Z"
+   },
+   "live_id": "2971397246",
+   "live_s": 9342
+  },
+  {
+   "id": "c-20261231-1503-kamet0-star-wars-rejoue-scene-culte-2026",
+   "added_at_utc": "2026-12-31T15:03:07Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'enflamme et rejoue une scène de Star Wars en direct avec son chat",
+   "topic_key": "kamet0-star-wars-rejoue-scene-culte-2026-12-302240",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/TallChillyWormTheTarFu-XV7plRvfLuze0KHt",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/TallChillyWormTheTarFu-XV7plRvfLuze0KHt",
+   "source_time_utc": "2026-12-30T22:13:16Z",
+   "expires_at_utc": "2027-01-06T22:13:16Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/TallChillyWormTheTarFu-XV7plRvfLuze0KHt",
+   "media_repo_path": "",
+   "angle": "Kamet0 s'enflamme en direct et rejoue une scène de Star Wars en provoquant un fou rire avec son chat.",
+   "titles": [
+    "Kamet0 rejoue une scène de Star Wars en direct",
+    "Quand Kamet0 s'enflamme sur Star Wars en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 82,
+    "releve_utc": "2026-12-31T15:03:02Z"
+   },
+   "live_id": "2973419057",
+   "live_s": 5998
   }
  ]
 }
