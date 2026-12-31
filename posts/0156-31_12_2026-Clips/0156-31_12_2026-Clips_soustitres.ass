@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.12,0:00:12.26,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} NON, MAIS NON,
+Dialogue: 0,0:00:12.26,0:00:12.54,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}NON,{\c&HFFFFFF&} MAIS NON,
+Dialogue: 0,0:00:12.54,0:00:12.70,Sub,,0,0,0,,{\pos(540,940)}MAIS NON, {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} NON,
+Dialogue: 0,0:00:12.70,0:00:12.90,Sub,,0,0,0,,{\pos(540,940)}MAIS NON, MAIS {\c&H3DFFF2&}NON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.90,0:00:13.10,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} NON.
+Dialogue: 0,0:00:13.10,0:00:13.44,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}NON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.44,0:00:13.60,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} M'A FAIT ÇA.
+Dialogue: 0,0:00:13.60,0:00:13.88,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}M'A{\c&HFFFFFF&} FAIT ÇA.
+Dialogue: 0,0:00:13.88,0:00:14.32,Sub,,0,0,0,,{\pos(540,940)}IL M'A {\c&H3DFFF2&}FAIT{\c&HFFFFFF&} ÇA.
+Dialogue: 0,0:00:14.32,0:00:15.28,Sub,,0,0,0,,{\pos(540,940)}IL M'A FAIT {\c&H3DFFF2&}ÇA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.76,0:00:16.06,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}LE{\c&HFFFFFF&} GARS, IL M'A FAIT
+Dialogue: 0,0:00:16.06,0:00:16.32,Sub,,0,0,0,,{\pos(540,940)}LE {\c&H3DFFF2&}GARS,{\c&HFFFFFF&} IL M'A FAIT
+Dialogue: 0,0:00:16.32,0:00:16.36,Sub,,0,0,0,,{\pos(540,940)}LE GARS, {\c&H3DFFF2&}IL{\c&HFFFFFF&} M'A FAIT
+Dialogue: 0,0:00:16.36,0:00:16.50,Sub,,0,0,0,,{\pos(540,940)}LE GARS, IL {\c&H3DFFF2&}M'A{\c&HFFFFFF&} FAIT
+Dialogue: 0,0:00:16.50,0:00:16.66,Sub,,0,0,0,,{\pos(540,940)}LE GARS, IL M'A {\c&H3DFFF2&}FAIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.66,0:00:16.86,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÇA{\c&HFFFFFF&} AVEC SON POING.
+Dialogue: 0,0:00:16.86,0:00:16.94,Sub,,0,0,0,,{\pos(540,940)}ÇA {\c&H3DFFF2&}AVEC{\c&HFFFFFF&} SON POING.
+Dialogue: 0,0:00:16.94,0:00:17.12,Sub,,0,0,0,,{\pos(540,940)}ÇA AVEC {\c&H3DFFF2&}SON{\c&HFFFFFF&} POING.
+Dialogue: 0,0:00:17.12,0:00:18.00,Sub,,0,0,0,,{\pos(540,940)}ÇA AVEC SON {\c&H3DFFF2&}POING.{\c&HFFFFFF&}
