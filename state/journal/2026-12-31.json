@@ -2549,6 +2549,26 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-31T07:18:50Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n🔧 V2 du juge 0155-30_12_2026-Clips : 16:9\n✅ JL Tomy traumatisé par ce *jumpscare* · 9:16 · 6/10 · file · au juge Claude\n❌ Locklear s'emporte et hurle de rire en direct après une bêtise monumentale de son coéquipier : 7.0/10, Le clip comporte des sous-titres incrustés d'un tiers et un filigrane YouTube en bas à droite, formellement interdits par la règle d'Alix du 2 décembre 2026.\n❌ Itachi s'emporte sur Valorant après un échange lunaire en direct avec son chat : 3.0/10, Clip comportant des sous-titres incrustés tiers, vieux de plus de 5 jours sans traction et basé sur un dérapage haineux du chat.\n❌ Kamet0 s'enflamme et rejoue une scène dramatique de Star Wars en direct avec son chat : 4.0/10, Critère éliminatoire : la vidéo repose sur un extrait de film (Star Wars) protégé par le droit d'auteur, ce qui est strictement exclu de la ligne éditoriale.\nFile : {\"en_attente\": 50, \"pris\": 0, \"publie\": 0, \"expire\": 68, \"ecarte\": 6}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 7,
+     "tokens": 57150,
+     "modeles": {
+      "gemini-flash-lite-latest": 3,
+      "gemini-3.7-flash": 3,
+      "gemini-3.6-flash": 1
+     }
+    }
+   }
   }
  ]
 }
