@@ -1902,6 +1902,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T01:03:53Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/yavanah__/clip/FastEnthusiasticWalrusHeyGuys-TVPPBut11CMfZDSh",
+      "streamer": "yavanah__",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tounsyrl/clip/UglyOptimisticFungusOptimizePrime-twxNRyUWAMyFrENp",
+      "streamer": "tounsyrl",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/PricklyPowerfulPeppermintRiPepperonis-Od6ykICa3jUAzd95",
+      "streamer": "ravusssss",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/ObeseSmoothAlfalfaYouWHY-o0XNT9fzBPya_dxm",
+      "streamer": "mickalow",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/yavanah__/clip/FastEnthusiasticWalrusHeyGuys-TVPPBut11CMfZDSh",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Oh, la clé de jambe est tout ! Oh, dans le rideau ! Madame ! Ok. que"
+     },
+     {
+      "url": "https://www.twitch.tv/tounsyrl/clip/UglyOptimisticFungusOptimizePrime-twxNRyUWAMyFrENp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Coucou, coucou styx pas est où qu'on est frère oui ! pas mon jeu, let's go"
+     },
+     {
+      "url": "https://www.twitch.tv/ravusssss/clip/PricklyPowerfulPeppermintRiPepperonis-Od6ykICa3jUAzd95",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "merde voilà pour prendre la bleue on va prendre celle-là je prends celle-là je suis obligé vient 99 et sobe depuis 32 mois prends celle que tu veux merci ma couille pense qu'elle est là. Oh les maniol"
+     },
+     {
+      "url": "https://www.twitch.tv/mickalow/clip/ObeseSmoothAlfalfaYouWHY-o0XNT9fzBPya_dxm",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il faut faire attention à vos fréquentations. Les fréquentations, ça peut très vite vous détruire. Parce qu'il y a des gens qui ne vont pas réussir à monter, qui ne vont pas réussir à gravir leurs épr"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17311,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
