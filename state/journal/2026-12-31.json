@@ -2791,6 +2791,69 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-31T10:03:07Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +2 (dont 0 à sourcer ; meilleur : AntoineDaniel réagit en direct à une annonce tant attendue et lâche qu'elle ne sert à rien, 8)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/CrispyFlaccidFerretRaccAttack-qIRhWclwEhXtaO8I",
+      "streamer": "mynthos",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TastyObesePanFreakinStinkin-Zy7teEZRglqevxzh",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "à l'autre d'une seconde à l'autre messieurs dames elle va tomber la voilà et elle ne sert à rien comme prévu bien sûr c'était ce qu'il fallait prévoir bien sûr elle ne sert tout simplement à rien mess"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/TastyObesePanFreakinStinkin-Zy7teEZRglqevxzh",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Moi je te dis futur c'est ça le futur c'est sûr. Le futur mec, c'est les streamers qui font leur propre content, c'est ça le futur. Mais oui pas une range de fou donc il faut vraiment que tu rentres d"
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/CrispyFlaccidFerretRaccAttack-qIRhWclwEhXtaO8I",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Bon, par contre, ça, c'est... Bon, qui a fait ça ? C'est qui le gros fumier qui a fait ces portes-là comme ça ? Il s'est pas dit il y avait un souci ?"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17427,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
