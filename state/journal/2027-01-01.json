@@ -1302,6 +1302,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T23:32:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : MarieAmlie prend un fou rire en direct en essayant de imiter une voix thaïlandaise, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/moman/clip/HeartlessLightDragonfruitEleGiggle-8GsCWYwXnI7NoeKj",
+      "streamer": "moman",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marieamlie/clip/IntelligentSavageWatermelonNotATK-C38BJcwCWpAK2-nv",
+      "streamer": "marieamlie",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/moman/clip/HeartlessLightDragonfruitEleGiggle-8GsCWYwXnI7NoeKj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/marieamlie/clip/IntelligentSavageWatermelonNotATK-C38BJcwCWpAK2-nv",
+      "note": 6,
+      "rire_s": 4.4,
+      "parole": "Attends, fais la voix thaïlandaise en supportable, s'il te plaît. T'es sûre ? Je sais pas si je pourrais bien le faire. Attends. pas ce que tu veux là ! Dis-moi, dis-moi ! Dis-moi, dis-moi ! Dis-moi, "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16906,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
