@@ -2259,6 +2259,47 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2026-12-31T03:32:46Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Kamet0 avoue en direct qu'il ne sait plus ce qu'il fait de sa vie et lâche une crise de fatigue, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FunnyAntediluvianIguanaM4xHeh-CKD0fPrY-3MZrUOU",
+      "streamer": "kamet0",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FunnyAntediluvianIguanaM4xHeh-CKD0fPrY-3MZrUOU",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "ce qu'il y a heure-ci, tu fais que d'attendre. Hier, on a joué longtemps avec un. Il était 4 heures de marre, on jouait. Je réveillé à personne, frère. Je vais faire des 2v2, 3. mère, je vais regarder"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16581,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
