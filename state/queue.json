@@ -2943,14 +2943,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 292,
     "releve_utc": "2026-12-29T23:03:14Z"
    },
    "live_id": "2972127065",
-   "live_s": 6689
+   "live_s": 6689,
+   "closed_at_utc": "2026-12-31T04:02:33Z"
   },
   {
    "id": "c-20261229-2333-kaatsup-humeur-rococo-direct-2026-12",
@@ -4480,14 +4481,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 365,
     "releve_utc": "2026-12-30T23:32:56Z"
    },
    "live_id": "2967070967",
-   "live_s": 24816
+   "live_s": 24816,
+   "closed_at_utc": "2026-12-31T04:02:33Z"
   },
   {
    "id": "c-20261230-2333-benzaie-cadeaux-noel-minuit-decouverte-2",
@@ -4718,6 +4720,82 @@
    },
    "live_id": "2969688291",
    "live_s": 21364
+  },
+  {
+   "id": "c-20261231-0402-kamet0-annie-magnifique-direct-2026-12-2",
+   "added_at_utc": "2026-12-31T04:02:33Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'enflamme et rejoue une scène dramatique de Star Wars en direct avec son chat",
+   "topic_key": "kamet0-annie-magnifique-direct-2026-12-240311-302136",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/OddTallPresidentKappaWealth-Zl-BKUj7FFt2aU9i",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/OddTallPresidentKappaWealth-Zl-BKUj7FFt2aU9i",
+   "source_time_utc": "2026-12-30T21:36:08Z",
+   "expires_at_utc": "2027-01-06T21:36:08Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/OddTallPresidentKappaWealth-Zl-BKUj7FFt2aU9i",
+   "media_repo_path": "",
+   "angle": "Kamet0 rejoue une scène culte de Star Wars avec un niveau d'immersion total en direct, validé par plusieurs clippeurs.",
+   "titles": [
+    "Quand Kamet0 rejoue Star Wars en plein direct",
+    "Kamet0 s'enflamme sur une scène culte en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 87,
+    "releve_utc": "2026-12-31T04:02:26Z"
+   },
+   "live_id": "2973419057",
+   "live_s": 3772
+  },
+  {
+   "id": "c-20261231-0402-locklear-zwave-bombe-monstre-direct-2026",
+   "added_at_utc": "2026-12-31T04:02:33Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear panique et hurle de rire en direct après une bêtise monumentale de son coéquipier",
+   "topic_key": "locklear-zwave-bombe-monstre-direct-2026-12-302123",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/EnticingColdBottleFUNgineer-aBWC1De4VpcmeHt4",
+   "primary_source": "https://www.twitch.tv/locklear/clip/EnticingColdBottleFUNgineer-aBWC1De4VpcmeHt4",
+   "source_time_utc": "2026-12-30T21:23:47Z",
+   "expires_at_utc": "2027-01-06T21:23:47Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/EnticingColdBottleFUNgineer-aBWC1De4VpcmeHt4",
+   "media_repo_path": "",
+   "angle": "Locklear explose de rire et panique en direct face à un bug ou une action totalement absurde de son coéquipier.",
+   "titles": [
+    "Locklear pète un câble en direct face à son coéquipier",
+    "La panique totale de Locklear en live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 81,
+    "releve_utc": "2026-12-31T04:02:26Z"
+   },
+   "live_id": "2973384576",
+   "live_s": 5245
   }
  ]
 }
