@@ -3091,6 +3091,79 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T12:33:05Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : NickEh30 s'enflamme en direct sur Fortnite en balançant qu'un skin est beaucoup trop osé pour un jeu de gamins, 6)\nAjoutés à un sujet déjà en file : c-20261227-1504-nickeh30-avis-cash-skins-fortnite-2026\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrepuscularEmpathicMomDoubleRainbow-v-FABHXQPkoQ_mew",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KathishJazzyWormChefFrank---ierCPWtZPgQAk4",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TenaciousSquareGarageKevinTurtle-ndsjj1-DXc2yRsdB",
+      "streamer": "nickeh30",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "NickEh30 - Skins Fortnite osés",
+      "tweets": 1,
+      "reactions": 10,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/KathishJazzyWormChefFrank---ierCPWtZPgQAk4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il a coûté autour de 18 millions de dollars et il a rapporté entre 538 et 550 millions de dollars. Le truc de baiser, c'est un truc de baiser. Sans parler de la legacy, du fait que les mecs sont pas q"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/CrepuscularEmpathicMomDoubleRainbow-v-FABHXQPkoQ_mew",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "droïd-sonde dans le système HOT, c'est notre seul indice. Nous avons des milliers de droïds-sondes qui fouillent toute la galaxie. Je veux des preuves, pas des indices. Le comble visuel indique des fo"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/TenaciousSquareGarageKevinTurtle-ndsjj1-DXc2yRsdB",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Robin honestly this feels really weird for a kid's game This feels really weird It sells My English teacher told me a long time ago Sex sells In advertising my god Every skin is just like naked"
+     }
+    ],
+    "file_fusions": [
+     "c-20261227-1504-nickeh30-avis-cash-skins-fortnite-2026"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17412,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
