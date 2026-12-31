@@ -1,0 +1,76 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2026-12-31T16:03:04Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme023 décroche un appel lunaire de Noël avec un proche totalement ivre qui lui annonce débarquer chez lui, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/SpookyBrightBasenjiSuperVinlin-wszHlmB1qwnPsrlM",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cruelladk/clip/InspiringFurtiveKoalaChocolateRain-xwx9nX2uqxBIz1VO",
+      "streamer": "cruelladk",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/BlazingDullHyenaSSSsss-H2mexFscvTNY5aiu",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Appels de Noël insolites en live",
+      "tweets": 1,
+      "reactions": 150,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/SpookyBrightBasenjiSuperVinlin-wszHlmB1qwnPsrlM",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh mais non ! C'est bon, c'est bon, je suis pas à l'envers. Et pas à la pointe pour la pointe ! Oh, ça y est, je suis revenu. C'est pas fini ! C'est pas fini ! C'est pas fini ! C'est le début !"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/BlazingDullHyenaSSSsss-H2mexFscvTNY5aiu",
+      "note": 8,
+      "rire_s": 1.0,
+      "parole": "Salut, je anniversaire. On m'a dit que c'était aujourd'hui, ton anniversaire, le 25 décembre. C'est ça, ouais. Félix Navidad, Navidad, Navidad. T'en as un coup dans le gobelet, non ? Je suis complètem"
+     },
+     {
+      "url": "https://www.twitch.tv/cruelladk/clip/InspiringFurtiveKoalaChocolateRain-xwx9nX2uqxBIz1VO",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Buff me please, who wants to reserve in heaven? Buff me please. Non mais MDR. Y'a un mec qui l'a dit, buffez moi si vous voulez aller au paradis, il faut me buff. Voilà. Ça aurait été marrant qu'il s'"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17584,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
