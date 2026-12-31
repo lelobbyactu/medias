@@ -1577,14 +1577,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 845,
     "releve_utc": "2026-12-28T16:02:40Z"
    },
    "live_id": "2967070967",
-   "live_s": 22444
+   "live_s": 22444,
+   "closed_at_utc": "2026-12-31T03:32:43Z"
   },
   {
    "id": "c-20261228-1734-kamet0-star-wars-anakin-direct-2026-12-2",
@@ -3401,14 +3402,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 348,
     "releve_utc": "2026-12-30T12:34:20Z"
    },
    "live_id": "2972198291",
-   "live_s": 104
+   "live_s": 104,
+   "closed_at_utc": "2026-12-31T03:32:43Z"
   },
   {
    "id": "c-20261230-1234-nickeh30-skins-seigneur-anneaux-fortnite",
@@ -4678,6 +4680,44 @@
    "live_id": "2967070967",
    "live_s": 21006,
    "closed_at_utc": "2026-12-31T03:01:28Z"
+  },
+  {
+   "id": "c-20261231-0332-kamet0-crise-fatigue-ne-sait-plus-vie-20",
+   "added_at_utc": "2026-12-31T03:32:43Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 avoue en direct qu'il ne sait plus ce qu'il fait de sa vie et lâche une crise de fatigue",
+   "topic_key": "kamet0-crise-fatigue-ne-sait-plus-vie-2026-12",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/FunnyAntediluvianIguanaM4xHeh-CKD0fPrY-3MZrUOU",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/FunnyAntediluvianIguanaM4xHeh-CKD0fPrY-3MZrUOU",
+   "source_time_utc": "2026-12-27T04:08:43Z",
+   "expires_at_utc": "2027-01-03T04:08:43Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/FunnyAntediluvianIguanaM4xHeh-CKD0fPrY-3MZrUOU",
+   "media_repo_path": "",
+   "angle": "Kamet0 se confie en direct sur sa fatigue et sa perte de repères, lâchant qu'il ne sait plus ce qu'il fait de sa vie.",
+   "titles": [
+    "Kamet0 avoue en direct qu'il ne sait plus ce qu'il fait de sa vie",
+    "Quand Kamet0 perd totalement le fil de sa vie en direct"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2026-12-31T03:32:42Z"
+   },
+   "live_id": "2969688291",
+   "live_s": 21364
   }
  ]
 }
