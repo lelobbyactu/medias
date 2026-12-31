@@ -3572,6 +3572,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T15:32:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent et s'enflamment en direct de Miami, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/WealthyResoluteOryxTheThing-gQcPjDXh_zRRKh0Q",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/InexpensiveRenownedLlamaOhMyDog-ry8lK-_HNGwM9Aze",
+      "streamer": "littlebigwhale",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/EnjoyableNeighborlyFungusNotLikeThis-uhnpjWU7ncL4Ra1a",
+      "streamer": "chowh1",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SneakySlipperyDinosaurSaltBae-hLhwy9L3FN4oRK3N",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/WealthyResoluteOryxTheThing-gQcPjDXh_zRRKh0Q",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/SneakySlipperyDinosaurSaltBae-hLhwy9L3FN4oRK3N",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Attends, t'as de retour, toi ! Attends, mais t'es pas à revenir ! Tu vas mourir. Wati, c'est la fin, Wati ! Non ! C'est la fin ! Maintenant que toutes les pierres sont réunies, le man ! Le man ! L'avi"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/EnjoyableNeighborlyFungusNotLikeThis-uhnpjWU7ncL4Ra1a",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "est devant nous l'hélico ! l'hélico gros ! Y'a plus d'hélico frérot ! Allez tchao l'hélico ! Je lui ai foutu un tampon gros à l'hélico ! Bon là si on a un stufflet, je stufflet j'y sors !"
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/InexpensiveRenownedLlamaOhMyDog-ry8lK-_HNGwM9Aze",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non mais en plus, pour de vrai, c'est le seul jeu dans ce genre-là qui m'intéresserait en plus je jouais jeu. C'est vrai ? Ouais, ouais, vraiment. Parce que vraiment, la plupart des jeux comme ça, ça "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17899,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
