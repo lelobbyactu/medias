@@ -3019,6 +3019,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T12:02:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/humility/clip/CrunchyFineTroutShadyLulu-17YlLQXvC39Rx9rr",
+      "streamer": "humility",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/AltruisticApatheticDotterelBabyRage-GB0MzFEabz8GfLJy",
+      "streamer": "loupiote3",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/humility/clip/CrunchyFineTroutShadyLulu-17YlLQXvC39Rx9rr",
+      "note": 4,
+      "rire_s": 7.3,
+      "parole": "il y a plusieurs parties qui veulent se barrer de l'Union Européenne, bien sûr. Oh waouh ! dit c'est pas le rat noir qui veut se barrer de l'Union Européenne, je t'entrais me dire mais qu'est-ce qu'il"
+     },
+     {
+      "url": "https://www.twitch.tv/loupiote3/clip/AltruisticApatheticDotterelBabyRage-GB0MzFEabz8GfLJy",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "en train de tenir la main d'Eric Zemmour comme ça premier rang il posait sa tête sur son épaule comme au cinéma il commençait à se toucher la main premier date allez allez allez à d'autres allez bon b"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16786,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
