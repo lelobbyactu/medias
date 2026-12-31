@@ -807,6 +807,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T21:03:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : TwincyTV pète un câble en direct contre un spectateur qui spamme la radio en patrouille sur un jeu, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/VenomousPuzzledAlligatorCopyThis-KjtOX8eYsZKBhDr0",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/FantasticPreciousFungusKappaPride-TgH8cHYYoZAO6Vyu",
+      "streamer": "samueletienne",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/ShinyBashfulGooseKlappa-FQ_iqTYuAYLz6nNC",
+      "streamer": "fugu_fps",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/proze/clip/AggressiveRelentlessBillKappaClaus-DcxcjamHOGEsseNk",
+      "streamer": "proze",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/DeterminedTawdryBisonHeyGuys-opslplOwu_MKWRta",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/HonorableBumblingPieShadyLulu-qvRyBMfUL6_K_uGD",
+      "streamer": "twincytv",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/samueletienne/clip/FantasticPreciousFungusKappaPride-TgH8cHYYoZAO6Vyu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Les deux ? Les deux ? C'est pas mal, c'est pas mal. Bande de gourmands. Vous êtes des gourmands, hein ? Oh putain, la tête ! Sa mère ! Amine Internet, bonjour ! Bien sûr, mais oui, même le 31 décembre"
+     },
+     {
+      "url": "https://www.twitch.tv/proze/clip/AggressiveRelentlessBillKappaClaus-DcxcjamHOGEsseNk",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "va être très dur les gars. Ah dommage, c'est juste pas une belle fin de game, c'est pas une belle zone. J'ai plus de balles, j'ai plus grand chose les gars. Mon seul move c'est de sentir un Hail Mary "
+     },
+     {
+      "url": "https://www.twitch.tv/twincytv/clip/HonorableBumblingPieShadyLulu-qvRyBMfUL6_K_uGD",
+      "note": 6,
+      "rire_s": 2.9,
+      "parole": "Et je vous jure que je le pète vraiment cette fois-ci ! Parce que faire des trucs comme ça quand on est en patrouille ! Quand tout le monde doit bosser ! Parce qu'il risque d'y avoir des putains de pr"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/VenomousPuzzledAlligatorCopyThis-KjtOX8eYsZKBhDr0",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Aaaaaah il fait chier fait chier les gars la pierre je crois l'ai catapulté zeubé"
+     },
+     {
+      "url": "https://www.twitch.tv/fugu_fps/clip/ShinyBashfulGooseKlappa-FQ_iqTYuAYLz6nNC",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "H24 Vas-y Eva est là tous les jours En vrai j'aurais trop kiffé que ton pseudo apparaît ça aurait été trop drôle. Tu peux rajouter Eva Shaima"
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/DeterminedTawdryBisonHeyGuys-opslplOwu_MKWRta",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Les gars je vous ai dit qu'un interchange ça allait me refaire une santé, c'est pas drôle les gars."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18473,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
