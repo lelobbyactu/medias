@@ -509,6 +509,85 @@
      }
     }
    }
+  },
+  {
+   "utc": "2026-12-31T19:04:35Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +1 (dont 0 à sourcer ; meilleur : SylvainLyve pète un câble en direct sur sa gestion et lâche une traduction lunaire de la gastro, 6)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/dedabebe",
+      "streamer": "dedabebe",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CheerfulWrongChimpanzeeShazBotstix-Lpi3TATkCltGi2oi",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/OilyFancyChoughKevinTurtle-zfYhlXak-p4EgsK_",
+      "streamer": "sylvainlyve",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/DignifiedSneakySwordKappaRoss-xOrYAj3NuhSvkXfj",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/CreativeBombasticPanWTRuck-sfqkk9RZ3BQs68_X",
+      "streamer": "sylvainlyve",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/CheerfulWrongChimpanzeeShazBotstix-Lpi3TATkCltGi2oi",
+      "note": 4,
+      "rire_s": 7.3,
+      "parole": "Comme ça on lance quand même un dé bah vas-y Il va faire double 1 Si je fais double 6 Si je fais double 6 Je fais un fifou pokémon Allez J'en sais pas Oh merde Est-ce que c'est maintenant ? Tu l'as vr"
+     },
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/DignifiedSneakySwordKappaRoss-xOrYAj3NuhSvkXfj",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "On va essayer, peut-être, peut-être... Ah ! On a Madeleine. Ah, Madeleine, il y a trop de fous, hein. Ok. Ouais, c'est pas grave, on n'a pas Yuumiya !"
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/OilyFancyChoughKevinTurtle-zfYhlXak-p4EgsK_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est parti hein Non mais de toute façon ça chie en automatique dehors Donc j'ai pas besoin de m'en occuper Ça chie en full auto dehors"
+     },
+     {
+      "url": "https://www.twitch.tv/sylvainlyve/clip/CreativeBombasticPanWTRuck-sfqkk9RZ3BQs68_X",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Gastroenterite, do you know ? Comment on traduit gastroenterite en anglais ? Ou en allemand même. Il, il, il sort, ah bah, I shut on myself all day long. I shut on my couille. Je me suis chier sur les"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17970,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
