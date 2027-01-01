@@ -2005,6 +2005,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T04:32:16Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/JoyousLazyDootFailFish-Al2KZnq4iJpp3kNa",
+      "streamer": "nickeh30",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "n3xelll dépasse 500 000 viewers en live (monde)",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer mondial non francophone, pas de clip ou d'événement marquant exploitable directement pour le public français"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/JoyousLazyDootFailFish-Al2KZnq4iJpp3kNa",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Can't tell who's to well That's unfortunate. I think I've had an airspray things have been different but"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16592,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
