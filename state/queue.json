@@ -4549,14 +4549,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1259,
     "releve_utc": "2026-12-31T20:32:42Z"
    },
    "live_id": "2967818104",
-   "live_s": 19882
+   "live_s": 19882,
+   "closed_at_utc": "2027-01-01T12:33:54Z"
   },
   {
    "id": "c-20261231-2103-twincytv-pete-cable-radio-patrouille-202",
@@ -5251,6 +5252,42 @@
    },
    "live_id": "2970162641",
    "live_s": 6320
+  },
+  {
+   "id": "c-20270101-1233-locklear-lit-message-chat-voix-haute-202",
+   "added_at_utc": "2027-01-01T12:33:54Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear panique et s'embrouille en lisant le message d'un viewer à haute voix en direct",
+   "topic_key": "locklear-lit-message-chat-voix-haute-2026-12",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/PiliableJoyousNarwhalShazBotstix-ItnBnpDjQh7-UZHs",
+   "primary_source": "https://www.twitch.tv/locklear/clip/PiliableJoyousNarwhalShazBotstix-ItnBnpDjQh7-UZHs",
+   "source_time_utc": "2026-12-31T20:43:46Z",
+   "expires_at_utc": "2027-01-07T20:43:46Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/PiliableJoyousNarwhalShazBotstix-ItnBnpDjQh7-UZHs",
+   "media_repo_path": "",
+   "angle": "Locklear lit un message du chat dans sa tête et le prononce à haute voix par erreur en mode drama : « toi tu le pardonnes lui il te poignarde »",
+   "titles": [
+    "Locklear lit un message du chat à haute voix par erreur et s'embrouille tout seul",
+    "Quand Locklear lit le pire message du chat à haute voix sans faire exprès"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 80,
+    "releve_utc": "2027-01-01T12:33:51Z"
+   }
   }
  ]
 }
