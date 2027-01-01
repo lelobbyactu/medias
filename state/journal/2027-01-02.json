@@ -951,6 +951,104 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T21:33:32Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear s'enflamme en direct et hurle de rire après une action triomphante sur un jeu, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SucculentCulturedAlbatrossTwitchRaid-GRNFxZr0yoZQkLCk",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FrozenSeductiveSharkCurseLit-Uc8kJXAah00BT5X4",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/SecretiveFamousCrabBIRB-_lT4x71BrTDkqjd4",
+      "streamer": "nisqyy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/CrowdedInspiringAlpacaNinjaGrumpy-JSByat1yWoGpuOUW",
+      "streamer": "cameliaaa92",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/timaevvv",
+      "streamer": "timaevvv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/RealCaringPassionfruitBigBrother-ickcQ0ntNEShTcZE",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Locklear - Top de la chaîne alimentaire",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/RealCaringPassionfruitBigBrother-ickcQ0ntNEShTcZE",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "Ils avaient juste à faire pof Et les mecs ils tombaient par terre Eh ouais les gars Non mais les gars Les gars les gars Je suis au top De la chaîne alimentaire Les gars C'est vraiment mon perso Les ga"
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/FrozenSeductiveSharkCurseLit-Uc8kJXAah00BT5X4",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "question que j'aille par là. Il y a trop de rochers. De ce côté, c'est plus facile. Qu'est-ce qui te fait croire qu'il y a un village là-bas ? Ah non, pas de mot technique. Quelle mission ? Qu'est-ce "
+     },
+     {
+      "url": "https://www.twitch.tv/nisqyy/clip/SecretiveFamousCrabBIRB-_lT4x71BrTDkqjd4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Don't worry, I'm a driver bro, don't worry. Yeah ? Fucking bitch ! Bro, fuck you ! Mais vas-y, sale fils de pute ! Mais vas-y, c'est quoi ce"
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/SucculentCulturedAlbatrossTwitchRaid-GRNFxZr0yoZQkLCk",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Petit jean, en mode Atlanta, c'est pas juste des t-shirts simples C'est vrai C'est vrai bébé ? Elle a kiffé, ça te sera là, elle me fait kiff toi Cordac ta meuf"
+     },
+     {
+      "url": "https://www.twitch.tv/cameliaaa92/clip/CrowdedInspiringAlpacaNinjaGrumpy-JSByat1yWoGpuOUW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "moi j'aime bien. là c'est pas le moment, je vois mon grand frère, je suis en famille. Languette maman, languette maman, languette maman. C'est vraiment des chiens. Donne le numéro. Non, non, vous me d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18538,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
