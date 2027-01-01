@@ -2054,6 +2054,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T05:02:33Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tonton/clip/SarcasticGlamorousMushroomEagleEye-f8TA1Vi3r0Ww2aeX",
+      "streamer": "tonton",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/tonton/clip/SarcasticGlamorousMushroomEagleEye-f8TA1Vi3r0Ww2aeX",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "200 personnes minimum ! On était que 180, tout à l'heure, on n'a pas réussi. Go, go, go, là, je peux faire monter, là. 100, 100, 100, 100... On va casser Twitch, on va casser Twitch. Vas-y, il faut au"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16679,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
