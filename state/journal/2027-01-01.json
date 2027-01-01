@@ -1354,6 +1354,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T00:02:31Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +2 (dont 0 à sourcer ; meilleur : AntoineDaniel s'enflamme et annonce faire tout tomber en direct, 6)\nÉcartés journalisés : 0",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/EnthusiasticEagerOcelotPogChamp-1R3K_4RmKVBv4bud",
+      "streamer": "antoinedaniel",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/ChillyAgileSkirretCmonBruh-ltyUd1TfYehj70AE",
+      "streamer": "zerator",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/EnthusiasticEagerOcelotPogChamp-1R3K_4RmKVBv4bud",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "J'étais beaucoup plus dans l'esprit positif. Maintenant, on va vous faire tomber le dé."
+     },
+     {
+      "url": "https://www.twitch.tv/zerator/clip/ChillyAgileSkirretCmonBruh-ltyUd1TfYehj70AE",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": ""
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16983,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
