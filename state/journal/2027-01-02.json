@@ -371,6 +371,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T18:33:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe paniquent et s'embrouillent en direct de Miami, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/eskc/clip/BoldTawdryRingCoolCat-nFVNmvJOyfaq1xRP",
+      "streamer": "eskc",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bek1ng/clip/CrispyOriginalStorkKappaClaus-6VwpriaX3Rp_axpr",
+      "streamer": "bek1ng",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bek1ng/clip/SteamyVictoriousWatercressStinkyCheese-UMBPsyoC7JdwZSKf",
+      "streamer": "bek1ng",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "Vas-y, je pars avec toi ! Vas-y, t'es prêt ? Un, deux, trois ! Mais Zembi ! Mais pourquoi tu touches le sol ? Vas-y, fais fumer ! fumer !"
+     },
+     {
+      "url": "https://www.twitch.tv/eskc/clip/BoldTawdryRingCoolCat-nFVNmvJOyfaq1xRP",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Reload. c'est Là y'a qui a encore dv sur le chat là ? Marquez une emote ou un 1 ou ce que vous voulez. C'est sûr y'a... 50% du live qui sont endormis sur l'écran. Moins, boostique... Y'a des messages "
+     },
+     {
+      "url": "https://www.twitch.tv/bek1ng/clip/CrispyOriginalStorkKappaClaus-6VwpriaX3Rp_axpr",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "le mec en haut. Petit wipe."
+     },
+     {
+      "url": "https://www.twitch.tv/bek1ng/clip/SteamyVictoriousWatercressStinkyCheese-UMBPsyoC7JdwZSKf",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "dis-moi viens dis-moi c'est bon mais mais dis-moi juste prends du streamhack que je t'aime que je t'aime Mais tu m'aimes ça me bote me bote que tu vois C'est pas fort ça me bote non non non bro Il a t"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17699,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
