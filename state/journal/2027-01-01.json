@@ -3342,6 +3342,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T15:33:06Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Étoiles s'emporte en direct sur Minecraft après une action de Wolfie qu'il qualifie de trashbait, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/luuxia/clip/HorribleFastGerbilBatChest-3Dj5qVvSncMC3Gla",
+      "streamer": "luuxia",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/dealjb/clip/CautiousColdMonkeyJKanStyle-sZvO8_HRdDLl-lLZ",
+      "streamer": "dealjb",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/EnthusiasticFurtiveBatteryPeanutButterJellyTime-es7JQAj5pIMi6plZ",
+      "streamer": "etoiles",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/etoiles/clip/EnthusiasticFurtiveBatteryPeanutButterJellyTime-es7JQAj5pIMi6plZ",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "a manqué mancraft on m'a pas su sur la chaîne mais connard de wolfie de merde ça fait trois semaines que j'ai pas joué au jeu trois semaines voire un mois dis les termes mais wolfie fait que rashbait "
+     },
+     {
+      "url": "https://www.twitch.tv/luuxia/clip/HorribleFastGerbilBatChest-3Dj5qVvSncMC3Gla",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je fais un petit peu de down-rank, c'est-à-dire que je n'utilise pas tout le temps les rangs max à part sur les tanks. Rétablissement, j'utilise tout le temps le rang 7. Et récup, je vais utiliser ran"
+     },
+     {
+      "url": "https://www.twitch.tv/dealjb/clip/CautiousColdMonkeyJKanStyle-sZvO8_HRdDLl-lLZ",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "que faites-vous ici ? Oui, c'est à vous que je parle. Non, c'est pas à votre carte, c'est toujours à vous. Ah, mais je suis pas là normalement. Je suis pas sur ce serveur. Hein ? Sur serveur dev, qu'e"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17422,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
