@@ -1852,6 +1852,66 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T03:03:06Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy s'emporte en direct de Miami et recadre sèchement un proche sur la cuvette des toilettes, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EntertainingTardyElephantDancingBanana-niQWbT-75aiSKSax",
+      "streamer": "joueur_du_grenier",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "JL Tomy #JLMiami",
+      "tweets": 0,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EntertainingTardyElephantDancingBanana-niQWbT-75aiSKSax",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Y'en a un qui est devant, y'en a un qui est devant ! Bientôt la ZILAN ! Oh c'est incroyable ! Ce jeu à la ZILAN !"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Après je vais dormir, et demain, à partir de demain, je vais reprendre le sport. Je vais boire du pré-workout. T'as vu la prochaine fois que tu utilises ma salle de bain ? Oui. Là je suis, on va déner"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17170,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
