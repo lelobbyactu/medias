@@ -147,14 +147,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 82,
     "releve_utc": "2026-12-26T08:02:11Z"
    },
    "live_id": "2968718052",
-   "live_s": 3311
+   "live_s": 3311,
+   "closed_at_utc": "2027-01-01T21:33:27Z"
   },
   {
    "id": "c-20261226-0932-domingo-accusations-yone-league-legends",
@@ -387,45 +388,6 @@
    "live_s": 380
   },
   {
-   "id": "c-20261227-2103-mastu-embrouille-direct-jeu-soiree-2026",
-   "added_at_utc": "2026-12-27T21:03:07Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Mastu s'embrouille en direct et frôle la crise de nerfs sur un jeu",
-   "topic_key": "mastu-embrouille-direct-jeu-soiree-2026",
-   "origin": "mastu",
-   "source_tweet": "https://www.twitch.tv/mastu/clip/PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
-   "primary_source": "https://www.twitch.tv/mastu/clip/PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
-   "source_time_utc": "2026-12-23T21:10:51Z",
-   "expires_at_utc": "2026-12-30T21:10:51Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "mastu"
-   ],
-   "media_url": "https://www.twitch.tv/mastu/clip/PleasantInnocentHippoBleedPurple-XYjbAJzIZOe0hONL",
-   "media_repo_path": "",
-   "angle": "Mastu s'agace en direct et lâche des punchlines lunaires à un invité en pleine soirée.",
-   "titles": [
-    "Mastu s'emporte et vrille complètement en direct",
-    "Quand Mastu pète un câble en pleine soirée gaming"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1447,
-    "releve_utc": "2026-12-27T21:03:04Z"
-   },
-   "live_id": "2966861998",
-   "live_s": 16387,
-   "closed_at_utc": "2026-12-30T21:33:15Z"
-  },
-  {
    "id": "c-20261227-2133-itachi-win-trade-rocket-league-2026",
    "added_at_utc": "2026-12-27T21:33:10Z",
    "found_by": "sources:twitch_clip",
@@ -542,45 +504,6 @@
    "live_s": 3321
   },
   {
-   "id": "c-20261228-0204-squeezie-tactique-doigby-locklear-2026-1",
-   "added_at_utc": "2026-12-28T02:04:44Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Squeezie commente les tactiques de Doigby et Locklear en direct",
-   "topic_key": "squeezie-tactique-doigby-locklear-2026-12-23",
-   "origin": "squeezie",
-   "source_tweet": "https://www.twitch.tv/squeezie/clip/CreativeManlyStrawberryKeyboardCat-6ZVUixKTIJKwS4qZ",
-   "primary_source": "https://www.twitch.tv/squeezie/clip/CreativeManlyStrawberryKeyboardCat-6ZVUixKTIJKwS4qZ",
-   "source_time_utc": "2026-12-23T21:15:09Z",
-   "expires_at_utc": "2026-12-30T21:15:09Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "squeezie"
-   ],
-   "media_url": "https://www.twitch.tv/squeezie/clip/CreativeManlyStrawberryKeyboardCat-6ZVUixKTIJKwS4qZ",
-   "media_repo_path": "",
-   "angle": "Squeezie analyse en direct les actions de Doigby et Locklear",
-   "titles": [
-    "Squeezie analyse en direct le stratagème de Doigby et Locklear",
-    "Quand Squeezie débriefe les dingueries de Doigby et Locklear"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 300,
-    "releve_utc": "2026-12-28T02:03:50Z"
-   },
-   "live_id": "2967033037",
-   "live_s": 4219,
-   "closed_at_utc": "2026-12-30T21:33:15Z"
-  },
-  {
    "id": "c-20261228-0503-kamet0-gestion-stamina-choix-tchat-2026",
    "added_at_utc": "2026-12-28T05:03:05Z",
    "found_by": "sources:twitch_clip",
@@ -655,84 +578,6 @@
    },
    "live_id": "2970159045",
    "live_s": 2333
-  },
-  {
-   "id": "c-20261228-1133-squeezie-joueurs-pigeons-valorant-2026-1",
-   "added_at_utc": "2026-12-28T11:33:02Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Squeezie dénonce des joueurs qui se cachent en se faisant passer pour des pigeons sur Valorant",
-   "topic_key": "squeezie-joueurs-pigeons-valorant-2026-12-23",
-   "origin": "squeezie",
-   "source_tweet": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
-   "primary_source": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
-   "source_time_utc": "2026-12-23T20:43:24Z",
-   "expires_at_utc": "2026-12-30T20:43:24Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "squeezie"
-   ],
-   "media_url": "https://www.twitch.tv/squeezie/clip/PoisedObservantFerretYouWHY-AYh-Fs9L79K9fp2Y",
-   "media_repo_path": "",
-   "angle": "Squeezie repère des joueurs planqués en pigeons sur Valorant avec un score de chaîne de 9.2",
-   "titles": [
-    "Squeezie recadre des joueurs qui se font passer pour des pigeons sur Valorant",
-    "Quand Squeezie démasque des joueurs cachés en pigeons en pleine partie"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 6770,
-    "releve_utc": "2026-12-28T11:32:38Z"
-   },
-   "live_id": "2967033037",
-   "live_s": 2347,
-   "closed_at_utc": "2026-12-30T21:06:36Z"
-  },
-  {
-   "id": "c-20261228-1202-locklear-pigeons-valorant-coequipiers-20",
-   "added_at_utc": "2026-12-28T12:02:52Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Locklear rage et soupçonne ses coéquipiers de se cacher en se faisant passer pour des pigeons sur Valorant",
-   "topic_key": "locklear-pigeons-valorant-coequipiers-2026",
-   "origin": "locklear",
-   "source_tweet": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
-   "primary_source": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
-   "source_time_utc": "2026-12-23T20:43:04Z",
-   "expires_at_utc": "2026-12-30T20:43:04Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "locklear"
-   ],
-   "media_url": "https://www.twitch.tv/locklear/clip/WittyWiseWaspMau5-MbjjoV8wBX6hmRj7",
-   "media_repo_path": "",
-   "angle": "Locklear pète un câble en direct en enquêtant sur ses coéquipiers qu'il suspecte de jouer les pigeons sur Valorant (vs_norme_chaine : 3.2).",
-   "titles": [
-    "Locklear frôle la crise de nerfs en direct en découvrant que ses coéquipiers se cachent en se faisant passer pour des pigeons",
-    "Valorant : Locklear pète un câble en direct face à des coéquipiers déguisés en pigeons"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 2772,
-    "releve_utc": "2026-12-28T12:02:45Z"
-   },
-   "live_id": "2967028140",
-   "live_s": 2603,
-   "closed_at_utc": "2026-12-30T21:06:36Z"
   },
   {
    "id": "c-20261228-1432-mastersnakou-team-calecon-ou-a-poil-2026",
@@ -928,45 +773,6 @@
    "closed_at_utc": "2026-12-31T01:03:49Z"
   },
   {
-   "id": "c-20261228-1834-wankilstudio-inspectrice-impots-jeu-dire",
-   "added_at_utc": "2026-12-28T18:34:41Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "WankilStudio panique en direct en découvrant une inspectrice des impôts dans un jeu",
-   "topic_key": "wankilstudio-inspectrice-impots-jeu-direct-2026",
-   "origin": "wankilstudio",
-   "source_tweet": "https://www.twitch.tv/wankilstudio/clip/AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
-   "primary_source": "https://www.twitch.tv/wankilstudio/clip/AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
-   "source_time_utc": "2026-12-23T20:44:42Z",
-   "expires_at_utc": "2026-12-30T20:44:42Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "wankilstudio"
-   ],
-   "media_url": "https://www.twitch.tv/wankilstudio/clip/AltruisticBelovedTubersNotATK-MZ8SYPyt8ybL62lV",
-   "media_repo_path": "",
-   "angle": "WankilStudio repère un PNJ suspect en live et lâche une blague sur les impôts",
-   "titles": [
-    "Quand tu croises une inspectrice des impôts au pire moment dans un jeu",
-    "WankilStudio sous le choc face à une inspectrice des impôts virtuelle"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1712,
-    "releve_utc": "2026-12-28T18:34:15Z"
-   },
-   "live_id": "2967025546",
-   "live_s": 2890,
-   "closed_at_utc": "2026-12-30T21:06:36Z"
-  },
-  {
    "id": "c-20261228-1834-kamet0-star-wars-anakin-direct-2026-12-2",
    "added_at_utc": "2026-12-28T18:34:41Z",
    "found_by": "sources:twitch_clip",
@@ -1005,45 +811,6 @@
    "live_id": "2967070967",
    "live_s": 21530,
    "closed_at_utc": "2026-12-31T03:01:28Z"
-  },
-  {
-   "id": "c-20261228-1903-locklear-pigeons-valorant-coequipiers-20",
-   "added_at_utc": "2026-12-28T19:03:10Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Locklear rage et soupçonne ses coéquipiers de se cacher en se faisant passer pour des pigeons sur Valorant",
-   "topic_key": "locklear-pigeons-valorant-coequipiers-2026-232103",
-   "origin": "locklear",
-   "source_tweet": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
-   "primary_source": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
-   "source_time_utc": "2026-12-23T21:03:27Z",
-   "expires_at_utc": "2026-12-30T21:03:27Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "locklear"
-   ],
-   "media_url": "https://www.twitch.tv/locklear/clip/IronicAmazonianScallionPraiseIt-zXEXSv-E598BVZwe",
-   "media_repo_path": "",
-   "angle": "Locklear pète un câble en direct en insultant ses coéquipiers qu'il suspecte d'être des pigeons sur Valorant.",
-   "titles": [
-    "Locklear découvre des pigeons sur Valorant et s'enflamme",
-    "Quand Locklear pète un câble en direct sur ses coéquipiers"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 415,
-    "releve_utc": "2026-12-28T19:02:45Z"
-   },
-   "live_id": "2967028140",
-   "live_s": 3825,
-   "closed_at_utc": "2026-12-30T21:06:36Z"
   },
   {
    "id": "c-20261228-2003-michou-brawl-pass-trophees-astuce-2026-1",
@@ -2322,84 +2089,6 @@
    },
    "live_id": "2972271294",
    "live_s": 5708
-  },
-  {
-   "id": "c-20261230-1903-chowh1-s-emporte-hurle-adversaires-2026",
-   "added_at_utc": "2026-12-30T19:03:44Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Chowh1 s'emporte et hurle sur des joueurs en plein jeu sur Rob Run",
-   "topic_key": "chowh1-s-emporte-hurle-adversaires-2026-12-28-291253-232100",
-   "origin": "chowh1",
-   "source_tweet": "https://www.twitch.tv/chowh1/clip/ClumsyDeliciousKimchiShadyLulu-ZUGPvg-pJsApL_s5",
-   "primary_source": "https://www.twitch.tv/chowh1/clip/ClumsyDeliciousKimchiShadyLulu-ZUGPvg-pJsApL_s5",
-   "source_time_utc": "2026-12-23T21:00:58Z",
-   "expires_at_utc": "2026-12-30T21:00:58Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "chowh1"
-   ],
-   "media_url": "https://www.twitch.tv/chowh1/clip/ClumsyDeliciousKimchiShadyLulu-ZUGPvg-pJsApL_s5",
-   "media_repo_path": "",
-   "angle": "Chowh1 pète un câble en direct sur Rob Run en insultant ses adversaires.",
-   "titles": [
-    "Chowh1 pète un câble en plein live sur Rob Run",
-    "Quand Chowh1 craque totalement en pleine partie"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 763,
-    "releve_utc": "2026-12-30T19:03:41Z"
-   },
-   "live_id": "2966616080",
-   "live_s": 42894,
-   "closed_at_utc": "2026-12-30T21:06:36Z"
-  },
-  {
-   "id": "c-20261230-1936-tatiana-tv-panique-voiture-gta6-2026-12",
-   "added_at_utc": "2026-12-30T19:36:31Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Tatiana_TV panique et hurle de rire en direct sur GTA 6 en menaçant de sauter de la voiture",
-   "topic_key": "tatiana-tv-panique-voiture-gta6-2026-12",
-   "origin": "tatiana_tv",
-   "source_tweet": "https://www.twitch.tv/tatiana_tv/clip/SillyMildBulgogiMcaT-DI9bmJeLGlYQgRT-",
-   "primary_source": "https://www.twitch.tv/tatiana_tv/clip/SillyMildBulgogiMcaT-DI9bmJeLGlYQgRT-",
-   "source_time_utc": "2026-12-23T21:08:23Z",
-   "expires_at_utc": "2026-12-30T21:08:23Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "tatiana_tv"
-   ],
-   "media_url": "https://www.twitch.tv/tatiana_tv/clip/SillyMildBulgogiMcaT-DI9bmJeLGlYQgRT-",
-   "media_repo_path": "",
-   "angle": "Un fou rire total et des menaces lunaires en plein braquage sur GTA 6.",
-   "titles": [
-    "Elle pète un câble en voiture sur GTA 6 et menace de tout faire sauter",
-    "Le fou rire incontrôlable de Tatiana_TV en pleine panique sur GTA 6"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 579,
-    "releve_utc": "2026-12-30T19:35:24Z"
-   },
-   "live_id": "2966985104",
-   "live_s": 7084,
-   "closed_at_utc": "2026-12-30T21:33:15Z"
   },
   {
    "id": "c-20261230-1936-tatiana-tv-fou-rire-dollars-gta6-2026-12",
@@ -5036,14 +4725,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 303,
     "releve_utc": "2027-01-01T21:05:35Z"
    },
    "live_id": "2973419057",
-   "live_s": 19496
+   "live_s": 19496,
+   "closed_at_utc": "2027-01-01T21:33:27Z"
+  },
+  {
+   "id": "c-20270101-2133-locklear-sommet-chaine-alimentaire-direc",
+   "added_at_utc": "2027-01-01T21:33:27Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Locklear s'enflamme en direct et hurle de rire après une action triomphante sur un jeu",
+   "topic_key": "locklear-sommet-chaine-alimentaire-direct-2026-12",
+   "origin": "locklear",
+   "source_tweet": "https://www.twitch.tv/locklear/clip/RealCaringPassionfruitBigBrother-ickcQ0ntNEShTcZE",
+   "primary_source": "https://www.twitch.tv/locklear/clip/RealCaringPassionfruitBigBrother-ickcQ0ntNEShTcZE",
+   "source_time_utc": "2026-12-27T22:05:26Z",
+   "expires_at_utc": "2027-01-03T22:05:26Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "locklear"
+   ],
+   "media_url": "https://www.twitch.tv/locklear/clip/RealCaringPassionfruitBigBrother-ickcQ0ntNEShTcZE",
+   "media_repo_path": "",
+   "angle": "Locklear s'emporte et hurle qu'il est au top de la chaîne alimentaire avec un gros fou rire.",
+   "titles": [
+    "Locklear se prend pour le roi du monde en plein live",
+    "Quand Locklear pète un câble sur sa domination en jeu"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1258,
+    "releve_utc": "2027-01-01T21:33:24Z"
+   },
+   "live_id": "2970533696",
+   "live_s": 7203
   }
  ]
 }
