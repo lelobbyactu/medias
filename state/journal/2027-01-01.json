@@ -1547,6 +1547,66 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T01:32:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/RamshackleEasyAxeWow-Er_ZP03DNnhoukg8",
+      "streamer": "furl3x",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lf_fafa/clip/DrabPlayfulClintmullinsAMPTropPunch-YdiO9KnK4IuyQ5Jy",
+      "streamer": "lf_fafa",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Nytka322 record 500k viewers",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone et pas de clip marquant associé"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/furl3x/clip/RamshackleEasyAxeWow-Er_ZP03DNnhoukg8",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Alors, pour les négatifs, on a troisième jambe, évidemment. Si vous ne prenez pas troisième jambe, je ne sais pas ce que vous faites, les gars. On a hydratation consumée 25% plus rapidement. Le charge"
+     },
+     {
+      "url": "https://www.twitch.tv/lf_fafa/clip/DrabPlayfulClintmullinsAMPTropPunch-YdiO9KnK4IuyQ5Jy",
+      "note": 4,
+      "rire_s": 16.1,
+      "parole": "Oui ? mon élève mourir ! que un décroir un petit peu de ce que je prends Je vais vous dire que c'est ce que vous pensez vais vous dire que c'est ce que vous pensez vais vous dire que c'est ce que vous"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17197,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
