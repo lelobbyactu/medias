@@ -2913,6 +2913,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T13:03:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy panique et s'embrouille en direct de Miami lors d'une session de sport matinale, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/ponce/clip/SmellySneakyApplePicoMause-Uvlr-LqO7uKup7Zu",
+      "streamer": "ponce",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/PlausibleGracefulHyenaOSfrog-3t1lBqa1a2w7Yrb4",
+      "streamer": "sardoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rebeudeter/clip/UgliestBlushingSrirachaMau5-eAaTBQxO2GcNHZDK",
+      "streamer": "rebeudeter",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/RespectfulUnsightlyEndiveSpicyBoy-46NOaXDazSmWv-Z8",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rebeudeter/clip/UgliestBlushingSrirachaMau5-eAaTBQxO2GcNHZDK",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/RespectfulUnsightlyEndiveSpicyBoy-46NOaXDazSmWv-Z8",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "non elle ne travaille pas ici, elle ne travaille pas ici Big Mama, qu'est-ce qu'on est en train de faire là, on ne sait même pas où on va, mon sang, on t'entendera nous, à l'interaction, elle était tr"
+     },
+     {
+      "url": "https://www.twitch.tv/ponce/clip/SmellySneakyApplePicoMause-Uvlr-LqO7uKup7Zu",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je suis employée du mois non Non Mais c'est nouveau ça Non Mais c'est vrai C'est vraiment quand je parle Il y a deux semaines il y avait déjà Mais what Tu m'entends Ça va Oui oui Est-ce que quelqu'un "
+     },
+     {
+      "url": "https://www.twitch.tv/sardoche/clip/PlausibleGracefulHyenaOSfrog-3t1lBqa1a2w7Yrb4",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "pas forcément contradictoire, taper deux fois et maintenir, c'est souvent un moyen de ne pas rater une fenêtre serrée, ici à peu près 5 frames. Si votre X imite ton fil dedans, ça suffit. Testez les d"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17925,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
