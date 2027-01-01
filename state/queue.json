@@ -5187,12 +5187,51 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 321,
     "releve_utc": "2027-01-01T03:32:34Z"
-   }
+   },
+   "closed_at_utc": "2027-01-01T04:02:42Z"
+  },
+  {
+   "id": "c-20270101-0402-chowh1-negocie-argent-adversaires-direct",
+   "added_at_utc": "2027-01-01T04:02:42Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "ChowH1 négocie en plein direct avec des adversaires pour ne pas se faire tuer en leur proposant de l'argent",
+   "topic_key": "chowh1-negocie-argent-adversaires-direct-2026-12",
+   "origin": "chowh1",
+   "source_tweet": "https://www.twitch.tv/chowh1/clip/AgitatedClumsyEyeballPrimeMe-HS_5CHVMBAPgMbox",
+   "primary_source": "https://www.twitch.tv/chowh1/clip/AgitatedClumsyEyeballPrimeMe-HS_5CHVMBAPgMbox",
+   "source_time_utc": "2026-12-29T19:27:34Z",
+   "expires_at_utc": "2027-01-05T19:27:34Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "chowh1"
+   ],
+   "media_url": "https://www.twitch.tv/chowh1/clip/AgitatedClumsyEyeballPrimeMe-HS_5CHVMBAPgMbox",
+   "media_repo_path": "",
+   "angle": "ChowH1 supplie ses adversaires en direct de ne pas lui tirer dessus et tente de les corrompre en leur promettant de l'argent.",
+   "titles": [
+    "ChowH1 supplie ses adversaires de l'épargner en leur proposant de l'argent en direct",
+    "Quand ChowH1 tente désespérément de corrompre des joueurs en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2027-01-01T04:02:39Z"
+   },
+   "live_id": "2972271294",
+   "live_s": 8840
   }
  ]
 }
