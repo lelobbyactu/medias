@@ -2778,6 +2778,121 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T12:33:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear panique et s'embrouille en lisant le message d'un viewer à haute voix en direct, 7)\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SuccessfulEasyMosquitoKippa-gOMSJ6cKCBSPqky8",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ObeseColdEndivePanicVis-sy1lFbRoKaw4eiHf",
+      "streamer": "mastu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CaringRacyMinkDoritosChip-krunW87afBoBYess",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/HungryHilariousJamCharlieBitMe-Ls--q3g5aXlLrf8b",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/AmorphousInnocentLocustTakeNRG-n_TlTJwWZ-D5G5vQ",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/FairTangentialMangoVoteYea-89To8l1a7xEkJ19j",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/PiliableJoyousNarwhalShazBotstix-ItnBnpDjQh7-UZHs",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Locklear lit un message du chat à haute voix",
+      "tweets": 0,
+      "reactions": 2,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CaringRacyMinkDoritosChip-krunW87afBoBYess",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "te dis, on va en de ça. ouais. Wow, wow !"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/PiliableJoyousNarwhalShazBotstix-ItnBnpDjQh7-UZHs",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "dit je le poignarde attendez mais what j'ai dit ça non mais les gars je vous jure attendez là il y a un problème faut que je respire parce que là je lisais un message d'un gars et j'ai lu le dernier m"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/SuccessfulEasyMosquitoKippa-gOMSJ6cKCBSPqky8",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "à trois heures du mat frérot j'ai encore des toiles à tisser moi la mais peter parker zinck"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/HungryHilariousJamCharlieBitMe-Ls--q3g5aXlLrf8b",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je vais te 100 fois. Tu m'aimes. Non, tu es trop petite. Je suis plus vieille que toi. Je dois le dire. Je suis plus vieille que toi. Oui, tu es très belle. Ça, je suis d'accord, tu es très belle. Mai"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/AmorphousInnocentLocustTakeNRG-n_TlTJwWZ-D5G5vQ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "dernier joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y a un joueur, il y"
+     },
+     {
+      "url": "https://www.twitch.tv/mastu/clip/ObeseColdEndivePanicVis-sy1lFbRoKaw4eiHf",
+      "note": 5,
+      "rire_s": 0.0,
+      "parole": "une belle voix, ouais. c'est d'y croire. Ok, t'es in, t'es in à fond. Ma tête c'est un croquis, j'explode un fax. J'ai le chat d'un prof, je me branle au Dove. Je suis un chat de soleil dans ton verre"
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/FairTangentialMangoVoteYea-89To8l1a7xEkJ19j",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "suis trop forte ça, merde. Hurraaa ! J'ai pas joué de la game et je fais ça. Ça va être kiffé, ça mérite au moins quelques followers sur Twitch. Si vous êtes pas encore follow, la team !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19233,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
