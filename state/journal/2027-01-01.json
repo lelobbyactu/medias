@@ -1912,6 +1912,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T03:32:44Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : BagheraJones annonce qu'elle a planifié tous ses streams de début d'année pour la première fois en 9 ans, 6)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kankyotv/clip/ChillyUnusualPuffinGOWSkull-yxsX7ajX5R6zEg-W",
+      "streamer": "kankyotv",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/bagherajones/clip/BoldImpartialStorkPanicVis-Fy43DjykdZ0Szhnd",
+      "streamer": "bagherajones",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/bagherajones/clip/BoldImpartialStorkPanicVis-Fy43DjykdZ0Szhnd",
+      "note": 6,
+      "rire_s": 1.0,
+      "parole": "un truc par contre, il s'est passé quelque chose de fou déjà fait mon programme de stream de janvier, février je sens que cette année cette année ça y est après 9 ans je sens eu besoin d'organiser les"
+     },
+     {
+      "url": "https://www.twitch.tv/kankyotv/clip/ChillyUnusualPuffinGOWSkull-yxsX7ajX5R6zEg-W",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "me dit organée sur la monture il est mal il est mal je me dis on va les péser j'avais bien raison j'étais bien mal je me dis on va les péser ah ouais non en fait au milieu de Sancho je me suis dit tu "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17129,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
