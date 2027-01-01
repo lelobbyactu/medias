@@ -1468,45 +1468,6 @@
    "live_s": 13923
   },
   {
-   "id": "c-20261229-1432-altair-crash-ravin-direct-2026-12-23",
-   "added_at_utc": "2026-12-29T14:32:37Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Altair éclate de rire en direct après un crash inattendu dans un ravin",
-   "topic_key": "altair-crash-ravin-direct-2026-12-23",
-   "origin": "altair",
-   "source_tweet": "https://www.twitch.tv/altair/clip/KindUninterestedEggnogRalpherZ-Vpstr7Ex5B7qLYrv",
-   "primary_source": "https://www.twitch.tv/altair/clip/KindUninterestedEggnogRalpherZ-Vpstr7Ex5B7qLYrv",
-   "source_time_utc": "2026-12-23T17:04:47Z",
-   "expires_at_utc": "2026-12-30T17:04:47Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "altair"
-   ],
-   "media_url": "https://www.twitch.tv/altair/clip/KindUninterestedEggnogRalpherZ-Vpstr7Ex5B7qLYrv",
-   "media_repo_path": "",
-   "angle": "Un fou rire communicatif suite à une sortie de route spectaculaire en direct.",
-   "titles": [
-    "Il tente un passage délicat et finit tout droit dans le ravin",
-    "Quand tu penses maîtriser ta route et que tu finis au fond du fossé"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 524,
-    "releve_utc": "2026-12-29T14:32:32Z"
-   },
-   "live_id": "2966774601",
-   "live_s": 9356,
-   "closed_at_utc": "2026-12-30T17:05:17Z"
-  },
-  {
    "id": "c-20261229-1505-mastersnakou-chatgpt-texte-delirant-dire",
    "added_at_utc": "2026-12-29T15:05:15Z",
    "found_by": "sources:twitch_clip",
@@ -5196,14 +5157,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 590,
     "releve_utc": "2027-01-01T16:32:56Z"
    },
    "live_id": "2968476706",
-   "live_s": 9340
+   "live_s": 9340,
+   "closed_at_utc": "2027-01-01T17:32:56Z"
   }
  ]
 }
