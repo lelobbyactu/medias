@@ -2,30 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-24T23:33:09Z",
-   "url": "https://www.twitch.tv/kamet0/clip/BovineSilkySheepMau5-eJwTPoAF8eQKaRhE",
-   "compte": "kamet0",
-   "sujet": "Kamet0 réagit à une cinématique",
-   "raison": "Séquence de réaction de visionnage trop décousue et sans chute claire",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-25T00:02:59Z",
-   "url": "https://www.twitch.tv/squeezie/clip/MoistCloudyStarKappaRoss-k822IxF6juDW-TQs",
-   "compte": "squeezie",
-   "sujet": "Squeezie VALORANT grosses filles",
-   "raison": "Score trop faible (moins de 5), moment sans réel intérêt ni chute claire.",
-   "score": 4
-  },
-  {
-   "vu_utc": "2026-12-25T00:32:21Z",
-   "url": "https://www.twitch.tv/moman/clip/RoughClearNigiriHeyGuys-cESGz1V8BcfZsORb",
-   "compte": "moman",
-   "sujet": "MoMaN s'exclame sur un jeu",
-   "raison": "Clip trop court (10.6s), stats faibles (504 vues, 5 vues/h) et critère de stats minimales non atteint",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-25T01:03:20Z",
    "url": "https://www.twitch.tv/kamet0/clip/ColorfulRamshackleShrewMoreCowbell-aAcUNfok53IOv8Vg",
    "compte": "kamet0",
@@ -5144,6 +5120,14 @@
    "sujet": "MoMaN commente une action en silence",
    "raison": "Aucune parole ni réaction marquante (clip silencieux), score insuffisant",
    "score": 4
+  },
+  {
+   "vu_utc": "2027-01-01T00:33:05Z",
+   "url": "https://www.twitch.tv/zerator/clip/TameMildCatBudBlast-jdYiwrvN5HzUWnAP",
+   "compte": "zerator",
+   "sujet": "ZeratoR souhaite la bonne année",
+   "raison": "Clip de souhaits sans parole ni action marquante",
+   "score": 3
   }
  ]
 }
