@@ -1,0 +1,57 @@
+{
+ "_doc": "Journal des tâches planifiées du Lobby (date de Taipei). Écrit par `lobby.py journal`, lu par `lobby.py bilan`.",
+ "entrees": [
+  {
+   "utc": "2027-01-01T16:02:29Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mrlev12/clip/DarkThirstyBorkAMPTropPunch-Kod-dznaiogVqgMY",
+      "streamer": "mrlev12",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/AltruisticFurryLegPraiseIt-q1E4I-9bpRWyz8FV",
+      "streamer": "altair",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mrlev12/clip/DarkThirstyBorkAMPTropPunch-Kod-dznaiogVqgMY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ne pousse pas frérot, ne pousse pas, ne pousse pas, ne pousse pas, allez, ouais, ouais, ouais, ouais, ouais, bien sûr monsieur, bien sûr, oui monsieur, ah ouais, non mais, eh, s'il vous plaît, faites-"
+     },
+     {
+      "url": "https://www.twitch.tv/altair/clip/AltruisticFurryLegPraiseIt-q1E4I-9bpRWyz8FV",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "des bons chinois bien énervé mec ils vont sortir un que truc parce que les chinois ils sont bridés alors non c'était pas ça la blague ils sont bridés au niveau les cartes peuvent acheter on va me le s"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16822,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
+  }
+ ]
+}
