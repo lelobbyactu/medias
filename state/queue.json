@@ -2403,45 +2403,6 @@
    "live_s": 7596
   },
   {
-   "id": "c-20261230-1733-jltomy-embrouille-manipulation-cheveux-m",
-   "added_at_utc": "2026-12-30T17:33:42Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "drama",
-   "topic": "JL Tomy s'embrouille et s'affole en direct à Miami sur une histoire de manipulation et de cheveux",
-   "topic_key": "jltomy-embrouille-manipulation-cheveux-miami-2026",
-   "origin": "jltomy",
-   "source_tweet": "https://www.twitch.tv/jltomy/clip/DeadTenuousGooseFreakinStinkin-oKpw0Xh_Hj3tCEG4",
-   "primary_source": "https://www.twitch.tv/jltomy/clip/DeadTenuousGooseFreakinStinkin-oKpw0Xh_Hj3tCEG4",
-   "source_time_utc": "2026-12-25T01:06:06Z",
-   "expires_at_utc": "2026-12-26T13:06:06Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "jltomy"
-   ],
-   "media_url": "https://www.twitch.tv/jltomy/clip/DeadTenuousGooseFreakinStinkin-oKpw0Xh_Hj3tCEG4",
-   "media_repo_path": "",
-   "angle": "JL Tomy s'emporte en direct en plein subathon à Miami en balançant qu'on le manipule et en évoquant des scènes lunaires au Walmart.",
-   "titles": [
-    "Il s'embrouille en plein live à Miami et balance qu'on le manipule",
-    "JL Tomy pète un câble en direct sur une histoire de cheveux et de manipulation"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1065,
-    "releve_utc": "2026-12-30T17:33:09Z"
-   },
-   "live_id": "2968078350",
-   "live_s": 2818,
-   "closed_at_utc": "2026-12-30T18:04:19Z"
-  },
-  {
    "id": "c-20261230-1733-jltomy-panique-crise-larmes-autoroute-mi",
    "added_at_utc": "2026-12-30T17:33:42Z",
    "found_by": "sources:twitch_clip",
@@ -5196,14 +5157,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 694,
     "releve_utc": "2027-01-01T18:02:47Z"
    },
    "live_id": "2972296378",
-   "live_s": 1457
+   "live_s": 1457,
+   "closed_at_utc": "2027-01-01T18:33:16Z"
+  },
+  {
+   "id": "c-20270101-1833-jltomy-embrouille-panique-miami-2027-01",
+   "added_at_utc": "2027-01-01T18:33:16Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe paniquent et s'embrouillent en direct de Miami",
+   "topic_key": "jltomy-embrouille-panique-miami-2027-01",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+   "source_time_utc": "2027-01-01T05:21:24Z",
+   "expires_at_utc": "2027-01-02T17:21:24Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+   "media_repo_path": "",
+   "angle": "JL Tomy s'emporte et s'embrouille en direct de Miami avec ses équipes avec des réactions survoltées.",
+   "titles": [
+    "JL Tomy panique et s'embrouille en direct de Miami",
+    "JL Tomy perd le contrôle en direct de Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 113,
+    "releve_utc": "2027-01-01T18:33:11Z"
+   },
+   "live_id": "2974177756",
+   "live_s": 44728
   }
  ]
 }
