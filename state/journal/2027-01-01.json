@@ -2987,6 +2987,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T13:32:47Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe font péter pour 10 000 dollars de feux d'artifice en direct de Miami pour le Nouvel An, 8)\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/PeppyFrailTermiteBCWarrior-KSLnGg7ZI_zUu9CH",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ConsiderateConsiderateShrimpTheRinger-IREA-vC0q5-b92f6",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/ConsiderateConsiderateShrimpTheRinger-IREA-vC0q5-b92f6",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "il m'en faut un ! Attends, venez on les écarte ! Attends, mais c'était pas eux là ? Non, c'était pas eux ! On a trois briquets ou pas les gars ? Vas-y, un, deux, trois les gars ! Attends, attends, att"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/PeppyFrailTermiteBCWarrior-KSLnGg7ZI_zUu9CH",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est drôle, c'est drôle"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17038,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
