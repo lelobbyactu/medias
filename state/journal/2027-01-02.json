@@ -1049,6 +1049,202 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T22:03:57Z",
+   "tache": "veille",
+   "rapport": "Tweets lus : 0 (comptes distincts : 0, dont tendance : 0)\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : SkyrrozTV pète un câble en direct après un bug visuel et un événement inattendu, 8)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "x_requetes": [
+     {
+      "n": 0,
+      "recherche": "(from:LaTwitchance OR from:TopDeTwitch OR from:riyadinhoo_ O",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 1,
+      "recherche": "(from:FortniteFraActu OR from:DexertoIntelFR OR from:xSqueeZ",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "recherche": "(clip OR \"en live\" OR \"en stream\" OR twitch OR streamer) lan",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "recherche": "(from:TiboInShape OR from:JLTomyTV OR from:ZEVENTFR OR from:",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "recherche": "(from:RockstarGames OR from:PlayStationFR OR from:NintendoFr",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\" OR Fortnite OR Minecra",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "recherche": "(from:Fortnite OR from:CallofDuty OR from:PlayStation OR fro",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "recherche": "(from:_Tom_Henderson_ OR from:InsiderGamingIG OR from:billbi",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "recherche": "(GTA6 OR \"GTA 6\" OR GTAVI OR \"GTA VI\") filter:videos min_fav",
+      "lue": true,
+      "essais": [
+       {
+        "acteur": "xquik~x-tweet-scraper",
+        "tweets": 0,
+        "statut": "SUCCEEDED",
+        "message": "Xquik, the Actor developer, requires a paid Apify plan. This run returned no results. See https://apify.com/pricing"
+       }
+      ]
+     }
+    ],
+    "x_depense_estimee_usd": 0.0045,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/follentass",
+      "streamer": "follentass",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jagon___/clip/SmoggyCloudyCobraPogChamp-ZdAu4SHnCJ61Nd5N",
+      "streamer": "jagon___",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/FunGloriousLegDancingBanana-9PTiJGMglyn8AIJg",
+      "streamer": "moumousx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/BombasticCreativeOilPJSugar-9ZjKvvo_Et8yyDpI",
+      "streamer": "skyrroztv",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "SkyrrozTV bug jeu",
+      "tweets": 1,
+      "reactions": 2,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/skyrroztv/clip/BombasticCreativeOilPJSugar-9ZjKvvo_Et8yyDpI",
+      "note": 8,
+      "rire_s": 1.5,
+      "parole": "phénomène aérien non identifié l'architecte de ravitabilité. Recherchez à votre de l'air. What ? J'ai eu l'icône de la porte ? Elle est belle celle-là ! Elle est belle ! Ça, ça clipe ça ! Ça, ça clipe"
+     },
+     {
+      "url": "https://www.twitch.tv/jagon___/clip/SmoggyCloudyCobraPogChamp-ZdAu4SHnCJ61Nd5N",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "va mourir là tu penses non il a mis sa balise ok ok ça tombe ça tombe finisher finisher finisher attention attention on count on block count on mais wesh il a vu la masse mais tu y'a un mec en pain tu"
+     },
+     {
+      "url": "https://www.twitch.tv/moumousx/clip/FunGloriousLegDancingBanana-9PTiJGMglyn8AIJg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ou que tu refais quelque chose, c'est fini pour toi. Une semaine plus tard, il est major. C'est pour ça que je vous dis que votre ongle a quelque chose derrière la tête par rapport à Atlas. C'est un s"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17687,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
