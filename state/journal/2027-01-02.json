@@ -486,6 +486,148 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T19:34:00Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 13 lus\nFile : RAS\nÉcartés journalisés : 10",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip Twitch récent hors liste blanche ne dépasse le seuil de pertinence exigé pour une publication immédiate aujourd'hui."
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 13,
+    "collecte_partielle": false,
+    "clips_ecoutes": 10,
+    "clips_gros_rire": 4,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/AmazonianSteamyEggArgieB8-KL51b8yyUbfu5pPX",
+      "streamer": "alphacast",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/AcceptableCrowdedAuberginePanicBasket-8-WXPgHXOnGIJmbp",
+      "streamer": "aenot",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/FragileFastLadiesNotLikeThis-fNcN_J5PUT9W7kN3",
+      "streamer": "yoona",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/ScrumptiousMagnificentSwordUWot-Od5t4Kub6s-d2SyY",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/InexpensiveNastyHawkNerfBlueBlaster-5wC3q9zOqddUk_uZ",
+      "streamer": "redemption",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/FlirtyTastyAardvarkKappaClaus-VLgYCx5zucHfWWo-",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/CogentSoftChoughPanicBasket-Lfi3wozCx1OaxZ6v",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/SuaveBreakableOrcaNononoCat-mHgdkTJVrev8pJu9",
+      "streamer": "fcm_itoshi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/ObliqueLovelyBananaPlanking-HFrHTPRiBxv_8BYT",
+      "streamer": "fcm_itoshi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/TacitRelievedCougarMau5-LFmSmG9_j2jHFzTl",
+      "streamer": "ismacook",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/alphacast/clip/AmazonianSteamyEggArgieB8-KL51b8yyUbfu5pPX",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Mesdames et messieurs, je vais vous laisser ici. Je vais vous souhaiter à tous et à toutes une excellente année 2027 et puis une bonne fin de réveillon. 27 minutes. Faut qu'on se magne le cul. Sinon, "
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/ScrumptiousMagnificentSwordUWot-Od5t4Kub6s-d2SyY",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "J'aime rien pouvoir one-shot des mecs plus rien attendez mec"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/FlirtyTastyAardvarkKappaClaus-VLgYCx5zucHfWWo-",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "suis tellement fier de mes line-up Vous savez que là Là c'est trop bien Là ils ne peuvent pas rentrer sur le site Quand il y a ces slow Je suis en B Ils ne peuvent pas rentrer sur le site Applaudissez"
+     },
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/CogentSoftChoughPanicBasket-Lfi3wozCx1OaxZ6v",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Frérot ça y est après 3h On a enfin trouvé Après 3h on a enfin trouvé les gars Y'a même pas besoin de sauter C'est magnifique"
+     },
+     {
+      "url": "https://www.twitch.tv/ismacook/clip/TacitRelievedCougarMau5-LFmSmG9_j2jHFzTl",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "je t'attends. un téléphone là. Quoi ? Attends. Toi aussi, toi aussi t'es dédié. Oui."
+     },
+     {
+      "url": "https://www.twitch.tv/redemption/clip/InexpensiveNastyHawkNerfBlueBlaster-5wC3q9zOqddUk_uZ",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "Fais voir les évolutions. Ah, je n'ai pas regardé, ouais. Je pense que pas si horrible. En vrai, l'Hippoutou, ça... Ouais, non, c'est pas ouf. Ok, c'est maintenant. C'est maintenant. MERZ, j'ai oublié"
+     },
+     {
+      "url": "https://www.twitch.tv/aenot/clip/AcceptableCrowdedAuberginePanicBasket-8-WXPgHXOnGIJmbp",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "Action une folie donne"
+     },
+     {
+      "url": "https://www.twitch.tv/yoona/clip/FragileFastLadiesNotLikeThis-fNcN_J5PUT9W7kN3",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "rêve où ils vont sexualiser le cocktail ils ont réussi à sexualiser le cocktail parti continue on ne veut pas déranger Non mais tu secouais bien !"
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/ObliqueLovelyBananaPlanking-HFrHTPRiBxv_8BYT",
+      "note": 4,
+      "rire_s": 1.9,
+      "parole": "c'est une femme et dans une maison c'est des supérieurs elle s'appelle s'appelle comment l'haracli vous êtes belle m'a gêné ça m'a gêné mais comment elle s'appelle m'a niqué dans mon rp genre ça je vo"
+     },
+     {
+      "url": "https://www.twitch.tv/fcm_itoshi/clip/SuaveBreakableOrcaNononoCat-mHgdkTJVrev8pJu9",
+      "note": 3,
+      "rire_s": 1.5,
+      "parole": "ça veut dire quoi, ça ? Ça veut dire quoi, mais c'est Il fait quoi ? Il fait ça. Je ne sais pas parler arménien. Il me dit, va en Arménie. Mais ça ne va pas, Métier, malheureux de... J'ai peur. Il y a"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 20435,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
