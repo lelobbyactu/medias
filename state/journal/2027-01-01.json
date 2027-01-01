@@ -2558,6 +2558,117 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T11:03:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +2 (dont 0 à sourcer ; meilleur : ChowH1 explose de joie et hurle en direct après avoir nettoyé ses adversaires, 7)\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BovineTriumphantKittenEleGiggle-mY9iSYgpSPLGmppR",
+      "streamer": "itachi",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/BigFancyKangarooRickroll-1J3q6QavBDcBSxGF",
+      "streamer": "manatylol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/FitCrackyYamLeeroyJenkins-68tE8gjrqpBZIBHV",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/DeliciousHumbleMonitorDAESuppy-PrmY9euZN7FyMqPr",
+      "streamer": "manatylol",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/StrangeBeautifulCrowUnSane-n8koj8EkmKwZQbMo",
+      "streamer": "chowh1",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AliveAdorablePeafowlNononoCat-9bMtKogL-aBMWKzt",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "ChowH1 sur Rob Run",
+      "tweets": 2,
+      "reactions": 150,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     },
+     {
+      "sujet": "JL Tomy #JLMiami",
+      "tweets": 1,
+      "reactions": 300,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/StrangeBeautifulCrowUnSane-n8koj8EkmKwZQbMo",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "se fight avec les flics. C'était le moment les gars, c'était le moment. Mec, t'imagines même pas, j'ai eu un 100% connect gros. Go loot et on se casse. Bah voilà, tu vois."
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/AliveAdorablePeafowlNononoCat-9bMtKogL-aBMWKzt",
+      "note": 7,
+      "rire_s": 6.3,
+      "parole": "Oh, bee ! Wallah ! que tu fais ? Attends, T'es en train de m'étrangler, là ! Arrête ! Arrête ! Il refait le clip ! M'attends ! En fait, il y a trucs, je suis bourrée !"
+     },
+     {
+      "url": "https://www.twitch.tv/itachi/clip/BovineTriumphantKittenEleGiggle-mY9iSYgpSPLGmppR",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Pourquoi tu ne remplaces pas Qozy pour le kick-off ? J'ai soumis ma candidature à Squeezie et Brox, mais ils n'ont pas dénié la lière. J'ai pris ça comme un infâme manque de respect, mais bon, c'est p"
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/BigFancyKangarooRickroll-1J3q6QavBDcBSxGF",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fais gaffe, gaffe HP, low HP, viens on slide hein tranquille, c'est moi je suis mort frère, faut que tu m'aide arrive derrière Fais gaffe Je vais mourir mais c'est pas très grave Si toi t'es fine, si "
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/FitCrackyYamLeeroyJenkins-68tE8gjrqpBZIBHV",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Il y a un ramset qui arrive à balle sur WAM Ennemi ! Ennemi ! Ennemi les gars ! Ennemi ! Il vient vers vous ! Il vient vers vous ! C'est le ramset ? Ouais ! Il est à votre droite ! Bloqué ! Fight frér"
+     },
+     {
+      "url": "https://www.twitch.tv/manatylol/clip/DeliciousHumbleMonitorDAESuppy-PrmY9euZN7FyMqPr",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "et j'achète ? Et celui-là tu l'achètes, celui-là tu l'achètes. Ok j'ai capté. Et euh faut voir tu peux en mettre combien dans ta voiture ? D'ailleurs euh je sais pas. Tu peux en mettre combien ? Comme"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18952,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
