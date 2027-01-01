@@ -2893,6 +2893,26 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T12:35:43Z",
+   "tache": "production",
+   "rapport": "1 vidéo(s) envoyée(s)\n❌ Locklear panique et hurle de rire en direct après une bêtise monumentale de son coéquipier : 5.0/10, Clip vieux de plus de 38 h avec seulement 81 vues sur la source : aucune traction ni demande du public français pour ce moment au créneau visé (seuil 6/10 non atteint).\n❌ Squeezie découvre une situation absurde sur GTA 6 et lâche un gros 'tout ça pour ça' : 5.0/10, Moment vieux de plus de 62 h avec quasiment aucune traction (84 vues) et un fail à moto trop banal pour atteindre le seuil de 6/10.\n❌ Locklear s'enflamme et entraîne son chat dans un sauna en pleine partie : 3.0/10, Clip datant de plus de 62 heures sans aucune traction (300 vues), gameplay anecdotique sans enjeu fort, et sous-titres tiers déjà incrustés dans la vidéo source.\n✅ Squeezie tombe sur *Michou*   dans GTA 6 · 9:16 · 8/10 · file · au juge Claude\nFile : {\"en_attente\": 52, \"pris\": 0, \"publie\": 0, \"expire\": 69, \"ecarte\": 13}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 1,
+    "ecartes": 3,
+    "gemini": {
+     "appels": 6,
+     "tokens": 58404,
+     "modeles": {
+      "gemini-3.8-flash": 3,
+      "gemini-3.5-flash": 1,
+      "gemini-flash-lite-latest": 2
+     }
+    }
+   }
   }
  ]
 }
