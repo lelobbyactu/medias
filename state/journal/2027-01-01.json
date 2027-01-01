@@ -2487,6 +2487,77 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T10:32:39Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : ChowH1 s'emporte et hurle sur des joueurs en plein jeu sur Rob Run, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/EnthusiasticObedientLorisDuDudu-kdGCgrvkCb9vT-pU",
+      "streamer": "snayzy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/ModernWildJuiceRuleFive-WD68ypgmLU-WcmDh",
+      "streamer": "zlayge",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/CooperativeBlindingTildeBrokeBack-vsOy1zByDV5eg_T4",
+      "streamer": "chowh1",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "ChowH1 sur Rob Run",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/CooperativeBlindingTildeBrokeBack-vsOy1zByDV5eg_T4",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Et pour toi Sikario ! 3 millions sur la table ! La deuxième colonne ! Quand on perd ! On double ! Quand on perd ! On double chat !"
+     },
+     {
+      "url": "https://www.twitch.tv/snayzy/clip/EnthusiasticObedientLorisDuDudu-kdGCgrvkCb9vT-pU",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "non, je ne sais pas."
+     },
+     {
+      "url": "https://www.twitch.tv/zlayge/clip/ModernWildJuiceRuleFive-WD68ypgmLU-WcmDh",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "L'interaction inhabituelle, c'est chat, chien, cheval, hâne, tout ce que tu veux là-bas. Bon, c'est la ferme. joué à tous. Mon squire. Allo ? Aide-moi ! Oh, le squire ! Oh ! Mais Dave Je dois log-out."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17256,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
