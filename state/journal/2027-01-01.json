@@ -3282,6 +3282,66 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T15:02:41Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/OddFancyMallardYouWHY-vZ8NzdHH3xYMBT0f",
+      "streamer": "kindalegoat",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/ConsiderateVastBisonStoneLightning-00j903gU2a8szWWl",
+      "streamer": "ricadam_lol",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "DreadzTV dépasse 1 000 000 viewers en live sur Dota 2",
+      "tweets": 1,
+      "reactions": 1033414,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone (monde) sur un jeu non prioritaire, pas de clip marquant exploitable"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kindalegoat/clip/OddFancyMallardYouWHY-vZ8NzdHH3xYMBT0f",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Allez tout doux, allez tout doux ! va, on va, on va, on va, on va, on va, on va, on va, on va, on"
+     },
+     {
+      "url": "https://www.twitch.tv/ricadam_lol/clip/ConsiderateVastBisonStoneLightning-00j903gU2a8szWWl",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "J'ai pissé dans le cerveau"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16962,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
