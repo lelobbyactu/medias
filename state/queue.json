@@ -2286,45 +2286,6 @@
    "live_s": 196
   },
   {
-   "id": "c-20261230-1234-annlins-demande-en-mariage-direct-2026-1",
-   "added_at_utc": "2026-12-30T12:34:25Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Un viewer fait une demande en mariage en direct lors d'un live d'Annlins",
-   "topic_key": "annlins-demande-en-mariage-direct-2026-12",
-   "origin": "annlins",
-   "source_tweet": "https://www.twitch.tv/annlins/clip/SuccessfulHyperPterodactylPunchTrees-jltSjbsENgfVM65q",
-   "primary_source": "https://www.twitch.tv/annlins/clip/SuccessfulHyperPterodactylPunchTrees-jltSjbsENgfVM65q",
-   "source_time_utc": "2026-12-23T16:12:13Z",
-   "expires_at_utc": "2026-12-25T04:12:13Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "annlins"
-   ],
-   "media_url": "https://www.twitch.tv/annlins/clip/SuccessfulHyperPterodactylPunchTrees-jltSjbsENgfVM65q",
-   "media_repo_path": "",
-   "angle": "Un viewer lâche une demande en mariage inattendue en plein live IRL.",
-   "titles": [
-    "Il demande sa copine en mariage en plein live IRL",
-    "Une demande en mariage surprise en direct sur Twitch"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 1644,
-    "releve_utc": "2026-12-30T12:34:20Z"
-   },
-   "live_id": "2966799786",
-   "live_s": 3914,
-   "closed_at_utc": "2026-12-30T13:01:28Z"
-  },
-  {
    "id": "c-20261230-1404-jltomy-t-te-tourne-embrouille-miami-2026",
    "added_at_utc": "2026-12-30T14:04:10Z",
    "found_by": "sources:twitch_clip",
@@ -5243,6 +5204,44 @@
     "vues": 80,
     "releve_utc": "2027-01-01T12:33:51Z"
    }
+  },
+  {
+   "id": "c-20270101-1303-jltomy-sport-matinale-miami-embrouille-2",
+   "added_at_utc": "2027-01-01T13:03:13Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy panique et s'embrouille en direct de Miami lors d'une session de sport matinale",
+   "topic_key": "jltomy-sport-matinale-miami-embrouille-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/RespectfulUnsightlyEndiveSpicyBoy-46NOaXDazSmWv-Z8",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/RespectfulUnsightlyEndiveSpicyBoy-46NOaXDazSmWv-Z8",
+   "source_time_utc": "2026-12-31T16:56:40Z",
+   "expires_at_utc": "2027-01-02T04:56:40Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/RespectfulUnsightlyEndiveSpicyBoy-46NOaXDazSmWv-Z8",
+   "media_repo_path": "",
+   "angle": "JL Tomy et son équipe se perdent et s'embrouillent en direct de Miami pendant un footing matinal lunaire.",
+   "titles": [
+    "JL Tomy pète un câble et se perd en plein footing matinal à Miami",
+    "Quand JL Tomy tente une séance de sport improvisée à Miami et frôle la crise de nerfs"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 508,
+    "releve_utc": "2027-01-01T13:03:11Z"
+   },
+   "live_id": "2974177756",
+   "live_s": 90
   }
  ]
 }
