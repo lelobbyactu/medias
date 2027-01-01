@@ -1480,6 +1480,82 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T23:32:57Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe célèbrent le retour de Miami en direct, 6)\nAjoutés à un sujet déjà en file : c-20270101-1833-jltomy-embrouille-panique-miami-2027-01\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EndearingFreezingCodFunRun-SUDnp2QD78qWBDSZ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AgreeableYawningNikudonAMPEnergyCherry-h9EDN6O8lObf5wCp",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehditdonc247/clip/SleepyTameBoarTooSpicy-JiTy8m6-ZywdaYr3",
+      "streamer": "mehditdonc247",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OriginalTsundereRavenPeteZarollTie-AlYhEKNf5-Coc2JM",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OriginalTsundereRavenPeteZarollTie-AlYhEKNf5-Coc2JM",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "2, 3, let's go ! Et maintenant, on rentre à la maison !"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AgreeableYawningNikudonAMPEnergyCherry-h9EDN6O8lObf5wCp",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Qu'est-ce qui peut m'arriver là ? En vrai, avec une fluidité pareille là. Oh, vie de ta mère."
+     },
+     {
+      "url": "https://www.twitch.tv/mehditdonc247/clip/SleepyTameBoarTooSpicy-JiTy8m6-ZywdaYr3",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Vous regardez, Shosuke, moi, Shikada, nous sortons, et il y a des risques de capture, s'il vous plaît, arrêtez d'être con. Arrêtez d'être con. Mais c'est Shikada. S'il vous plaît, s'il vous plaît, c'e"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/EndearingFreezingCodFunRun-SUDnp2QD78qWBDSZ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Oh crap, c'est mal. Je n'ai rien à agressif sur Et j'ai bubbles pour le juste dit YOLO."
+     }
+    ],
+    "file_fusions": [
+     "c-20270101-1833-jltomy-embrouille-panique-miami-2027-01"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17676,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
