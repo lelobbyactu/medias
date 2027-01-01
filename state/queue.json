@@ -30,14 +30,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 84,
     "releve_utc": "2026-12-25T10:32:15Z"
    },
    "live_id": "2968034017",
-   "live_s": 2238
+   "live_s": 2238,
+   "closed_at_utc": "2027-01-01T00:02:28Z"
   },
   {
    "id": "c-20261225-1102-kamet0-sabres-laser-protection-star-wars",
@@ -5115,6 +5116,82 @@
    },
    "live_id": "2967979072",
    "live_s": 21143
+  },
+  {
+   "id": "c-20270101-0002-antoinedaniel-esprit-positif-faire-tombe",
+   "added_at_utc": "2027-01-01T00:02:28Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "AntoineDaniel s'enflamme et annonce faire tout tomber en direct",
+   "topic_key": "antoinedaniel-esprit-positif-faire-tomber-de-2026-12",
+   "origin": "antoinedaniel",
+   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/EnthusiasticEagerOcelotPogChamp-1R3K_4RmKVBv4bud",
+   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/EnthusiasticEagerOcelotPogChamp-1R3K_4RmKVBv4bud",
+   "source_time_utc": "2026-12-31T01:04:31Z",
+   "expires_at_utc": "2027-01-07T01:04:31Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "antoinedaniel"
+   ],
+   "media_url": "https://www.twitch.tv/antoinedaniel/clip/EnthusiasticEagerOcelotPogChamp-1R3K_4RmKVBv4bud",
+   "media_repo_path": "",
+   "angle": "Plusieurs spectateurs ont clippé ce moment où AntoineDaniel bascule dans l'esprit combatif (4 clippeurs au même moment).",
+   "titles": [
+    "AntoineDaniel bascule dans l'esprit combatif et prévient qu'il va tout faire tomber",
+    "AntoineDaniel s'enflamme en direct et annonce la couleur pour la suite"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 83,
+    "releve_utc": "2027-01-01T00:02:26Z"
+   },
+   "live_id": "2973319634",
+   "live_s": 22735
+  },
+  {
+   "id": "c-20270101-0002-zerator-bonne-annee-retard-direct-2026-1",
+   "added_at_utc": "2027-01-01T00:02:28Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "ZeratoR souhaite la bonne année avec un léger retard en direct",
+   "topic_key": "zerator-bonne-annee-retard-direct-2026-12",
+   "origin": "zerator",
+   "source_tweet": "https://www.twitch.tv/zerator/clip/ChillyAgileSkirretCmonBruh-ltyUd1TfYehj70AE",
+   "primary_source": "https://www.twitch.tv/zerator/clip/ChillyAgileSkirretCmonBruh-ltyUd1TfYehj70AE",
+   "source_time_utc": "2026-12-31T23:10:37Z",
+   "expires_at_utc": "2027-01-02T11:10:37Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "zerator"
+   ],
+   "media_url": "https://www.twitch.tv/zerator/clip/ChillyAgileSkirretCmonBruh-ltyUd1TfYehj70AE",
+   "media_repo_path": "",
+   "angle": "ZeratoR célèbre le passage à la nouvelle année avec quelques minutes de retard, repris par plusieurs spectateurs.",
+   "titles": [
+    "ZeratoR souhaite la bonne année en direct avec un léger retard",
+    "ZeratoR célèbre la nouvelle année en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 104,
+    "releve_utc": "2027-01-01T00:02:26Z"
+   },
+   "live_id": "2974430299",
+   "live_s": 1510
   }
  ]
 }
