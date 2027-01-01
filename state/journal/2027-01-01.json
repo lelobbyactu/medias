@@ -3200,6 +3200,88 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T14:32:58Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : RAS\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/BenevolentPopularGarageMau5-jB9PBk-4GTtI1oEY",
+      "streamer": "altair",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/DelightfulColdSandpiperDxCat-uOeA7noQWv5qJzu6",
+      "streamer": "oraxe",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/DarkExpensiveHedgehogNomNom-6Y-ni5wnlh_R6x1P",
+      "streamer": "wazz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/humility/clip/PatientProtectiveCroquetteNerfRedBlaster-Q_HB1jnX4-rTn0DO",
+      "streamer": "humility",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "DreadzTV dépasse 500 000 viewers en live sur Dota 2",
+      "tweets": 1,
+      "reactions": 562936,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone et hors public cible"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/altair/clip/BenevolentPopularGarageMau5-jB9PBk-4GTtI1oEY",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ah t'as fait la cargaison là, t'as fait ça la zeub ! Mais non, où tu vas bro ? Oh, oh tu vas traverser ! Oh tu vas... Mais tu vas où ? C'est pas là-bas du tout ! Espèce de zizi ! Regarde où sont les"
+     },
+     {
+      "url": "https://www.twitch.tv/oraxe/clip/DelightfulColdSandpiperDxCat-uOeA7noQWv5qJzu6",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "de mes shields récharge."
+     },
+     {
+      "url": "https://www.twitch.tv/wazz/clip/DarkExpensiveHedgehogNomNom-6Y-ni5wnlh_R6x1P",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Ohlala mais comment ils ont gagné une cup là en NA nos joueurs Ohlala mais c'est quoi cette horreur ? Là je crois qu'on va pas pouvoir jouer crois qu'on va pas pouvoir jouer les gars"
+     },
+     {
+      "url": "https://www.twitch.tv/humility/clip/PatientProtectiveCroquetteNerfRedBlaster-Q_HB1jnX4-rTn0DO",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "100 fois en guilde. Mal pieds épineuses. Mal aux pieds épineuses, on a. Et enfin, KO nucléaire, on a aussi. Donc, il n'y a que... KO nucléaire. Il n'y a que Corpat qu'on n'a pas. Ouais. Corpat qu'on n"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17718,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
