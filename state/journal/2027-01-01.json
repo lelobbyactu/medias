@@ -1800,6 +1800,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T02:32:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/pressea/clip/BlightedElegantWaspPraiseIt-b0KAjzJnYEDadsEc",
+      "streamer": "pressea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FairCallousNoodlePogChamp-4sLWCQ-xY8irOjC4",
+      "streamer": "jltomy",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/pressea/clip/BlightedElegantWaspPraiseIt-b0KAjzJnYEDadsEc",
+      "note": 4,
+      "rire_s": 1.5,
+      "parole": "vais la mute comme ça sera plus simple clique droit, mute non en fait c'est plus simple en gros c'est juste en fait en gros bon le temps que le jeu se télécharge c'est pas grave on va parler entre nou"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/FairCallousNoodlePogChamp-4sLWCQ-xY8irOjC4",
+      "note": 4,
+      "rire_s": 2.4,
+      "parole": "Les craquettes dorées, vous tombez sur moi. Ok, regarde, regarde. Vas-y Non mais en fait, j'explique. Les craquettes, ils gardent toujours un équilibre et on sait pas comment. C'est comme ça. Vous mar"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16795,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
