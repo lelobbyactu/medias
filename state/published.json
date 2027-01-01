@@ -5015,7 +5015,7 @@
   },
   {
    "id": "0158-01_01_2027-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Squeezie découvre Michou dans GTA 6 et s'enflamme sur son son YouTubeur",
    "origin": "squeezie",
@@ -5031,11 +5031,11 @@
    "expires_at_utc": "2027-01-05T20:54:40Z",
    "nature": "gameplay",
    "proposed_at_utc": "2027-01-01T12:35:40Z",
-   "titre": "Squeezie tombe sur *Michou* | dans GTA 6",
-   "legende": "Squeezie n'en revient pas d'entendre le morceau de Michou diffuser dans le club The Vault de GTA 6. Tu penses quoi du son de Michou ?\n\nClip : twitch.tv/squeezie\n\n#gta6 #gtavi #squeezie #michou #twitchfr",
+   "titre": "Squeezie piège son|chat avec *Michou*|sur GTA 6",
+   "legende": "« Mais y'a Michou dans The Vault ? » Squeezie lance un son de Michou en pleine boîte de nuit sur GTA 6 et il est très fier de sa transition 😭 Tu serais tombé dans le panneau ?\n\nClip : twitch.tv/squeezie\n\n#gta6 #gtavi #squeezie #michou #twitchfr",
    "titres_alt": [
-    "Squeezie valide *Michou* | dans GTA 6",
-    "Quand Squeezie entend *Michou* | dans GTA 6"
+    "Squeezie tombe sur *Michou* | dans GTA 6",
+    "Squeezie valide *Michou* | dans GTA 6"
    ],
    "judge_score": "8/10",
    "format": "9:16",
@@ -5052,7 +5052,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Titre trompeur : Michou n'est pas dans GTA 6, c'est Squeezie qui lance son morceau (« ma transition était exceptionnelle »). 42 s sans sous-titres avant la chute, fin coupée en pleine phrase.",
+    "note": "",
+    "utc": "2027-01-01T12:43:51Z",
+    "consignes": "Début du clip à 28 s, fin à 49 s (juste après « ma transition, elle était exceptionnelle »). Garder le format 9:16, la webcam et les sous-titres. Sous-titrer aussi la phrase de 38 à 43 s (« Moitié d'entre vous, je le jure, qui était en mode quoi ? »), absente de la V1. Utiliser le titre corrigé."
+   },
+   "demande": "Début du clip à 28 s, fin à 49 s (juste après « ma transition, elle était exceptionnelle »). Garder le format 9:16, la webcam et les sous-titres. Sous-titrer aussi la phrase de 38 à 43 s (« Moitié d'entre vous, je le jure, qui était en mode quoi ? »), absente de la V1. Utiliser le titre corrigé.",
+   "demande_par": "juge",
+   "version": 2
   }
  ]
 }
