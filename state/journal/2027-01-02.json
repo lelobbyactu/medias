@@ -52,6 +52,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T16:33:24Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : LittleBigWhale lâche un fou rire et craque complètement sur un jeu en direct, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PlacidInspiringCocoa4Head-jj0b20dDX4Twmk7q",
+      "streamer": "rayakuzaa",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/TenaciousRenownedHamJonCarnage-o9L6uiBoP6OZN1Ff",
+      "streamer": "avamind",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/SmokyTacitSkirretRickroll-rPCja0SF9xhduxCD",
+      "streamer": "littlebigwhale",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/rayakuzaa/clip/PlacidInspiringCocoa4Head-jj0b20dDX4Twmk7q",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Voilà, merci, il existe. Ma petite sœur hier, on lui a fait croire qu'il existait de toute façon. On a déguisé quelqu'un de ma famille en Père Noël. On lui a mis de la mousse à raser. Il s'est habillé"
+     },
+     {
+      "url": "https://www.twitch.tv/littlebigwhale/clip/SmokyTacitSkirretRickroll-rPCja0SF9xhduxCD",
+      "note": 6,
+      "rire_s": 2.4,
+      "parole": "Elle parle comme gomar. C'est vrai que quand je m'énerve, je deviens gomar normale. C'est vrai. Genèse. Argo ma bite. Fais gaffe, le truc arrive, le boudin. Bien joué. Oula, je suis dans la merde, là."
+     },
+     {
+      "url": "https://www.twitch.tv/avamind/clip/TenaciousRenownedHamJonCarnage-o9L6uiBoP6OZN1Ff",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Par contre, je sais que le jour où j'aurai enfin mon chez-moi à moi, moi, moi, il y a plein de trucs que je vais apprendre à faire moi-même. Moi, vous voulez me rendre heureuse ? Vous m'offrez une for"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17423,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
