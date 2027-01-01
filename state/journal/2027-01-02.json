@@ -688,6 +688,112 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T20:33:43Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 7 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Squeezie découvre Michou dans GTA 6 et s'enflamme sur son son YouTubeur, 7)\nNon ajoutés à la file : squeezie-decouvre-michou-gta6-the-vault-2026-12 : déjà monté ou publié\nÉcartés journalisés : 4",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 7,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ArborealArborealShrimpDeIlluminati-zO_na3i9svf8oh-7",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/RealGlamorousPuddingMau5-8QZC5TjbUgdRmD8B",
+      "streamer": "mastersnakou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/TallFrozenDogJKanStyle-yDkU6qQnhMl8K-Bb",
+      "streamer": "mehdoche",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mathox/clip/LovelyQuaintMangoHotPokket-u03rDG9pRzyb-qxW",
+      "streamer": "mathox",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/IcyCautiousHerbsPunchTrees-t0M-oZWG658lIPZY",
+      "streamer": "squeezie",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/AstuteKitschyWatercressDansGame-zU4low2WtUTLMdUG",
+      "streamer": "lawisse_",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Jynxzi dépasse les 500 000 viewers sur Twitch",
+      "tweets": 1,
+      "reactions": 500000,
+      "meilleur_tweet": "",
+      "resultat": "écarté : Streamer non francophone et pas de clip marquant associé en français"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/squeezie/clip/IcyCautiousHerbsPunchTrees-t0M-oZWG658lIPZY",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "C'est pas juste ce son les gars, un saut trucs Ok, ok, deuxième son Transition un peu brutale mais ok, ok, on va voir"
+     },
+     {
+      "url": "https://www.twitch.tv/mehdoche/clip/TallFrozenDogJKanStyle-yDkU6qQnhMl8K-Bb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Viens, viens, viens par là, viens, viens, faites pas les coups Recule, recule, recule, recule, je te mets un coup de doucement on continue travailler si tu peux Je vais me tirer dessus Merde"
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/ArborealArborealShrimpDeIlluminati-zO_na3i9svf8oh-7",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Coucou le master ! T'as bien dormi cette nuit ? Hein ? T'as bien dormi le master ? Dis-moi le master, pour dormir team pyjama ? Team caleçon ? Ou team à poil ? fois je marche dans la rue et d'un coup "
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/RealGlamorousPuddingMau5-8QZC5TjbUgdRmD8B",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Attendez, attendez, attendez, attendez, attendez, attendez, je prends une autre, j'en prends une autre, mon petit raftec, mon petit raftec. Les étoiles brillent dans le ciel quand il fait nuit, et toi"
+     },
+     {
+      "url": "https://www.twitch.tv/mathox/clip/LovelyQuaintMangoHotPokket-u03rDG9pRzyb-qxW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "on est good. Oh la tour est dure. C'est 1 8 en plus, top. Oh my god. Putain le leak il s'est mis au dessus. Prezy end ! La petite panique mais ça passe !"
+     },
+     {
+      "url": "https://www.twitch.tv/lawisse_/clip/AstuteKitschyWatercressDansGame-zU4low2WtUTLMdUG",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "J'ai reçu un DM comme ça tout à l'heure salut frérot Un peu timide de te DM par rapport à ça Mais tout à l'heure dans le bus Y'a un gars qui m'a menacé C'est pour voir si tu pouvais aller lui mettre u"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [
+     "squeezie-decouvre-michou-gta6-the-vault-2026-12 : déjà monté ou publié"
+    ],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19192,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
