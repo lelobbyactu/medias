@@ -5176,14 +5176,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1412,
     "releve_utc": "2027-01-01T11:03:08Z"
    },
    "live_id": "2969117089",
-   "live_s": 82043
+   "live_s": 82043,
+   "closed_at_utc": "2027-01-01T11:33:04Z"
+  },
+  {
+   "id": "c-20270101-1133-talmo-pete-cable-explose-casque-fortnite",
+   "added_at_utc": "2027-01-01T11:33:04Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Talmo pète un câble et explose son casque en direct sur Fortnite après une action ratée",
+   "topic_key": "talmo-pete-cable-explose-casque-fortnite-2026",
+   "origin": "talmo",
+   "source_tweet": "https://www.twitch.tv/talmo/clip/AuspiciousCoweringStrawberryHotPokket-tOBpC5MZq7d2DLZv",
+   "primary_source": "https://www.twitch.tv/talmo/clip/AuspiciousCoweringStrawberryHotPokket-tOBpC5MZq7d2DLZv",
+   "source_time_utc": "2026-12-27T13:28:16Z",
+   "expires_at_utc": "2027-01-03T13:28:16Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "talmo"
+   ],
+   "media_url": "https://www.twitch.tv/talmo/clip/AuspiciousCoweringStrawberryHotPokket-tOBpC5MZq7d2DLZv",
+   "media_repo_path": "",
+   "angle": "Le streamer hurle et brise son casque en direct après s'être fait éliminer sur Fortnite",
+   "titles": [
+    "Il pète un câble et explose son casque en direct après une rage quit sur Fortnite",
+    "Quand tu perds le contrôle de toi-même sur Fortnite"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 501,
+    "releve_utc": "2027-01-01T11:33:00Z"
+   },
+   "live_id": "2970162641",
+   "live_s": 6320
   }
  ]
 }
