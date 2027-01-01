@@ -2,22 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-25T12:02:46Z",
-   "url": "https://www.twitch.tv/amonsterfrench/clip/LachrymoseTsundereLatteYouDontSay-3750hKEQ_rIdYJ4f",
-   "compte": "amonsterfrench",
-   "sujet": "AMonsterFrench ne t'as pas bec",
-   "raison": "Streamer inconnu, score insuffisant et critères non remplis",
-   "score": 3
-  },
-  {
-   "vu_utc": "2026-12-25T12:02:46Z",
-   "url": "https://www.twitch.tv/amonsterfrench/clip/CallousCulturedLadiesMoreCowbell-PiGv1yr2h5at9DEF",
-   "compte": "amonsterfrench",
-   "sujet": "AMonsterFrench cri incompréhensible",
-   "raison": "Contexte illisible, pas de phrase forte ni de rire qualifié",
-   "score": 3
-  },
-  {
    "vu_utc": "2026-12-25T13:32:44Z",
    "url": "https://www.twitch.tv/twiks/clip/ObservantResourcefulSproutDansGame-lKD2X1tHmf5Ws-jk",
    "compte": "twiks",
@@ -5232,6 +5216,46 @@
    "sujet": "costacheu s'emballe sur Valorant",
    "raison": "Streamer non francophone / non francophone identifié, paroles confuses et inadaptées au public francophone sans contexte fort.",
    "score": 3
+  },
+  {
+   "vu_utc": "2027-01-01T12:33:57Z",
+   "url": "https://www.twitch.tv/mastu/clip/ObeseColdEndivePanicVis-sy1lFbRoKaw4eiHf",
+   "compte": "mastu",
+   "sujet": "Mastu karaoké freestyle",
+   "raison": "Extrait musical / karaoké un peu confus sans chute percutante pour le format court.",
+   "score": 5
+  },
+  {
+   "vu_utc": "2027-01-01T12:33:57Z",
+   "url": "https://www.twitch.tv/jltomy/clip/CaringRacyMinkDoritosChip-krunW87afBoBYess",
+   "compte": "jltomy",
+   "sujet": "JL Tomy à Miami enfin",
+   "raison": "Extrait trop court et sans phrase forte pour se démarquer des autres clips de Miami.",
+   "score": 4
+  },
+  {
+   "vu_utc": "2027-01-01T12:33:57Z",
+   "url": "https://www.twitch.tv/annlins/clip/HungryHilariousJamCharlieBitMe-Ls--q3g5aXlLrf8b",
+   "compte": "annlins",
+   "sujet": "Streamer recalé car trop petit",
+   "raison": "Streameuse hors liste blanche avec des stats trop faibles et un échange banal.",
+   "score": 4
+  },
+  {
+   "vu_utc": "2027-01-01T12:33:57Z",
+   "url": "https://www.twitch.tv/annlins/clip/AmorphousInnocentLocustTakeNRG-n_TlTJwWZ-D5G5vQ",
+   "compte": "annlins",
+   "sujet": "Annlins Valorant spam",
+   "raison": "Rien de marquant, répétition de mots sans intérêt pour un public large.",
+   "score": 3
+  },
+  {
+   "vu_utc": "2027-01-01T12:33:57Z",
+   "url": "https://www.twitch.tv/annlins/clip/FairTangentialMangoVoteYea-89To8l1a7xEkJ19j",
+   "compte": "annlins",
+   "sujet": "Annlins action Valorant",
+   "raison": "Streameuse non suivie sous le seuil de stats requis et action de jeu classique.",
+   "score": 4
   }
  ]
 }
