@@ -2771,14 +2771,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 378,
     "releve_utc": "2026-12-30T15:33:13Z"
    },
    "live_id": "2973152348",
-   "live_s": 752
+   "live_s": 752,
+   "closed_at_utc": "2027-01-01T03:32:38Z"
   },
   {
    "id": "c-20261230-1606-jltomy-embrouille-fable-la-fontaine-miam",
@@ -2809,14 +2810,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 108,
     "releve_utc": "2026-12-30T16:04:56Z"
    },
    "live_id": "2973152348",
-   "live_s": 992
+   "live_s": 992,
+   "closed_at_utc": "2027-01-01T03:32:38Z"
   },
   {
    "id": "c-20261230-1705-domingo-league-legends-panique-direct-20",
@@ -4956,14 +4958,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 633,
     "releve_utc": "2026-12-31T23:32:20Z"
    },
    "live_id": "2967979072",
-   "live_s": 21143
+   "live_s": 21143,
+   "closed_at_utc": "2027-01-01T03:32:38Z"
   },
   {
    "id": "c-20270101-0002-antoinedaniel-esprit-positif-faire-tombe",
@@ -5070,14 +5073,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 495,
     "releve_utc": "2027-01-01T01:02:54Z"
    },
    "live_id": "2973152348",
-   "live_s": 364
+   "live_s": 364,
+   "closed_at_utc": "2027-01-01T03:32:38Z"
   },
   {
    "id": "c-20270101-0102-locklear-discours-motivation-nouvel-an-2",
@@ -5144,14 +5148,51 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 663,
     "releve_utc": "2027-01-01T03:02:39Z"
    },
    "live_id": "2969117089",
-   "live_s": 5633
+   "live_s": 5633,
+   "closed_at_utc": "2027-01-01T03:32:38Z"
+  },
+  {
+   "id": "c-20270101-0332-bagherajones-programme-streams-janvier-f",
+   "added_at_utc": "2027-01-01T03:32:38Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "BagheraJones annonce qu'elle a planifié tous ses streams de début d'année pour la première fois en 9 ans",
+   "topic_key": "bagherajones-programme-streams-janvier-fevrier-9-ans",
+   "origin": "bagherajones",
+   "source_tweet": "https://www.twitch.tv/bagherajones/clip/BoldImpartialStorkPanicVis-Fy43DjykdZ0Szhnd",
+   "primary_source": "https://www.twitch.tv/bagherajones/clip/BoldImpartialStorkPanicVis-Fy43DjykdZ0Szhnd",
+   "source_time_utc": "2026-12-30T13:51:24Z",
+   "expires_at_utc": "2027-01-01T01:51:24Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "bagherajones"
+   ],
+   "media_url": "https://www.twitch.tv/bagherajones/clip/BoldImpartialStorkPanicVis-Fy43DjykdZ0Szhnd",
+   "media_repo_path": "",
+   "angle": "BagheraJones réalise qu'elle a enfin organisé tout son planning de stream pour janvier et février après 9 ans.",
+   "titles": [
+    "BagheraJones annonce enfin son planning de stream après 9 ans",
+    "BagheraJones bouleverse ses habitudes en organisant tous ses streams"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 321,
+    "releve_utc": "2027-01-01T03:32:34Z"
+   }
   }
  ]
 }
