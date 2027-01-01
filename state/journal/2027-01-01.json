@@ -2205,6 +2205,24 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2027-01-01T07:09:27Z",
+   "tache": "production",
+   "rapport": "RAS production : rien d'assez bon dans la file\n❌ Locklear lâche un discours motivationnel intense en direct pour le Nouvel An : 4.0/10, Demande quasi nulle (129 vues sur la source), monologue sans événement marquant et présence éliminatoire de sous-titres déjà incrustés.\n❌ Kamet0 rejoue une scène dramatique de Star Wars en direct : 2.0/10, Diffusion d'un extrait de film de cinéma soumis aux droits d'auteur (Star Wars), formellement éliminatoire selon la grille.\n❌ Kamet0 s'enflamme et rejoue une scène de Star Wars en direct avec son chat : 3.0/10, Éliminatoire : diffusion intégrale d'un extrait de film sous droits (Star Wars), expressément proscrit par la charte d'exclusion, sans aucune demande du public (82 vues en 33 h).\n❌ Kamet0 s'enflamme en direct et hallucine sur une scène totalement inattendue : 4.0/10, Extrait de film soumis aux droits d'auteur (Star Wars) et traction source quasiment nulle (84 vues).\nFile : {\"en_attente\": 57, \"pris\": 0, \"publie\": 0, \"expire\": 67, \"ecarte\": 10}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 0,
+    "ecartes": 4,
+    "gemini": {
+     "appels": 4,
+     "tokens": 56955,
+     "modeles": {
+      "gemini-flash-latest": 4
+     }
+    }
+   }
   }
  ]
 }
