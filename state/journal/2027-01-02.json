@@ -136,6 +136,69 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2027-01-01T17:33:01Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/SpineyWanderingSalamanderPlanking-joSqY2OWfCZAZD7O",
+      "streamer": "aloonea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/CourageousLitigiousSquidKippa-ZRp-zqoqlcPRAXXw",
+      "streamer": "clara_doxal",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/howkfall/clip/AwkwardBelovedHareCmonBruh-Ns-ZLroPEzBKIGdo",
+      "streamer": "howkfall",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/SpineyWanderingSalamanderPlanking-joSqY2OWfCZAZD7O",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "te jure que je pense qu'il y a une photo pas mal à prendre genre."
+     },
+     {
+      "url": "https://www.twitch.tv/clara_doxal/clip/CourageousLitigiousSquidKippa-ZRp-zqoqlcPRAXXw",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Ouais rejoins moi sauf qu'il ne me donne pas d'endroit il m'a pas appelé il m'a envoyé un sms peut-être Attends il va s'énerver le monsieur avec son casque Qu'est-ce qui s'est passé quand même suis en"
+     },
+     {
+      "url": "https://www.twitch.tv/howkfall/clip/AwkwardBelovedHareCmonBruh-Ns-ZLroPEzBKIGdo",
+      "note": 4,
+      "rire_s": 2.9,
+      "parole": "que vous êtes prêts à classe, n'est-ce pas ? EXPELUARMUS ! Oh ! Très bien, très bien ! Excellent ! Excellent ! Silicus Pacificus ! Oh ! Oh ! Oh ! Oh ! Oh ! Oh ! Oh ! Oh ! Oh ! est mort aussi. Ouah ! Ç"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17214,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
