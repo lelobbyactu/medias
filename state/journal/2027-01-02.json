@@ -1245,6 +1245,126 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T22:32:50Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 8 lus\nFile : +3 (dont 0 à sourcer ; meilleur : Kaydop s'emporte et s'excuse en direct après une grossière erreur d'appréciation en jeu, 6)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 8,
+    "collecte_partielle": false,
+    "clips_ecoutes": 7,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kpytou_chel_brawlstars",
+      "streamer": "kpytou_chel_brawlstars",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MiniatureSuspiciousButterRickroll-U-Bvvwr2fkPv11yg",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/EnergeticSpunkyChinchillaOMGScoots-MzkxeEy-LQK36fEh",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MoistTiredTigerBCWarrior-y3cbkhVMa8Yk4ZwI",
+      "streamer": "kaydop",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/EnchantingDeterminedTubersKappaPride-j-2au_u0k2Zxj4r7",
+      "streamer": "aloonea",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CautiousSingleSoybeanDxAbomb-RJ1s4rBl2Hhj43QR",
+      "streamer": "kaydop",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AverageGlutenFreeLemurPMSTwin-_TLe2cI9lTwnKwYF",
+      "streamer": "kaydop",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/BadAmazingCroquetteHassaanChop-qb7mTgeLF3UCWc7J",
+      "streamer": "kaydop",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Kaydop enchaîne les craquages en stream",
+      "tweets": 5,
+      "reactions": 120,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/CautiousSingleSoybeanDxAbomb-RJ1s4rBl2Hhj43QR",
+      "note": 6,
+      "rire_s": 0.5,
+      "parole": "Putain Mais c'est sérieux ça Mais pourquoi faire Mais pourquoi faire Mais va te faire foutre à faire des trucs comme ça Mais il y avait 3 putain Non j'avoue qu'il y avait 3 J'ai cru qu'il y avait 1 my"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MiniatureSuspiciousButterRickroll-U-Bvvwr2fkPv11yg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non, putain."
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/MoistTiredTigerBCWarrior-y3cbkhVMa8Yk4ZwI",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Qu'est-ce qui peut m'arriver là ? En vrai, avec une fluidité pareille là. Vita mère."
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/EnergeticSpunkyChinchillaOMGScoots-MzkxeEy-LQK36fEh",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Après, bon, faut faire un... Oh non, non, non, non, non, non, non, suis déjà, je suis pas chaud, et j'aimerais bien que Yuba fasse un effort. Non, non, non, non, non. Deux qui comptent comme chose. No"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/AverageGlutenFreeLemurPMSTwin-_TLe2cI9lTwnKwYF",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "je suis pas bien là au milieu j'ai jambes croisées et puis je m'écrase une couille mal à l'aise les votes de league gym autorisés par le jeu non"
+     },
+     {
+      "url": "https://www.twitch.tv/aloonea/clip/EnchantingDeterminedTubersKappaPride-j-2au_u0k2Zxj4r7",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Vous trouvez que ma cam elle est mieux que ma cam PC genre ? Ah ok parce qu'il y en a un qui disait ça je suis en mode bah ils abusent quand même Genre je veux bien mais... Non ? Non ? Attendez vous ê"
+     },
+     {
+      "url": "https://www.twitch.tv/kaydop/clip/BadAmazingCroquetteHassaanChop-qb7mTgeLF3UCWc7J",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "vrai vas-y kaydop il est bien gentil mais on me casse les couilles non mais ça c'est une blague ça mais prend le second poteau mais ça c'est une grosse blague ça aussi putain mais comment on se prend "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 19356,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
