@@ -1406,6 +1406,68 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T00:33:08Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +0 (dont 0 à sourcer ; meilleur : Michou s'enflamme en direct et se prend pour Mbappé après avoir marqué un but, 6)\nAjoutés à un sujet déjà en file : c-20261228-0032-michou-brawl-stars-buteur-mbappe-2026-12\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TameMildCatBudBlast-jdYiwrvN5HzUWnAP",
+      "streamer": "zerator",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SmoothShyOcelotBuddhaBar-7T4N5XPVOD_gDHT2",
+      "streamer": "michou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Daryaswaga dépasse 500k viewers",
+      "tweets": 0,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone (monde)"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/zerator/clip/TameMildCatBudBlast-jdYiwrvN5HzUWnAP",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/SmoothShyOcelotBuddhaBar-7T4N5XPVOD_gDHT2",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Il n'y a pas de problème. Et bim ! Heureusement que je suis là pour enchaîner les buts. Merci Ekio pour ton sub. Bienvenue mon frérot. C'est un club, c'est 1000 pièces. Ne vous inquiétez pas les gars,"
+     }
+    ],
+    "file_fusions": [
+     "c-20261228-0032-michou-brawl-stars-buteur-mbappe-2026-12"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17134,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
