@@ -2,14 +2,6 @@
  "_doc": "Clips et sujets vidéo vus par la veille puis écartés (7 jours). Écrit par `lobby.py vus`, lu par la tâche Inspirations pour les RATÉ.",
  "items": [
   {
-   "vu_utc": "2026-12-25T15:02:48Z",
-   "url": "https://www.twitch.tv/littlebigwhale/clip/ColdbloodedGloriousBisonTBCheesePull-b68IjIs0ZZc0dODq",
-   "compte": "littlebigwhale",
-   "sujet": "LittleBigWhale abasourdie par une mort",
-   "raison": "Streameuse hors liste blanche avec des stats insuffisantes et un moment peu marquant.",
-   "score": 4
-  },
-  {
    "vu_utc": "2026-12-25T16:02:56Z",
    "url": "https://www.twitch.tv/antoinedaniel/clip/HelplessSplendidChamoisDoritosChip-wA7HpMzF7jhuHBrs",
    "compte": "antoinedaniel",
@@ -5287,6 +5279,22 @@
    "compte": "ricadam_lol",
    "sujet": "Ricadam_lol taunt sur League of Legends",
    "raison": "Streamer non suivi, phrase courte sans contexte global assez fort pour le public français",
+   "score": 4
+  },
+  {
+   "vu_utc": "2027-01-01T15:33:05Z",
+   "url": "https://www.twitch.tv/luuxia/clip/HorribleFastGerbilBatChest-3Dj5qVvSncMC3Gla",
+   "compte": "luuxia",
+   "sujet": "LuuxiA explique ses choix de soin",
+   "raison": "Streamer non suivi, explications techniques sans moment fort ni chute",
+   "score": 4
+  },
+  {
+   "vu_utc": "2027-01-01T15:33:05Z",
+   "url": "https://www.twitch.tv/dealjb/clip/CautiousColdMonkeyJKanStyle-sZvO8_HRdDLl-lLZ",
+   "compte": "dealjb",
+   "sujet": "dealjb bug sur un serveur dev",
+   "raison": "Stats faibles et moment peu marquant pour le public général",
    "score": 4
   }
  ]
