@@ -1468,6 +1468,85 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T01:03:01Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +2 (dont 0 à sourcer ; meilleur : JL Tomy panique et s'affole en direct de Miami en essayant d'échapper à des dizaines de mouettes, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/tsar_65",
+      "streamer": "tsar_65",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ResilientGleamingFiddleheadsWOOP-GZYWA9SRYJADJQ5S",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/PlainTubularKumquatShazBotstix-oN3o9soTnLixdV4K",
+      "streamer": "moman",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/StrongSpeedyZucchiniHeyGuys-CBh_TVVMnsdeO_aX",
+      "streamer": "jltomy",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HungryGlamorousStarSaltBae-7jiDKuaWNonsN8gH",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/locklear/clip/HungryGlamorousStarSaltBae-7jiDKuaWNonsN8gH",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Et je ne regrette rien, les gars. Chaque moment de combat contre moi-même, chaque moment de combat psychologique, il est là. C'est là-dedans. Les autres, on s'en fout. C'est là-dedans, les gars. Vous "
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/StrongSpeedyZucchiniHeyGuys-CBh_TVVMnsdeO_aX",
+      "note": 7,
+      "rire_s": 0.5,
+      "parole": "se voit, elle va à manger mon frère. Je lui donne un oignon qui pique. Vas-y, passe-le. dans le... oh, oh, oh, oh, oh, oh, oh, oh, oh. Dresseur de mouettes. De vos morts, partagez. Oh là, commencez pa"
+     },
+     {
+      "url": "https://www.twitch.tv/michou/clip/ResilientGleamingFiddleheadsWOOP-GZYWA9SRYJADJQ5S",
+      "note": 4,
+      "rire_s": 3.9,
+      "parole": "je t'exclus t'as de la chance que je sais pas exclure t'as de la chance il a dit non je déconne il s'est rattrapé il s'est rattrapé tout de suite ah je suis mort ok oh les gars vous le voyez attendez "
+     },
+     {
+      "url": "https://www.twitch.tv/moman/clip/PlainTubularKumquatShazBotstix-oN3o9soTnLixdV4K",
+      "note": 4,
+      "rire_s": 1.0,
+      "parole": "Attends, c'est jamais le d'ici serait incroyable, non ? Oh, c'est incroyable le kill que je viens de faire Attends, c'est quoi ce de malade, là ? Oh, le kill incroyable"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18286,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
