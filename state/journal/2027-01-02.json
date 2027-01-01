@@ -628,6 +628,66 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T20:02:54Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CoweringMoistFalconDuDudu-rWlLrMbUNl4IU14_",
+      "streamer": "jltomy",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mrs_sweetness/clip/EsteemedDarkTireCopyThis--RpEGu_K7YiJzRPw",
+      "streamer": "mrs_sweetness",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Rostislav_999 record viewers Dota 2",
+      "tweets": 1,
+      "reactions": 500000,
+      "meilleur_tweet": "",
+      "resultat": "écarté : palier de viewers mondial sur Dota 2, pas un clip de stream exploitable en tant que moment fort francophone"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/CoweringMoistFalconDuDudu-rWlLrMbUNl4IU14_",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est limite si on ne doit pas order et direct repartir. pas grave, tu es order, tu vas Il y a un câble qui traîne ici ? Il n'y a aucun câble. Il n'y a aucun câble. Ok, on est tout nu. Attends, on arr"
+     },
+     {
+      "url": "https://www.twitch.tv/mrs_sweetness/clip/EsteemedDarkTireCopyThis--RpEGu_K7YiJzRPw",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "C'est un espèce de perlé un peu avec des reflets un peu rosés. Putain, c'est beau. Magnifique. Oh ! Merde, Jay ! Non ! Arrête ! Qu'est-ce qu'il s'est passé ? Oh merde, il s'est passé quoi ? Mais atten"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17257,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
