@@ -69,14 +69,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 98,
     "releve_utc": "2026-12-25T11:02:21Z"
    },
    "live_id": "2968034017",
-   "live_s": 12996
+   "live_s": 12996,
+   "closed_at_utc": "2027-01-01T03:03:01Z"
   },
   {
    "id": "c-20261225-1132-itachi-pete-cable-talent-rocket-league-2",
@@ -5113,6 +5114,44 @@
     "vues": 129,
     "releve_utc": "2027-01-01T01:02:54Z"
    }
+  },
+  {
+   "id": "c-20270101-0303-jltomy-embrouille-cuvette-toilettes-miam",
+   "added_at_utc": "2027-01-01T03:03:01Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "drama",
+   "topic": "JL Tomy s'emporte en direct de Miami et recadre sèchement un proche sur la cuvette des toilettes",
+   "topic_key": "jltomy-embrouille-cuvette-toilettes-miami-2026",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+   "source_time_utc": "2026-12-26T08:43:46Z",
+   "expires_at_utc": "2026-12-27T20:43:46Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/OptimisticEnjoyableClipsmomOpieOP-fcq6Fl4RmPsZmDKq",
+   "media_repo_path": "",
+   "angle": "JL Tomy pète un câble en direct de Miami et recadre fermement son entourage sur le non-respect de la cuvette des toilettes.",
+   "titles": [
+    "JL Tomy s'emporte en direct à Miami sur une histoire de cuvette de toilettes",
+    "Le recadrage lunaire de JL Tomy en direct de Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 663,
+    "releve_utc": "2027-01-01T03:02:39Z"
+   },
+   "live_id": "2969117089",
+   "live_s": 5633
   }
  ]
 }
