@@ -2669,6 +2669,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T11:33:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Talmo pète un câble et explose son casque en direct sur Fortnite après une action ratée, 6)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/GlutenFreeDullSwordDansGame-foQPkHfhWkuMJeHa",
+      "streamer": "le_corbz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TenuousShakingEggplantJKanStyle-iPtdzTd3Q0ahGhyW",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/AuspiciousCoweringStrawberryHotPokket-tOBpC5MZq7d2DLZv",
+      "streamer": "talmo",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/le_corbz/clip/GlutenFreeDullSwordDansGame-foQPkHfhWkuMJeHa",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ventre et en vrai de vrai je commence vraiment à ressentir quelque chose pour toi est-ce que tu voudrais pas qu'on essaye quelque chose mais genre on l'officialise pas c'est entre toi et moi personne "
+     },
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/TenuousShakingEggplantJKanStyle-iPtdzTd3Q0ahGhyW",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Non mais en gros si je regarde 4, 5, 6 avant Rogue One et tout Rogue One je vais être choqué alors que si je regarde Rogue One avant je vais être moins choqué et nous ce qu'on cherche c'est le choc c'"
+     },
+     {
+      "url": "https://www.twitch.tv/talmo/clip/AuspiciousCoweringStrawberryHotPokket-tOBpC5MZq7d2DLZv",
+      "note": 6,
+      "rire_s": 2.9,
+      "parole": "vas-y vas-y vas-y bon c'est bon bon explosé mon casque la vie de ma mère j'ai explosé mon casque La vie de ma mère j'ai explosé mon casque"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17508,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
