@@ -2319,6 +2319,55 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-01T09:02:38Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
+      "streamer": "sackzi",
+      "retenu": false
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "KatyaKaisa dépasse 500 000 viewers en live",
+      "tweets": 1,
+      "reactions": 707340,
+      "meilleur_tweet": "",
+      "resultat": "écarté : streamer non francophone sans clip fort exploitable en français"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/sackzi/clip/ShortGleamingClipsdadOpieOP-JLWSywDMBlvG5-Wc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "qu'est ce qu'il fait de jason ah ouais moi j'ai pensé direct à tirer dans les pneus me suis dit il va se barrer là le mec jason il n'en branle pas une ah mais ça c'est exceptionnel ça c'est exceptionn"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16608,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
