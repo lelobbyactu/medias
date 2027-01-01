@@ -2389,6 +2389,104 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2027-01-01T10:03:02Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : RAS\nÉcartés journalisés : 6",
+   "anomalie": "",
+   "questions": [
+    "Aucun clip collecté ce matin ne dépasse le seuil d'exigence ou ne concerne un créateur francophone éligible avec une traction suffisante. On continue de surveiller la file d'attente existante ?"
+   ],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/AliveOilyFriesMcaT-kfPwUZBwTCHaTTBC",
+      "streamer": "milaokimori",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/ObedientFastWatercressFunRun-0rCUvdC_BUyiPIsr",
+      "streamer": "milaokimori",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/FantasticHelplessDootItsBoshyTime-VS45n7nBkWATTvy8",
+      "streamer": "milaokimori",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/QuaintAgileLemurCmonBruh-YuYGxg7LaE784j6t",
+      "streamer": "milaokimori",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/ConfidentMoistMonitorFreakinStinkin-W4Roplrom6A_9Rks",
+      "streamer": "milaokimori",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/otplol_/clip/HonorableAuspiciousCaterpillarTheThing-AUZfq5I9fuKdDVVK",
+      "streamer": "otplol_",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/AliveOilyFriesMcaT-kfPwUZBwTCHaTTBC",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Christmas was your guys's Christmas guys? Oh I could just move that here. I'm so silly. Hi"
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/FantasticHelplessDootItsBoshyTime-VS45n7nBkWATTvy8",
+      "note": 3,
+      "rire_s": 1.9,
+      "parole": "Sounds like you're still in middle school. Sue saw six. She's a slut. Yeah, that bitch right there, she's a slut. C'est mal pour ne pas utiliser ça pour femme."
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/ObedientFastWatercressFunRun-0rCUvdC_BUyiPIsr",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'est bon, c'"
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/QuaintAgileLemurCmonBruh-YuYGxg7LaE784j6t",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Oh ! Il veut candice ! Oh mon Dieu, ça va prendre un temps. peux caméra pour puisse regarder le Oui, veux regarder le stove ?"
+     },
+     {
+      "url": "https://www.twitch.tv/milaokimori/clip/ConfidentMoistMonitorFreakinStinkin-W4Roplrom6A_9Rks",
+      "note": 2,
+      "rire_s": 3.9,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/otplol_/clip/HonorableAuspiciousCaterpillarTheThing-AUZfq5I9fuKdDVVK",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "fait plaisir. Bah écoute. Tu veux que je un truc peut-être ? Franchement ouais vas-y vas-y. Ouais s'il te plaît. Tu me suis depuis combien de temps Kuti ? Bah moi ça fait deux mois que je te suis. Fra"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18351,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
