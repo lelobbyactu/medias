@@ -2207,45 +2207,6 @@
    "live_s": 1183
   },
   {
-   "id": "c-20261230-2003-lu-k-accident-voiture-panique-gta6-2026",
-   "added_at_utc": "2026-12-30T20:03:34Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Lu_k s'embrouille en voiture et panique après un accident sur GTA 6",
-   "topic_key": "lu_k-accident-voiture-panique-gta6-2026-12",
-   "origin": "lu_k",
-   "source_tweet": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
-   "primary_source": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
-   "source_time_utc": "2026-12-23T22:14:33Z",
-   "expires_at_utc": "2026-12-30T22:14:33Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "lu_k"
-   ],
-   "media_url": "https://www.twitch.tv/lu_k/clip/DarlingAbnegateWombatSoBayed-m82jMXljVnYDVpID",
-   "media_repo_path": "",
-   "angle": "Lu_k pète un câble et panique en boucle en direct sur GTA 6 après un accrochage sur la route.",
-   "titles": [
-    "Il panique en boucle après un accident sur GTA 6",
-    "Panique totale en voiture sur GTA 6"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 513,
-    "releve_utc": "2026-12-30T20:03:26Z"
-   },
-   "live_id": "2966961720",
-   "live_s": 12605,
-   "closed_at_utc": "2026-12-30T22:34:05Z"
-  },
-  {
    "id": "c-20261230-2133-itachi-rocket-league-pete-cable-2026-12",
    "added_at_utc": "2026-12-30T21:33:15Z",
    "found_by": "sources:twitch_clip",
@@ -4801,14 +4762,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 4279,
     "releve_utc": "2027-01-01T22:32:40Z"
    },
    "live_id": "2968784362",
-   "live_s": 3858
+   "live_s": 3858,
+   "closed_at_utc": "2027-01-01T23:03:31Z"
   },
   {
    "id": "c-20270101-2232-kaydop-jambes-croisees-phrase-lunaire-20",
@@ -4839,14 +4801,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 627,
     "releve_utc": "2027-01-01T22:32:40Z"
    },
    "live_id": "2968784362",
-   "live_s": 2767
+   "live_s": 2767,
+   "closed_at_utc": "2027-01-01T23:03:31Z"
   },
   {
    "id": "c-20270101-2232-kaydop-pete-cable-but-encaisse-2026",
@@ -4885,6 +4848,44 @@
    },
    "live_id": "2968784362",
    "live_s": 6900
+  },
+  {
+   "id": "c-20270101-2303-antoinedaniel-tacle-coequipier-pauvre-ga",
+   "added_at_utc": "2027-01-01T23:03:31Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "AntoineDaniel tacle un coéquipier et se moque du plus pauvre de la game en direct",
+   "topic_key": "antoinedaniel-tacle-coequipier-pauvre-game-2026",
+   "origin": "antoinedaniel",
+   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/DarlingTubularDunlinOpieOP-ojq1IsVITtUc3x4c",
+   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/DarlingTubularDunlinOpieOP-ojq1IsVITtUc3x4c",
+   "source_time_utc": "2026-12-28T21:56:16Z",
+   "expires_at_utc": "2027-01-04T21:56:16Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "antoinedaniel"
+   ],
+   "media_url": "https://www.twitch.tv/antoinedaniel/clip/DarlingTubularDunlinOpieOP-ojq1IsVITtUc3x4c",
+   "media_repo_path": "",
+   "angle": "AntoineDaniel balance en direct « tu te moques du plus pauvre de la game » dans un fou rire",
+   "titles": [
+    "AntoineDaniel se moque ouvertement du plus pauvre de sa partie en direct",
+    "Quand AntoineDaniel balance une punchline sur le plus pauvre de la game"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 1689,
+    "releve_utc": "2027-01-01T23:03:29Z"
+   },
+   "live_id": "2971397246",
+   "live_s": 11453
   }
  ]
 }
