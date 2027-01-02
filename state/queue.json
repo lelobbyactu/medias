@@ -2967,14 +2967,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 104,
     "releve_utc": "2027-01-01T00:02:26Z"
    },
    "live_id": "2974430299",
-   "live_s": 1510
+   "live_s": 1510,
+   "closed_at_utc": "2027-01-02T11:32:42Z"
   },
   {
    "id": "c-20270101-0102-jltomy-mouettes-cercles-miami-2026-12",
@@ -4273,14 +4274,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 1758,
     "releve_utc": "2027-01-02T11:03:18Z"
    },
    "live_id": "2971377412",
-   "live_s": 1591
+   "live_s": 1591,
+   "closed_at_utc": "2027-01-02T11:32:42Z"
   },
   {
    "id": "c-20270102-1103-mynthos-vol-objet-flamme-direct-2026",
@@ -4319,6 +4321,82 @@
    },
    "live_id": "2970060393",
    "live_s": 4887
+  },
+  {
+   "id": "c-20270102-1132-kamet0-s-enflamme-embrouille-match-billy",
+   "added_at_utc": "2027-01-02T11:32:42Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 s'emporte et s'embrouille en direct après un match en hurlant sur Billy",
+   "topic_key": "kamet0-s-enflamme-embrouille-match-billy-2026-12-28",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/PluckySpoopyBaguetteFunRun-HxlXh2Ck0eNgoZgg",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/PluckySpoopyBaguetteFunRun-HxlXh2Ck0eNgoZgg",
+   "source_time_utc": "2026-12-28T23:38:11Z",
+   "expires_at_utc": "2027-01-04T23:38:11Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/PluckySpoopyBaguetteFunRun-HxlXh2Ck0eNgoZgg",
+   "media_repo_path": "",
+   "angle": "Kamet0 s'enflamme complètement après un match et balance des insultes en direct à Billy.",
+   "titles": [
+    "Kamet0 s'emporte et insulte Billy en plein match en direct",
+    "Quand Kamet0 pète un câble contre Billy après un match"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 424,
+    "releve_utc": "2027-01-02T11:32:40Z"
+   },
+   "live_id": "2971482895",
+   "live_s": 12099
+  },
+  {
+   "id": "c-20270102-1132-kamet0-comeback-explosion-joie-2027-01",
+   "added_at_utc": "2027-01-02T11:32:42Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "Kamet0 explose de joie après un comeback in extremis en direct",
+   "topic_key": "kamet0-comeback-explosion-joie-2027-01",
+   "origin": "kamet0",
+   "source_tweet": "https://www.twitch.tv/kamet0/clip/KawaiiPlausibleVampireArgieB8-BgVUUsMoa9YKr0rv",
+   "primary_source": "https://www.twitch.tv/kamet0/clip/KawaiiPlausibleVampireArgieB8-BgVUUsMoa9YKr0rv",
+   "source_time_utc": "2027-01-01T23:57:44Z",
+   "expires_at_utc": "2027-01-08T23:57:44Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "kamet0"
+   ],
+   "media_url": "https://www.twitch.tv/kamet0/clip/KawaiiPlausibleVampireArgieB8-BgVUUsMoa9YKr0rv",
+   "media_repo_path": "",
+   "angle": "Kamet0 arrache un comeback in extremis et hurle de joie avec son chat.",
+   "titles": [
+    "Kamet0 arrache un comeback de folie et explose de joie en direct",
+    "Quand Kamet0 réalise un comeback improbable en plein live"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 86,
+    "releve_utc": "2027-01-02T11:32:40Z"
+   },
+   "live_id": "2975212622",
+   "live_s": 11969
   }
  ]
 }
