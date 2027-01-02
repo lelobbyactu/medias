@@ -3163,6 +3163,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T13:34:18Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Anyme023 lâche une blague lunaire sur sa cravate pour déneiger un avion en direct, 6)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/SeductiveSucculentHerringTBCheesePull-Te9LXPmSUGa64PeE",
+      "streamer": "michou",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/TentativeBetterButterflyGrammarKing-oqDGuSH1N8seO43H",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ClearMushyFishNerfBlueBlaster-l4i049Ujm8gqthrO",
+      "streamer": "kaellyn",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/TenderFrozenGuanacoOMGScoots-zPSyUjDUFIbpjAwJ",
+      "streamer": "anyme023",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/michou/clip/SeductiveSucculentHerringTBCheesePull-Te9LXPmSUGa64PeE",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Yo la team Mission Rediff j'espère que vous allez bien On est actuellement 21h28 j'ai dit Que j'allais envoyer une petite annonce Que j'allais annoncer quelque chose Je suis actuellement en live Il y "
+     },
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/TenderFrozenGuanacoOMGScoots-zPSyUjDUFIbpjAwJ",
+      "note": 6,
+      "rire_s": 1.9,
+      "parole": "si votre commandant de bord, je vais utiliser ma cravate pour déneiger les roues de l'avion, je reviens tout de suite ! Non, non, mais là, on n'est pas bon du tout. Attends, mais comment je restart dé"
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/ClearMushyFishNerfBlueBlaster-l4i049Ujm8gqthrO",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "Quels sont les supermercats plus rapides dans les USA ? Merci, Merci beaucoup, je vois. Oh oui, la nourriture, la nourriture est rapide. Ah ouais, l'Action Lidl, j'avais complètement zappé, mais j'ai "
+     },
+     {
+      "url": "https://www.twitch.tv/kaellyn/clip/TentativeBetterButterflyGrammarKing-oqDGuSH1N8seO43H",
+      "note": 3,
+      "rire_s": 0.5,
+      "parole": "toasters a lot? I don't know if french people use them a lot. a des toasters? Auchan ça doit être moins cher mais j'ai pas d'Auchan à goûter. Good good Valadienne. Clavier sourire et j'ai pas eu mon c"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17830,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
