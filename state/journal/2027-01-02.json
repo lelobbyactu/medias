@@ -2048,6 +2048,47 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T03:02:15Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 1 lus\nFile : RAS\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 1,
+    "collecte_partielle": false,
+    "clips_ecoutes": 1,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/shinii/clip/PowerfulSavoryFungusKappaClaus-2yDTG0GKhm6gEeYG",
+      "streamer": "shinii",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/shinii/clip/PowerfulSavoryFungusKappaClaus-2yDTG0GKhm6gEeYG",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "dieu c'est quoi ça c'est quoi ça wesh de là frimo c'est quoi ça c'est quoi cette dinguerie frère peux pas jouer voilà gros je sais pas si t'es une guêpe y a un truc putain pardon"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16355,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
