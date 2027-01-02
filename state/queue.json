@@ -761,12 +761,13 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2026-12-29T03:32:22Z"
-   }
+   },
+   "closed_at_utc": "2027-01-02T02:32:43Z"
   },
   {
    "id": "c-20261229-0902-chowh1-pete-cable-butin-adversaires-2026",
@@ -1074,45 +1075,6 @@
    },
    "live_id": "2971377412",
    "live_s": 2405
-  },
-  {
-   "id": "c-20261229-1935-kamet0-realise-joueur-plus-bete-direct-2",
-   "added_at_utc": "2026-12-29T19:35:52Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Kamet0 stoppe tout en direct en réalisant qu'il a été le joueur le plus bête de l'histoire",
-   "topic_key": "kamet0-realise-joueur-plus-bete-direct-2026-12-24",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
-   "source_time_utc": "2026-12-24T02:08:18Z",
-   "expires_at_utc": "2026-12-31T02:08:18Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "kamet0"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/SneakyFlaccidLocustKappaPride-fqXC9_JYSQF0mnGL",
-   "media_repo_path": "",
-   "angle": "Kamet0 s'arrête net en plein live et confesse qu'il vient d'être le mec le plus con de l'histoire",
-   "titles": [
-    "Kamet0 s'arrête net en direct et réalise qu'il vient de faire la pire dinguerie",
-    "Quand Kamet0 réalise qu'il est le joueur le plus con de l'histoire"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 439,
-    "releve_utc": "2026-12-29T19:35:23Z"
-   },
-   "live_id": "2967070967",
-   "live_s": 19033,
-   "closed_at_utc": "2026-12-31T02:32:27Z"
   },
   {
    "id": "c-20261229-2233-chowh1-course-poursuite-bordel-direct-20",
@@ -4643,14 +4605,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 300,
     "releve_utc": "2027-01-02T02:02:54Z"
    },
    "live_id": "2973444605",
-   "live_s": 838
+   "live_s": 838,
+   "closed_at_utc": "2027-01-02T02:32:43Z"
+  },
+  {
+   "id": "c-20270102-0232-michou-annonce-map-fortnite-inedite-2026",
+   "added_at_utc": "2027-01-02T02:32:43Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "Michou annonce la sortie de sa map Fortnite inédite en direct",
+   "topic_key": "michou-annonce-map-fortnite-inedite-2026-12",
+   "origin": "michou",
+   "source_tweet": "https://www.twitch.tv/michou/clip/TawdrySwissStarDatBoi-8AxpZG3kkB4y6Wak",
+   "primary_source": "https://www.twitch.tv/michou/clip/TawdrySwissStarDatBoi-8AxpZG3kkB4y6Wak",
+   "source_time_utc": "2026-12-28T21:05:24Z",
+   "expires_at_utc": "2026-12-30T09:05:24Z",
+   "fiabilite": "🟢",
+   "score": 6,
+   "mentions": [
+    "michou"
+   ],
+   "media_url": "https://www.twitch.tv/michou/clip/TawdrySwissStarDatBoi-8AxpZG3kkB4y6Wak",
+   "media_repo_path": "",
+   "angle": "Michou annonce en direct le lancement de sa propre map Fortnite mode pillard avec sa communauté",
+   "titles": [
+    "Michou annonce la sortie de sa propre map Fortnite en direct",
+    "Michou dévoile sa map Fortnite inédite et lance des parties avec ses abonnés"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 710,
+    "releve_utc": "2027-01-02T02:32:41Z"
+   },
+   "live_id": "2971423231",
+   "live_s": 4761
   }
  ]
 }
