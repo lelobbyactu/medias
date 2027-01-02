@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.91,0:00:12.43,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}BELLE !{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.43,0:00:12.81,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ÇA{\c&HFFFFFF&} ÇA CLIPE ÇA, ÇA
+Dialogue: 0,0:00:12.81,0:00:12.83,Sub,,0,0,0,,{\pos(540,940)}ÇA {\c&H3DFFF2&}ÇA{\c&HFFFFFF&} CLIPE ÇA, ÇA
+Dialogue: 0,0:00:12.83,0:00:13.03,Sub,,0,0,0,,{\pos(540,940)}ÇA ÇA {\c&H3DFFF2&}CLIPE{\c&HFFFFFF&} ÇA, ÇA
+Dialogue: 0,0:00:13.03,0:00:13.35,Sub,,0,0,0,,{\pos(540,940)}ÇA ÇA CLIPE {\c&H3DFFF2&}ÇA,{\c&HFFFFFF&} ÇA
+Dialogue: 0,0:00:13.35,0:00:13.67,Sub,,0,0,0,,{\pos(540,940)}ÇA ÇA CLIPE ÇA, {\c&H3DFFF2&}ÇA{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.67,0:00:14.55,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}CLIP.{\c&HFFFFFF&}
