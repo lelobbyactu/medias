@@ -2416,6 +2416,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T08:32:13Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/EphemeralInterestingWaterKappaClaus-I_bINbksw-mYDJjg",
+      "streamer": "stizo_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/zerator_247/clip/ModernSecretiveAniseTwitchRPG-qUeF5Wzqv0pCl11c",
+      "streamer": "zerator_247",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/stizo_/clip/EphemeralInterestingWaterKappaClaus-I_bINbksw-mYDJjg",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "T'attends, t'attends. Encore, encore. Va dessus, frère."
+     },
+     {
+      "url": "https://www.twitch.tv/zerator_247/clip/ModernSecretiveAniseTwitchRPG-qUeF5Wzqv0pCl11c",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Je me remouche il se passe quoi avec les subs peut faire des donations multiples de subs alors c'est incroyable y'a rien c'est que de l'air c'est que de l'air y'a rien du tout Y'a rien y'a rien du tou"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16707,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
