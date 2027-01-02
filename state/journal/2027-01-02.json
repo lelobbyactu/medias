@@ -1610,6 +1610,83 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T00:33:55Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : SAMIHMIDOU réagit en direct au passage difficile de Lailouch ces dernières 24 heures et appelle son chat à lui envoyer de la force, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/SleepyDaintyPeachPastaThat-Ew_K6v4x5fhJv5la",
+      "streamer": "rocky_",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CarelessBlatantPorpoiseKappa-CTZ8wxYlNpwXZywZ",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/samihmidou/clip/AmazonianFantasticOysterBCWarrior-tqVob9DViqaC65pB",
+      "streamer": "samihmidou",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Soutien de SAMIHMIDOU à Lailouch",
+      "tweets": 1,
+      "reactions": 1,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/joueur_du_grenier/clip/EnticingAmazonianClipsdadBlargNaut-SgKFR4DXQUdG9HTJ",
+      "note": null,
+      "rire_s": 0.5,
+      "parole": "Oh, vous pourriez dire que vous y étiez ! Vous pourriez dire que quand j'ai déjà fertilisé un ovule, vous y étiez ! Ah oui ! Au bout ! Au bout ! Ah ! toi !"
+     },
+     {
+      "url": "https://www.twitch.tv/rocky_/clip/SleepyDaintyPeachPastaThat-Ew_K6v4x5fhJv5la",
+      "note": 4,
+      "rire_s": 3.9,
+      "parole": "Attention, parce que les fulgurances, on connaît. Il y a Wharton, il y a le mec du sporting. Mais il y a aussi Yamal, il y a aussi Pina, il y a aussi Viti. S'il te plaît. Un petit cadeau de Noël. Vien"
+     },
+     {
+      "url": "https://www.twitch.tv/samihmidou/clip/AmazonianFantasticOysterBCWarrior-tqVob9DViqaC65pB",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "Les gars, s'il y en a, évidemment, je le dis, s'il y en a, vous voulez faire les choses bien, envoyez de la force, surtout envoyez des messages de soutien. Parce que ce que Lailouch a traversé ces der"
+     },
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/CarelessBlatantPorpoiseKappa-CTZ8wxYlNpwXZywZ",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "right, c'mon. Keep it going. Keep it going. Remember the Sergeant Winter Truck from Chapter 3? should have it back for every Winterfest. We did some good memes with Sergeant Winters. Everything's relo"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17797,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
