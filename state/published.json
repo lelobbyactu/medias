@@ -5015,7 +5015,7 @@
   },
   {
    "id": "0158-01_01_2027-Clips",
-   "status": "a_juger",
+   "status": "valide",
    "type": "reel",
    "topic": "Squeezie découvre Michou dans GTA 6 et s'enflamme sur son son YouTubeur",
    "origin": "squeezie",
@@ -5054,13 +5054,14 @@
     "raison_169": ""
    },
    "juge_claude": {
-    "verdict": "v2",
-    "raison": "Titre trompeur : Michou n'est pas dans GTA 6, c'est Squeezie qui lance son morceau (« ma transition était exceptionnelle »). 42 s sans sous-titres avant la chute, fin coupée en pleine phrase.",
+    "verdict": "ok",
+    "raison": "V2 conforme : extrait 28-49 s, phrase « Moitié d'entre vous » sous-titrée, titre corrigé incrusté, webcam entière ; Squeezie + Michou + GTA 6, chute claire",
     "note": "",
-    "utc": "2027-01-01T12:43:51Z",
-    "consignes": "Début du clip à 28 s, fin à 49 s (juste après « ma transition, elle était exceptionnelle »). Garder le format 9:16, la webcam et les sous-titres. Sous-titrer aussi la phrase de 38 à 43 s (« Moitié d'entre vous, je le jure, qui était en mode quoi ? »), absente de la V1. Utiliser le titre corrigé."
+    "utc": "2027-01-02T12:43:18Z"
    },
-   "version": 2
+   "version": 2,
+   "validated_at_utc": "2027-01-02T12:43:18Z",
+   "valide_par": "juge"
   },
   {
    "id": "0159-02_01_2027-Clips",
