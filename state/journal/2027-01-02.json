@@ -2742,6 +2742,99 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T11:03:25Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 5 lus\nFile : +2 (dont 0 à sourcer ; meilleur : Domingo réagit en direct au chiffre d'affaires colossal de la vidéo Squid Game de MrBeast, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 5,
+    "collecte_partielle": false,
+    "clips_ecoutes": 5,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/OriginalTallTurnipPrimeMe-PjRwpX0Rx4VSUHAb",
+      "streamer": "voltariux",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/tanguyvertir/clip/QuaintTacitClamUWot-Aafr7Wyidlkx3b5I",
+      "streamer": "tanguyvertir",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/ThankfulGoodChickenAMPEnergy-NtLLPtt7gzFgeN3Y",
+      "streamer": "yann",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
+      "streamer": "domingo",
+      "retenu": true
+     },
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/HelplessTalentedAnteaterStrawBeary-3lpysLn8cTL7inK6",
+      "streamer": "mynthos",
+      "retenu": true
+     }
+    ],
+    "tendances": [
+     {
+      "sujet": "Chiffres de MrBeast sur Squid Game commentés par Domingo",
+      "tweets": 1,
+      "reactions": 50,
+      "meilleur_tweet": "",
+      "resultat": "en file"
+     }
+    ],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mynthos/clip/HelplessTalentedAnteaterStrawBeary-3lpysLn8cTL7inK6",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Je l'ai volé ! Est-ce que le jeu... Alors attendez ! Est-ce que le jeu est bien ? Oh ! J'en demandais pas tant !"
+     },
+     {
+      "url": "https://www.twitch.tv/domingo/clip/OnerousHorribleStarRuleFive-yall9DCJnVg5W-Rx",
+      "note": 7,
+      "rire_s": 0.0,
+      "parole": "en plus on va se mater ensemble Squid Game le truc, c'est un peu l'idée d'ailleurs je crois que son épisode Squid Game YouTube il a fait un milliard de vues je crois que ça a fait un milliard de vues,"
+     },
+     {
+      "url": "https://www.twitch.tv/voltariux/clip/OriginalTallTurnipPrimeMe-PjRwpX0Rx4VSUHAb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "La beast ! Juste une bête !"
+     },
+     {
+      "url": "https://www.twitch.tv/tanguyvertir/clip/QuaintTacitClamUWot-Aafr7Wyidlkx3b5I",
+      "note": 4,
+      "rire_s": 0.5,
+      "parole": "Allez. Oh, mais frère ! Mais frère ! Mais c'est quoi ce mate ? Mais c'est quoi ce mate ? Paf, le brisiquette sur la tranche ! Et derrière, il m'empêche de prendre le ballon !"
+     },
+     {
+      "url": "https://www.twitch.tv/yann/clip/ThankfulGoodChickenAMPEnergy-NtLLPtt7gzFgeN3Y",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "ne diffèrent pas en fonction De amoureux Des deux toccards Enfin De Lulu et du toccard Je pense que ça diffère Vu que moi Ils ne seront pas amoureux Oh putain de merde Ils seront juste des bons potes "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18277,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
