@@ -1556,6 +1556,60 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T00:02:26Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : +0 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe font péter pour 10 000 dollars de feux d'artifice en direct de Miami pour le Nouvel An, 6)\nAjoutés à un sujet déjà en file : c-20270101-1332-jltomy-10000-dollars-feux-artifice-miami\nÉcartés journalisés : 1",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/InspiringNeighborlyCrabDatSheffy-SpM_ZpbJQHj5D7rb",
+      "streamer": "antoinedaniel",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PluckyLivelyOilUWot-bKbPrA4aSjHjCpvD",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/PluckyLivelyOilUWot-bKbPrA4aSjHjCpvD",
+      "note": 6,
+      "rire_s": 0.0,
+      "parole": "Bonne année Thomas !"
+     },
+     {
+      "url": "https://www.twitch.tv/antoinedaniel/clip/InspiringNeighborlyCrabDatSheffy-SpM_ZpbJQHj5D7rb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "C'est un jeu de foot très très cool, c'est fait par les gens qui ont fait fou, je sais pas si tu vois ce que c'est Ah oui, si fou, je vois bien sûr Et bah c'est, moi j'ai trouvé ça très dur à prendre "
+     }
+    ],
+    "file_fusions": [
+     "c-20270101-1332-jltomy-10000-dollars-feux-artifice-miami"
+    ],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17020,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
