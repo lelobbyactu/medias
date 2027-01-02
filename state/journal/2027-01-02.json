@@ -2334,6 +2334,26 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2027-01-02T07:23:10Z",
+   "tache": "production",
+   "rapport": "2 vidéo(s) envoyée(s)\n🔧 V2 du juge 0158-01_01_2027-Clips : 9:16\n✅ SkyrrozTV rentre un *shoot* totalement irréel · 9:16 · 7/10 · file · au juge Claude\n✅ JL Tomy tente une *cascade* en plein Miami · 16:9 · 8/10 · file · au juge Claude\nFile : {\"en_attente\": 58, \"pris\": 0, \"publie\": 0, \"expire\": 39, \"ecarte\": 13}",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "envoyes": 2,
+    "ecartes": 0,
+    "gemini": {
+     "appels": 6,
+     "tokens": 26480,
+     "modeles": {
+      "gemini-flash-lite-latest": 4,
+      "gemini-3.6-flash": 1,
+      "gemini-3.5-flash": 1
+     }
+    }
+   }
   }
  ]
 }
