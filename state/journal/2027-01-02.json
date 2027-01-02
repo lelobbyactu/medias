@@ -2679,6 +2679,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T10:32:45Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : RAS\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/StrangeLazyCattleFreakinStinkin-w3H3BJrR6gKL6R2p",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/ImportantTenderGerbilMau5-MCrbCamaSCr-DgRD",
+      "streamer": "payriixx",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/LightFurryJellyfishSSSsss-14EWsIPUAfoBLlcR",
+      "streamer": "payriixx",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/ImportantTenderGerbilMau5-MCrbCamaSCr-DgRD",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "dommage le rebond de Ceiling ! Hop là ! Fake ! Saut ! Double saut ! Je passe en haut ! Je vais jouer à Fifty ! Fifty ! Dommage ! Je suis là ! Là je me remets dedans les gars ! Fake ! Fake ! Fake ! un "
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/StrangeLazyCattleFreakinStinkin-w3H3BJrR6gKL6R2p",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "ta gueule, c'est les messages qui me font rire dans le chat. Toi, ça fait ta gueule. Putain... J'allais triple pop ! Wesh, il est éteint ! Ouais là, Jivita il a raison par contre. T'es éteint là. Ouah"
+     },
+     {
+      "url": "https://www.twitch.tv/payriixx/clip/LightFurryJellyfishSSSsss-14EWsIPUAfoBLlcR",
+      "note": 2,
+      "rire_s": 0.0,
+      "parole": "marche que sur Twitch, il y a la commande que sur Twitch, on ne peut pas la mettre sur Tiktok Donc ceux qui veulent mes settings, vous allez sur Twitch et vous tapez point escamazon settings Vous avez"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17226,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
