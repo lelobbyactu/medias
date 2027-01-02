@@ -158,45 +158,6 @@
    "closed_at_utc": "2026-12-31T14:33:34Z"
   },
   {
-   "id": "c-20261226-2104-kamet0-dialogues-star-wars-reactions-dir",
-   "added_at_utc": "2026-12-26T21:04:37Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Kamet0 découvre les dialogues de Star Wars et réagit en direct",
-   "topic_key": "kamet0-dialogues-star-wars-reactions-direct-2026-12-24",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
-   "source_time_utc": "2026-12-24T01:26:31Z",
-   "expires_at_utc": "2026-12-31T01:26:31Z",
-   "fiabilite": "🟢",
-   "score": 6,
-   "mentions": [
-    "kamet0"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/SingleUninterestedTildeWutFace-8Tv7T8RDbrXtEbFT",
-   "media_repo_path": "",
-   "angle": "Kamet0 réagit avec humour aux dialogues romantiques de Star Wars en plein live",
-   "titles": [
-    "Kamet0 hurle de rire en écoutant les dialogues romantiques de Star Wars",
-    "Quand Kamet0 découvre les punchlines de Star Wars en direct"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "expire",
-   "note": "",
-   "stats": {
-    "vues": 368,
-    "releve_utc": "2026-12-26T21:04:31Z"
-   },
-   "live_id": "2967070967",
-   "live_s": 16684,
-   "closed_at_utc": "2026-12-31T01:32:56Z"
-  },
-  {
    "id": "c-20261227-0702-kamet0-conseille-obi-wan-star-wars-2026",
    "added_at_utc": "2026-12-27T07:02:52Z",
    "found_by": "sources:twitch_clip",
@@ -4652,6 +4613,44 @@
    },
    "live_id": "2974177756",
    "live_s": 25908
+  },
+  {
+   "id": "c-20270102-0203-rebeudeter-nouvelle-chaine-visuelle-cafe",
+   "added_at_utc": "2027-01-02T02:03:52Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "RebeuDeter annonce le lancement d'une nouvelle chaîne 100% visuelle et tacle gentiment la marque de café de Maxime",
+   "topic_key": "rebeudeter-nouvelle-chaine-visuelle-cafe-maxime-2026-12",
+   "origin": "rebeudeter",
+   "source_tweet": "https://www.twitch.tv/rebeudeter/clip/BraveJoyousClintmullinsTwitchRPG-rI6sDyl8JGDjt0vF",
+   "primary_source": "https://www.twitch.tv/rebeudeter/clip/BraveJoyousClintmullinsTwitchRPG-rI6sDyl8JGDjt0vF",
+   "source_time_utc": "2026-12-30T21:16:44Z",
+   "expires_at_utc": "2027-01-01T09:16:44Z",
+   "fiabilite": "🟢",
+   "score": 8,
+   "mentions": [
+    "rebeudeter"
+   ],
+   "media_url": "https://www.twitch.tv/rebeudeter/clip/BraveJoyousClintmullinsTwitchRPG-rI6sDyl8JGDjt0vF",
+   "media_repo_path": "",
+   "angle": "RebeuDeter balance ses gros projets pour l'année, annonce une nouvelle chaîne 100% visuelle et lâche une pique sur les marques de café.",
+   "titles": [
+    "RebeuDeter annonce une nouvelle chaîne 100% visuelle et tacle les marques de café",
+    "« Tout le monde va lancer une marque » : RebeuDeter balance sur ses futurs projets"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 300,
+    "releve_utc": "2027-01-02T02:02:54Z"
+   },
+   "live_id": "2973444605",
+   "live_s": 838
   }
  ]
 }
