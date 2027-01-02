@@ -5105,13 +5105,31 @@
   },
   {
    "id": "0160-02_01_2027-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "JL Tomy et son équipe paniquent et s'embrouillent en direct de Miami",
    "origin": "jltomy",
    "source_tweet": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
    "queue_id": "c-20270101-1833-jltomy-embrouille-panique-miami-2027-01",
-   "reserved_at_utc": "2027-01-02T07:22:16Z"
+   "reserved_at_utc": "2027-01-02T07:22:16Z",
+   "clip": {
+    "url": "https://www.twitch.tv/jltomy/clip/HelpfulFilthyCrabsCurseLit-TeR5NfhF947Gbg-v",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "jltomy-embrouille-panique-miami-2027-01",
+   "expires_at_utc": "2027-01-02T17:21:24Z",
+   "nature": "evenement",
+   "proposed_at_utc": "2027-01-02T07:23:07Z",
+   "titre": "JL Tomy tente une *cascade* en plein Miami",
+   "legende": "En plein Subathon à Miami, le test de la toupie s'est terminé directement au sol. Tu aurais réussi à rester debout ?\n\nClip : twitch.tv/jltomy\n\n#jltomy #subathon #miami #twitchfr #irl",
+   "titres_alt": [
+    "Le Subathon à Miami part *totalement* en vrille",
+    "Elle s'effondre en plein *live* avec JL Tomy"
+   ],
+   "judge_score": "8/10",
+   "format": "16:9",
+   "garde_fou": "SECOURS"
   }
  ]
 }
