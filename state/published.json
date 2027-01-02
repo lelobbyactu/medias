@@ -5065,7 +5065,7 @@
   },
   {
    "id": "0159-02_01_2027-Clips",
-   "status": "a_juger",
+   "status": "ecarte_juge",
    "type": "reel",
    "topic": "SkyrrozTV pète un câble en direct après un bug visuel et un événement inattendu",
    "origin": "skyrroztv",
@@ -5102,7 +5102,14 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "non",
+    "raison": "Le tir annoncé ne se voit pas (cible invisible dans les arbres), puis 8 s de remplissage ; sous-titres du live en double avec les nôtres et compteur 67/75 coupé sur la webcam",
+    "note": "",
+    "utc": "2027-01-02T12:43:21Z"
+   },
+   "note": "Le tir annoncé ne se voit pas (cible invisible dans les arbres), puis 8 s de remplissage ; sous-titres du live en double avec les nôtres et compteur 67/75 coupé sur la webcam"
   },
   {
    "id": "0160-02_01_2027-Clips",
