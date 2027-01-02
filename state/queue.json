@@ -795,14 +795,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 306,
     "releve_utc": "2026-12-29T16:03:24Z"
    },
    "live_id": "2969117089",
-   "live_s": 18748
+   "live_s": 18748,
+   "closed_at_utc": "2027-01-02T12:34:03Z"
   },
   {
    "id": "c-20261229-1733-ponce-bug-bouton-panique-direct-2026-12",
@@ -1936,96 +1937,6 @@
    "closed_at_utc": "2027-01-01T07:09:26Z"
   },
   {
-   "id": "c-20261231-0832-kamet0-s-emballe-version-remasterisee-di",
-   "added_at_utc": "2026-12-31T08:32:55Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "gameplay",
-   "topic": "Kamet0 pète un plomb et s'emballe totalement sur une version remasterisée",
-   "topic_key": "kamet0-s-emballe-version-remasterisee-direct-2026-12",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
-   "source_time_utc": "2026-12-31T02:00:19Z",
-   "expires_at_utc": "2027-01-07T02:00:19Z",
-   "fiabilite": "🟢",
-   "score": 7,
-   "mentions": [
-    "kamet0"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
-   "media_repo_path": "",
-   "angle": "Kamet0 exulte en direct sur un remaster et balance une grosse ref",
-   "titles": [
-    "Il pète un câble en direct en découvrant un remaster inattendu",
-    "La réaction démesurée de Kamet0 sur une séquence culte"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 4.0/10 : Critère éliminatoire strict : extrait de film sous copyright (Star Wars / Disney) proscrit par la charte et note largement sous le seuil.",
-   "stats": {
-    "vues": 92,
-    "releve_utc": "2026-12-31T08:32:53Z"
-   },
-   "live_id": "2973419057",
-   "live_s": 19551,
-   "taken_at_utc": "2026-12-31T12:21:07Z",
-   "clip": {
-    "url": "https://www.twitch.tv/kamet0/clip/CarefulDepressedShieldKeyboardCat-CirYdfXAKzgrgqcK",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-31T12:28:30Z"
-  },
-  {
-   "id": "c-20261231-1003-antoinedaniel-annonce-inutile-direct-202",
-   "added_at_utc": "2026-12-31T10:03:02Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "AntoineDaniel réagit en direct à une annonce tant attendue et lâche qu'elle ne sert à rien",
-   "topic_key": "antoinedaniel-annonce-inutile-direct-2026-12",
-   "origin": "antoinedaniel",
-   "source_tweet": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
-   "primary_source": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
-   "source_time_utc": "2026-12-30T22:37:24Z",
-   "expires_at_utc": "2027-01-01T10:37:24Z",
-   "fiabilite": "🟢",
-   "score": 8,
-   "mentions": [
-    "antoinedaniel"
-   ],
-   "media_url": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
-   "media_repo_path": "",
-   "angle": "AntoineDaniel balance en direct sur une annonce inutile avec plusieurs clippeurs au même moment",
-   "titles": [
-    "AntoineDaniel découvre l'annonce tant attendue et lâche qu'elle ne sert à rien",
-    "« Elle ne sert à rien » : AntoineDaniel dépité en direct face à une grosse annonce"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 3.0/10 : Moment anecdotique sur un jeu de pousse-pièces avec une source à 82 vues sans aucune traction ni demande du public français.",
-   "stats": {
-    "vues": 82,
-    "releve_utc": "2026-12-31T10:03:00Z"
-   },
-   "live_id": "2973319634",
-   "live_s": 13874,
-   "taken_at_utc": "2026-12-31T12:11:17Z",
-   "clip": {
-    "url": "https://www.twitch.tv/antoinedaniel/clip/WanderingPlayfulShallotTriHard-E-5jhm9xuSYQLpU6",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-31T12:12:20Z"
-  },
-  {
    "id": "c-20261231-1003-locklear-sauna-partie-direct-2026-12",
    "added_at_utc": "2026-12-31T10:03:02Z",
    "found_by": "sources:twitch_clip",
@@ -2069,52 +1980,6 @@
     "dur": null
    },
    "closed_at_utc": "2027-01-01T12:20:01Z"
-  },
-  {
-   "id": "c-20261231-1033-kamet0-star-wars-rejoue-scene-culte-2026",
-   "added_at_utc": "2026-12-31T10:33:20Z",
-   "found_by": "sources:twitch_clip",
-   "type": "clip",
-   "nature": "evenement",
-   "topic": "Kamet0 s'enflamme en direct et rejoue une scène culte de Star Wars après avoir détesté la saga pendant 6 ans",
-   "topic_key": "kamet0-star-wars-rejoue-scene-culte-2026-12",
-   "origin": "kamet0",
-   "source_tweet": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
-   "primary_source": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
-   "source_time_utc": "2026-12-30T22:50:38Z",
-   "expires_at_utc": "2027-01-01T10:50:38Z",
-   "fiabilite": "🟢",
-   "score": 8,
-   "mentions": [
-    "kamet0",
-    "twitch"
-   ],
-   "media_url": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
-   "media_repo_path": "",
-   "angle": "Kamet0 avoue avoir passé 6 ans à dire que Star Wars 'puait sa grand-mère' avant de finir par binge-watcher la saga en stream et de s'enflammer complètement, avec plusieurs clippeurs au même moment.",
-   "titles": [
-    "Il a insulté Star Wars pendant 6 ans avant de finir totalement matrixé en direct",
-    "Quand tu passes de 'ça pue' à rejouer les scènes cultes de Star Wars en live"
-   ],
-   "checks": [],
-   "photo_needed": "",
-   "a_sourcer": false,
-   "pistes": "",
-   "status": "ecarte",
-   "note": "juge Gemini 3.0/10 : Critère éliminatoire strict sur les extraits de films protégés par le droit d'auteur (Star Wars), couplé à une absence quasi-totale de parole du streamer pendant 50 secondes et un",
-   "stats": {
-    "vues": 84,
-    "releve_utc": "2026-12-31T10:33:15Z"
-   },
-   "live_id": "2973419057",
-   "live_s": 8240,
-   "taken_at_utc": "2026-12-31T12:01:39Z",
-   "clip": {
-    "url": "https://www.twitch.tv/kamet0/clip/ZealousCrepuscularWolverineDxAbomb-2g40ak1n3IokEUSJ",
-    "offset": 0,
-    "dur": null
-   },
-   "closed_at_utc": "2026-12-31T12:11:15Z"
   },
   {
    "id": "c-20261231-1136-antoinedaniel-bully-chat-direct-2026-12",
@@ -3968,14 +3833,15 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 539,
     "releve_utc": "2027-01-02T01:32:52Z"
    },
    "live_id": "2974177756",
-   "live_s": 25908
+   "live_s": 25908,
+   "closed_at_utc": "2027-01-02T12:34:03Z"
   },
   {
    "id": "c-20270102-0203-rebeudeter-nouvelle-chaine-visuelle-cafe",
@@ -4359,6 +4225,44 @@
    },
    "live_id": "2971482895",
    "live_s": 12099
+  },
+  {
+   "id": "c-20270102-1234-jltomy-embrouille-pieds-fou-rire-miami-2",
+   "added_at_utc": "2027-01-02T12:34:03Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "evenement",
+   "topic": "JL Tomy et son équipe s'embrouillent et partent en fou rire en direct de Miami sur des attrapages de pieds",
+   "topic_key": "jltomy-embrouille-pieds-fou-rire-miami-2026-12",
+   "origin": "jltomy",
+   "source_tweet": "https://www.twitch.tv/jltomy/clip/EncouragingUnusualTarsierKeyboardCat-VkztZU2-Gtkknl_v",
+   "primary_source": "https://www.twitch.tv/jltomy/clip/EncouragingUnusualTarsierKeyboardCat-VkztZU2-Gtkknl_v",
+   "source_time_utc": "2026-12-26T13:53:50Z",
+   "expires_at_utc": "2026-12-28T01:53:50Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "jltomy"
+   ],
+   "media_url": "https://www.twitch.tv/jltomy/clip/EncouragingUnusualTarsierKeyboardCat-VkztZU2-Gtkknl_v",
+   "media_repo_path": "",
+   "angle": "JL Tomy et son équipe se clashent et partent en fou rire total en direct de Miami à propos de pieds attrapés et de faux combats",
+   "titles": [
+    "JL Tomy et son équipe partent en fou rire total sur des attrapages de pieds en direct de Miami",
+    "Embrouille lunaire et fou rire général en plein live de JL Tomy à Miami"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 385,
+    "releve_utc": "2027-01-02T12:33:38Z"
+   },
+   "live_id": "2969117089",
+   "live_s": 24290
   }
  ]
 }
