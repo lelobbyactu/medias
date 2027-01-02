@@ -1687,6 +1687,80 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T01:03:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 4 lus\nFile : +1 (dont 0 à sourcer ; meilleur : MasterSnakou panique en direct en découvrant un texte complètement délirant généré par ChatGPT, 7)\nÉcartés journalisés : 3",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 4,
+    "collecte_partielle": false,
+    "clips_ecoutes": 4,
+    "clips_gros_rire": 2,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousCourageousGuanacoVoteYea-vhRh8XTc8rktKcRc",
+      "streamer": "chowh1",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/lezaaaayz/clip/GiftedConfidentGarlicTBTacoRight-m6Pm9Fm1HtDYFRWk",
+      "streamer": "lezaaaayz",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/OptimisticWittyBubbleteaNinjaGrumpy-HS6ABSX5GlraAUv5",
+      "streamer": "marex",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+      "streamer": "mastersnakou",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+      "note": 7,
+      "rire_s": 3.4,
+      "parole": "une prétendue guérison le fils de pute a étranglé les anciens ont bloqué l'adjuvant le shérif le décès a été maquillé en fièvre mais le journaliste et qu'est-ce qu'il est arrivé frérot là ? Il s'est f"
+     },
+     {
+      "url": "https://www.twitch.tv/chowh1/clip/LitigiousCourageousGuanacoVoteYea-vhRh8XTc8rktKcRc",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Tu les fight ? On les fight ou pas ? J'ai grenade Les deux craques Suck my dick bitch Excuse moi t'es où ? Putain de merde bien joué les gars"
+     },
+     {
+      "url": "https://www.twitch.tv/lezaaaayz/clip/GiftedConfidentGarlicTBTacoRight-m6Pm9Fm1HtDYFRWk",
+      "note": 3,
+      "rire_s": 2.4,
+      "parole": "sûr qu'il frappe là ? oui mais non je suis sûr qu'il frappe Aidez-moi ! que c'est sexuel ? Non c'est pas sexuel Vous êtes sûr c'est pas sexuel ? Je te jure c'est sexuel je la ken"
+     },
+     {
+      "url": "https://www.twitch.tv/marex/clip/OptimisticWittyBubbleteaNinjaGrumpy-HS6ABSX5GlraAUv5",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "le T4, prends-le hein ! Moi tu vas le lavo ? Vas-y !"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17660,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
