@@ -5170,7 +5170,20 @@
    ],
    "judge_score": "7/10",
    "format": "9:16",
-   "garde_fou": "OK"
+   "garde_fou": "OK",
+   "gemini": {
+    "comprehension": "Kameto et Bibi font une course en duo sur la neige reliés par un câble et dépassent leurs adversaires sur la ligne d'arrivée avant d'exploser de joie.",
+    "raison": "Clip court de 20 s avec un top streamer de la liste blanche et une fin très satisfaisante sur le fil.",
+    "grille": {
+     "demande": 1,
+     "nom_sujet": 2,
+     "accroche": 2,
+     "titre": 2,
+     "ajustements": 0
+    },
+    "avertissement": "",
+    "raison_169": ""
+   }
   }
  ]
 }
