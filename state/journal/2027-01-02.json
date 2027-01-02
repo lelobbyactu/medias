@@ -3111,6 +3111,58 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T13:02:51Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 2 lus\nFile : RAS\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 2,
+    "collecte_partielle": false,
+    "clips_ecoutes": 2,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AliveLightSoymilkStrawBeary-TgQqN2ownTF6rUjv",
+      "streamer": "nickeh30",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/CarefulCooperativeDogeTheThing-b4DgpsNyBnC-pQqa",
+      "streamer": "twiks",
+      "retenu": false
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/nickeh30/clip/AliveLightSoymilkStrawBeary-TgQqN2ownTF6rUjv",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "c'est vrai, c'est vrai, c'est vrai Non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, non, "
+     },
+     {
+      "url": "https://www.twitch.tv/twiks/clip/CarefulCooperativeDogeTheThing-b4DgpsNyBnC-pQqa",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "tuer les deux flics qui étaient sur vous et ensuite ria vateau c'est toujours comme ça tu te mets jamais de bâton les gars faut toucher je le dis faut toucher osez dire que je touche pas osez dire que"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 16924,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
