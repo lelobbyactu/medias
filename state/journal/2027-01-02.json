@@ -3015,6 +3015,102 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T12:34:09Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 6 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe s'embrouillent et partent en fou rire en direct de Miami sur des attrapages de pieds, 7)\nÉcartés journalisés : 5",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 6,
+    "collecte_partielle": false,
+    "clips_ecoutes": 6,
+    "clips_gros_rire": 3,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/VibrantColdbloodedOxKeepo-00WNrJXp7K8Gs824",
+      "streamer": "anyme023",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/PlacidAffluentSnoodHotPokket-v_iI8uHSNjMk0Fz1",
+      "streamer": "alderiate",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RoughCleanBubbleteaKappaRoss-ws9pbNU3NvW1V1BT",
+      "streamer": "annlins",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/maatm/clip/AlertPuzzledCodGrammarKing-YMmi-NYx2jl4bI1v",
+      "streamer": "maatm",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/raphael_biehler/clip/SpoopyPleasantToothM4xHeh-puoy0zVA80SzGpwf",
+      "streamer": "raphael_biehler",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EncouragingUnusualTarsierKeyboardCat-VkztZU2-Gtkknl_v",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/anyme023/clip/VibrantColdbloodedOxKeepo-00WNrJXp7K8Gs824",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": ""
+     },
+     {
+      "url": "https://www.twitch.tv/alderiate/clip/PlacidAffluentSnoodHotPokket-v_iI8uHSNjMk0Fz1",
+      "note": 4,
+      "rire_s": 3.4,
+      "parole": "me terri. Et pendant 30 minutes, je l'entendais à l'étage. Il était là. Pendant 40 minutes avant de lancer le live. Mais vraiment, sans exagérer. Et je jure que c'est vrai. Et ensuite, lance le live. "
+     },
+     {
+      "url": "https://www.twitch.tv/annlins/clip/RoughCleanBubbleteaKappaRoss-ws9pbNU3NvW1V1BT",
+      "note": 4,
+      "rire_s": 7.8,
+      "parole": "Arrête ! Arrête ! Arrête de m'embêter ! Arrête ! Arrête t'es trop drôle ! T'es trop drôle ! Oh qu'est-ce que ça amuse ensemble ! On est trop beaux ! On est trop beaux ! On est trop à couple gaule ! On"
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/EncouragingUnusualTarsierKeyboardCat-VkztZU2-Gtkknl_v",
+      "note": 7,
+      "rire_s": 4.4,
+      "parole": "les pieds de Walid Walid lui attrape les pieds C'est qui Walid ? Nono Putain Nono lui attrape le Elle a le smile jusqu'aux oreilles comment le sourire ? Là t'as Zahma va utiliser ses deux bras pour se"
+     },
+     {
+      "url": "https://www.twitch.tv/raphael_biehler/clip/SpoopyPleasantToothM4xHeh-puoy0zVA80SzGpwf",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "viens complétement de me faire kill là tué Il m'a kill tournée dessus il m'a ignoré t'es que j'ai failli te rentrer dedans gros"
+     },
+     {
+      "url": "https://www.twitch.tv/maatm/clip/AlertPuzzledCodGrammarKing-YMmi-NYx2jl4bI1v",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "J'ai joué 2h à FA18, c'était dingue. FIFA 18, c'était pas l'un des meilleurs, je trouve. Un jeu ZBO."
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 18632,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
