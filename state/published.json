@@ -5064,13 +5064,31 @@
   },
   {
    "id": "0159-02_01_2027-Clips",
-   "status": "en_cours",
+   "status": "a_juger",
    "type": "reel",
    "topic": "SkyrrozTV pète un câble en direct après un bug visuel et un événement inattendu",
    "origin": "skyrroztv",
    "source_tweet": "https://www.twitch.tv/skyrroztv/clip/BombasticCreativeOilPJSugar-9ZjKvvo_Et8yyDpI",
    "queue_id": "c-20270101-2203-skyrroztv-phenomene-aerien-bug-direct-20",
-   "reserved_at_utc": "2027-01-02T07:13:47Z"
+   "reserved_at_utc": "2027-01-02T07:13:47Z",
+   "clip": {
+    "url": "https://www.twitch.tv/skyrroztv/clip/BombasticCreativeOilPJSugar-9ZjKvvo_Et8yyDpI",
+    "offset": 0,
+    "dur": null
+   },
+   "topic_key": "skyrroztv-phenomene-aerien-bug-direct-2027",
+   "expires_at_utc": "2027-01-08T18:30:41Z",
+   "nature": "gameplay",
+   "proposed_at_utc": "2027-01-02T07:16:14Z",
+   "titre": "SkyrrozTV rentre un *shoot* totalement irréel",
+   "legende": "SkyrrozTV vient de caler une balle incroyable à travers le feuillage sur Warzone. Tu aurais réussi ce tir ?\n\nClip : twitch.tv/skyrroztv\n\n#skyrroz #warzone #cod #twitchfr #gaming",
+   "titres_alt": [
+    "SkyrrozTV choque tout son *live* au sniper",
+    "SkyrrozTV *extermine* un joueur à l'aveugle"
+   ],
+   "judge_score": "7/10",
+   "format": "9:16",
+   "garde_fou": "OK"
   }
  ]
 }
