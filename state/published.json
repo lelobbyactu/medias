@@ -5161,7 +5161,7 @@
   },
   {
    "id": "0161-02_01_2027-Clips",
-   "status": "a_juger",
+   "status": "retouche",
    "type": "reel",
    "topic": "Kamet0 explose de joie après un comeback in extremis en direct",
    "origin": "kamet0",
@@ -5198,7 +5198,17 @@
     },
     "avertissement": "",
     "raison_169": ""
-   }
+   },
+   "juge_claude": {
+    "verdict": "v2",
+    "raison": "Bon finish visible et vraie joie de Kameto, mais sous-titres tronqués (« LES BAISE ! »)",
+    "note": "",
+    "utc": "2027-01-02T12:43:27Z",
+    "consignes": "Garder le même extrait (12 s à 32 s), le format 9:16, la webcam et le titre. Corriger les sous-titres : à 4 s de la vidéo (16 s du clip) la phrase est tronquée en « LES BAISE ! », sous-titrer la phrase entière telle qu'elle est dite, ou ne rien afficher si elle n'est pas audible. Sous-titrer aussi ce que Kameto dit après la ligne d'arrivée (24 s à 32 s du clip) si c'est audible."
+   },
+   "demande": "Garder le même extrait (12 s à 32 s), le format 9:16, la webcam et le titre. Corriger les sous-titres : à 4 s de la vidéo (16 s du clip) la phrase est tronquée en « LES BAISE ! », sous-titrer la phrase entière telle qu'elle est dite, ou ne rien afficher si elle n'est pas audible. Sous-titrer aussi ce que Kameto dit après la ligne d'arrivée (24 s à 32 s du clip) si c'est audible.",
+   "demande_par": "juge",
+   "version": 2
   }
  ]
 }
