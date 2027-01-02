@@ -2146,6 +2146,69 @@
      "modeles": {}
     }
    }
+  },
+  {
+   "utc": "2027-01-02T04:33:21Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : Locklear annonce de façon théâtrale à un joueur qu'il vient de gagner 2178 euros tout en lui mettant une pression maximale, 7)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 1,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ScaryHonestButterflyTF2John-VjVf6yxZheAwCFdJ",
+      "streamer": "kamet0",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/shinii/clip/FilthyArborealPanKappaClaus-LbHxZZswZJSaH6wb",
+      "streamer": "shinii",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/MiniatureVivaciousTireNomNom--rYBgvEvP6BKq3Sn",
+      "streamer": "locklear",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/kamet0/clip/ScaryHonestButterflyTF2John-VjVf6yxZheAwCFdJ",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "rien à dire"
+     },
+     {
+      "url": "https://www.twitch.tv/locklear/clip/MiniatureVivaciousTireNomNom--rYBgvEvP6BKq3Sn",
+      "note": 7,
+      "rire_s": 2.4,
+      "parole": "Il a gagné ! Il a gagné ! Il a gagné ! Félicitations, monsieur Loris, vous venez de gagner une somme générationnelle de 2178 euros ! oui, donc, votre somme dépendra si vous tuez le boss. Il n'y a pas "
+     },
+     {
+      "url": "https://www.twitch.tv/shinii/clip/FilthyArborealPanKappaClaus-LbHxZZswZJSaH6wb",
+      "note": 4,
+      "rire_s": 0.0,
+      "parole": "Lilouche, diffuse. Il diffuse, tu le vois, diffuse. Lilouche, tu le vois, diffuse. Il diffuse à gauche, à gauche, Lilouche ! dis-moi, dis-moi, j'arrive pas, j'arrive pas, il y a un problème, j'y arriv"
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17520,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
