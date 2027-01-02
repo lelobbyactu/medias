@@ -1761,6 +1761,69 @@
      }
     }
    }
+  },
+  {
+   "utc": "2027-01-02T01:32:59Z",
+   "tache": "veille",
+   "rapport": "X : pas ce passage\nSources hors X : 3 lus\nFile : +1 (dont 0 à sourcer ; meilleur : JL Tomy et son équipe font péter pour 10 000 dollars de feux d'artifice en direct de Miami pour le Nouvel An, 8)\nÉcartés journalisés : 2",
+   "anomalie": "",
+   "questions": [],
+   "stats": {
+    "tweets_lus": 0,
+    "comptes": 0,
+    "tweets_tendance": 0,
+    "sources_hors_x": 3,
+    "collecte_partielle": false,
+    "clips_ecoutes": 3,
+    "clips_gros_rire": 0,
+    "clips_vus": [
+     {
+      "url": "https://www.twitch.tv/emzedeu/clip/BlitheSillySproutTakeNRG-OkP9fIY8MLFYPtAq",
+      "streamer": "emzedeu",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/HedonisticInnocentKleeANELE-Ige70JPdFzzcibQT",
+      "streamer": "jellal_fitna",
+      "retenu": false
+     },
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticLovelySalsifyNomNom-dL7PAfI8ayc_5nCa",
+      "streamer": "jltomy",
+      "retenu": true
+     }
+    ],
+    "tendances": [],
+    "ecoute": [
+     {
+      "url": "https://www.twitch.tv/jltomy/clip/OptimisticLovelySalsifyNomNom-dL7PAfI8ayc_5nCa",
+      "note": 8,
+      "rire_s": 0.0,
+      "parole": "Même la marche arrière, je crois qu'il y a 800 chevaux dedans, je comprends pas en fait. Le tient, il est pas prêt. Je vous jure, il est pas prêt. On va faire un point de départ zéro. Attends, attends"
+     },
+     {
+      "url": "https://www.twitch.tv/emzedeu/clip/BlitheSillySproutTakeNRG-OkP9fIY8MLFYPtAq",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "t'es revenu au point de départ patiente Banshee patiente Wesh les gars wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh wesh"
+     },
+     {
+      "url": "https://www.twitch.tv/jellal_fitna/clip/HedonisticInnocentKleeANELE-Ige70JPdFzzcibQT",
+      "note": 3,
+      "rire_s": 0.0,
+      "parole": "que t'es avec moi dans la tornade Shikajin suis dedans suis dedans est loin, il est loin le vois ou pas Shikajin ? Tu le vois ou pas Shikajin ? Tu Là il est devant toi pas la mine pour l'instant J'ai "
+     }
+    ],
+    "file_fusions": [],
+    "file_refuses": [],
+    "gemini": {
+     "appels": 1,
+     "tokens": 17648,
+     "modeles": {
+      "gemini-flash-lite-latest": 1
+     }
+    }
+   }
   }
  ]
 }
