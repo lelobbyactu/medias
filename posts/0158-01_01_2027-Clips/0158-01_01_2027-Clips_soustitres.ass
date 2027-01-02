@@ -11,44 +11,35 @@ Style: Sub,Unbounded ExtraBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:42.89,0:00:42.97,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A MICHOU,
-Dialogue: 0,0:00:42.97,0:00:43.01,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A MICHOU,
-Dialogue: 0,0:00:43.01,0:00:43.05,Sub,,0,0,0,,{\pos(540,940)}IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&} MICHOU,
-Dialogue: 0,0:00:43.05,0:00:43.49,Sub,,0,0,0,,{\pos(540,940)}IL Y A {\c&H3DFFF2&}MICHOU,{\c&HFFFFFF&}
-Dialogue: 0,0:00:43.49,0:00:43.71,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} IL Y A MICHOU
-Dialogue: 0,0:00:43.71,0:00:43.75,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}IL{\c&HFFFFFF&} Y A MICHOU
-Dialogue: 0,0:00:43.75,0:00:43.79,Sub,,0,0,0,,{\pos(540,940)}MAIS IL {\c&H3DFFF2&}Y{\c&HFFFFFF&} A MICHOU
-Dialogue: 0,0:00:43.79,0:00:43.85,Sub,,0,0,0,,{\pos(540,940)}MAIS IL Y {\c&H3DFFF2&}A{\c&HFFFFFF&} MICHOU
-Dialogue: 0,0:00:43.85,0:00:44.03,Sub,,0,0,0,,{\pos(540,940)}MAIS IL Y A {\c&H3DFFF2&}MICHOU{\c&HFFFFFF&}
-Dialogue: 0,0:00:44.03,0:00:44.15,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DANS{\c&HFFFFFF&} THE VAULT,
-Dialogue: 0,0:00:44.15,0:00:44.33,Sub,,0,0,0,,{\pos(540,940)}DANS {\c&H3DFFF2&}THE{\c&HFFFFFF&} VAULT,
-Dialogue: 0,0:00:44.33,0:00:44.69,Sub,,0,0,0,,{\pos(540,940)}DANS THE {\c&H3DFFF2&}VAULT,{\c&HFFFFFF&}
-Dialogue: 0,0:00:44.69,0:00:44.91,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} LE JURE LES GARS,
-Dialogue: 0,0:00:44.91,0:00:45.21,Sub,,0,0,0,,{\pos(540,940)}JE {\c&H3DFFF2&}LE{\c&HFFFFFF&} JURE LES GARS,
-Dialogue: 0,0:00:45.21,0:00:45.71,Sub,,0,0,0,,{\pos(540,940)}JE LE {\c&H3DFFF2&}JURE{\c&HFFFFFF&} LES GARS,
-Dialogue: 0,0:00:45.71,0:00:45.89,Sub,,0,0,0,,{\pos(540,940)}JE LE JURE {\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS,
-Dialogue: 0,0:00:45.89,0:00:46.29,Sub,,0,0,0,,{\pos(540,940)}JE LE JURE LES {\c&H3DFFF2&}GARS,{\c&HFFFFFF&}
-Dialogue: 0,0:00:46.29,0:00:46.53,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TELLEMENT{\c&HFFFFFF&}
-Dialogue: 0,0:00:46.53,0:00:46.73,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MA{\c&HFFFFFF&} TRANSITION,
-Dialogue: 0,0:00:46.73,0:00:47.09,Sub,,0,0,0,,{\pos(540,940)}MA {\c&H3DFFF2&}TRANSITION,{\c&HFFFFFF&}
-Dialogue: 0,0:00:47.09,0:00:47.27,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ELLE{\c&HFFFFFF&} ÉTAIT
-Dialogue: 0,0:00:47.27,0:00:47.41,Sub,,0,0,0,,{\pos(540,940)}ELLE {\c&H3DFFF2&}ÉTAIT{\c&HFFFFFF&}
-Dialogue: 0,0:00:47.41,0:00:48.91,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EXCEPTIONNELLE,{\c&HFFFFFF&}
-Dialogue: 0,0:00:52.82,0:00:52.82,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}A{\c&HFFFFFF&} MÉRITÉ LE MICH, OK,
-Dialogue: 0,0:00:52.82,0:00:53.12,Sub,,0,0,0,,{\pos(540,940)}A {\c&H3DFFF2&}MÉRITÉ{\c&HFFFFFF&} LE MICH, OK,
-Dialogue: 0,0:00:53.12,0:00:53.22,Sub,,0,0,0,,{\pos(540,940)}A MÉRITÉ {\c&H3DFFF2&}LE{\c&HFFFFFF&} MICH, OK,
-Dialogue: 0,0:00:53.22,0:00:53.64,Sub,,0,0,0,,{\pos(540,940)}A MÉRITÉ LE {\c&H3DFFF2&}MICH,{\c&HFFFFFF&} OK,
-Dialogue: 0,0:00:53.64,0:00:54.36,Sub,,0,0,0,,{\pos(540,940)}A MÉRITÉ LE MICH, {\c&H3DFFF2&}OK,{\c&HFFFFFF&}
-Dialogue: 0,0:00:54.36,0:00:54.46,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ET{\c&HFFFFFF&} AVEC CE CLASSIQUE,
-Dialogue: 0,0:00:54.46,0:00:54.92,Sub,,0,0,0,,{\pos(540,940)}ET {\c&H3DFFF2&}AVEC{\c&HFFFFFF&} CE CLASSIQUE,
-Dialogue: 0,0:00:54.92,0:00:55.06,Sub,,0,0,0,,{\pos(540,940)}ET AVEC {\c&H3DFFF2&}CE{\c&HFFFFFF&} CLASSIQUE,
-Dialogue: 0,0:00:55.06,0:00:55.44,Sub,,0,0,0,,{\pos(540,940)}ET AVEC CE {\c&H3DFFF2&}CLASSIQUE,{\c&HFFFFFF&}
-Dialogue: 0,0:00:55.44,0:00:55.56,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}IL{\c&HFFFFFF&} A PONDU LE MEILLEUR
-Dialogue: 0,0:00:55.56,0:00:55.66,Sub,,0,0,0,,{\pos(540,940)}IL {\c&H3DFFF2&}A{\c&HFFFFFF&} PONDU LE MEILLEUR
-Dialogue: 0,0:00:55.66,0:00:55.88,Sub,,0,0,0,,{\pos(540,940)}IL A {\c&H3DFFF2&}PONDU{\c&HFFFFFF&} LE MEILLEUR
-Dialogue: 0,0:00:55.88,0:00:55.98,Sub,,0,0,0,,{\pos(540,940)}IL A PONDU {\c&H3DFFF2&}LE{\c&HFFFFFF&} MEILLEUR
-Dialogue: 0,0:00:55.98,0:00:56.22,Sub,,0,0,0,,{\pos(540,940)}IL A PONDU LE {\c&H3DFFF2&}MEILLEUR{\c&HFFFFFF&}
-Dialogue: 0,0:00:56.22,0:00:56.44,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}SON{\c&HFFFFFF&} YOUTUBEUR DE TOUT.
-Dialogue: 0,0:00:56.44,0:00:56.88,Sub,,0,0,0,,{\pos(540,940)}SON {\c&H3DFFF2&}YOUTUBEUR{\c&HFFFFFF&} DE TOUT.
-Dialogue: 0,0:00:56.88,0:00:56.98,Sub,,0,0,0,,{\pos(540,940)}SON YOUTUBEUR {\c&H3DFFF2&}DE{\c&HFFFFFF&} TOUT.
-Dialogue: 0,0:00:56.98,0:00:57.00,Sub,,0,0,0,,{\pos(540,940)}SON YOUTUBEUR DE {\c&H3DFFF2&}TOUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.72,0:00:12.08,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MOITIÉ{\c&HFFFFFF&} D'ENTRE
+Dialogue: 0,0:00:12.08,0:00:12.38,Sub,,0,0,0,,{\pos(540,940)}MOITIÉ {\c&H3DFFF2&}D'ENTRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.38,0:00:12.60,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}VOUS{\c&HFFFFFF&} JE LE JURE
+Dialogue: 0,0:00:12.60,0:00:12.74,Sub,,0,0,0,,{\pos(540,940)}VOUS {\c&H3DFFF2&}JE{\c&HFFFFFF&} LE JURE
+Dialogue: 0,0:00:12.74,0:00:12.88,Sub,,0,0,0,,{\pos(540,940)}VOUS JE {\c&H3DFFF2&}LE{\c&HFFFFFF&} JURE
+Dialogue: 0,0:00:12.88,0:00:13.30,Sub,,0,0,0,,{\pos(540,940)}VOUS JE LE {\c&H3DFFF2&}JURE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.30,0:00:13.68,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUI{\c&HFFFFFF&} ÉTAIT EN MODE QUOI ?
+Dialogue: 0,0:00:13.68,0:00:13.78,Sub,,0,0,0,,{\pos(540,940)}QUI {\c&H3DFFF2&}ÉTAIT{\c&HFFFFFF&} EN MODE QUOI ?
+Dialogue: 0,0:00:13.78,0:00:13.90,Sub,,0,0,0,,{\pos(540,940)}QUI ÉTAIT {\c&H3DFFF2&}EN{\c&HFFFFFF&} MODE QUOI ?
+Dialogue: 0,0:00:13.90,0:00:14.02,Sub,,0,0,0,,{\pos(540,940)}QUI ÉTAIT EN {\c&H3DFFF2&}MODE{\c&HFFFFFF&} QUOI ?
+Dialogue: 0,0:00:14.02,0:00:14.46,Sub,,0,0,0,,{\pos(540,940)}QUI ÉTAIT EN MODE {\c&H3DFFF2&}QUOI ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.46,0:00:14.76,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}QUOI{\c&HFFFFFF&} MAIS Y'A MICHOU ?
+Dialogue: 0,0:00:14.76,0:00:14.88,Sub,,0,0,0,,{\pos(540,940)}QUOI {\c&H3DFFF2&}MAIS{\c&HFFFFFF&} Y'A MICHOU ?
+Dialogue: 0,0:00:14.88,0:00:15.04,Sub,,0,0,0,,{\pos(540,940)}QUOI MAIS {\c&H3DFFF2&}Y'A{\c&HFFFFFF&} MICHOU ?
+Dialogue: 0,0:00:15.04,0:00:15.48,Sub,,0,0,0,,{\pos(540,940)}QUOI MAIS Y'A {\c&H3DFFF2&}MICHOU ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.48,0:00:15.70,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MAIS{\c&HFFFFFF&} Y'A MICHOU
+Dialogue: 0,0:00:15.70,0:00:15.86,Sub,,0,0,0,,{\pos(540,940)}MAIS {\c&H3DFFF2&}Y'A{\c&HFFFFFF&} MICHOU
+Dialogue: 0,0:00:15.86,0:00:16.02,Sub,,0,0,0,,{\pos(540,940)}MAIS Y'A {\c&H3DFFF2&}MICHOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.02,0:00:16.14,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}DANS{\c&HFFFFFF&} THE VAULT ?
+Dialogue: 0,0:00:16.14,0:00:16.32,Sub,,0,0,0,,{\pos(540,940)}DANS {\c&H3DFFF2&}THE{\c&HFFFFFF&} VAULT ?
+Dialogue: 0,0:00:16.32,0:00:16.80,Sub,,0,0,0,,{\pos(540,940)}DANS THE {\c&H3DFFF2&}VAULT ?{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.80,0:00:16.92,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}JE{\c&HFFFFFF&} LE JURE LES GARS !
+Dialogue: 0,0:00:16.92,0:00:17.20,Sub,,0,0,0,,{\pos(540,940)}JE {\c&H3DFFF2&}LE{\c&HFFFFFF&} JURE LES GARS !
+Dialogue: 0,0:00:17.20,0:00:17.70,Sub,,0,0,0,,{\pos(540,940)}JE LE {\c&H3DFFF2&}JURE{\c&HFFFFFF&} LES GARS !
+Dialogue: 0,0:00:17.70,0:00:17.90,Sub,,0,0,0,,{\pos(540,940)}JE LE JURE {\c&H3DFFF2&}LES{\c&HFFFFFF&} GARS !
+Dialogue: 0,0:00:17.90,0:00:18.30,Sub,,0,0,0,,{\pos(540,940)}JE LE JURE LES {\c&H3DFFF2&}GARS !{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.30,0:00:18.60,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}TELLEMENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.60,0:00:18.74,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}MA{\c&HFFFFFF&} TRANSITION
+Dialogue: 0,0:00:18.74,0:00:19.08,Sub,,0,0,0,,{\pos(540,940)}MA {\c&H3DFFF2&}TRANSITION{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.08,0:00:19.28,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}ELLE{\c&HFFFFFF&} ÉTAIT
+Dialogue: 0,0:00:19.28,0:00:19.42,Sub,,0,0,0,,{\pos(540,940)}ELLE {\c&H3DFFF2&}ÉTAIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.42,0:00:21.00,Sub,,0,0,0,,{\pos(540,940)}{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H3DFFF2&}EXCEPTIONNELLE !{\c&HFFFFFF&}
