@@ -4644,14 +4644,53 @@
    "photo_needed": "",
    "a_sourcer": false,
    "pistes": "",
-   "status": "en_attente",
+   "status": "expire",
    "note": "",
    "stats": {
     "vues": 570,
     "releve_utc": "2027-01-02T00:33:44Z"
    },
    "live_id": "2970557921",
-   "live_s": 948
+   "live_s": 948,
+   "closed_at_utc": "2027-01-02T01:03:16Z"
+  },
+  {
+   "id": "c-20270102-0103-mastersnakou-chatgpt-texte-delirant-dire",
+   "added_at_utc": "2027-01-02T01:03:16Z",
+   "found_by": "sources:twitch_clip",
+   "type": "clip",
+   "nature": "gameplay",
+   "topic": "MasterSnakou panique en direct en découvrant un texte complètement délirant généré par ChatGPT",
+   "topic_key": "mastersnakou-chatgpt-texte-delirant-direct-2026-282308",
+   "origin": "mastersnakou",
+   "source_tweet": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+   "primary_source": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+   "source_time_utc": "2026-12-28T23:08:35Z",
+   "expires_at_utc": "2027-01-04T23:08:35Z",
+   "fiabilite": "🟢",
+   "score": 7,
+   "mentions": [
+    "mastersnakou"
+   ],
+   "media_url": "https://www.twitch.tv/mastersnakou/clip/AcceptableHotSproutCoolCat-nlsIsrukstdG7op_",
+   "media_repo_path": "",
+   "angle": "MasterSnakou pète un câble en lisant un texte généré par ChatGPT qui part complètement en vrille, déclenchant un fou rire.",
+   "titles": [
+    "MasterSnakou panique face au texte totalement lunaire de ChatGPT",
+    "Quand ChatGPT pète les plombs en plein live de MasterSnakou"
+   ],
+   "checks": [],
+   "photo_needed": "",
+   "a_sourcer": false,
+   "pistes": "",
+   "status": "en_attente",
+   "note": "",
+   "stats": {
+    "vues": 4224,
+    "releve_utc": "2027-01-02T01:03:14Z"
+   },
+   "live_id": "2971494464",
+   "live_s": 9495
   }
  ]
 }
